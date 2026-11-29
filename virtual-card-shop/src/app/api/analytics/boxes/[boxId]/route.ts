@@ -3,6 +3,7 @@ import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireUser } from "@/lib/current-user";
 import { loadBoxAccounting, loadLotsForBoxCards } from "@/lib/box-accounting-loader";
+import { projectBoxCashOut } from "@/lib/box-valuation";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -194,6 +195,10 @@ export async function GET(_req: Request, ctx: Ctx) {
     const listedValueCents = cards.reduce((sum, card) => sum + card.listedValueCents, 0);
     const availableValueCents = cards.reduce((sum, card) => sum + card.availableValueCents, 0);
     const pendingGradingValueCents = cards.reduce((sum, card) => sum + card.pendingGradingValueCents, 0);
+    const cashOut = projectBoxCashOut({
+      availableValueCents, listedValueCents, pendingGradingValueCents,
+      realizedCents, purchasePriceCents: box.purchasePriceCents, gradingFeeCents,
+    });
     const totalPositionCents = remainingInventoryValueCents + realizedCents;
     const profitCents = totalPositionCents - box.purchasePriceCents - gradingFeeCents;
     const roiPct = box.purchasePriceCents > 0 ? (profitCents / box.purchasePriceCents) * 100 : null;
@@ -221,7 +226,7 @@ export async function GET(_req: Request, ctx: Ctx) {
         listedValueCents,
         availableValueCents,
         pendingGradingValueCents,
-        cashStillNeededCents: Math.max(0,box.purchasePriceCents+gradingFeeCents-realizedCents),
+        ...cashOut,
         totalPositionCents,
         profitCents,
         roiPct,
