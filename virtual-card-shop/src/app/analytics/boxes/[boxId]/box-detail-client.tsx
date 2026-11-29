@@ -881,7 +881,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                   <option value="cash">Cash Realized</option>
                   <option value="book">Card Value</option>
                   <option value="qty">Quantity Pulled</option>
-                  <option value="held">Held From Box</option>
+                  <option value="held">Unsold From Box</option>
                   <option value="owned">Total Owned</option>
                   <option value="sold">Quantity Sold</option>
                   <option value="graded">Quantity Graded</option>
@@ -914,8 +914,8 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                         <th>Card</th>
                         <th>Set</th>
                         <th>Pulled</th>
-                        <th>Held</th>
-                        <th>Owned</th>
+                        <th>Unsold</th>
+                        <th title="All copies owned across VCS, not just this box">Owned overall</th>
                         <th>Sold</th>
                         <th>Graded</th>
                         <th>Cash</th>
@@ -1005,7 +1005,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
 
                         <div className="mobilePullStrip">
                           <span>From box <strong>{card.quantityPulled}</strong></span>
-                          <span>Held <strong>{card.remainingPulledQuantity}</strong></span>
+                          <span>Unsold <strong>{card.remainingPulledQuantity}</strong></span>
                           {card.listedQuantity > 0 ? <span className="boxListed">At auction <strong>{card.listedQuantity}</strong></span> : null}
                           {card.soldQuantity > 0 ? <span className="boxSold">Sold <strong>{card.soldQuantity}</strong></span> : null}
                           {card.gradedFromBox > 0 ? <span>Graded <strong>{card.gradedFromBox}</strong></span> : null}
