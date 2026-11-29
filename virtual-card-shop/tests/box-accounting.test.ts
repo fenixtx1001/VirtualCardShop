@@ -1,6 +1,8 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { allocateBoxLedger, type BoxSourceLot } from "../src/lib/box-accounting";
+import { projectBoxCashOut } from "../src/lib/box-valuation";
+import { calculateGradedValueCents } from "../src/lib/grading";
 
 const time = (day: number, hour=0) => new Date(Date.UTC(2026,10,day,hour));
 const mkLot = (boxId:number,cardId:number,qty:number,day:number,bookValueCents=200):BoxSourceLot => ({
@@ -110,4 +112,69 @@ test("no box origin for a graded sale means no fabricated source or proceeds",()
   ],[]);
   assert.equal(get(result,6,7).realizedCents,0);
   assert.equal(get(result,6,7).soldQuantity,0);
+});
+
+
+test("a grading reveal replaces the raw card value with its exact VCS graded value",()=>{
+  const raw=2000; // hypothetical $20 ungraded card; not any real pending result
+  const grade=8;
+  const link={ripBoxId:42,cardId:9,quantity:1,feePaidCents:150,
+    results:[{grade,quantity:1}]};
+  const pending=allocateBoxLedger([mkLot(42,9,1,29,raw)],[],[],[
+    {...link,revealed:false},
+  ]);
+  const revealed=allocateBoxLedger([mkLot(42,9,1,29,raw)],[],[],[
+    {...link,revealed:true},
+  ]);
+  const before=get(pending,42,9);
+  const after=get(revealed,42,9);
+  const expectedGradedValue=calculateGradedValueCents({
+    rawBookValueCents:raw,grade,gradeability:"COMMON",
+  });
+  assert.equal(before.remainingValueCents,raw);
+  assert.equal(before.pendingGradingValueCents,raw);
+  assert.equal(after.remainingValueCents,expectedGradedValue);
+  assert.equal(after.pendingGradingValueCents,0);
+  assert.equal(after.gradedHeldByGrade[grade],1);
+  assert.equal(after.feePaidCents,150);
+  assert.equal(projectBoxCashOut({
+    availableValueCents:0,listedValueCents:0,pendingGradingValueCents:raw,
+    realizedCents:0,purchasePriceCents:3500,gradingFeeCents:150,
+  }).estimatedRemainingCashCents,Math.round(raw*.7));
+  assert.equal(projectBoxCashOut({
+    availableValueCents:after.remainingValueCents,listedValueCents:0,pendingGradingValueCents:0,
+    realizedCents:0,purchasePriceCents:3500,gradingFeeCents:150,
+  }).estimatedRemainingCashCents,Math.round(expectedGradedValue*.7));
+});
+
+test("cash-out excludes unsold book premium and counts realized cash exactly once",()=>{
+  const input={
+    availableValueCents:10000,listedValueCents:4000,pendingGradingValueCents:3000,
+    realizedCents:149,purchasePriceCents:5900,gradingFeeCents:450,
+  };
+  const projected=projectBoxCashOut(input);
+  assert.equal(projected.estimatedRemainingCashCents,Math.round(13000*.7+4000*.83));
+  assert.equal(projected.estimatedCashPositionCents,projected.estimatedRemainingCashCents+149);
+  assert.equal(projected.estimatedCashProfitCents,projected.estimatedCashPositionCents-6350);
+  assert.equal(projected.cashStillNeededCents,6201);
+});
+
+test("zero unsold and pending cards means only actual cash affects profit",()=>{
+  const result=projectBoxCashOut({
+    availableValueCents:0,listedValueCents:0,pendingGradingValueCents:0,
+    realizedCents:1500,purchasePriceCents:1000,gradingFeeCents:150,
+  });
+  assert.equal(result.estimatedRemainingCashCents,0);
+  assert.equal(result.estimatedCashPositionCents,1500);
+  assert.equal(result.estimatedCashProfitCents,350);
+});
+
+test("shop-only and auction-only scenarios bound blended current-listing estimate",()=>{
+  const result=projectBoxCashOut({
+    availableValueCents:10000,listedValueCents:10000,pendingGradingValueCents:0,
+    realizedCents:0,purchasePriceCents:12000,gradingFeeCents:0,
+  });
+  assert.equal(result.shopOnlyRemainingCents,14000);
+  assert.equal(result.auctionOnlyRemainingCents,16600);
+  assert.equal(result.estimatedRemainingCashCents,15300);
 });

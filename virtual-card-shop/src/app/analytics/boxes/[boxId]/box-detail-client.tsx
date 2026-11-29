@@ -85,6 +85,11 @@ type ApiData = {
     availableValueCents: number;
     pendingGradingValueCents: number;
     cashStillNeededCents: number;
+    estimatedRemainingCashCents: number;
+    estimatedCashPositionCents: number;
+    estimatedCashProfitCents: number;
+    shopOnlyRemainingCents: number;
+    auctionOnlyRemainingCents: number;
     totalPositionCents: number;
     profitCents: number;
     roiPct: number | null;
@@ -773,6 +778,31 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
           .boxSummaryCell:nth-child(n+3) { border-top: 1px solid #41483e !important; }
         }
 
+
+        .boxCashOut {
+          margin-top: 8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
+          border:1px solid #77725b;background:linear-gradient(100deg,#272a22,#242a24);
+          border-radius:8px;overflow:hidden
+        }
+        .boxCashOut>div{display:grid;gap:3px;padding:11px 13px;min-width:0}
+        .boxCashOut>div+div{border-left:1px solid #454b3d}
+        .boxCashOut span{font-size:9px;text-transform:uppercase;letter-spacing:.075em;color:#dbcfb1}
+        .boxCashOut strong{color:#f3e5bd;font-size:clamp(17px,2.5vw,25px);line-height:1.2;font-variant-numeric:tabular-nums;font-weight:690}
+        .boxCashOut strong.boxCashPositive{color:#a5d5b0}
+        .boxCashOut strong.boxCashNegative{color:#efa69c}
+        .boxCashOut small{font-size:10px;line-height:1.4;color:#aebbae}
+        .boxEstimateDetails{margin-top:5px;padding:1px 2px;color:#aeb9ac;font-size:10px}
+        .boxEstimateDetails summary{padding:7px 0;cursor:pointer;font-weight:650;color:#d5bf8c}
+        .boxEstimateDetails p{margin:5px 0 8px;line-height:1.55}
+        .boxEstimateScenarios{display:flex;flex-wrap:wrap;gap:6px 15px}
+        .boxEstimateScenarios b{color:#e7ecde;font-variant-numeric:tabular-nums}
+        @media(max-width:760px){
+          .boxCashOut>div{padding:9px 10px}
+          .boxCashOut span{font-size:8px}
+          .boxCashOut strong{font-size:16px}
+          .boxCashOut small{font-size:9px;line-height:1.35}
+        }
+
       `}</style>
 
       <div className="boxDetailWrap">
@@ -800,9 +830,23 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
               <SummaryCell label="Purchase" value={money(data.box.purchasePriceCents)} />
               <SummaryCell label="Unsold value" value={money(data.box.remainingInventoryValueCents)} />
               <SummaryCell label="Cash earned" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
-              <SummaryCell label="Position¹" value={money(data.box.totalPositionCents)} />
-              <SummaryCell label="Est. profit¹" value={money(data.box.profitCents)} tone={data.box.profitCents} />
-              <SummaryCell label="Est. ROI¹" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
+              <SummaryCell label="Book position¹" value={money(data.box.totalPositionCents)} />
+              <SummaryCell label="Book profit¹" value={money(data.box.profitCents)} tone={data.box.profitCents} />
+              <SummaryCell label="Book ROI¹" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
+            </section>
+            <section className="boxCashOut" aria-label="Estimated resale proceeds">
+              <div className="boxCashOutPrimary">
+                <span>Estimated total cash if sold</span>
+                <strong>{money(data.box.estimatedCashPositionCents)}</strong>
+                <small>Includes {money(data.box.realizedCents)} already earned, plus estimated resale of unsold cards</small>
+              </div>
+              <div className="boxCashOutProfit">
+                <span>Est. cash P/L after costs</span>
+                <strong className={data.box.estimatedCashProfitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                  {data.box.estimatedCashProfitCents > 0 ? "+" : ""}{money(data.box.estimatedCashProfitCents)}
+                </strong>
+                <small>Based on resale rates, not full book value</small>
+              </div>
             </section>
             <div className="boxAccounting">
               <div className="boxAccountingLine">
@@ -815,9 +859,18 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
               </div>
               <div className="boxAccountingFoot">
                 <span><b>{money(data.box.cashStillNeededCents)}</b> more in sales to recover purchase + grading costs</span>
-                <span>¹ Based on unsold VCS values, not guaranteed resale proceeds. Auction listings are inventory until sold.</span>
+                <span>¹ Book figures use full VCS values, not expected sale proceeds. Auction listings aren't cash until settled.</span>
               </div>
             </div>
+            <details className="boxEstimateDetails">
+              <summary>How is cash-out estimated?</summary>
+              <p>Uses historical median sale-to-value ratios: about 70% for shop sales and 83% for auctions. Cards currently listed at auction use the auction rate; other unsold cards use the shop rate.</p>
+              <div className="boxEstimateScenarios">
+                <span>Shop-only remaining <b>{money(data.box.shopOnlyRemainingCents)}</b></span>
+                <span>Auction-only remaining <b>{money(data.box.auctionOnlyRemainingCents)}</b></span>
+              </div>
+              <p>Already sold cards use actual cash. Pending grading counts at raw value; after reveal the card uses its exact VCS graded valuation. Estimates assume a buyer and exclude uncertain future costs or unsold listings.</p>
+            </details>
 
             <section className="boxSection">
               <div className="boxSectionHeader">

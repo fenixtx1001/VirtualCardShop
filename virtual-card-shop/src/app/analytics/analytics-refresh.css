@@ -295,3 +295,91 @@ body:has(.analytics-suite-page),body:has(.analyticsPage),body:has(.boxDetailPage
   .analytics-pulse-card{min-height:0;padding:14px 15px}
   .analytics-pulse-value{margin:7px 0 5px}
 }
+
+
+/* Box Portfolio 2026: dense, search-first and explicitly cash-aware. */
+.boxPortfolioPage .analytics-tabs{margin-bottom:11px}
+.boxPortfolioPage .boxPortfolioHead{
+  display:flex;flex-direction:row;align-items:flex-end;
+  justify-content:space-between;gap:10px;margin-bottom:12px
+}
+.boxPortfolioPage .boxPortfolioHead>div{flex:1;min-width:0}
+.boxPortfolioPage .boxPortfolioHead .analytics-heading{font-size:clamp(25px,3.5vw,35px);line-height:1.08}
+.boxPortfolioPage .boxPortfolioHead .analytics-subtitle{margin-top:4px;max-width:620px}
+.boxPortfolioPage .boxPortfolioHead .vcs-button{
+  display:inline-flex;flex:0 0 auto;justify-content:center;align-items:center;
+  align-self:center;min-height:36px;width:auto!important;
+  padding:7px 12px;white-space:nowrap;font-size:11px
+}
+.boxPortfolioPage .boxPortfolioControls{
+  border:1px solid #41483e;border-radius:8px;padding:10px 12px;
+  background:#222622;margin-bottom:11px
+}
+.boxPortfolioPage .boxPortfolioSearchLabel{display:block;margin-bottom:5px;color:#c4ccbd;font-size:10px;font-weight:680}
+.boxPortfolioPage .boxPortfolioInputRow{display:flex;gap:9px;align-items:center}
+.boxPortfolioPage .boxPortfolioInputRow input{flex:1 1 auto;min-width:0;min-height:36px!important}
+.boxPortfolioPage .boxPortfolioInputRow label{color:#b9c4b6;font-size:11px;white-space:nowrap}
+.boxPortfolioPage .boxPortfolioInputRow select{width:160px;min-height:36px}
+.boxPortfolioPage .boxPortfolioHighlights{
+  display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+  border:1px solid #41483e;background:#222622;border-radius:8px;overflow:hidden
+}
+.boxPortfolioPage .boxPortfolioHighlights>div{padding:12px 13px;border-left:1px solid #41483e}
+.boxPortfolioPage .boxPortfolioHighlights>div:first-child{border-left:0}
+.boxPortfolioPage .boxPortfolioHighlights span{display:block;color:#b1b9ac;font-size:9px;letter-spacing:.055em;text-transform:uppercase}
+.boxPortfolioPage .boxPortfolioHighlights strong{display:block;margin-top:4px;font-size:clamp(14px,2.1vw,21px);font-weight:680;letter-spacing:-.015em;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.boxPortfolioPage .boxPortfolioSubstats{display:flex;flex-wrap:wrap;gap:6px 19px;margin-top:7px;margin-bottom:12px;color:#aab6a7;font-size:10px;line-height:1.5}
+.boxPortfolioPage .boxPortfolioSubstats b{color:#e1e7dc;font-weight:665;font-variant-numeric:tabular-nums}
+.boxPortfolioPage .analytics-panel-pad{padding:12px}
+.boxPortfolioPage .analytics-section{margin-top:10px}
+.boxPortfolioPage .analytics-section-head{margin-bottom:9px}
+.boxPortfolioPage .analytics-box-grid{gap:7px}
+.boxPortfolioPage .analytics-box-card{padding:10px;gap:11px}
+.boxPortfolioPage .boxPortfolioCardMain .analytics-box-sub{font-size:10.5px}
+.boxPortfolioPage .boxPortfolioId{font-size:10px;font-weight:520;color:#a7ad9f;font-variant-numeric:tabular-nums}
+.boxPortfolioPage .boxPortfolioActivity{display:flex;flex-wrap:wrap;gap:2px 12px;margin-top:3px;color:#c3d1bb;font-size:10px;font-variant-numeric:tabular-nums}
+.boxPortfolioPage .boxPortfolioActivity span:not(:first-child)::before{content:"·";margin-right:9px;color:#778678}
+.boxPortfolioPage .boxPortfolioMore,.boxPortfolioPage .boxPortfolioDisclosure{
+  display:block;width:100%;background:transparent;color:#dcc58f;
+  font-size:11px;font-weight:650;cursor:pointer;text-align:center;
+  padding:11px 13px;border:0;border-top:1px solid #41483e;margin-top:8px;
+}
+.boxPortfolioPage .boxPortfolioMore:hover,.boxPortfolioPage .boxPortfolioDisclosure:hover{background:#2a3029}
+.boxPortfolioPage .boxPortfolioDisclosure{
+  display:flex;justify-content:space-between;align-items:center;
+  text-align:left;margin:0;padding:13px 14px;border-top:0;color:#f2eee5;font-size:13px
+}
+.boxPortfolioPage .boxPortfolioDisclosure>span{color:#d7bb7e;font-size:19px;line-height:1}
+.boxPortfolioPage .boxPortfolioDisclosureNote{color:#a3afa3;font-size:10px;line-height:1.5;margin:12px 3px 0}
+.boxPortfolioPage .boxPortfolioUpdating{position:fixed;bottom:16px;right:16px;padding:9px 13px;border:1px solid #d7bb7e;background:#222622;border-radius:6px;color:#e9d4a4;z-index:20;font-size:11px}
+@media(max-width:760px){
+ .boxPortfolioPage.analytics-suite-page{padding-top:9px}
+ .boxPortfolioPage .boxPortfolioHead{gap:7px;margin-bottom:10px}
+ .boxPortfolioPage .boxPortfolioHead .analytics-eyebrow{font-size:9px}
+ .boxPortfolioPage .boxPortfolioHead .analytics-heading{font-size:26px}
+ .boxPortfolioPage .boxPortfolioHead .analytics-subtitle{font-size:10px;line-height:1.35}
+ .boxPortfolioPage .boxPortfolioHead .vcs-button{padding:7px 9px;min-height:33px;font-size:10px}
+ .boxPortfolioPage .boxPortfolioControls{padding:8px 10px;margin-bottom:10px}
+ .boxPortfolioPage .boxPortfolioInputRow select{width:110px;font-size:11px}
+ .boxPortfolioPage .boxPortfolioInputRow input{font-size:12px;min-height:35px!important}
+ .boxPortfolioPage .boxPortfolioHighlights{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .boxPortfolioPage .boxPortfolioHighlights>div{padding:9px 10px}
+ .boxPortfolioPage .boxPortfolioHighlights>div:nth-child(odd){border-left:0}
+ .boxPortfolioPage .boxPortfolioHighlights>div:nth-child(n+3){border-top:1px solid #41483e}
+ .boxPortfolioPage .boxPortfolioHighlights strong{font-size:16px}
+ .boxPortfolioPage .boxPortfolioSubstats{gap:4px 12px;margin-bottom:9px}
+ .boxPortfolioPage .analytics-box-card{padding:9px;gap:9px}
+ .boxPortfolioPage .analytics-box-metrics{border:0;border-top:1px solid #41483e;border-radius:0;background:transparent}
+ .boxPortfolioPage .analytics-box-metrics>div{padding:6px;border-left:1px solid #41483e}
+ .boxPortfolioPage .analytics-box-metrics>div:first-child{border-left:0}
+ .boxPortfolioPage .analytics-box-metrics .analytics-mini-value{font-size:12px}
+ .boxPortfolioPage .analytics-panel-pad{padding:10px}
+ .boxPortfolioPage .analytics-box-title{font-size:12px}
+ .boxPortfolioPage .analytics-box-art{width:59px;height:59px}
+ .boxPortfolioPage .boxPortfolioCard{grid-template-columns:59px minmax(0,1fr)}
+}
+@media(max-width:360px){
+ .boxPortfolioPage .boxPortfolioHead .analytics-heading{font-size:24px}
+ .boxPortfolioPage .boxPortfolioHead .vcs-button{padding:6px 8px}
+ .boxPortfolioPage .boxPortfolioInputRow label{display:none}
+}
