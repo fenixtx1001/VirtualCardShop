@@ -43,6 +43,7 @@ type OpenResult = {
   packImageUrl: string | null;
   packPriceCents: number;
   cardsPerPack: number;
+  ripBoxId: number | null;
   cards: Card[];
 };
 
@@ -4615,6 +4616,38 @@ export default function OpenPackClient({
           .mobile-rip-progress-track span { transition: none !important; }
         }
 
+        /* A direct, exact-box destination after ripping a tracked box pack. */
+        .summary-actions .summary-view-box {
+          border-color: #998256;
+          color: #e9d6a8;
+          background: #302e25;
+          font-weight: 750;
+        }
+        .summary-actions .summary-view-box:hover {
+          background: #3c382a;
+          border-color: #c9ac70;
+        }
+        @media (max-width: 560px) {
+          .summary-actions.has-box-shortcut {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: 8px;
+          }
+          .summary-actions.has-box-shortcut > .btn {
+            width: 100%;
+            min-width: 0;
+            min-height: 43px;
+            padding: 8px 5px;
+            text-align: center;
+          }
+          .summary-actions.has-box-shortcut > .btn:nth-child(-n + 2) {
+            grid-column: span 3;
+          }
+          .summary-actions.has-box-shortcut > .btn:nth-child(n + 3) {
+            grid-column: span 2;
+          }
+        }
+
       `}</style>
 
       <div className="vcs-pack-wrap">
@@ -5539,7 +5572,7 @@ export default function OpenPackClient({
                     })}
                   </ol>
 
-                  <div className="summary-actions">
+                  <div className={cx("summary-actions", data?.ripBoxId != null && "has-box-shortcut")}>
                     <button
                       className="btn primary"
                       onClick={openPack}
@@ -5547,6 +5580,16 @@ export default function OpenPackClient({
                     >
                       {loading ? "Opening…" : "Open Another"}
                     </button>
+
+                    {data?.ripBoxId != null ? (
+                      <Link
+                        href={`/analytics/boxes/${data.ripBoxId}`}
+                        className="btn summary-view-box"
+                        aria-label={`View box #${data.ripBoxId} in Analytics`}
+                      >
+                        View Box #{data.ripBoxId} ↗
+                      </Link>
+                    ) : null}
 
                     <Link href="/inventory" className="btn">
                       Inventory
