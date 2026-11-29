@@ -40,6 +40,10 @@ type BoxCard = {
   isInsert: boolean;
   quantityPulled: number;
   soldQuantity: number;
+  listedQuantity: number;
+  listedValueCents: number;
+  availableValueCents: number;
+  pendingGradingValueCents: number;
   remainingPulledQuantity: number;
   realizedCents: number;
   rawOwned: number;
@@ -75,6 +79,12 @@ type ApiData = {
     remainingInventoryValueCents: number;
     realizedCents: number;
     gradingFeeCents: number;
+    soldCards: number;
+    listedCards: number;
+    listedValueCents: number;
+    availableValueCents: number;
+    pendingGradingValueCents: number;
+    cashStillNeededCents: number;
     totalPositionCents: number;
     profitCents: number;
     roiPct: number | null;
@@ -131,6 +141,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
   const [data, setData] = useState<ApiData | null>(null);
   const [error, setError] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("position");
+  const [rowFilter, setRowFilter] = useState<"all" | "sold" | "listed" | "grading">("all");
   const [busy, setBusy] = useState<string>("");
 
   useEffect(() => {
@@ -166,7 +177,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
       if (sortKey === "book") return b.bookValueCents - a.bookValueCents;
       if (sortKey === "qty") return b.quantityPulled - a.quantityPulled;
       if (sortKey === "held") return b.remainingPulledQuantity - a.remainingPulledQuantity;
-      if (sortKey === "sold") return b.soldQuantity - a.soldQuantity;
+      if (sortKey === "sold") return b.soldQuantity - a.soldQuantity || b.realizedCents - a.realizedCents;
       if (sortKey === "graded") return b.gradedFromBox - a.gradedFromBox;
       if (sortKey === "owned") return b.totalOwned - a.totalOwned;
       if (sortKey === "player") return a.player.localeCompare(b.player);
@@ -180,8 +191,11 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
       return b.totalPositionCents - a.totalPositionCents;
     });
 
+    if (rowFilter === "sold") return rows.filter(card => card.soldQuantity > 0);
+    if (rowFilter === "listed") return rows.filter(card => card.listedQuantity > 0);
+    if (rowFilter === "grading") return rows.filter(card => card.gradedFromBox > 0);
     return rows;
-  }, [data?.cards, sortKey]);
+  }, [data?.cards, sortKey, rowFilter]);
 
   const topPulls = useMemo(() => {
     return [...(data?.cards ?? [])]
@@ -699,6 +713,66 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
             text-align: center;
           }
         }
+
+        /* Box accounting: compact financial clarity, not nested cards. */
+        .boxAccounting { margin-top: 8px; border: 1px solid #41483e; border-radius: 8px; background: #202620; padding: 9px 12px; }
+        .boxAccountingLine { display: flex; flex-wrap: wrap; gap: 6px 18px; color: #adb9ad; font-size: 11px; font-variant-numeric: tabular-nums; }
+        .boxAccountingLine strong { color: #efe8db; font-weight: 700; }
+        .boxAccountingFoot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 15px; padding-top: 7px; margin-top: 7px; border-top: 1px solid #354036; font-size: 10px; color: #9aa79c; line-height: 1.4; }
+        .boxAccountingFoot b { color: #d7bb7e; font-variant-numeric: tabular-nums; font-size: 12px; }
+        .boxLedgerFilters { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; padding: 9px 10px 1px; }
+        .boxLedgerFilters button { background: transparent; border: 1px solid #455348; color: #adbaae; border-radius: 4px; min-height: 31px; padding: 6px 10px; font: 650 10px/1.2 Arial, sans-serif; cursor: pointer; }
+        .boxLedgerFilters button.is-selected { background: #33382d; border-color: #b3a37f; color: #f6e6c3; }
+        .boxLedgerFilters button:focus-visible { outline: 2px solid #d7bb7e; outline-offset: 2px; }
+        .boxTableListed { margin-top: 4px; color: #d7bb7e; font-size: 10px; }
+        .boxAuctionTag { color: #d7bb7e; font-size: 10px; white-space: nowrap; }
+        .mobilePullStrip { display: flex; flex-wrap: wrap; gap: 5px 12px; border-top: 1px solid #384238; border-bottom: 1px solid #384238; margin-top: 7px; padding: 7px 0; }
+        .mobilePullStrip span { color: #9ca89d; font-size: 10px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+        .mobilePullStrip strong { color: #e6eadf; font-weight: 725; }
+        .mobilePullStrip .boxListed, .mobilePullStrip .boxListed strong { color: #e0c894; }
+        .mobilePullStrip .boxSold, .mobilePullStrip .boxSold strong { color: #abd6b4; }
+        .boxSection { border-radius: 10px; }
+        .boxSectionHeader { background: #262b26; }
+        .boxSort { border-radius: 5px; font-weight: 650; }
+        .statusPill { border-radius: 3px; font-weight: 670; }
+        .ledgerButton { border-radius: 5px; background: #303931; font-weight: 665; }
+        .mobileLedger:empty::before { content: "No cards match this filter."; display: block; padding: 20px 10px; color: #aab5a9; font-size: 12px; }
+        @media(max-width:760px) {
+          .boxDetailWrap { padding: 12px 12px 28px; }
+          .boxSummary { grid-template-columns: repeat(3,minmax(0,1fr)); border-radius: 8px; margin-top: 10px; }
+          .boxSummaryCell { padding: 9px 8px; border-top: 0 !important; border-left: 1px solid #41483e; }
+          .boxSummaryCell:nth-child(3n+1) { border-left: 0; }
+          .boxSummaryCell:nth-child(n+4) { border-top: 1px solid #41483e !important; }
+          .boxSummaryValue { font-size: 13.5px; white-space: nowrap; overflow-wrap: normal; }
+          .boxLabel { font-size: 8px; letter-spacing: .03em; }
+          .boxAccounting { padding: 9px 10px; }
+          .boxAccountingLine { justify-content: space-between; gap: 7px; }
+          .boxAccountingFoot { font-size: 9px; }
+          .boxSection { margin-top: 10px; border-radius: 9px; }
+          .boxSectionHeader { padding: 10px 11px; }
+          .boxSectionSub { font-size: 10px; font-weight: 480; line-height: 1.4; }
+          .boxSectionBody { padding: 7px 10px; }
+          .topPullGrid { grid-template-columns: repeat(5,85px); gap: 8px; }
+          .topPullName { font-size: 10px; font-weight: 650; }
+          .topPullValue { font-size: 11px; font-weight: 705; }
+          .mobileLedger { display: block; }
+          .mobilePullRow { border: 0; border-bottom: 1px solid #3c463c; border-radius: 0; background: transparent; padding: 10px 2px 9px; }
+          .mobilePullRow:first-child { padding-top: 4px; }
+          .mobilePullRow:last-child { border-bottom: 0; }
+          .mobilePullName { font-size: 13px; font-weight: 725; }
+          .mobilePullSub { font-size: 10px; font-weight: 470; line-height: 1.25; }
+          .mobilePosition { font-size: 13px; font-weight: 735; }
+          .mobilePullFooter { display: flex; align-items: center; justify-content: space-between; gap: 5px; margin-top: 5px; }
+          .mobileStatusLine { flex: 1 1 auto; grid-column: auto; gap: 4px; min-width: 0; }
+          .mobilePullFooter .ledgerButton, .mobilePullFooter a.ledgerButton { flex: 0 0 auto; min-height: 30px; padding: 6px 7px; font-size: 10px; border-radius: 4px; }
+        }
+        @media(max-width:355px) {
+          .boxSummary { grid-template-columns: repeat(2,minmax(0,1fr)); }
+          .boxSummaryCell:nth-child(odd) { border-left: 0; }
+          .boxSummaryCell:nth-child(even) { border-left: 1px solid #41483e; }
+          .boxSummaryCell:nth-child(n+3) { border-top: 1px solid #41483e !important; }
+        }
+
       `}</style>
 
       <div className="boxDetailWrap">
@@ -722,14 +796,28 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
               {data.box.productName} · {data.box.packsOpened}/{data.box.packsPurchased} packs opened
             </div>
 
-            <section className="boxSummary">
-              <SummaryCell label="Cost" value={money(data.box.purchasePriceCents)} />
-              <SummaryCell label="Inventory" value={money(data.box.remainingInventoryValueCents)} />
-              <SummaryCell label="Cash" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
-              <SummaryCell label="Position" value={money(data.box.totalPositionCents)} />
-              <SummaryCell label="Profit" value={money(data.box.profitCents)} tone={data.box.profitCents} />
-              <SummaryCell label="ROI" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
+            <section className="boxSummary" aria-label="Box financial overview">
+              <SummaryCell label="Purchase" value={money(data.box.purchasePriceCents)} />
+              <SummaryCell label="Unsold value" value={money(data.box.remainingInventoryValueCents)} />
+              <SummaryCell label="Cash earned" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
+              <SummaryCell label="Position¹" value={money(data.box.totalPositionCents)} />
+              <SummaryCell label="Est. profit¹" value={money(data.box.profitCents)} tone={data.box.profitCents} />
+              <SummaryCell label="Est. ROI¹" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
             </section>
+            <div className="boxAccounting">
+              <div className="boxAccountingLine">
+                <span><strong>{data.box.soldCards}</strong> sold</span>
+                <span><strong>{data.box.listedCards}</strong> at auction</span>
+                <span><strong>{money(data.box.availableValueCents)}</strong> available</span>
+                {data.box.pendingGradingValueCents > 0 ? (
+                  <span><strong>{money(data.box.pendingGradingValueCents)}</strong> in grading</span>
+                ) : null}
+              </div>
+              <div className="boxAccountingFoot">
+                <span><b>{money(data.box.cashStillNeededCents)}</b> more in sales to recover purchase + grading costs</span>
+                <span>¹ Based on unsold VCS values, not guaranteed resale proceeds. Auction listings are inventory until sold.</span>
+              </div>
+            </div>
 
             <section className="boxSection">
               <div className="boxSectionHeader">
@@ -779,7 +867,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                 <div>
                   <div className="boxSectionTitle">Pull Ledger</div>
                   <div className="boxSectionSub">
-                    Inventory, sales, grading, and current value by card.
+                    Sales are assigned to the newest eligible box; graded sales require a matching grade.
                   </div>
                 </div>
 
@@ -793,7 +881,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                   <option value="cash">Cash Realized</option>
                   <option value="book">Card Value</option>
                   <option value="qty">Quantity Pulled</option>
-                  <option value="held">Held From Box</option>
+                  <option value="held">Unsold From Box</option>
                   <option value="owned">Total Owned</option>
                   <option value="sold">Quantity Sold</option>
                   <option value="graded">Quantity Graded</option>
@@ -801,6 +889,21 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                   <option value="number">Card #</option>
                   <option value="set">Product Set</option>
                 </select>
+              </div>
+
+              <div className="boxLedgerFilters" role="group" aria-label="Filter box cards">
+                {([
+                  ["all", "All pulls"], ["sold", "Sold"], ["listed", "At auction"], ["grading", "Grading"],
+                ] as const).map(([value, label]) => (
+                  <button type="button" key={value}
+                    aria-pressed={rowFilter === value}
+                    className={rowFilter === value ? "is-selected" : ""}
+                    onClick={() => setRowFilter(value)}>
+                    {label}
+                    {value === "sold" ? " · " + data.box.soldCards :
+                      value === "listed" ? " · " + data.box.listedCards : ""}
+                  </button>
+                ))}
               </div>
 
               <div className="boxSectionBody">
@@ -811,8 +914,8 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                         <th>Card</th>
                         <th>Set</th>
                         <th>Pulled</th>
-                        <th>Held</th>
-                        <th>Owned</th>
+                        <th>Unsold</th>
+                        <th title="All copies owned across VCS, not just this box">Owned overall</th>
                         <th>Sold</th>
                         <th>Graded</th>
                         <th>Cash</th>
@@ -848,7 +951,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                             <td>{card.quantityPulled}</td>
                             <td>{card.remainingPulledQuantity}</td>
                             <td>{card.totalOwned}</td>
-                            <td>{card.soldQuantity}</td>
+                            <td>{card.soldQuantity}{card.listedQuantity > 0 ? <div className="boxTableListed">At auction {card.listedQuantity}</div> : null}</td>
                             <td>{card.gradedFromBox}</td>
                             <td style={{ color: card.realizedCents > 0 ? colors.green : colors.text }}>
                               {money(card.realizedCents)}
@@ -900,20 +1003,21 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                           <div className="mobilePosition">{money(card.totalPositionCents)}</div>
                         </div>
 
-                        <div className="mobilePullInfo">
-                          <MobileMetric label="Pulled" value={String(card.quantityPulled)} />
-                          <MobileMetric label="Held" value={String(card.remainingPulledQuantity)} />
-                          <MobileMetric label="Owned" value={String(card.totalOwned)} />
-                          <MobileMetric
-                            label="Cash"
-                            value={money(card.realizedCents)}
-                            tone={card.realizedCents > 0 ? "green" : undefined}
-                          />
+                        <div className="mobilePullStrip">
+                          <span>From box <strong>{card.quantityPulled}</strong></span>
+                          <span>Unsold <strong>{card.remainingPulledQuantity}</strong></span>
+                          {card.listedQuantity > 0 ? <span className="boxListed">At auction <strong>{card.listedQuantity}</strong></span> : null}
+                          {card.soldQuantity > 0 ? <span className="boxSold">Sold <strong>{card.soldQuantity}</strong></span> : null}
+                          {card.gradedFromBox > 0 ? <span>Graded <strong>{card.gradedFromBox}</strong></span> : null}
+                          {card.realizedCents > 0 ? <span className="boxSold">Cash <strong>{money(card.realizedCents)}</strong></span> : null}
                         </div>
 
                         <div className="mobilePullFooter">
                           <div className="mobileStatusLine">
-                            <span className={`statusPill ${meta.cls}`}>{meta.label}</span>
+                            {card.soldQuantity > 0 || card.gradedFromBox > 0 || card.listedQuantity > 0 ? (
+                              <span className={`statusPill ${meta.cls}`}>{meta.label}</span>
+                            ) : null}
+                            {card.listedQuantity > 0 ? <span className="boxAuctionTag">Auction reserved · {card.listedQuantity}</span> : null}
                             {card.gradedFromBox > 0 ? (
                               <span className="statusPill graded">
                                 Graded {card.gradedFromBox}

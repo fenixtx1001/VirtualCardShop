@@ -10,6 +10,7 @@ import {
   labelShopGrade,
 } from "@/lib/shop-offers";
 import { RAW_GRADE } from "@/lib/grading";
+import { attributeShopSaleToLatestBox } from "@/lib/box-sale-attribution";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -218,60 +219,11 @@ export async function POST(req: Request) {
         },
       });
 
-      const eligibleBoxCards = await tx.ripBoxCard.findMany({
-        where: {
-          cardId: offer.cardId,
-          ripBox: {
-            userId: user.id,
-          },
-        },
-        select: {
-          id: true,
-          quantity: true,
-          soldQuantity: true,
-          realizedCents: true,
-          ripBoxId: true,
-          firstPulledAt: true,
-        },
-        orderBy: [{ firstPulledAt: "asc" }, { id: "asc" }],
-      });
-
-      let remainingToAttribute = sellQty;
-      let remainingCentsToAttribute = quote.totalCents;
-      const attribution: { ripBoxId: number; ripBoxCardId: number; quantity: number; cents: number }[] = [];
-
-      for (const boxCard of eligibleBoxCards) {
-        if (remainingToAttribute <= 0) break;
-
-        const alreadySold = boxCard.soldQuantity ?? 0;
-        const availableFromBox = Math.max(0, boxCard.quantity - alreadySold);
-        if (availableFromBox <= 0) continue;
-
-        const qtyForThisBox = Math.min(availableFromBox, remainingToAttribute);
-
-        const centsForThisBox =
-          remainingToAttribute === qtyForThisBox
-            ? remainingCentsToAttribute
-            : Math.round((quote.totalCents * qtyForThisBox) / sellQty);
-
-        await tx.ripBoxCard.update({
-          where: { id: boxCard.id },
-          data: {
-            soldQuantity: { increment: qtyForThisBox },
-            realizedCents: { increment: centsForThisBox },
-          },
+      const { attribution, remainingToAttribute, remainingCentsToAttribute } =
+        await attributeShopSaleToLatestBox({
+          tx, userId: user.id, cardId: offer.cardId,
+          grade: selectedGrade, quantity: sellQty, cents: quote.totalCents,
         });
-
-        attribution.push({
-          ripBoxId: boxCard.ripBoxId,
-          ripBoxCardId: boxCard.id,
-          quantity: qtyForThisBox,
-          cents: centsForThisBox,
-        });
-
-        remainingToAttribute -= qtyForThisBox;
-        remainingCentsToAttribute -= centsForThisBox;
-      }
 
       await createFinancialTransaction({
         tx,
@@ -288,6 +240,7 @@ export async function POST(req: Request) {
           totalCents: quote.totalCents,
           offerBps: quote.effectiveOfferBps,
           ripBoxAttribution: attribution,
+          boxAttributionPolicy: "LATEST_GRADE_MATCH",
           unattributedQuantity: remainingToAttribute,
           unattributedCents: remainingCentsToAttribute,
         },

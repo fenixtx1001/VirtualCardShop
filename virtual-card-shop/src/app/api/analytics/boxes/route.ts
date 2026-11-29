@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireUser } from "@/lib/current-user";
+import { loadBoxAccounting } from "@/lib/box-accounting-loader";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -61,6 +62,17 @@ export async function GET() {
       },
     });
 
+    // Old RipBoxCard counters were attributed FIFO and omit auction proceeds.
+    // Rebuild attribution from actual sales and auction records; never mutate
+    // historical data during an analytics read.
+    const ledger = await loadBoxAccounting(
+      user.id,
+      boxes.flatMap(box => box.ripBoxCards.map(row => ({
+        id: row.id, ripBoxId: box.id, cardId: row.cardId,
+        quantity: row.quantity, bookValueCents: dollarsToCents(row.card.bookValue),
+        firstPulledAt: row.firstPulledAt, boxCreatedAt: box.createdAt,
+      })))
+    );
     const rows = boxes.map((box) => {
       const totalPulledCards = box.ripBoxCards.reduce((sum, row) => sum + row.quantity, 0);
       const totalPullValueCents = box.ripBoxCards.reduce(
@@ -68,26 +80,25 @@ export async function GET() {
         0
       );
 
-      const remainingInventoryValueCents = box.ripBoxCards.reduce((sum, row) => {
-        const remaining = Math.max(0, row.quantity - (row.soldQuantity ?? 0));
-        return sum + dollarsToCents(row.card.bookValue) * remaining;
-      }, 0);
-
-      const realizedCents = box.ripBoxCards.reduce(
-        (sum, row) => sum + (row.realizedCents ?? 0),
-        0
+      const financialLines = box.ripBoxCards.map(row => ledger.get(box.id + ":" + row.cardId));
+      const remainingInventoryValueCents = financialLines.reduce(
+        (sum, entry) => sum + (entry?.remainingValueCents ?? 0), 0
       );
-
-      const gradingOrders = new Map<number, number>();
-      for (const link of box.gradingLinks) {
-        gradingOrders.set(link.gradingOrder.id, link.gradingOrder.feePaidCents ?? 0);
-      }
-
-      const gradingFeeCents = Array.from(gradingOrders.values()).reduce(
-        (sum, value) => sum + value,
-        0
+      const realizedCents = financialLines.reduce(
+        (sum, entry) => sum + (entry?.realizedCents ?? 0), 0
       );
-
+      const listedValueCents = financialLines.reduce(
+        (sum, entry) => sum + (entry?.listedValueCents ?? 0), 0
+      );
+      const availableValueCents = financialLines.reduce(
+        (sum, entry) => sum + (entry?.availableValueCents ?? 0), 0
+      );
+      const pendingGradingValueCents = financialLines.reduce(
+        (sum, entry) => sum + (entry?.pendingGradingValueCents ?? 0), 0
+      );
+      const soldCards = financialLines.reduce((sum, entry) => sum + (entry?.soldQuantity ?? 0), 0);
+      const listedCards = financialLines.reduce((sum, entry) => sum + (entry?.listedQuantity ?? 0), 0);
+      const gradingFeeCents = financialLines.reduce((sum, entry) => sum + (entry?.feePaidCents ?? 0), 0);
       const totalPositionCents = remainingInventoryValueCents + realizedCents;
       const profitCents = totalPositionCents - box.purchasePriceCents - gradingFeeCents;
       const roiPct =
@@ -118,9 +129,16 @@ export async function GET() {
         remainingInventoryValueCents,
         realizedCents,
         gradingFeeCents,
+        soldCards,
+        listedCards,
+        listedValueCents,
+        availableValueCents,
+        pendingGradingValueCents,
         totalPositionCents,
         profitCents,
         roiPct,
+        // Cash already realized lowers the break-even cash still required.
+        cashStillNeededCents: Math.max(0, box.purchasePriceCents + gradingFeeCents - realizedCents),
         breakEvenCents: Math.max(
           0,
           box.purchasePriceCents + gradingFeeCents - totalPositionCents

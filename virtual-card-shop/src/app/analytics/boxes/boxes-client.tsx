@@ -18,6 +18,9 @@ type BoxRow = {
   totalPullValueCents: number;
   remainingInventoryValueCents: number;
   realizedCents: number;
+  soldCards: number;
+  listedCards: number;
+  cashStillNeededCents: number;
   gradingFeeCents: number;
   totalPositionCents: number;
   profitCents: number;
@@ -71,17 +74,18 @@ function BoxCard({ box }: { box: BoxRow }) {
       <div>
         <div className="analytics-box-title">{box.productName}</div>
         <div className="analytics-box-sub">{box.packsOpened}/{box.packsPurchased} packs{box.topCard ? ` · Top pull: ${box.topCard.player} ${money(box.topCard.bookValueCents)}` : ""}</div>
+        <div className="analytics-box-sub">{box.soldCards} sold · {box.listedCards} at auction · {money(box.realizedCents)} cash earned</div>
         {!box.isClosed ? (
           <>
             <div className="analytics-progress"><span style={{ width: `${progress}%` }} /></div>
-            <div className="analytics-box-sub">{box.breakEvenCents > 0 ? `${money(box.breakEvenCents)} to break even` : `${signedMoney(box.profitCents)} ahead of cost`}</div>
+            <div className="analytics-box-sub">{box.cashStillNeededCents > 0 ? `${money(box.cashStillNeededCents)} cash needed to recover costs` : `Purchase + grading recovered in cash`}</div>
           </>
         ) : null}
       </div>
       <div className="analytics-box-metrics">
         <div><div className="analytics-mini-label">Cost</div><div className="analytics-mini-value">{money(box.purchasePriceCents)}</div></div>
-        <div><div className="analytics-mini-label">Position</div><div className="analytics-mini-value">{money(box.totalPositionCents)}</div></div>
-        <div><div className="analytics-mini-label">{box.isClosed ? "ROI" : "P/L"}</div><div className={`analytics-mini-value ${box.profitCents >= 0 ? "analytics-positive" : "analytics-negative"}`}>{box.isClosed ? pct(box.roiPct) : signedMoney(box.profitCents)}</div></div>
+        <div><div className="analytics-mini-label">Est. position</div><div className="analytics-mini-value">{money(box.totalPositionCents)}</div></div>
+        <div><div className="analytics-mini-label">{box.isClosed ? "Est. ROI" : "Est. P/L"}</div><div className={`analytics-mini-value ${box.profitCents >= 0 ? "analytics-positive" : "analytics-negative"}`}>{box.isClosed ? pct(box.roiPct) : signedMoney(box.profitCents)}</div></div>
       </div>
     </Link>
   );
@@ -129,7 +133,7 @@ export default function BoxesClient() {
           <div>
             <div className="analytics-eyebrow">Rip Performance</div>
             <h1 className="analytics-heading">Box Portfolio</h1>
-            <div className="analytics-subtitle">Follow active boxes separately from completed investments, then compare true position value, profit, ROI, and product performance.</div>
+            <div className="analytics-subtitle">Track actual proceeds separately from estimated unsold-card values. Auction listings are still inventory until settled.</div>
           </div>
           <Link href="/shop" className="vcs-button vcs-button-primary vcs-button-compact">Buy Boxes →</Link>
         </header>
@@ -143,12 +147,12 @@ export default function BoxesClient() {
             <section className="analytics-stat-grid">
               <div className="analytics-stat"><div className="analytics-mini-label">Completed</div><div className="analytics-stat-value">{data.totals.completedBoxes}</div></div>
               <div className="analytics-stat"><div className="analytics-mini-label">Cost</div><div className="analytics-stat-value">{money(data.totals.costCents)}</div></div>
-              <div className="analytics-stat"><div className="analytics-mini-label">Position</div><div className="analytics-stat-value">{money(data.totals.positionCents)}</div></div>
-              <div className="analytics-stat"><div className="analytics-mini-label">Profit / Loss</div><div className={`analytics-stat-value ${data.totals.profitCents >= 0 ? "analytics-positive" : "analytics-negative"}`}>{signedMoney(data.totals.profitCents)}</div></div>
+              <div className="analytics-stat"><div className="analytics-mini-label">Est. position</div><div className="analytics-stat-value">{money(data.totals.positionCents)}</div></div>
+              <div className="analytics-stat"><div className="analytics-mini-label">Est. profit / loss</div><div className={`analytics-stat-value ${data.totals.profitCents >= 0 ? "analytics-positive" : "analytics-negative"}`}>{signedMoney(data.totals.profitCents)}</div></div>
             </section>
 
             <section className="analytics-section analytics-stat-grid">
-              <div className="analytics-stat"><div className="analytics-mini-label">ROI</div><div className={`analytics-stat-value ${data.totals.profitCents >= 0 ? "analytics-positive" : "analytics-negative"}`}>{pct(data.totals.roiPct)}</div></div>
+              <div className="analytics-stat"><div className="analytics-mini-label">Est. ROI</div><div className={`analytics-stat-value ${data.totals.profitCents >= 0 ? "analytics-positive" : "analytics-negative"}`}>{pct(data.totals.roiPct)}</div></div>
               <div className="analytics-stat"><div className="analytics-mini-label">Profitable Boxes</div><div className="analytics-stat-value">{data.totals.profitablePct == null ? "—" : `${data.totals.profitablePct.toFixed(0)}%`}</div></div>
               <div className="analytics-stat"><div className="analytics-mini-label">Active</div><div className="analytics-stat-value">{data.totals.activeBoxes}</div></div>
               <div className="analytics-stat"><div className="analytics-mini-label">Best Box</div><div className="analytics-stat-value" style={{ fontSize: 13 }}>{data.totals.bestBox ? pct(data.totals.bestBox.roiPct) : "—"}</div></div>
@@ -164,7 +168,7 @@ export default function BoxesClient() {
 
             <section className="analytics-section analytics-panel analytics-panel-pad">
               <div className="analytics-section-head">
-                <div><h2 className="analytics-section-title">Completed Boxes</h2><div className="analytics-section-copy">Position value equals realized proceeds plus remaining card inventory, less grading fees when calculating profit.</div></div>
+                <div><h2 className="analytics-section-title">Completed Boxes</h2><div className="analytics-section-copy">Position combines cash earned and current VCS values for unsold cards. Profit and ROI are estimates until cards are sold.</div></div>
                 <select value={sort} onChange={(event) => setSort(event.target.value as SortKey)} style={{ minHeight: 34, padding: "6px 9px", fontSize: 11, fontWeight: 900 }}>
                   <option value="date">Newest</option><option value="roi">Best ROI</option><option value="profit">Best Profit</option><option value="position">Position Value</option><option value="cost">Cost</option>
                 </select>
@@ -176,7 +180,7 @@ export default function BoxesClient() {
             </section>
 
             <section className="analytics-section analytics-panel">
-              <div style={{ padding: "13px 14px 10px" }}><h2 className="analytics-section-title">Product Performance</h2><div className="analytics-section-copy">Completed-box results grouped by product.</div></div>
+              <div style={{ padding: "13px 14px 10px" }}><h2 className="analytics-section-title">Product Performance</h2><div className="analytics-section-copy">Estimated returns grouped by product. Actual sale proceeds are shown within each box.</div></div>
               <div className="analytics-product-list">
                 {data.productPerformance.map((product) => (
                   <div className="analytics-product-row" key={product.productId}>
