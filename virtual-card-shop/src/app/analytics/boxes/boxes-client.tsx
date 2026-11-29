@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import AnalyticsTabs from "@/components/analytics/AnalyticsTabs";
 import { BOX_CASH_MODEL } from "@/lib/box-valuation";
 
@@ -77,41 +77,52 @@ export default function BoxesClient() {
   const [error,setError]=useState("");
   const [loading,setLoading]=useState(true);
   const [searchText,setSearchText]=useState("");
-  const [q,setQ]=useState("");
   const [sort,setSort]=useState<SortKey>("date");
   const [activeLimit,setActiveLimit]=useState(8);
   const [completedLimit,setCompletedLimit]=useState(12);
   const [showProducts,setShowProducts]=useState(false);
 
-  useEffect(()=>{
-    const t=setTimeout(()=>{
-      setQ(searchText.trim());
-      setActiveLimit(8);
-      setCompletedLimit(12);
-    },250);
-    return ()=>clearTimeout(t);
-  },[searchText]);
-
+  // One compact snapshot, one database load. Searches, sorting and show-more
+  // never repeat the expensive provenance reconstruction.
   useEffect(()=>{
     const controller=new AbortController();
     async function load() {
-      setLoading(true);
-      setError("");
       try {
-        const qs=new URLSearchParams({q,sort,activeLimit:String(activeLimit),completedLimit:String(completedLimit)});
-        const response=await fetch("/api/analytics/boxes?"+qs.toString(),{
-          signal:controller.signal,cache:"no-store",
+        const response=await fetch("/api/analytics/boxes?all=1",{
+          cache:"no-store",signal:controller.signal,
         });
         const json=await response.json() as ApiData;
-        if(!response.ok||!json?.ok)throw new Error(json?.error??"Couldn't load Box Portfolio.");
+        if(!response.ok||!json?.ok)throw new Error(json?.error??"Couldn't load boxes.");
         if(!controller.signal.aborted)setData(json);
       } catch(err) {
         if(!controller.signal.aborted)setError(err instanceof Error?err.message:"Couldn't load boxes.");
-      } finally { if(!controller.signal.aborted)setLoading(false); }
+      } finally {
+        if(!controller.signal.aborted)setLoading(false);
+      }
     }
     void load();
     return ()=>controller.abort();
-  },[q,sort,activeLimit,completedLimit]);
+  },[]);
+
+  const visible=useMemo(()=>{
+    const needle=searchText.trim().toLowerCase();
+    const matches=(row:BoxRow)=>!needle ||
+      [row.productName,row.productId,String(row.id),"#"+row.id,"box #"+row.id]
+        .some(s=>s.toLowerCase().includes(needle));
+    const active=(data?.active??[]).filter(matches);
+    const completed=(data?.completed??[]).filter(matches).sort((a,b)=>{
+      if(sort==="cash")return b.estimatedCashProfitCents-a.estimatedCashProfitCents;
+      if(sort==="roi")return (b.roiPct??-Infinity)-(a.roiPct??-Infinity);
+      if(sort==="profit")return b.profitCents-a.profitCents;
+      if(sort==="position")return b.totalPositionCents-a.totalPositionCents;
+      if(sort==="cost")return b.purchasePriceCents-a.purchasePriceCents;
+      return new Date(b.createdAt).getTime()-new Date(a.createdAt).getTime();
+    });
+    return {
+      active:active.slice(0,activeLimit),completed:completed.slice(0,completedLimit),
+      matchedActive:active.length,matchedCompleted:completed.length,
+    };
+  },[data,searchText,sort,activeLimit,completedLimit]);
 
   return (
     <main className="analytics-suite-page boxPortfolioPage">
@@ -130,7 +141,7 @@ export default function BoxesClient() {
           <label htmlFor="boxPortfolioSearch" className="boxPortfolioSearchLabel">Find a box</label>
           <div className="boxPortfolioInputRow">
             <input id="boxPortfolioSearch" type="search" value={searchText}
-              onChange={event=>setSearchText(event.target.value)}
+              onChange={event=>{setSearchText(event.target.value);setActiveLimit(8);setCompletedLimit(12);}}
               placeholder="Search year, product, sport or box #"
               autoComplete="off"/>
             <label htmlFor="boxPortfolioSort">Sort</label>
@@ -168,29 +179,29 @@ export default function BoxesClient() {
             <section className="analytics-section analytics-panel analytics-panel-pad">
               <div className="analytics-section-head">
                 <div><h2 className="analytics-section-title">Open boxes</h2>
-                  <div className="analytics-section-copy">{data.matchedActive} matching · Continue opening packs or review potential cash-out.</div>
+                  <div className="analytics-section-copy">{visible.matchedActive} matching · Continue opening packs or review potential cash-out.</div>
                 </div>
               </div>
               <div className="analytics-box-grid">
-                {data.active.map(box=><BoxCard box={box} key={box.id}/>)}
-                {!data.active.length?<div className="analytics-empty">No open boxes match your search.</div>:null}
+                {visible.active.map(box=><BoxCard box={box} key={box.id}/>)}
+                {!visible.active.length?<div className="analytics-empty">No open boxes match your search.</div>:null}
               </div>
-              {data.matchedActive>data.active.length?
-                <More remaining={data.matchedActive-data.active.length} onClick={()=>setActiveLimit(v=>v+12)}/>:null}
+              {visible.matchedActive>visible.active.length?
+                <More remaining={visible.matchedActive-visible.active.length} onClick={()=>setActiveLimit(v=>v+12)}/>:null}
             </section>
 
             <section className="analytics-section analytics-panel analytics-panel-pad">
               <div className="analytics-section-head">
                 <div><h2 className="analytics-section-title">Completed boxes</h2>
-                  <div className="analytics-section-copy">{data.matchedCompleted} matching · Cash-out uses shop for unlisted cards and auction rates for listed cards.</div>
+                  <div className="analytics-section-copy">{visible.matchedCompleted} matching · Cash-out uses shop for unlisted cards and auction rates for listed cards.</div>
                 </div>
               </div>
               <div className="analytics-box-grid">
-                {data.completed.map(box=><BoxCard box={box} key={box.id}/>)}
-                {!data.completed.length?<div className="analytics-empty">No completed boxes match your search.</div>:null}
+                {visible.completed.map(box=><BoxCard box={box} key={box.id}/>)}
+                {!visible.completed.length?<div className="analytics-empty">No completed boxes match your search.</div>:null}
               </div>
-              {data.matchedCompleted>data.completed.length?
-                <More remaining={data.matchedCompleted-data.completed.length} onClick={()=>setCompletedLimit(v=>v+12)}/>:null}
+              {visible.matchedCompleted>visible.completed.length?
+                <More remaining={visible.matchedCompleted-visible.completed.length} onClick={()=>setCompletedLimit(v=>v+12)}/>:null}
             </section>
 
             <section className="analytics-section analytics-panel boxPortfolioProducts">
@@ -217,7 +228,6 @@ export default function BoxesClient() {
             <p className="boxPortfolioDisclosureNote">Cash-out figures are estimates based on historical sale-to-value ratios, not guaranteed buyers or proceeds. Unrevealed grading uses raw value until the grade is known. Purchase and actual grading fees are included in estimated profit.</p>
           </>
         )}
-        {loading&&data?<div className="boxPortfolioUpdating" role="status">Updating boxes…</div>:null}
       </div>
     </main>
   );
