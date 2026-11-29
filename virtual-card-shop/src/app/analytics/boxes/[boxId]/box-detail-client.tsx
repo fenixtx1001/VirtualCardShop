@@ -803,6 +803,313 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
           .boxCashOut small{font-size:9px;line-height:1.35}
         }
 
+
+        /* 2026 box economics: editorial financial hierarchy, not nested pills. */
+        .boxDetailPage .vcs-back-link {
+          display: inline-flex;
+          align-items: center;
+          width: auto;
+          min-height: 30px;
+          margin: 0 0 4px;
+          padding: 2px 0;
+          border: 0;
+          border-radius: 0;
+          background: transparent;
+          box-shadow: none;
+          color: #cfb57e;
+          font-size: 11px;
+          font-weight: 650;
+          text-decoration: none;
+        }
+        .boxDetailPage .vcs-back-link:hover {
+          color: #f1dba7;
+          background: transparent;
+          text-decoration: underline;
+          text-underline-offset: 4px;
+        }
+        .boxDetailPage .boxDetailProduct {
+          font-weight: 490;
+          letter-spacing: .005em;
+        }
+        .boxFinances {
+          margin-top: 13px;
+          padding-top: 12px;
+          border-top: 1px solid #536052;
+          color: #f2eee5;
+          font-variant-numeric: tabular-nums;
+        }
+        .boxFinanceEyebrow {
+          margin-bottom: 9px;
+          font-size: 9px;
+          font-weight: 720;
+          letter-spacing: .14em;
+          color: #c8b17d;
+        }
+        .boxCostRow {
+          display: grid;
+          grid-template-columns: minmax(0, .95fr) minmax(0, 1.55fr);
+          align-items: end;
+          gap: 14px;
+          padding: 0 0 12px;
+          border-bottom: 1px solid #3f493f;
+        }
+        .boxCostTotal {
+          display: grid;
+          gap: 2px;
+          min-width: 0;
+        }
+        .boxCostTotal > span,
+        .boxCostParts span,
+        .boxFinanceMetrics span {
+          display: block;
+          color: #a7b0a5;
+          text-transform: uppercase;
+          letter-spacing: .055em;
+          font-weight: 630;
+          font-size: 9px;
+          line-height: 1.35;
+        }
+        .boxCostTotal > strong {
+          font-size: clamp(22px, 3.5vw, 29px);
+          font-weight: 700;
+          letter-spacing: -.035em;
+          line-height: 1.12;
+          white-space: nowrap;
+        }
+        .boxCostParts {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0,1fr));
+          gap: 11px;
+          align-items: end;
+        }
+        .boxCostParts > div {
+          min-width: 0;
+          padding-left: 12px;
+          border-left: 1px solid #485249;
+          display: grid;
+          gap: 5px;
+        }
+        .boxCostParts strong {
+          display: block;
+          white-space: nowrap;
+          font-size: 15px;
+          letter-spacing: -.015em;
+          font-weight: 670;
+          color: #e2e5da;
+        }
+        .boxFinances .boxCashOut {
+          margin: 12px 0 0;
+          border: 0;
+          border-left: 2px solid #c5aa70;
+          border-radius: 0;
+          background: linear-gradient(90deg, rgba(215,187,126,.065), transparent 72%);
+          grid-template-columns: repeat(2, minmax(0,1fr));
+          overflow: visible;
+        }
+        .boxFinances .boxCashOut > div {
+          display: grid;
+          grid-template-rows: auto auto;
+          gap: 4px;
+          align-content: center;
+          min-width: 0;
+          padding: 9px 12px;
+        }
+        .boxFinances .boxCashOut > div + div {
+          border-left: 1px solid #424b40;
+        }
+        .boxFinances .boxCashOut span {
+          color: #cbbd9b;
+          letter-spacing: .045em;
+          font-size: 9px;
+          font-weight: 680;
+          text-transform: uppercase;
+        }
+        .boxFinances .boxCashOut strong {
+          font-size: clamp(18px,2.8vw,25px);
+          font-weight: 715;
+          letter-spacing: -.025em;
+          color: #eedbb3;
+        }
+        .boxCashOutHint {
+          margin: 3px 0 0;
+          padding: 2px 0 11px;
+          font-size: 10px;
+          line-height: 1.35;
+          color: #9aa79c;
+        }
+        .boxFinanceMetrics {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0, 1fr));
+          gap: 12px;
+          padding: 10px 0;
+          border-top: 1px solid #3f493f;
+          border-bottom: 1px solid #3f493f;
+        }
+        .boxFinanceMetrics > div {
+          min-width: 0;
+          display: grid;
+          gap: 3px;
+        }
+        .boxFinanceMetrics strong {
+          color: #dbe3d6;
+          font-size: 14px;
+          font-weight: 670;
+          letter-spacing: -.014em;
+          white-space: nowrap;
+        }
+        .boxFinanceActivity {
+          display: flex;
+          flex-wrap: wrap;
+          align-items: baseline;
+          gap: 4px 16px;
+          padding: 9px 0 1px;
+          color: #a1ada1;
+          font-size: 10.5px;
+          line-height: 1.5;
+          font-variant-numeric: tabular-nums;
+        }
+        .boxFinanceActivity b {
+          color: #dfe6d9;
+          font-weight: 690;
+        }
+        .boxDetailPage .boxEstimateDetails {
+          margin: 4px 0 13px;
+          padding: 0 0 8px;
+          border-bottom: 1px solid #3f493f;
+          color: #b2bcb0;
+        }
+        .boxDetailPage .boxEstimateDetails summary {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          padding: 8px 0;
+          font-size: 11px;
+          font-weight: 630;
+          letter-spacing: .01em;
+          color: #cdb780;
+          list-style: none;
+          cursor: pointer;
+        }
+        .boxDetailPage .boxEstimateDetails summary::-webkit-details-marker { display: none; }
+        .boxDetailPage .boxEstimateDetails summary::after {
+          content: "+";
+          color: #bdae8b;
+          font-size: 15px;
+          font-weight: 400;
+          line-height: 1;
+        }
+        .boxDetailPage .boxEstimateDetails[open] summary::after { content: "−"; }
+        .boxBookBreakdown {
+          display: grid;
+          grid-template-columns: repeat(3, minmax(0,1fr));
+          gap: 9px;
+          padding: 8px 0 7px;
+        }
+        .boxBookBreakdown > div {
+          display: grid;
+          gap: 4px;
+          min-width: 0;
+        }
+        .boxBookBreakdown span {
+          color: #a7b1a5;
+          font-size: 9px;
+          text-transform: uppercase;
+          letter-spacing: .06em;
+        }
+        .boxBookBreakdown strong {
+          font-size: 14px;
+          font-weight: 675;
+          font-variant-numeric: tabular-nums;
+          white-space: nowrap;
+          color: #e0e8dd;
+        }
+        .boxBookBreakdown strong.boxCashPositive { color: #a5d5b0; }
+        .boxBookBreakdown strong.boxCashNegative { color: #efa69c; }
+
+        /* Use one seamless page for the card gallery and pull ledger. */
+        .boxDetailPage .boxSection {
+          margin-top: 16px;
+          border: 0;
+          border-top: 1px solid #465045;
+          border-radius: 0;
+          background: transparent;
+          overflow: visible;
+          padding-top: 12px;
+        }
+        .boxDetailPage .boxSectionHeader {
+          padding: 0 0 10px;
+          border: 0;
+          background: transparent;
+        }
+        .boxDetailPage .boxSectionTitle {
+          font-weight: 710;
+          letter-spacing: -.012em;
+        }
+        .boxDetailPage .boxSectionSub {
+          font-weight: 480;
+          line-height: 1.4;
+          color: #a4afa3;
+        }
+        .boxDetailPage .boxSectionBody { padding: 2px 0 0; }
+        .boxDetailPage .topPullImage,
+        .boxDetailPage .topPullMissing { border-radius: 4px; }
+        .boxDetailPage .boxLedgerFilters {
+          padding: 5px 0 8px;
+          border-bottom: 1px solid #3d483e;
+          gap: 10px;
+        }
+        .boxDetailPage .boxLedgerFilters button {
+          min-height: 30px;
+          padding: 6px 1px;
+          border: 0;
+          border-bottom: 2px solid transparent;
+          border-radius: 0;
+          background: transparent;
+          font-size: 11px;
+          color: #a9b7ab;
+        }
+        .boxDetailPage .boxLedgerFilters button.is-selected {
+          color: #ecd8a9;
+          border-bottom-color: #c7af77;
+          background: transparent;
+        }
+        .boxDetailPage .boxSort { border-radius: 4px; }
+        .boxDetailPage .statusPill {
+          background: transparent;
+          border: 0;
+          border-radius: 0;
+          padding: 0;
+          font-weight: 640;
+        }
+        @media (max-width: 760px) {
+          .boxFinances { margin-top: 12px; padding-top: 10px; }
+          .boxCostRow { grid-template-columns: minmax(0, .85fr) minmax(0, 1.55fr); gap: 8px; }
+          .boxCostTotal > strong { font-size: 22px; }
+          .boxCostParts { gap: 7px; }
+          .boxCostParts > div { padding-left: 8px; }
+          .boxCostParts strong { font-size: 13px; }
+          .boxCostParts span,
+          .boxFinanceMetrics span { font-size: 8px; letter-spacing: .03em; }
+          .boxFinances .boxCashOut strong { font-size: 19px; }
+          .boxFinances .boxCashOut > div { padding: 9px 8px; }
+          .boxFinances .boxCashOut span { font-size: 8px; }
+          .boxCashOutHint { font-size: 9px; }
+          .boxFinanceMetrics { gap: 6px; }
+          .boxFinanceMetrics strong { font-size: 12.5px; }
+          .boxFinanceActivity { gap: 3px 12px; font-size: 10px; }
+          .boxDetailPage .boxSectionHeader {
+            align-items: flex-start;
+            gap: 5px;
+          }
+          .boxDetailPage .boxSection { margin-top: 14px; }
+        }
+        @media (max-width: 360px) {
+          .boxCostRow { grid-template-columns: minmax(0, .84fr) minmax(0, 1.65fr); gap: 4px; }
+          .boxCostParts strong { font-size: 11px; }
+          .boxCostTotal > strong { font-size: 19px; }
+          .boxFinanceMetrics strong { font-size: 11px; }
+        }
+
       `}</style>
 
       <div className="boxDetailWrap">
@@ -826,50 +1133,92 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
               {data.box.productName} · {data.box.packsOpened}/{data.box.packsPurchased} packs opened
             </div>
 
-            <section className="boxSummary" aria-label="Box financial overview">
-              <SummaryCell label="Purchase" value={money(data.box.purchasePriceCents)} />
-              <SummaryCell label="Unsold value" value={money(data.box.remainingInventoryValueCents)} />
-              <SummaryCell label="Cash earned" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
-              <SummaryCell label="Book position¹" value={money(data.box.totalPositionCents)} />
-              <SummaryCell label="Book profit¹" value={money(data.box.profitCents)} tone={data.box.profitCents} />
-              <SummaryCell label="Book ROI¹" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
-            </section>
-            <section className="boxCashOut" aria-label="Estimated resale proceeds">
-              <div className="boxCashOutPrimary">
-                <span>Estimated total cash if sold</span>
-                <strong>{money(data.box.estimatedCashPositionCents)}</strong>
-                <small>Includes {money(data.box.realizedCents)} already earned, plus estimated resale of unsold cards</small>
+            <section className="boxFinances" aria-label="Box cost and resale estimate">
+              <div className="boxFinanceEyebrow">BOX ECONOMICS</div>
+              <div className="boxCostRow">
+                <div className="boxCostTotal">
+                  <span>Total spent</span>
+                  <strong>{money(data.box.purchasePriceCents + data.box.gradingFeeCents)}</strong>
+                </div>
+                <div className="boxCostParts" aria-label="Total cost breakdown">
+                  <div>
+                    <span>Box purchase</span>
+                    <strong>{money(data.box.purchasePriceCents)}</strong>
+                  </div>
+                  <div>
+                    <span>Grading fees paid</span>
+                    <strong>{money(data.box.gradingFeeCents)}</strong>
+                  </div>
+                </div>
               </div>
-              <div className="boxCashOutProfit">
-                <span>Est. cash P/L after costs</span>
-                <strong className={data.box.estimatedCashProfitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
-                  {data.box.estimatedCashProfitCents > 0 ? "+" : ""}{money(data.box.estimatedCashProfitCents)}
-                </strong>
-                <small>Based on resale rates, not full book value</small>
+
+              <div className="boxCashOut" aria-label="Estimated resale outcome">
+                <div className="boxCashOutPrimary">
+                  <span>Estimated cash if sold</span>
+                  <strong>{money(data.box.estimatedCashPositionCents)}</strong>
+                </div>
+                <div className="boxCashOutProfit">
+                  <span>Estimated net profit</span>
+                  <strong className={data.box.estimatedCashProfitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                    {data.box.estimatedCashProfitCents > 0 ? "+" : ""}{money(data.box.estimatedCashProfitCents)}
+                  </strong>
+                </div>
               </div>
-            </section>
-            <div className="boxAccounting">
-              <div className="boxAccountingLine">
-                <span><strong>{data.box.soldCards}</strong> sold</span>
-                <span><strong>{data.box.listedCards}</strong> at auction</span>
-                <span><strong>{money(data.box.availableValueCents)}</strong> available</span>
+              <p className="boxCashOutHint">
+                Includes actual sales and estimated proceeds from remaining cards.
+                Profit subtracts box purchase and grading fees.
+              </p>
+
+              <div className="boxFinanceMetrics" aria-label="Current financial position">
+                <div>
+                  <span>Cash earned</span>
+                  <strong>{money(data.box.realizedCents)}</strong>
+                </div>
+                <div>
+                  <span>Unsold book value</span>
+                  <strong>{money(data.box.remainingInventoryValueCents)}</strong>
+                </div>
+                <div>
+                  <span>Cash to break even</span>
+                  <strong>{money(data.box.cashStillNeededCents)}</strong>
+                </div>
+              </div>
+              <div className="boxFinanceActivity" aria-label="Box inventory activity">
+                <span><b>{data.box.soldCards}</b> sold</span>
+                <span><b>{data.box.listedCards}</b> at auction</span>
+                <span><b>{money(data.box.availableValueCents)}</b> available to sell</span>
                 {data.box.pendingGradingValueCents > 0 ? (
-                  <span><strong>{money(data.box.pendingGradingValueCents)}</strong> in grading</span>
+                  <span><b>{money(data.box.pendingGradingValueCents)}</b> book value in grading</span>
                 ) : null}
               </div>
-              <div className="boxAccountingFoot">
-                <span><b>{money(data.box.cashStillNeededCents)}</b> more in sales to recover purchase + grading costs</span>
-                <span>¹ Book figures use full VCS values, not expected sale proceeds. Auction listings aren't cash until settled.</span>
-              </div>
-            </div>
+            </section>
+
             <details className="boxEstimateDetails">
-              <summary>How is cash-out estimated?</summary>
-              <p>Uses historical median sale-to-value ratios: about 70% for shop sales and 83% for auctions. Cards currently listed at auction use the auction rate; other unsold cards use the shop rate.</p>
+              <summary>Book-value figures &amp; valuation assumptions</summary>
+              <div className="boxBookBreakdown" aria-label="Book-value performance">
+                <div><span>Book position</span><strong>{money(data.box.totalPositionCents)}</strong></div>
+                <div><span>Book profit</span><strong className={data.box.profitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                  {data.box.profitCents > 0 ? "+" : ""}{money(data.box.profitCents)}
+                </strong></div>
+                <div><span>Book ROI</span><strong className={data.box.profitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                  {pct(data.box.roiPct)}
+                </strong></div>
+              </div>
+              <p>
+                Book figures use full VCS card values and aren't guaranteed sale prices.
+                The cash estimate uses historical median sale-to-value ratios: about 70%
+                through the shop and 83% through auctions. Listed cards use the auction
+                rate; unlisted cards use the shop rate.
+              </p>
               <div className="boxEstimateScenarios">
                 <span>Shop-only remaining <b>{money(data.box.shopOnlyRemainingCents)}</b></span>
                 <span>Auction-only remaining <b>{money(data.box.auctionOnlyRemainingCents)}</b></span>
               </div>
-              <p>Already sold cards use actual cash. Pending grading counts at raw value; after reveal the card uses its exact VCS graded valuation. Estimates assume a buyer and exclude uncertain future costs or unsold listings.</p>
+              <p>
+                Actual sales are counted at the realized amount. Cards awaiting grading
+                remain at raw value; revealed grades update their valuation automatically.
+                Estimates assume a successful sale and exclude uncertain future costs.
+              </p>
             </details>
 
             <section className="boxSection">
@@ -1109,27 +1458,6 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
         )}
       </div>
     </main>
-  );
-}
-
-function SummaryCell({
-  label,
-  value,
-  tone,
-}: {
-  label: string;
-  value: string;
-  tone?: number;
-}) {
-  const color = tone === undefined ? colors.text : tone >= 0 ? colors.green : colors.red;
-
-  return (
-    <div className="boxSummaryCell">
-      <div className="boxLabel">{label}</div>
-      <div className="boxSummaryValue" style={{ color }}>
-        {value}
-      </div>
-    </div>
   );
 }
 
