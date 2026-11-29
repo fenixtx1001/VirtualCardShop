@@ -826,50 +826,92 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
               {data.box.productName} · {data.box.packsOpened}/{data.box.packsPurchased} packs opened
             </div>
 
-            <section className="boxSummary" aria-label="Box financial overview">
-              <SummaryCell label="Purchase" value={money(data.box.purchasePriceCents)} />
-              <SummaryCell label="Unsold value" value={money(data.box.remainingInventoryValueCents)} />
-              <SummaryCell label="Cash earned" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
-              <SummaryCell label="Book position¹" value={money(data.box.totalPositionCents)} />
-              <SummaryCell label="Book profit¹" value={money(data.box.profitCents)} tone={data.box.profitCents} />
-              <SummaryCell label="Book ROI¹" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
-            </section>
-            <section className="boxCashOut" aria-label="Estimated resale proceeds">
-              <div className="boxCashOutPrimary">
-                <span>Estimated total cash if sold</span>
-                <strong>{money(data.box.estimatedCashPositionCents)}</strong>
-                <small>Includes {money(data.box.realizedCents)} already earned, plus estimated resale of unsold cards</small>
+            <section className="boxFinances" aria-label="Box cost and resale estimate">
+              <div className="boxFinanceEyebrow">BOX ECONOMICS</div>
+              <div className="boxCostRow">
+                <div className="boxCostTotal">
+                  <span>Total spent</span>
+                  <strong>{money(data.box.purchasePriceCents + data.box.gradingFeeCents)}</strong>
+                </div>
+                <div className="boxCostParts" aria-label="Total cost breakdown">
+                  <div>
+                    <span>Box purchase</span>
+                    <strong>{money(data.box.purchasePriceCents)}</strong>
+                  </div>
+                  <div>
+                    <span>Grading fees paid</span>
+                    <strong>{money(data.box.gradingFeeCents)}</strong>
+                  </div>
+                </div>
               </div>
-              <div className="boxCashOutProfit">
-                <span>Est. cash P/L after costs</span>
-                <strong className={data.box.estimatedCashProfitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
-                  {data.box.estimatedCashProfitCents > 0 ? "+" : ""}{money(data.box.estimatedCashProfitCents)}
-                </strong>
-                <small>Based on resale rates, not full book value</small>
+
+              <div className="boxCashOut" aria-label="Estimated resale outcome">
+                <div className="boxCashOutPrimary">
+                  <span>Estimated cash if sold</span>
+                  <strong>{money(data.box.estimatedCashPositionCents)}</strong>
+                </div>
+                <div className="boxCashOutProfit">
+                  <span>Estimated net profit</span>
+                  <strong className={data.box.estimatedCashProfitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                    {data.box.estimatedCashProfitCents > 0 ? "+" : ""}{money(data.box.estimatedCashProfitCents)}
+                  </strong>
+                </div>
               </div>
-            </section>
-            <div className="boxAccounting">
-              <div className="boxAccountingLine">
-                <span><strong>{data.box.soldCards}</strong> sold</span>
-                <span><strong>{data.box.listedCards}</strong> at auction</span>
-                <span><strong>{money(data.box.availableValueCents)}</strong> available</span>
+              <p className="boxCashOutHint">
+                Includes actual sales and estimated proceeds from remaining cards.
+                Profit subtracts box purchase and grading fees.
+              </p>
+
+              <div className="boxFinanceMetrics" aria-label="Current financial position">
+                <div>
+                  <span>Cash earned</span>
+                  <strong>{money(data.box.realizedCents)}</strong>
+                </div>
+                <div>
+                  <span>Unsold book value</span>
+                  <strong>{money(data.box.remainingInventoryValueCents)}</strong>
+                </div>
+                <div>
+                  <span>Cash to break even</span>
+                  <strong>{money(data.box.cashStillNeededCents)}</strong>
+                </div>
+              </div>
+              <div className="boxFinanceActivity" aria-label="Box inventory activity">
+                <span><b>{data.box.soldCards}</b> sold</span>
+                <span><b>{data.box.listedCards}</b> at auction</span>
+                <span><b>{money(data.box.availableValueCents)}</b> available to sell</span>
                 {data.box.pendingGradingValueCents > 0 ? (
-                  <span><strong>{money(data.box.pendingGradingValueCents)}</strong> in grading</span>
+                  <span><b>{money(data.box.pendingGradingValueCents)}</b> book value in grading</span>
                 ) : null}
               </div>
-              <div className="boxAccountingFoot">
-                <span><b>{money(data.box.cashStillNeededCents)}</b> more in sales to recover purchase + grading costs</span>
-                <span>¹ Book figures use full VCS values, not expected sale proceeds. Auction listings aren't cash until settled.</span>
-              </div>
-            </div>
+            </section>
+
             <details className="boxEstimateDetails">
-              <summary>How is cash-out estimated?</summary>
-              <p>Uses historical median sale-to-value ratios: about 70% for shop sales and 83% for auctions. Cards currently listed at auction use the auction rate; other unsold cards use the shop rate.</p>
+              <summary>Book-value figures &amp; valuation assumptions</summary>
+              <div className="boxBookBreakdown" aria-label="Book-value performance">
+                <div><span>Book position</span><strong>{money(data.box.totalPositionCents)}</strong></div>
+                <div><span>Book profit</span><strong className={data.box.profitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                  {data.box.profitCents > 0 ? "+" : ""}{money(data.box.profitCents)}
+                </strong></div>
+                <div><span>Book ROI</span><strong className={data.box.profitCents >= 0 ? "boxCashPositive" : "boxCashNegative"}>
+                  {pct(data.box.roiPct)}
+                </strong></div>
+              </div>
+              <p>
+                Book figures use full VCS card values and aren't guaranteed sale prices.
+                The cash estimate uses historical median sale-to-value ratios: about 70%
+                through the shop and 83% through auctions. Listed cards use the auction
+                rate; unlisted cards use the shop rate.
+              </p>
               <div className="boxEstimateScenarios">
                 <span>Shop-only remaining <b>{money(data.box.shopOnlyRemainingCents)}</b></span>
                 <span>Auction-only remaining <b>{money(data.box.auctionOnlyRemainingCents)}</b></span>
               </div>
-              <p>Already sold cards use actual cash. Pending grading counts at raw value; after reveal the card uses its exact VCS graded valuation. Estimates assume a buyer and exclude uncertain future costs or unsold listings.</p>
+              <p>
+                Actual sales are counted at the realized amount. Cards awaiting grading
+                remain at raw value; revealed grades update their valuation automatically.
+                Estimates assume a successful sale and exclude uncertain future costs.
+              </p>
             </details>
 
             <section className="boxSection">
@@ -1109,27 +1151,6 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
         )}
       </div>
     </main>
-  );
-}
-
-function SummaryCell({
-  label,
-  value,
-  tone,
-}: {
-  label: string;
-  value: string;
-  tone?: number;
-}) {
-  const color = tone === undefined ? colors.text : tone >= 0 ? colors.green : colors.red;
-
-  return (
-    <div className="boxSummaryCell">
-      <div className="boxLabel">{label}</div>
-      <div className="boxSummaryValue" style={{ color }}>
-        {value}
-      </div>
-    </div>
   );
 }
 
