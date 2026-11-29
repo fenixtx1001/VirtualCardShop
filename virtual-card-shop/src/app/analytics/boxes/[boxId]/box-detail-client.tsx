@@ -713,6 +713,66 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
             text-align: center;
           }
         }
+
+        /* Box accounting: compact financial clarity, not nested cards. */
+        .boxAccounting { margin-top: 8px; border: 1px solid #41483e; border-radius: 8px; background: #202620; padding: 9px 12px; }
+        .boxAccountingLine { display: flex; flex-wrap: wrap; gap: 6px 18px; color: #adb9ad; font-size: 11px; font-variant-numeric: tabular-nums; }
+        .boxAccountingLine strong { color: #efe8db; font-weight: 700; }
+        .boxAccountingFoot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 15px; padding-top: 7px; margin-top: 7px; border-top: 1px solid #354036; font-size: 10px; color: #9aa79c; line-height: 1.4; }
+        .boxAccountingFoot b { color: #d7bb7e; font-variant-numeric: tabular-nums; font-size: 12px; }
+        .boxLedgerFilters { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; padding: 9px 10px 1px; }
+        .boxLedgerFilters button { background: transparent; border: 1px solid #455348; color: #adbaae; border-radius: 4px; min-height: 31px; padding: 6px 10px; font: 650 10px/1.2 Arial, sans-serif; cursor: pointer; }
+        .boxLedgerFilters button.is-selected { background: #33382d; border-color: #b3a37f; color: #f6e6c3; }
+        .boxLedgerFilters button:focus-visible { outline: 2px solid #d7bb7e; outline-offset: 2px; }
+        .boxTableListed { margin-top: 4px; color: #d7bb7e; font-size: 10px; }
+        .boxAuctionTag { color: #d7bb7e; font-size: 10px; white-space: nowrap; }
+        .mobilePullStrip { display: flex; flex-wrap: wrap; gap: 5px 12px; border-top: 1px solid #384238; border-bottom: 1px solid #384238; margin-top: 7px; padding: 7px 0; }
+        .mobilePullStrip span { color: #9ca89d; font-size: 10px; white-space: nowrap; font-variant-numeric: tabular-nums; }
+        .mobilePullStrip strong { color: #e6eadf; font-weight: 725; }
+        .mobilePullStrip .boxListed, .mobilePullStrip .boxListed strong { color: #e0c894; }
+        .mobilePullStrip .boxSold, .mobilePullStrip .boxSold strong { color: #abd6b4; }
+        .boxSection { border-radius: 10px; }
+        .boxSectionHeader { background: #262b26; }
+        .boxSort { border-radius: 5px; font-weight: 650; }
+        .statusPill { border-radius: 3px; font-weight: 670; }
+        .ledgerButton { border-radius: 5px; background: #303931; font-weight: 665; }
+        .mobileLedger:empty::before { content: "No cards match this filter."; display: block; padding: 20px 10px; color: #aab5a9; font-size: 12px; }
+        @media(max-width:760px) {
+          .boxDetailWrap { padding: 12px 12px 28px; }
+          .boxSummary { grid-template-columns: repeat(3,minmax(0,1fr)); border-radius: 8px; margin-top: 10px; }
+          .boxSummaryCell { padding: 9px 8px; border-top: 0 !important; border-left: 1px solid #41483e; }
+          .boxSummaryCell:nth-child(3n+1) { border-left: 0; }
+          .boxSummaryCell:nth-child(n+4) { border-top: 1px solid #41483e !important; }
+          .boxSummaryValue { font-size: 13.5px; white-space: nowrap; overflow-wrap: normal; }
+          .boxLabel { font-size: 8px; letter-spacing: .03em; }
+          .boxAccounting { padding: 9px 10px; }
+          .boxAccountingLine { justify-content: space-between; gap: 7px; }
+          .boxAccountingFoot { font-size: 9px; }
+          .boxSection { margin-top: 10px; border-radius: 9px; }
+          .boxSectionHeader { padding: 10px 11px; }
+          .boxSectionSub { font-size: 10px; font-weight: 480; line-height: 1.4; }
+          .boxSectionBody { padding: 7px 10px; }
+          .topPullGrid { grid-template-columns: repeat(5,85px); gap: 8px; }
+          .topPullName { font-size: 10px; font-weight: 650; }
+          .topPullValue { font-size: 11px; font-weight: 705; }
+          .mobileLedger { display: block; }
+          .mobilePullRow { border: 0; border-bottom: 1px solid #3c463c; border-radius: 0; background: transparent; padding: 10px 2px 9px; }
+          .mobilePullRow:first-child { padding-top: 4px; }
+          .mobilePullRow:last-child { border-bottom: 0; }
+          .mobilePullName { font-size: 13px; font-weight: 725; }
+          .mobilePullSub { font-size: 10px; font-weight: 470; line-height: 1.25; }
+          .mobilePosition { font-size: 13px; font-weight: 735; }
+          .mobilePullFooter { display: flex; align-items: center; justify-content: space-between; gap: 5px; margin-top: 5px; }
+          .mobileStatusLine { flex: 1 1 auto; grid-column: auto; gap: 4px; min-width: 0; }
+          .mobilePullFooter .ledgerButton, .mobilePullFooter a.ledgerButton { flex: 0 0 auto; min-height: 30px; padding: 6px 7px; font-size: 10px; border-radius: 4px; }
+        }
+        @media(max-width:355px) {
+          .boxSummary { grid-template-columns: repeat(2,minmax(0,1fr)); }
+          .boxSummaryCell:nth-child(odd) { border-left: 0; }
+          .boxSummaryCell:nth-child(even) { border-left: 1px solid #41483e; }
+          .boxSummaryCell:nth-child(n+3) { border-top: 1px solid #41483e !important; }
+        }
+
       `}</style>
 
       <div className="boxDetailWrap">
