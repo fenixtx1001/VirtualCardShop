@@ -40,6 +40,10 @@ type BoxCard = {
   isInsert: boolean;
   quantityPulled: number;
   soldQuantity: number;
+  listedQuantity: number;
+  listedValueCents: number;
+  availableValueCents: number;
+  pendingGradingValueCents: number;
   remainingPulledQuantity: number;
   realizedCents: number;
   rawOwned: number;
@@ -75,6 +79,12 @@ type ApiData = {
     remainingInventoryValueCents: number;
     realizedCents: number;
     gradingFeeCents: number;
+    soldCards: number;
+    listedCards: number;
+    listedValueCents: number;
+    availableValueCents: number;
+    pendingGradingValueCents: number;
+    cashStillNeededCents: number;
     totalPositionCents: number;
     profitCents: number;
     roiPct: number | null;
@@ -131,6 +141,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
   const [data, setData] = useState<ApiData | null>(null);
   const [error, setError] = useState("");
   const [sortKey, setSortKey] = useState<SortKey>("position");
+  const [rowFilter, setRowFilter] = useState<"all" | "sold" | "listed" | "grading">("all");
   const [busy, setBusy] = useState<string>("");
 
   useEffect(() => {
@@ -166,7 +177,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
       if (sortKey === "book") return b.bookValueCents - a.bookValueCents;
       if (sortKey === "qty") return b.quantityPulled - a.quantityPulled;
       if (sortKey === "held") return b.remainingPulledQuantity - a.remainingPulledQuantity;
-      if (sortKey === "sold") return b.soldQuantity - a.soldQuantity;
+      if (sortKey === "sold") return b.soldQuantity - a.soldQuantity || b.realizedCents - a.realizedCents;
       if (sortKey === "graded") return b.gradedFromBox - a.gradedFromBox;
       if (sortKey === "owned") return b.totalOwned - a.totalOwned;
       if (sortKey === "player") return a.player.localeCompare(b.player);
@@ -180,8 +191,11 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
       return b.totalPositionCents - a.totalPositionCents;
     });
 
+    if (rowFilter === "sold") return rows.filter(card => card.soldQuantity > 0);
+    if (rowFilter === "listed") return rows.filter(card => card.listedQuantity > 0);
+    if (rowFilter === "grading") return rows.filter(card => card.gradedFromBox > 0);
     return rows;
-  }, [data?.cards, sortKey]);
+  }, [data?.cards, sortKey, rowFilter]);
 
   const topPulls = useMemo(() => {
     return [...(data?.cards ?? [])]
@@ -722,14 +736,28 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
               {data.box.productName} · {data.box.packsOpened}/{data.box.packsPurchased} packs opened
             </div>
 
-            <section className="boxSummary">
-              <SummaryCell label="Cost" value={money(data.box.purchasePriceCents)} />
-              <SummaryCell label="Inventory" value={money(data.box.remainingInventoryValueCents)} />
-              <SummaryCell label="Cash" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
-              <SummaryCell label="Position" value={money(data.box.totalPositionCents)} />
-              <SummaryCell label="Profit" value={money(data.box.profitCents)} tone={data.box.profitCents} />
-              <SummaryCell label="ROI" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
+            <section className="boxSummary" aria-label="Box financial overview">
+              <SummaryCell label="Purchase" value={money(data.box.purchasePriceCents)} />
+              <SummaryCell label="Unsold value" value={money(data.box.remainingInventoryValueCents)} />
+              <SummaryCell label="Cash earned" value={money(data.box.realizedCents)} tone={data.box.realizedCents} />
+              <SummaryCell label="Position¹" value={money(data.box.totalPositionCents)} />
+              <SummaryCell label="Est. profit¹" value={money(data.box.profitCents)} tone={data.box.profitCents} />
+              <SummaryCell label="Est. ROI¹" value={pct(data.box.roiPct)} tone={data.box.profitCents} />
             </section>
+            <div className="boxAccounting">
+              <div className="boxAccountingLine">
+                <span><strong>{data.box.soldCards}</strong> sold</span>
+                <span><strong>{data.box.listedCards}</strong> at auction</span>
+                <span><strong>{money(data.box.availableValueCents)}</strong> available</span>
+                {data.box.pendingGradingValueCents > 0 ? (
+                  <span><strong>{money(data.box.pendingGradingValueCents)}</strong> in grading</span>
+                ) : null}
+              </div>
+              <div className="boxAccountingFoot">
+                <span><b>{money(data.box.cashStillNeededCents)}</b> more in sales to recover purchase + grading costs</span>
+                <span>¹ Based on unsold VCS values, not guaranteed resale proceeds. Auction listings are inventory until sold.</span>
+              </div>
+            </div>
 
             <section className="boxSection">
               <div className="boxSectionHeader">
@@ -779,7 +807,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                 <div>
                   <div className="boxSectionTitle">Pull Ledger</div>
                   <div className="boxSectionSub">
-                    Inventory, sales, grading, and current value by card.
+                    Sales are assigned to the newest eligible box; graded sales require a matching grade.
                   </div>
                 </div>
 
@@ -801,6 +829,21 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                   <option value="number">Card #</option>
                   <option value="set">Product Set</option>
                 </select>
+              </div>
+
+              <div className="boxLedgerFilters" role="group" aria-label="Filter box cards">
+                {([
+                  ["all", "All pulls"], ["sold", "Sold"], ["listed", "At auction"], ["grading", "Grading"],
+                ] as const).map(([value, label]) => (
+                  <button type="button" key={value}
+                    aria-pressed={rowFilter === value}
+                    className={rowFilter === value ? "is-selected" : ""}
+                    onClick={() => setRowFilter(value)}>
+                    {label}
+                    {value === "sold" ? " · " + data.box.soldCards :
+                      value === "listed" ? " · " + data.box.listedCards : ""}
+                  </button>
+                ))}
               </div>
 
               <div className="boxSectionBody">
@@ -848,7 +891,7 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                             <td>{card.quantityPulled}</td>
                             <td>{card.remainingPulledQuantity}</td>
                             <td>{card.totalOwned}</td>
-                            <td>{card.soldQuantity}</td>
+                            <td>{card.soldQuantity}{card.listedQuantity > 0 ? <div className="boxTableListed">At auction {card.listedQuantity}</div> : null}</td>
                             <td>{card.gradedFromBox}</td>
                             <td style={{ color: card.realizedCents > 0 ? colors.green : colors.text }}>
                               {money(card.realizedCents)}
@@ -900,20 +943,21 @@ export default function BoxDetailClient({ boxId }: { boxId: string }) {
                           <div className="mobilePosition">{money(card.totalPositionCents)}</div>
                         </div>
 
-                        <div className="mobilePullInfo">
-                          <MobileMetric label="Pulled" value={String(card.quantityPulled)} />
-                          <MobileMetric label="Held" value={String(card.remainingPulledQuantity)} />
-                          <MobileMetric label="Owned" value={String(card.totalOwned)} />
-                          <MobileMetric
-                            label="Cash"
-                            value={money(card.realizedCents)}
-                            tone={card.realizedCents > 0 ? "green" : undefined}
-                          />
+                        <div className="mobilePullStrip">
+                          <span>From box <strong>{card.quantityPulled}</strong></span>
+                          <span>Held <strong>{card.remainingPulledQuantity}</strong></span>
+                          {card.listedQuantity > 0 ? <span className="boxListed">At auction <strong>{card.listedQuantity}</strong></span> : null}
+                          {card.soldQuantity > 0 ? <span className="boxSold">Sold <strong>{card.soldQuantity}</strong></span> : null}
+                          {card.gradedFromBox > 0 ? <span>Graded <strong>{card.gradedFromBox}</strong></span> : null}
+                          {card.realizedCents > 0 ? <span className="boxSold">Cash <strong>{money(card.realizedCents)}</strong></span> : null}
                         </div>
 
                         <div className="mobilePullFooter">
                           <div className="mobileStatusLine">
-                            <span className={`statusPill ${meta.cls}`}>{meta.label}</span>
+                            {card.soldQuantity > 0 || card.gradedFromBox > 0 || card.listedQuantity > 0 ? (
+                              <span className={`statusPill ${meta.cls}`}>{meta.label}</span>
+                            ) : null}
+                            {card.listedQuantity > 0 ? <span className="boxAuctionTag">Auction reserved · {card.listedQuantity}</span> : null}
                             {card.gradedFromBox > 0 ? (
                               <span className="statusPill graded">
                                 Graded {card.gradedFromBox}
