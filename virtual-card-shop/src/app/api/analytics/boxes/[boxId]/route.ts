@@ -90,25 +90,7 @@ export async function GET(_req: Request, ctx: Ctx) {
             },
           },
         },
-        gradingLinks: {
-          select: {
-            cardId: true,
-            quantity: true,
-            gradingOrder: {
-              select: {
-                id: true,
-                status: true,
-                feePaidCents: true,
-                results: {
-                  select: {
-                    grade: true,
-                    quantity: true,
-                  },
-                },
-              },
-            },
-          },
-        },
+
       },
     });
 
@@ -143,52 +125,6 @@ export async function GET(_req: Request, ctx: Ctx) {
       ownershipByCardId.set(ownership.cardId, current);
     }
 
-    const gradingByCardId = new Map<
-      number,
-      {
-        quantity: number;
-        feePaidCents: number;
-        bestGrade: number | null;
-        pendingQuantity: number;
-        revealedQuantity: number;
-      }
-    >();
-
-    for (const link of box.gradingLinks) {
-      const current =
-        gradingByCardId.get(link.cardId) ??
-        {
-          quantity: 0,
-          feePaidCents: 0,
-          bestGrade: null,
-          pendingQuantity: 0,
-          revealedQuantity: 0,
-        };
-
-      current.quantity += link.quantity;
-      current.feePaidCents += link.gradingOrder.feePaidCents ?? 0;
-
-      const results = link.gradingOrder.results ?? [];
-      const canShowResults =
-        link.gradingOrder.status === "REVEALED" || link.gradingOrder.status === "COMPLETED";
-
-      const resultQty = results.reduce((sum, row) => sum + row.quantity, 0);
-
-      if (canShowResults && results.length > 0) {
-        current.revealedQuantity += resultQty;
-
-        for (const result of results) {
-          if (current.bestGrade === null || result.grade > current.bestGrade) {
-            current.bestGrade = result.grade;
-          }
-        }
-      } else {
-        current.pendingQuantity += link.quantity;
-      }
-
-      gradingByCardId.set(link.cardId, current);
-    }
-
     const cards = box.ripBoxCards.map((row) => {
       const bookValueCents = dollarsToCents(row.card.bookValue);
       const pulledValueCents = bookValueCents * row.quantity;
@@ -199,13 +135,7 @@ export async function GET(_req: Request, ctx: Ctx) {
       const remainingValueCents = line?.remainingValueCents ?? pulledValueCents;
       const totalPositionCents = remainingValueCents + realizedCents;
       const owned = ownershipByCardId.get(row.cardId) ?? { raw: 0, graded: 0, total: 0 };
-      const grading = gradingByCardId.get(row.cardId) ?? {
-        quantity: 0,
-        feePaidCents: 0,
-        bestGrade: null,
-        pendingQuantity: 0,
-        revealedQuantity: 0,
-      };
+
 
       return {
         id: row.card.id,
