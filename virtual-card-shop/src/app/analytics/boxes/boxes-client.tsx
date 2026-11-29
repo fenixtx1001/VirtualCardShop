@@ -227,7 +227,7 @@ export default function BoxesClient() {
             </section>
             <p className="boxPortfolioDisclosureNote">Cash-out figures are estimates based on historical sale-to-value ratios, not guaranteed buyers or proceeds. Unrevealed grading uses raw value until the grade is known. Purchase and actual grading fees are included in estimated profit.</p>
           </>
-        )}
+        ) : null}
       </div>
     </main>
   );
