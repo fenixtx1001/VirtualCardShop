@@ -10,6 +10,7 @@ type Aggregate = {
   totalPulledCards: bigint;
   totalPullValueCents: bigint;
   topCardId: number | null;
+  topCardQty: number | null;
 };
 type Adjustment = {
   remainingDiff:number; availableDiff:number; realized:number; listed:number;
@@ -35,7 +36,8 @@ export async function getBoxPortfolioRows(userId:string) {
       SELECT rbc."ripBoxId" AS "boxId",
              SUM(rbc.quantity)::bigint AS "totalPulledCards",
              COALESCE(SUM(ROUND(c."bookValue"*100)::bigint * rbc.quantity),0)::bigint AS "totalPullValueCents",
-             (ARRAY_AGG(c.id ORDER BY c."bookValue" DESC NULLS LAST,c.id))[1] AS "topCardId"
+             (ARRAY_AGG(c.id ORDER BY c."bookValue" DESC NULLS LAST,c.id))[1] AS "topCardId",
+             (ARRAY_AGG(rbc.quantity ORDER BY c."bookValue" DESC NULLS LAST,c.id))[1] AS "topCardQty"
       FROM "RipBoxCard" rbc
       JOIN "RipBox" rb ON rb.id=rbc."ripBoxId"
       JOIN "Card" c ON c.id=rbc."cardId"
@@ -106,7 +108,7 @@ export async function getBoxPortfolioRows(userId:string) {
       topCard:topCard?{
         id:topCard.id,player:topCard.player,team:topCard.team,cardNumber:topCard.cardNumber,
         subset:topCard.subset,variant:topCard.variant,bookValueCents:cash(topCard.bookValue),
-        frontImageUrl:topCard.frontImageUrl,quantity:null,
+        frontImageUrl:topCard.frontImageUrl,quantity:a?.topCardQty ?? 0,
       }:null,
     };
   });
