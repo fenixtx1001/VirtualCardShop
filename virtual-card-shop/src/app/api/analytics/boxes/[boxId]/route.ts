@@ -2,6 +2,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireUser } from "@/lib/current-user";
+import { loadBoxAccounting, loadLotsForBoxCards } from "@/lib/box-accounting-loader";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -116,6 +117,8 @@ export async function GET(_req: Request, ctx: Ctx) {
     }
 
     const cardIds = box.ripBoxCards.map((r) => r.cardId);
+    const sourceLots = await loadLotsForBoxCards(user.id, cardIds);
+    const ledger = await loadBoxAccounting(user.id, sourceLots, cardIds);
 
     const ownerships = await prisma.cardOwnership.findMany({
       where: {
@@ -189,10 +192,11 @@ export async function GET(_req: Request, ctx: Ctx) {
     const cards = box.ripBoxCards.map((row) => {
       const bookValueCents = dollarsToCents(row.card.bookValue);
       const pulledValueCents = bookValueCents * row.quantity;
-      const soldQuantity = row.soldQuantity ?? 0;
-      const realizedCents = row.realizedCents ?? 0;
-      const remainingPulledQuantity = Math.max(0, row.quantity - soldQuantity);
-      const remainingValueCents = bookValueCents * remainingPulledQuantity;
+      const line = ledger.get(box.id + ":" + row.cardId);
+      const soldQuantity = line?.soldQuantity ?? 0;
+      const realizedCents = line?.realizedCents ?? 0;
+      const remainingPulledQuantity = line?.remainingPulledQuantity ?? row.quantity;
+      const remainingValueCents = line?.remainingValueCents ?? pulledValueCents;
       const totalPositionCents = remainingValueCents + realizedCents;
       const owned = ownershipByCardId.get(row.cardId) ?? { raw: 0, graded: 0, total: 0 };
       const grading = gradingByCardId.get(row.cardId) ?? {
@@ -222,15 +226,19 @@ export async function GET(_req: Request, ctx: Ctx) {
         rawOwned: owned.raw,
         gradedOwned: owned.graded,
         totalOwned: owned.total,
-        gradedFromBox: grading.quantity,
-        gradingFeeCents: grading.feePaidCents,
-        bestGrade: grading.bestGrade,
-        pendingGradingQuantity: grading.pendingQuantity,
-        revealedGradingQuantity: grading.revealedQuantity,
+        gradedFromBox: line?.gradedQuantity ?? 0,
+        gradingFeeCents: line?.feePaidCents ?? 0,
+        bestGrade: line?.bestGrade ?? null,
+        pendingGradingQuantity: line?.pendingGradingQuantity ?? 0,
+        revealedGradingQuantity: line ? Math.max(0,line.gradedQuantity-line.pendingGradingQuantity) : 0,
+        listedQuantity: line?.listedQuantity ?? 0,
+        listedValueCents: line?.listedValueCents ?? 0,
+        availableValueCents: line?.availableValueCents ?? remainingValueCents,
+        pendingGradingValueCents: line?.pendingGradingValueCents ?? 0,
         status: getStatus({
           soldQuantity,
           quantityPulled: row.quantity,
-          gradedFromBox: grading.quantity,
+          gradedFromBox: line?.gradedQuantity ?? 0,
         }),
         bookValueCents,
         totalValueCents: pulledValueCents,
@@ -251,6 +259,11 @@ export async function GET(_req: Request, ctx: Ctx) {
     );
     const realizedCents = cards.reduce((sum, card) => sum + card.realizedCents, 0);
     const gradingFeeCents = cards.reduce((sum, card) => sum + card.gradingFeeCents, 0);
+    const soldCards = cards.reduce((sum, card) => sum + card.soldQuantity, 0);
+    const listedCards = cards.reduce((sum, card) => sum + card.listedQuantity, 0);
+    const listedValueCents = cards.reduce((sum, card) => sum + card.listedValueCents, 0);
+    const availableValueCents = cards.reduce((sum, card) => sum + card.availableValueCents, 0);
+    const pendingGradingValueCents = cards.reduce((sum, card) => sum + card.pendingGradingValueCents, 0);
     const totalPositionCents = remainingInventoryValueCents + realizedCents;
     const profitCents = totalPositionCents - box.purchasePriceCents - gradingFeeCents;
     const roiPct = box.purchasePriceCents > 0 ? (profitCents / box.purchasePriceCents) * 100 : null;
@@ -273,6 +286,12 @@ export async function GET(_req: Request, ctx: Ctx) {
         remainingInventoryValueCents,
         realizedCents,
         gradingFeeCents,
+        soldCards,
+        listedCards,
+        listedValueCents,
+        availableValueCents,
+        pendingGradingValueCents,
+        cashStillNeededCents: Math.max(0,box.purchasePriceCents+gradingFeeCents-realizedCents),
         totalPositionCents,
         profitCents,
         roiPct,
