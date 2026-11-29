@@ -23,6 +23,7 @@ export async function GET(req: Request) {
     const activeLimit=limit(url.searchParams.get("activeLimit"),8);
     const completedLimit=limit(url.searchParams.get("completedLimit"),12);
     const sort=url.searchParams.get("sort")??"date";
+    const all=url.searchParams.get("all")==="1";
 
     const rows=await getBoxPortfolioRows(user.id);
     const allCompleted=rows.filter(row=>row.isClosed);
@@ -91,8 +92,8 @@ export async function GET(req: Request) {
         profitablePct:totals.completedBoxes>0?100*totals.profitableBoxes/totals.completedBoxes:null,
         bestBox:top?{id:top.id,productName:top.productName,roiPct:top.roiPct,profitCents:top.profitCents}:null,
       },
-      active:matchingActive.slice(0,activeLimit),
-      completed:matchingCompleted.slice(0,completedLimit),
+      active:all?matchingActive:matchingActive.slice(0,activeLimit),
+      completed:all?matchingCompleted:matchingCompleted.slice(0,completedLimit),
       matchedActive:matchingActive.length,
       matchedCompleted:matchingCompleted.length,
       productPerformance,
