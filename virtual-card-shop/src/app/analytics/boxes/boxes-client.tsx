@@ -157,10 +157,10 @@ export default function BoxesClient() {
         </div>
 
         {error?<div className="vcs-notice vcs-notice-danger" role="alert">{error}</div>:null}
-        {!data ? <div className="vcs-state vcs-state-loading">
+        {!data && loading ? <div className="vcs-state vcs-state-loading">
           <span className="vcs-state-mark"/><div className="vcs-state-body">
             <div className="vcs-state-title">Loading your boxes…</div>
-          </div></div> : (
+          </div></div> : data ? (
           <>
             <section className="boxPortfolioHighlights" aria-label="Completed box performance">
               <div><span>Completed</span><strong>{data.totals.completedBoxes.toLocaleString()}</strong></div>
