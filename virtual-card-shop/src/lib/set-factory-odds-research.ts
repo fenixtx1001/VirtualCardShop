@@ -34,11 +34,11 @@ export function validateOddsResearch(args: {
     throw new Error(id + ": oddsResearch.status must be PUBLISHED, ESTIMATED, VCS_ONLY or EXCLUDED.");
   }
   if (!documented(oddsResearch.evidence) || !documented(oddsResearch.packFormat)) {
-    throw new Error(id + ": source/evidence and original packFormat are required.");
+    throw new Error(id + ": research evidence and packFormat are required.");
   }
   if (oddsResearch.status === "EXCLUDED") {
     if (oddsPerPack != null) {
-      throw new Error(id + ": EXCLUDED must keep oddsPerPack null: never seed non-pack collectibles.");
+      throw new Error(id + ": EXCLUDED must keep oddsPerPack null: no virtual pack draw for this entry.");
     }
     if (!["NON_CARD", "OWNER_EXCLUDED"].includes(oddsResearch.excludedBecause ?? "")) {
       throw new Error(id + ": EXCLUDED requires excludedBecause NON_CARD or OWNER_EXCLUDED. Nonstandard distribution is not enough.");
