@@ -1,0 +1,1247 @@
+[
+  {
+    "productId": "1997_Pinnacle_Baseball",
+    "slug": "1997-pinnacle-baseball",
+    "sources": {
+      "BaseballCardPedia": "https://baseballcardpedia.com/index.php/1997_Pinnacle",
+      "independentBase": "https://www.collectioncount.com/checklists/1997-pinnacle-baseball/",
+      "tcdbOverview": "https://www.tcdb.com/ViewSet.cfm/sid/980/1997-Pinnacle",
+      "tcdbArtist": "https://www.tcdb.com/Checklist.cfm/sid/981/1997-Pinnacle-Artists-Proofs",
+      "tcdbArtist200": "https://www.tcdb.com/ChecklistByLastName.cfm/sid/981/1997-Pinnacle---Artist%27s-Proofs",
+      "tcdbInsert": "https://www.tcdb.com/Inserts.cfm/sid/980/1997-Pinnacle",
+      "tcdbPassport": "https://www.tcdb.com/Checklist.cfm/sid/993/1997-Pinnacle-Passport-to-the-Majors",
+      "tcdbShades": "https://www.tcdb.com/Checklist.cfm/sid/994/1997-Pinnacle-Shades"
+    },
+    "decision": "Original historical format-specific frequencies verified. All productSet oddsPerPack intentionally NULL because this product models combined hobby/retail availability and cannot exclude retail Shades or magazine Home/Away, or honor non-pack Press Plate Preview distribution and fractured AP tier frequencies. Release blocked until proper pack collation.",
+    "sets": [
+      {
+        "id": "1997_Pinnacle_Baseball_museum_collection",
+        "name": "Museum Collection",
+        "kind": "PARALLEL",
+        "notes": "All 200 base cards, Dufex sunray from gold diamond, 1:9 hobby/retail, 1:13 magazine.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_artists_proof_bronze",
+        "name": "Artist's Proof — Bronze",
+        "kind": "PARALLEL",
+        "notes": "Only 125 specified base identities, individually assigned Bronze Dufex tiers by checklist; 1997 Pinnacle APs share combined 1:47 hobby odds.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_artists_proof_silver",
+        "name": "Artist's Proof — Silver",
+        "kind": "PARALLEL",
+        "notes": "Only 50 specified identities, silver Dufex; do not fabricate 200 Silver cards.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_artists_proof_gold",
+        "name": "Artist's Proof — Gold",
+        "kind": "PARALLEL",
+        "notes": "Only 25 select base identities, Gold Dufex, announced print run 300 copies each but NOT serial numbered.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_cardfrontations",
+        "name": "Cardfrontations",
+        "kind": "INSERT",
+        "notes": "Dual-front peel-and-reveal hitter vs pitcher; 1:23 hobby packs only.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_home_away",
+        "name": "Home/Away",
+        "kind": "INSERT",
+        "notes": "Die-cut home/away jerseys; odd numbers Away, even Home; 1:33 magazine-exclusive (7 card packs).",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_passport_to_the_majors",
+        "name": "Passport to the Majors",
+        "kind": "INSERT",
+        "notes": "Black folding die-cut passport; 1:36 hobby/retail packs. Samples excluded.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_shades",
+        "name": "Shades",
+        "kind": "INSERT",
+        "notes": "Mirror mylar sunglasses die-cut; 1:23 retail only. Source for Shades Press Plate Previews.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_team_pinnacle",
+        "name": "Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "Dual-sided NL Dufex front, AL no-Dufex back; 1:90 hobby/retail, #10 all 18 subjects; no reversed foil version.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_front_cyan",
+        "name": "Press Plate Preview — Base Front Cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front cyan printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_front_magenta",
+        "name": "Press Plate Preview — Base Front Magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front magenta printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_front_yellow",
+        "name": "Press Plate Preview — Base Front Yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front yellow printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_front_black",
+        "name": "Press Plate Preview — Base Front Black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front black printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_back_cyan",
+        "name": "Press Plate Preview — Base Back Cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back cyan printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_back_magenta",
+        "name": "Press Plate Preview — Base Back Magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back magenta printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_back_yellow",
+        "name": "Press Plate Preview — Base Back Yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back yellow printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_base_back_black",
+        "name": "Press Plate Preview — Base Back Black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back black printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_front_cyan",
+        "name": "Press Plate Preview — Shades Front Cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front cyan printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_front_magenta",
+        "name": "Press Plate Preview — Shades Front Magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front magenta printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_front_yellow",
+        "name": "Press Plate Preview — Shades Front Yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front yellow printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_front_black",
+        "name": "Press Plate Preview — Shades Front Black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one front black printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_back_cyan",
+        "name": "Press Plate Preview — Shades Back Cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back cyan printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_back_magenta",
+        "name": "Press Plate Preview — Shades Back Magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back magenta printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_back_yellow",
+        "name": "Press Plate Preview — Shades Back Yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back yellow printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      },
+      {
+        "id": "1997_Pinnacle_Baseball_press_plate_shades_back_black",
+        "name": "Press Plate Preview — Shades Back Black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one back black printing plates. Distributed with sealed 1997 New Pinnacle cases, NOT ordinary 1997 Pinnacle packs. Each source subject has eight actual plates; numbering inherited for virtual registry; not a pack hit in this product.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1997_Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1997_Ultra_Football",
+    "slug": "1997-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-1997-football",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/4163/1997-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra",
+      "TCDBGold": "https://www.tcdb.com/Checklist.cfm/sid/34543/1997-Ultra-Gold-Medallion",
+      "TCDBPlatinum": "https://www.tcdb.com/Checklist.cfm/sid/34544/1997-Ultra-Platinum-Medallion",
+      "TCDBReebok": "https://www.tcdb.com/Checklist.cfm/sid/130990/1997-Ultra-Reebok-Green",
+      "BeckettBrownBacks": "https://www.beckett.com/football/1997/ultra-brown-backs"
+    },
+    "decision": "TCDB published full distinct odds on 16 insert families, original Series noted per group in metadata. Gold guaranteed one per HOBBY pack, Platinum replaces Gold 1:100 Hobby packs, with original manufacturer-estimated Platinum print run under 150. Reebok in specially marked packs only, Lucky 13 autographed via mail only.",
+    "sets": [
+      {
+        "id": "1997_Ultra_Football_brown_backs",
+        "name": "Brown Backs (Series One Veterans)",
+        "kind": "PARALLEL",
+        "notes": "Beckett-listed authentic first-series Brown Backs, veterans #1–173 ONLY. Printed original numbers unchanged; original distinct brown cardbacks.",
+        "sourceUrl": "https://www.beckett.com/football/1997/ultra-brown-backs"
+      },
+      {
+        "id": "1997_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Original Gold Medallion with exact G/P original back numbers; 346 unique actual printed subjects (excluding all four checklists). Hobby-only, separate Series One/Two pack pools. Veteran parallels can have different photos from base.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34543/1997-Ultra-Gold-Medallion"
+      },
+      {
+        "id": "1997_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Original Platinum Medallion with exact G/P original back numbers; 346 unique actual printed subjects (excluding all four checklists). Hobby-only, separate Series One/Two pack pools. Veteran parallels can have different photos from base.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34544/1997-Ultra-Platinum-Medallion"
+      },
+      {
+        "id": "1997_Ultra_Football_gold_medallion_g1b_blue_back",
+        "name": "Gold Medallion G1b (Blue Back)",
+        "kind": "PARALLEL",
+        "notes": "True TCDB Gold Medallion G1b Brett Favre Blue Back printed/photographic variation. Preserve physical print/collation; do not conflate with regular G1.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34543/1997-Ultra-Gold-Medallion"
+      },
+      {
+        "id": "1997_Ultra_Football_blitzkrieg",
+        "name": "Blitzkrieg",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:6 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_blitzkrieg_die_cut",
+        "name": "Blitzkrieg Die Cut",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:36 original packs, die cut. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_comeback_kids",
+        "name": "Comeback Kids",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:8 original packs, die cut. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_first_rounders",
+        "name": "First Rounders",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:4 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_play_of_the_game",
+        "name": "Play of the Game",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:8 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_rising_stars",
+        "name": "Rising Stars",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:4 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_rookies",
+        "name": "Rookies",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:4 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_rookies_gold_embossed",
+        "name": "Rookies Gold Embossed",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:18 original packs, authentic stamped alternative (TCDB). No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_specialists",
+        "name": "Specialists",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:6 original packs, die cut. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_starring_role",
+        "name": "Starring Role",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:288 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_sunday_school",
+        "name": "Sunday School",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:8 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_talent_show",
+        "name": "Talent Show",
+        "kind": "INSERT",
+        "notes": "Original insert. Series One, 1:4 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_the_main_event",
+        "name": "The Main Event",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:8 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_ultra_all_rookie_team",
+        "name": "Ultra All Rookie Team",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:18 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_ultra_specialists",
+        "name": "Ultra Specialists",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:36 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_ultra_stars",
+        "name": "Ultra Stars",
+        "kind": "INSERT",
+        "notes": "Original insert. Series Two, 1:288 original packs. No universal oddsPerPack while Series One vs Series Two/retail availability differs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_lucky_13_dan_marino_autograph",
+        "name": "Lucky 13 Dan Marino Autograph (Mail-In)",
+        "kind": "INSERT",
+        "notes": "100 hand autographs redeemed by Lucky 13 mail-in only, NEVER inserted in packs as an autograph.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_reebok_bronze",
+        "name": "Reebok Bronze",
+        "kind": "INSERT",
+        "notes": "Physical Reebok Bronze Reebok branding variation, each 15 genuine source codes, specially marked Reebok promotional packs ONLY; not ordinary packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/130990/1997-Ultra-Reebok-Green"
+      },
+      {
+        "id": "1997_Ultra_Football_reebok_silver",
+        "name": "Reebok Silver",
+        "kind": "INSERT",
+        "notes": "Physical Reebok Silver Reebok branding variation, each 15 genuine source codes, specially marked Reebok promotional packs ONLY; not ordinary packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/130990/1997-Ultra-Reebok-Green"
+      },
+      {
+        "id": "1997_Ultra_Football_reebok_gold",
+        "name": "Reebok Gold",
+        "kind": "INSERT",
+        "notes": "Physical Reebok Gold Reebok branding variation, each 15 genuine source codes, specially marked Reebok promotional packs ONLY; not ordinary packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/130990/1997-Ultra-Reebok-Green"
+      },
+      {
+        "id": "1997_Ultra_Football_reebok_red",
+        "name": "Reebok Red",
+        "kind": "INSERT",
+        "notes": "Physical Reebok Red Reebok branding variation, each 15 genuine source codes, specially marked Reebok promotional packs ONLY; not ordinary packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/130990/1997-Ultra-Reebok-Green"
+      },
+      {
+        "id": "1997_Ultra_Football_reebok_green",
+        "name": "Reebok Green",
+        "kind": "INSERT",
+        "notes": "Physical Reebok Green Reebok branding variation, each 15 genuine source codes, specially marked Reebok promotional packs ONLY; not ordinary packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/130990/1997-Ultra-Reebok-Green"
+      },
+      {
+        "id": "1997_Ultra_Football_terrell_davis_display",
+        "name": "Terrell Davis Display (Oversized Promo)",
+        "kind": "INSERT",
+        "notes": "Authentic catalogued promotional/display/offer item. Source-restricted, never a regular pack collectible.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_terrell_davis_sample_promo",
+        "name": "Terrell Davis Sample (Promo)",
+        "kind": "INSERT",
+        "notes": "Authentic catalogued promotional/display/offer item. Source-restricted, never a regular pack collectible.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_terrell_davis_autographed_promo",
+        "name": "Terrell Davis Autographed (Promo)",
+        "kind": "INSERT",
+        "notes": "Authentic catalogued promotional/display/offer item. Source-restricted, never a regular pack collectible.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      },
+      {
+        "id": "1997_Ultra_Football_presentation_game_football_offer",
+        "name": "Hand Customized Presentation Game Football Offer",
+        "kind": "INSERT",
+        "notes": "Authentic catalogued promotional/display/offer item. Source-restricted, never a regular pack collectible.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "1998_Pinnacle_Baseball",
+    "slug": "1998-pinnacle-baseball",
+    "sources": {
+      "baseballcardpedia": "https://baseballcardpedia.com/index.php/1998_Pinnacle",
+      "collectionCount": "https://www.collectioncount.com/checklists/1998-pinnacle-baseball/",
+      "epixCrossBrand": "https://baseballcardpedia.com/index.php/1998_Pinnacle_Epix",
+      "tcdbOverview": "https://www.tcdb.com/ViewSet.cfm/sid/1192/1998-Pinnacle",
+      "tcdbInsert": "https://www.tcdb.com/Inserts.cfm/sid/1192/1998-Pinnacle",
+      "tcdbRookies": "https://www.tcdb.com/Rookies.cfm/sid/1192/1998-Pinnacle",
+      "beckett": "https://www.beckett.com/baseball/1998/pinnacle/"
+    },
+    "decision": "Historical standard/Power odds: Museum 1:9/1:3, Artist's Proof 1:39/1:17, Epix any color 1:21/1:9, Hit It Here 1:19/1:9 (TCDB notes 1:17 hobby), Spellbound 1:17/1:7, Power Pack Jumbo N/A/one per pack, all press plates combined 1:1250. TCDB and BCP disagree on some Hit It Here hobby ratios; recorded both, do not select invented blended frequency. All product set oddsPerPack NULL until VCS can enforce format and group-wide plate pulls safely.",
+    "sets": [
+      {
+        "id": "1998_Pinnacle_Baseball_home_stats",
+        "name": "Home Stats",
+        "kind": "PARALLEL",
+        "notes": "One third of original first 157 base cards. 'HOME STATS' printed on back.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_away_stats",
+        "name": "Away Stats",
+        "kind": "PARALLEL",
+        "notes": "One third of original first 157 base cards. 'AWAY STATS' printed on back.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_museum_collection",
+        "name": "Museum Collection",
+        "kind": "PARALLEL",
+        "notes": "Authentic PP1–PP100 partial Museum parallel Dufex wave, 1:9 hobby/retail 1:3 Power Pack; printed numbering is PPn, not base card number.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_artists_proof",
+        "name": "Artist's Proof",
+        "kind": "PARALLEL",
+        "notes": "100-card Artist's Proof follows Museum PP1–100 checklist with gold concentric Dufex and Artist's Proof stamp. 1:39 hobby/retail, 1:17 Power Pack.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_power_pack_jumbos",
+        "name": "Power Pack Jumbos",
+        "kind": "INSERT",
+        "notes": "24 separate numbered 3.5 x 5 inch cards, one in each special 20-card Power Pack; not ordinary wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_uncut",
+        "name": "Uncut Giant Cards",
+        "kind": "INSERT",
+        "notes": "Oversized 13 5/16 x 18 11/16 inch Dufex cards of base #182–187, distinct retail one-card package MSRP $9.99; not standard wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_epix_orange",
+        "name": "Epix Orange",
+        "kind": "INSERT",
+        "notes": "24 Pinnacle-brand-specific E1–E24 subject/type checklists only, Orange foil 70% share. Any-color Epix 1:21 standard wax, 1:9 Power Pack.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_epix_purple",
+        "name": "Epix Purple",
+        "kind": "INSERT",
+        "notes": "Purple foil, 20% share of Epix production, exactly the same 24 Pinnacle-specific Game/Season/Moment/Play identities as Epix Orange.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_epix_emerald",
+        "name": "Epix Emerald",
+        "kind": "INSERT",
+        "notes": "Emerald foil, 10% rare color share of same 24 Pinnacle-specific identities.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_hit_it_here",
+        "name": "Hit It Here",
+        "kind": "INSERT",
+        "notes": "Red etched-foil numbered 1–10, uniquely serial numbered for unrealized 1998 Opening Day million-dollar contest; total print quantity undisclosed.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_hit_it_here_gold",
+        "name": "Hit It Here — Gold (Verified)",
+        "kind": "PARALLEL",
+        "notes": "Exactly one confirmed gold-foil example: #2 Ken Griffey Jr., serial #02680 emerged in 2018. Other nine unverified cards excluded; unknown release channel or odds.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_spellbound",
+        "name": "Spellbound",
+        "kind": "INSERT",
+        "notes": "Silver etched foil word-assembly 1–50; every letter is a separately numbered authentic collectible. 1:17 hobby wax, 1:7 Power Pack.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_front_cyan",
+        "name": "Press Plate — BASE front cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan front printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_front_magenta",
+        "name": "Press Plate — BASE front magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta front printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_front_yellow",
+        "name": "Press Plate — BASE front yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow front printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_front_black",
+        "name": "Press Plate — BASE front black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black front printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_back_cyan",
+        "name": "Press Plate — BASE back cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan back printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_back_magenta",
+        "name": "Press Plate — BASE back magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta back printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_back_yellow",
+        "name": "Press Plate — BASE back yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow back printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_base_back_black",
+        "name": "Press Plate — BASE back black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black back printing press plate for original base source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_front_cyan",
+        "name": "Press Plate — EPIX front cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan front printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_front_magenta",
+        "name": "Press Plate — EPIX front magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta front printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_front_yellow",
+        "name": "Press Plate — EPIX front yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow front printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_front_black",
+        "name": "Press Plate — EPIX front black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black front printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_back_cyan",
+        "name": "Press Plate — EPIX back cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan back printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_back_magenta",
+        "name": "Press Plate — EPIX back magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta back printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_back_yellow",
+        "name": "Press Plate — EPIX back yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow back printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_epix_back_black",
+        "name": "Press Plate — EPIX back black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black back printing press plate for original epix source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_front_cyan",
+        "name": "Press Plate — HIT-IT-HERE front cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan front printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_front_magenta",
+        "name": "Press Plate — HIT-IT-HERE front magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta front printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_front_yellow",
+        "name": "Press Plate — HIT-IT-HERE front yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow front printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_front_black",
+        "name": "Press Plate — HIT-IT-HERE front black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black front printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_back_cyan",
+        "name": "Press Plate — HIT-IT-HERE back cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan back printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_back_magenta",
+        "name": "Press Plate — HIT-IT-HERE back magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta back printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_back_yellow",
+        "name": "Press Plate — HIT-IT-HERE back yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow back printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_hit_it_here_back_black",
+        "name": "Press Plate — HIT-IT-HERE back black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black back printing press plate for original hit-it-here source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_front_cyan",
+        "name": "Press Plate — SPELLBOUND front cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan front printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_front_magenta",
+        "name": "Press Plate — SPELLBOUND front magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta front printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_front_yellow",
+        "name": "Press Plate — SPELLBOUND front yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow front printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_front_black",
+        "name": "Press Plate — SPELLBOUND front black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black front printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_back_cyan",
+        "name": "Press Plate — SPELLBOUND back cyan",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one cyan back printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_back_magenta",
+        "name": "Press Plate — SPELLBOUND back magenta",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one magenta back printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_back_yellow",
+        "name": "Press Plate — SPELLBOUND back yellow",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one yellow back printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      },
+      {
+        "id": "1998_Pinnacle_Baseball_press_plate_spellbound_back_black",
+        "name": "Press Plate — SPELLBOUND back black",
+        "kind": "PARALLEL",
+        "notes": "Genuine one-of-one black back printing press plate for original spellbound source card. All 32 plate groups distributed in physical 1998 Pinnacle wax/Power Packs at an overall 1:1250; never treat each group as 1:1250. Epix plates exist for 24 Pinnacle-specific E1–E24 designs, not separate plates for each color of the same design.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1998_Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1998_Ultra_Football",
+    "slug": "1998-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-1998-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4267/1998-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra",
+      "Beckett": "https://www.beckett.com/football/1998/ultra/"
+    },
+    "decision": "Original odds in group notes; no universal odds pending series and retail/hobby collation.",
+    "sets": [
+      {
+        "id": "1998_Ultra_Football_canton_classics",
+        "name": "Canton Classics",
+        "kind": "INSERT",
+        "notes": "Series One 1:288",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_caught_in_the_draft",
+        "name": "Caught in the Draft",
+        "kind": "INSERT",
+        "notes": "Series Two 1:24",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_damage_inc",
+        "name": "Damage Inc.",
+        "kind": "INSERT",
+        "notes": "Series Two 1:72",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_exclamation_points",
+        "name": "Exclamation Points",
+        "kind": "INSERT",
+        "notes": "Series Two 1:288",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_flair_showcase_preview",
+        "name": "Flair Showcase Preview",
+        "kind": "INSERT",
+        "notes": "Series One 1:144",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_indefensible",
+        "name": "Indefensible",
+        "kind": "INSERT",
+        "notes": "Series Two 1:144",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_next_century",
+        "name": "Next Century",
+        "kind": "INSERT",
+        "notes": "Series One 1:72",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_reggie_white_commemorative",
+        "name": "Reggie White Commemorative",
+        "kind": "INSERT",
+        "notes": "Special hobby card; odds unverified. Do not confuse with mini-helmet redemption.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_rush_hour",
+        "name": "Rush Hour",
+        "kind": "INSERT",
+        "notes": "Series Two 1:6",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_sensational_sixty",
+        "name": "Sensational Sixty",
+        "kind": "INSERT",
+        "notes": "One per retail pack",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_top_30",
+        "name": "Top 30",
+        "kind": "INSERT",
+        "notes": "One per Series Two retail pack",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_touchdown_kings",
+        "name": "Touchdown Kings",
+        "kind": "INSERT",
+        "notes": "Series One 1:24",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_ultra_shots",
+        "name": "Ultra Shots",
+        "kind": "INSERT",
+        "notes": "1:6 packs",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      },
+      {
+        "id": "1998_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Printed G suffix; exact original pull rate pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34919/1998-Ultra-Gold-Medallion"
+      },
+      {
+        "id": "1998_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Printed P suffix; serial /98 except 201–225 and 386–425 /66.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34923/1998-Ultra-PlatinumMedallion"
+      },
+      {
+        "id": "1998_Ultra_Football_masterpiece",
+        "name": "Masterpiece",
+        "kind": "PARALLEL",
+        "notes": "Printed P suffix, 1/1; distinct purple foil.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34921/1998-Ultra-Masterpiece"
+      },
+      {
+        "id": "1998_Ultra_Football_jeff_george_sample",
+        "name": "Jeff George Sample (Promo)",
+        "kind": "INSERT",
+        "notes": "Dealer sample #20, not ordinary pack issued.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4267/1998-Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "1999_Ultra_Baseball",
+    "slug": "1999-ultra-baseball",
+    "sources": {
+      "baseballcardpedia": "https://baseballcardpedia.com/index.php/1999_Ultra",
+      "independent": "https://www.collectioncount.com/checklists/1999-fleer-ultra-baseball/",
+      "tcdb": "https://www.tcdb.com/ViewSet.cfm/sid/1356/1999-Ultra",
+      "tcdbRookies": "https://www.tcdb.com/Rookies.cfm/sid/1356/1999-Ultra",
+      "tcdbInserts": "https://www.tcdb.com/Inserts.cfm/sid/1356/1999-Ultra",
+      "tcdbGold": "https://www.tcdb.com/Checklist.cfm/sid/11804/1999-Ultra-Gold-Medallion",
+      "tcdbPlatinum": "https://www.tcdb.com/Checklist.cfm/sid/11806/1999-Ultra-Platinum-Medallion",
+      "keyman": "https://www.keymancollectibles.com/baseballcards/fleer/1999ultrabaseballcardchecklist.htm"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "1999_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Complete 250-card Gold Medallion in original G-suffix numbering, metallic gold matte foil and back foil stamp. Hobby #1G–215G one per pack, Season Crowns #216G–225G 1:80, Prospects #226G–250G 1:40. Exclude retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "All 250 base subjects in original P-suffix IDs: #1P–215P serialized /99; Season Crowns #216P–225P /50; Prospects #226P–250P /65. Hobby-only. Correct individually printed tier metadata.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_masterpiece",
+        "name": "Masterpiece (1/1)",
+        "kind": "PARALLEL",
+        "notes": "True 250-card, one-of-one dark purple foil 'THE ONLY 1 OF 1 MASTERPIECE EDITION'. Exact base identities, without guessing per-pack odds.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_rbi_kings",
+        "name": "RBI Kings",
+        "kind": "INSERT",
+        "notes": "One in each retail pack only, excluded from hobby. Original printed RK suffix, 30 subjects.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_the_book_on",
+        "name": "The Book On",
+        "kind": "INSERT",
+        "notes": "Hobby/retail odds 1:6; original BO suffix and 20 player checklist.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_world_premiere",
+        "name": "World Premiere",
+        "kind": "INSERT",
+        "notes": "Hobby/retail odds 1:18; original WP suffix and 15 player checklist.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_thunderclap",
+        "name": "Thunderclap",
+        "kind": "INSERT",
+        "notes": "Hobby/retail odds 1:36; original TC suffix and 15 players.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_damage_inc",
+        "name": "Damage Inc.",
+        "kind": "INSERT",
+        "notes": "Hobby/retail odds 1:72; original DI suffix and 15 players.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_diamond_producers",
+        "name": "Diamond Producers",
+        "kind": "INSERT",
+        "notes": "Hobby/retail odds 1:288; authentic die-cut, DP suffix, not an invented parallel.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      },
+      {
+        "id": "1999_Ultra_Baseball_promotional_samples",
+        "name": "Dealer Promotional Samples",
+        "kind": "INSERT",
+        "notes": "Six actual individual stamped samples of selected base subjects distributed to dealers/media; original single uncut sample sheet NOT counted as another six cards; never packable.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "1999_Ultra_Football",
+    "slug": "1999-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-1999-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4354/1999-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra",
+      "Beckett": "https://www.beckett.com/football/1999/ultra/",
+      "OriginalHobbyBox": "https://www.steelcitycollectibles.com/i/1999-fleer-ultra-football-hobby-box"
+    },
+    "decision": "Exact five uniform insert odds populated for hobby product; guaranteed Gold and tiered base/Gold slots require collation; no invented Platinum or Masterpiece odds.",
+    "sets": [
+      {
+        "id": "1999_Ultra_Football_as_good_as_it_gets",
+        "name": "As Good As It Gets",
+        "kind": "INSERT",
+        "notes": "Die cut; 1:288 packs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra"
+      },
+      {
+        "id": "1999_Ultra_Football_caught_in_the_draft",
+        "name": "Caught in the Draft",
+        "kind": "INSERT",
+        "notes": "1:18 packs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra"
+      },
+      {
+        "id": "1999_Ultra_Football_counterparts",
+        "name": "Counterparts",
+        "kind": "INSERT",
+        "notes": "1:36 packs; preserve multi-player subjects.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra"
+      },
+      {
+        "id": "1999_Ultra_Football_damage_inc",
+        "name": "Damage, Inc.",
+        "kind": "INSERT",
+        "notes": "1:72 packs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra"
+      },
+      {
+        "id": "1999_Ultra_Football_over_the_top",
+        "name": "Over the Top",
+        "kind": "INSERT",
+        "notes": "1:6 packs.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra"
+      },
+      {
+        "id": "1999_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Hobby: #1G–250G 1:1; #251G–260G 1:50; #261RG–300RG 1:25. No uniform odds.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/35571/1999-Ultra-Gold-Medallion"
+      },
+      {
+        "id": "1999_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Hobby: #1P–250P /99; #251P–260P /40; #261RP–300RP /65.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/35574/1999-Ultra-Platinum-Medallion"
+      },
+      {
+        "id": "1999_Ultra_Football_masterpiece",
+        "name": "Masterpiece",
+        "kind": "PARALLEL",
+        "notes": "Hobby: all 300 numbered 1/1.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/35572/1999-Ultra---Masterpiece"
+      },
+      {
+        "id": "1999_Ultra_Football_fred_taylor_sample",
+        "name": "Fred Taylor Sample (Promo)",
+        "kind": "INSERT",
+        "notes": "Original #247 SAM, pre-release; not pack-issued.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4354/1999-Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2000_Ultra_Baseball",
+    "slug": "2000-ultra-baseball",
+    "sources": {
+      "BCP": "https://baseballcardpedia.com/index.php/2000_Ultra",
+      "baseIndependent": "https://mycardbatch.com/checklists/fleer-ultra-2000-baseball",
+      "KeyMan": "https://keymancollectibles.com/baseballcards/fleer/2000ultrabaseballcardchecklist.htm",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/1425/2000-Ultra",
+      "TCDBInsert": "https://www.tcdb.com/Inserts.cfm/sid/1425/2000-Ultra",
+      "TCDBRookies": "https://www.tcdb.com/Rookies.cfm/sid/1425/2000-Ultra",
+      "TCDBFreshInk": "https://www.tcdb.com/Checklist.cfm/sid/12434/2000-Ultra-Fresh-Ink",
+      "ClubCrossBrand": "https://baseballcardpedia.com/index.php/2000_Fleer_Club_3000",
+      "TCDBGoldExternal": "https://www.tcdb.com/ViewSet.cfm/sid/12435/2001-Fleer-Platinum-2000-Ultra-Fresh-Ink-Gold"
+    },
+    "decision": "2000 Ultra regular hobby packs 10 cards and 24/box. Gold regular one per pack; Gold Prospects 1:24; regular Prospects 1:4; other historical original channels and odds in ProductSet notes. All VCS oddsPerPack NULL: VCS lacks an accurate distinct Gold slot, Prospects/SP rate, serial-limited hits, and 2001-rack-only Gold-external segregation. Product remains unreleased pending this QA.",
+    "sets": [
+      {
+        "id": "2000_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Full original 300 numbered 1G–300G, die-cut for Prospects. Standard #1G–250G one per hobby/retail pack, Prospects #251G–300G 1:24. Distinct original G-suffixed printed number.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Original hobby-only Platinum Medallion 1P–300P, regular #1P–250P /50 and Prospects #251P–300P /25; source-printed P suffix and serial-numbered.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_masterpiece",
+        "name": "Masterpiece (1/1)",
+        "kind": "PARALLEL",
+        "notes": "All original 300 individually one-of-one Masterpiece, distinct printed M suffix, die-cut Prospects, purple foil front and The Only 1 of 1 Masterpiece back stamp.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_world_premiere",
+        "name": "World Premiere",
+        "kind": "INSERT",
+        "notes": "Original 10-card die-cut WP numbered inserts, 1:12 standard packs.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_diamond_mine",
+        "name": "Diamond Mine",
+        "kind": "INSERT",
+        "notes": "Original 15-card DM insert checklist, 1:6 standard packs.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_swing_kings",
+        "name": "Swing Kings",
+        "kind": "INSERT",
+        "notes": "Original SK 10-card insert, 1:24 hobby/retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_crunch_time",
+        "name": "Crunch Time",
+        "kind": "INSERT",
+        "notes": "Original CT 15-card insert checklist, 1:72 packs.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_ultra_talented",
+        "name": "Ultra Talented",
+        "kind": "INSERT",
+        "notes": "10-card UT numbered hobby-exclusive insert, each physically serial numbered /99.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_feel_the_game",
+        "name": "Feel the Game Memorabilia",
+        "kind": "INSERT",
+        "notes": "15-card FG diecut game-used inserts including #15 Edgar Martinez; BCP odds table incorrectly states 14, but numbered card checklist #1–15 and TCDB independently confirm 15. 1:168 hobby/retail. Preserve batting-glove SP material types.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_club_3000",
+        "name": "Club 3000 (Ultra ULT)",
+        "kind": "INSERT",
+        "notes": "From 14-card Fleer cross-brand Club 3000 ONLY Carl Yastrzemski, Tony Gwynn, Wade Boggs ULT-marked diecut issues are in Ultra packs, 1:24. Three virtual catalog IDs rather than invented printed numbers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_club_3000_memorabilia",
+        "name": "Club 3000 Memorabilia (Ultra ULT)",
+        "kind": "INSERT",
+        "notes": "Three actual ULT-marked Hall of Fame players each with Bat, Hat, Jersey, Bat/Jersey, and Bat/Hat/Jersey memorabilia, physically sequentially unnumbered but serial numbered specific runs by player/material, sourced from Club 3000 independent page.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_fresh_ink",
+        "name": "Fresh Ink Autographs",
+        "kind": "INSERT",
+        "notes": "62 physically unnumbered hand-numbered Fleer-stamped signed silver-sticker issues, individually numbered /95 to /1000. VCS FI-01…FI-62 are registry identifiers only. BCP vs TCDB inconsistent J.D. Drew and Freddy Garcia caps; card notes record dispute and use TCDB /550. Never assume all equal frequency.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_fresh_ink_gold_platinum_2001",
+        "name": "Fresh Ink Gold (2001 Platinum Rack Exclusive)",
+        "kind": "PARALLEL",
+        "notes": "24 named confirmed 1/1 gold sticker autograph subjects using 2000 Ultra card stock; issued **inside 2001 Fleer Platinum rack packs, NOT 2000 Ultra packs**. BCP says 25 alleged but only 24 identified; do not invent missing player. Cross-product collection only, not 2000 wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      },
+      {
+        "id": "2000_Ultra_Baseball_promos",
+        "name": "Alex Rodriguez Promotional Cards",
+        "kind": "INSERT",
+        "notes": "Original P1 normal gloss sample with PROMOTIONAL SAMPLE text on back, P2 rarer ribbed lenticular sample, distributed to dealers/media ahead of product; no pack inclusion.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2000_Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2000_Ultra_Football",
+    "slug": "2000-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2000-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4439/2000-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra",
+      "OriginalHobbyBox": "https://www.steelcitycollectibles.com/i/2000-fleer-ultra-football-hobby-box",
+      "SharedInserts": "https://www.beckett.com/football/2000/fleer-tradition-autographics/"
+    },
+    "decision": "Six Ultra-specific insert odds populated; Gold 1:1 overall. Rookie weighting, guaranteed Gold slot, checklist odds, serial parallel odds and aftermarket exclusion need review before release.",
+    "sets": [
+      {
+        "id": "2000_Ultra_Football_base_aftermarket",
+        "name": "Base Set Aftermarket",
+        "kind": "INSERT",
+        "notes": "#240 LaVar Arrington withdrawn early; exclude from normal pack collation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_checklists",
+        "name": "Checklists",
+        "kind": "INSERT",
+        "notes": "Both unnumbered checklists; internal identifiers NNO-1 and NNO-2 disambiguate.",
+        "sourceUrl": "https://www.tcdb.com/Gallery.cfm/sid/568238/2000-Ultra-Checklists"
+      },
+      {
+        "id": "2000_Ultra_Football_dream_team",
+        "name": "Dream Team",
+        "kind": "INSERT",
+        "notes": "Hobby 1:24.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_fast_lane",
+        "name": "Fast Lane",
+        "kind": "INSERT",
+        "notes": "Hobby 1:3.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_head_of_the_class",
+        "name": "Head of the Class",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_instant_three_play",
+        "name": "Instant Three Play",
+        "kind": "INSERT",
+        "notes": "Hobby 1:3.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_millennium_monsters",
+        "name": "Millennium Monsters",
+        "kind": "INSERT",
+        "notes": "Hobby 1:12.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_won_by_one",
+        "name": "Won by One",
+        "kind": "INSERT",
+        "notes": "Hobby 1:72.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4439/2000-Ultra"
+      },
+      {
+        "id": "2000_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "One Gold per hobby pack overall; rookie weighting not verified; #240G nonexistent.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/36298/2000-Ultra---Gold-Medallion"
+      },
+      {
+        "id": "2000_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "#1–220 /50; #221–250 /25; #240P nonexistent.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/36303/2000-Ultra---Platinum-Medallion"
+      },
+      {
+        "id": "2000_Ultra_Football_masterpiece",
+        "name": "Masterpiece",
+        "kind": "PARALLEL",
+        "notes": "All 1/1; #240M nonexistent.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/36301/2000-Ultra-Masterpiece"
+      }
+    ]
+  }
+]
