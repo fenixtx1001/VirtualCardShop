@@ -1,0 +1,1126 @@
+[
+  {
+    "productId": "2001_Leaf_Rookies_Stars_Baseball",
+    "slug": "2001-leaf-rookies-stars-baseball",
+    "sources": {
+      "requestedUrl": "https://www.tcdb.com/ViewSet.cfm/sid/1473/2001-Leaf-Rookies-Stars",
+      "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/1473/2001-Leaf-Rookies-%26-Stars",
+      "rookiesUrl": "https://www.tcdb.com/Rookies.cfm/sid/1473/2001-Leaf-Rookies-%26-Stars",
+      "note": "2001 Leaf Rookies & Stars Baseball hobby product. The 300-card flagship checklist and full 300-card Longevity parallel are each kept intact as single VCS ProductSets for completion tracking. Chicago Sun-Times Collection and Beckett sample issues are excluded because they were not ordinary hobby-pack outcomes."
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Longevity",
+        "name": "Longevity",
+        "kind": "PARALLEL",
+        "notes": "Full 300-card parallel. #1-100 SN50; #101-300 SN25. One collector checklist in VCS.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12918/2001-Leaf-Rookies-%26-Stars---Longevity"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Autographs",
+        "name": "Autographs",
+        "kind": "INSERT",
+        "notes": "76-card partial autograph parallel with card-specific stated print runs. No reliable standalone pack rate encoded.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12909/2001-Leaf-Rookies-%26-Stars---Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Dress_for_Success",
+        "name": "Dress for Success",
+        "kind": "INSERT",
+        "notes": "25-card memorabilia set, inserted 1:96 hobby packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12910/2001-Leaf-Rookies-%26-Stars---Dress-for-Success"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Dress_for_Success_Autographs",
+        "name": "Dress for Success Autographs",
+        "kind": "INSERT",
+        "notes": "10-card autograph/memorabilia partial parallel. Pack rate not reliably published.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12911/2001-Leaf-Rookies-%26-Stars---Dress-for-Success-Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Dress_for_Success_Prime_Cuts",
+        "name": "Dress for Success Prime Cuts",
+        "kind": "INSERT",
+        "notes": "25-card parallel, SN50.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12912/2001-Leaf-Rookies-%26-Stars---Dress-for-Success-Prime-Cuts"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Freshman_Orientation",
+        "name": "Freshman Orientation",
+        "kind": "INSERT",
+        "notes": "25-card rookie/prospect memorabilia set, inserted 1:96 hobby packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12913/2001-Leaf-Rookies-%26-Stars---Freshman-Orientation"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Freshman_Orientation_Autographs",
+        "name": "Freshman Orientation Autographs",
+        "kind": "INSERT",
+        "notes": "21-card autograph/memorabilia partial parallel; stated print runs are 100 or fewer.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12914/2001-Leaf-Rookies-%26-Stars---Freshman-Orientation-Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Freshman_Orientation_Class_Officers",
+        "name": "Freshman Orientation Class Officers",
+        "kind": "INSERT",
+        "notes": "25-card memorabilia parallel, SN50.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12915/2001-Leaf-Rookies-%26-Stars---Freshman-Orientation-Class-Officers"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Great_American_Treasures",
+        "name": "Great American Treasures",
+        "kind": "INSERT",
+        "notes": "20-card historic memorabilia set, inserted 1:1120 hobby packs; card-specific print runs vary.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12916/2001-Leaf-Rookies-%26-Stars---Great-American-Treasures"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Great_American_Treasures_Autographs",
+        "name": "Great American Treasures Autographs",
+        "kind": "INSERT",
+        "notes": "Four autograph/memorabilia cards. No unsupported pack rate encoded.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12917/2001-Leaf-Rookies-%26-Stars---Great-American-Treasures-Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Players_Collection",
+        "name": "Players Collection",
+        "kind": "INSERT",
+        "notes": "15-card memorabilia checklist: twelve SN100 single-material cards and three SN25 quad-material cards. Kept as one collector checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12919/2001-Leaf-Rookies-%26-Stars---Players-Collection"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Players_Collection_Autographs",
+        "name": "Players Collection Autographs",
+        "kind": "INSERT",
+        "notes": "Three autograph/memorabilia cards, SN100.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12920/2001-Leaf-Rookies-%26-Stars---Players-Collection-Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Slideshow",
+        "name": "Slideshow",
+        "kind": "INSERT",
+        "notes": "30-card memorabilia set, inserted 1:96 hobby packs; cards are SN100.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12921/2001-Leaf-Rookies-%26-Stars---Slideshow"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Slideshow_Autographs",
+        "name": "Slideshow Autographs",
+        "kind": "INSERT",
+        "notes": "12-card autograph/memorabilia partial parallel.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12922/2001-Leaf-Rookies-%26-Stars---Slideshow-Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Slideshow_View_Master",
+        "name": "Slideshow View Master",
+        "kind": "INSERT",
+        "notes": "Full 30-card jumbo-swatch parallel of Slideshow, SN25.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12923/2001-Leaf-Rookies-%26-Stars---Slideshow-View-Master"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Statistical_Standouts",
+        "name": "Statistical Standouts",
+        "kind": "INSERT",
+        "notes": "25-card memorabilia set, inserted 1:96 hobby packs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12924/2001-Leaf-Rookies-%26-Stars---Statistical-Standouts"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Statistical_Standouts_Autographs",
+        "name": "Statistical Standouts Autographs",
+        "kind": "INSERT",
+        "notes": "10-card autograph/memorabilia partial parallel.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12925/2001-Leaf-Rookies-%26-Stars---Statistical-Standouts-Autographs"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Statistical_Standouts_Super",
+        "name": "Statistical Standouts Super",
+        "kind": "INSERT",
+        "notes": "Full 25-card memorabilia parallel, SN50.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12926/2001-Leaf-Rookies-%26-Stars---Statistical-Standouts-Super"
+      },
+      {
+        "id": "2001_Leaf_Rookies_Stars_Baseball_Triple_Threads",
+        "name": "Triple Threads",
+        "kind": "INSERT",
+        "notes": "10-card triple-memorabilia set, SN100.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/12927/2001-Leaf-Rookies-%26-Stars---Triple-Threads"
+      }
+    ]
+  },
+  {
+    "productId": "2001_Ultra_Baseball",
+    "slug": "2001-ultra-baseball",
+    "sources": {
+      "BCP": "https://baseballcardpedia.com/index.php/2001_Ultra",
+      "independentMCB": "https://mycardbatch.com/checklists/fleer-ultra-2001-baseball",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/1505/2001-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/1505/2001-Ultra"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "2001_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Full original 275 G suffix. Gold 1G-250G standard one per pack; 251G-275G Prospects SP 1:24.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Full original 275 P suffix. 1P-250P /50, 251P-275P /25.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_platinum_rc_2001_fleer_platinum",
+        "name": "Platinum RC Series (Fleer Platinum Only)",
+        "kind": "INSERT",
+        "notes": "Five continuation cards #276-280 /1499 issued in later 2001 Fleer Platinum; excluded from Ultra wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_decade_of_dominance",
+        "name": "Decade Of Dominance",
+        "kind": "INSERT",
+        "notes": "Authentic numbered 15-card checklist; original Ultra 1:8 physical hobby rate. VCS odds null until format-aware collation.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_decade_of_dominance_platinum",
+        "name": "Decade Of Dominance Platinum",
+        "kind": "PARALLEL",
+        "notes": "Authentic 15-card serial /10 insert Platinum parallel; same printed insert numbers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_greatest_hits_of",
+        "name": "Greatest Hits Of",
+        "kind": "INSERT",
+        "notes": "Authentic numbered 10-card checklist; original Ultra 1:12 physical hobby rate. VCS odds null until format-aware collation.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_greatest_hits_of_platinum",
+        "name": "Greatest Hits Of Platinum",
+        "kind": "PARALLEL",
+        "notes": "Authentic 10-card serial /10 insert Platinum parallel; same printed insert numbers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_power_plus",
+        "name": "Power Plus",
+        "kind": "INSERT",
+        "notes": "Authentic numbered 10-card checklist; original Ultra 1:24 physical hobby rate. VCS odds null until format-aware collation.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_power_plus_platinum",
+        "name": "Power Plus Platinum",
+        "kind": "PARALLEL",
+        "notes": "Authentic 10-card serial /10 insert Platinum parallel; same printed insert numbers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_tomorrows_legends",
+        "name": "Tomorrows Legends",
+        "kind": "INSERT",
+        "notes": "Authentic numbered 15-card checklist; original Ultra 1:4 physical hobby rate. VCS odds null until format-aware collation.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_tomorrows_legends_platinum",
+        "name": "Tomorrows Legends Platinum",
+        "kind": "PARALLEL",
+        "notes": "Authentic 15-card serial /10 insert Platinum parallel; same printed insert numbers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_fall_classics",
+        "name": "Fall Classics",
+        "kind": "INSERT",
+        "notes": "37 numbered FC cards, original pack rate 1:20.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_fall_classics_memorabilia",
+        "name": "Fall Classics Memorabilia",
+        "kind": "INSERT",
+        "notes": "26 physical subjects; game-used BAT/JSY/PANT materials. Hobby 1:144, retail 1:576, no invented single-rate odds.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      },
+      {
+        "id": "2001_Ultra_Baseball_fall_classics_memorabilia_autograph",
+        "name": "Fall Classics Memorabilia Autograph",
+        "kind": "INSERT",
+        "notes": "Nine original autographed memorabilia subjects, individually distinct serial caps.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2001_Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2001_Ultra_Football",
+    "slug": "2001-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2001-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4518/2001-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra",
+      "OriginalHobbyBox": "https://www.steelcitycollectibles.com/i/2001-fleer-ultra-football-hobby-box",
+      "CollegeGreats": "https://www.tcdb.com/Checklist.cfm/sid/36900/2001-Ultra-College-Greats-Previews",
+      "SundaysBest": "https://www.tcdb.com/Checklist.cfm/sid/36913/2001-Ultra-Sunday-s-Best-Jerseys",
+      "PlayerWornCaps": "https://www.beckett.com/football/2001/ultra-head-of-the-class-player-worn-caps/"
+    },
+    "decision": "Hobby odds populated where confirmed; 2 Minute Thrill base odds not confirmed. Serial runs preserved; do not infer pack odds.",
+    "sets": [
+      {
+        "id": "2001_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Veterans /250; rookies /100.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Veterans /50; rookies /25.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_2_minute_thrill",
+        "name": "2 Minute Thrill",
+        "kind": "INSERT",
+        "notes": "Original insert.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_2_minute_thrill_gold",
+        "name": "2 Minute Thrill Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "/250; same printed insert numbering.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_2_minute_thrill_platinum",
+        "name": "2 Minute Thrill Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "/50; same printed insert numbering.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_ground_command",
+        "name": "Ground Command",
+        "kind": "INSERT",
+        "notes": "Original insert.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_ground_command_gold",
+        "name": "Ground Command Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "/250; same printed insert numbering.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_ground_command_platinum",
+        "name": "Ground Command Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "/50; same printed insert numbering.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_quick_strike",
+        "name": "Quick Strike",
+        "kind": "INSERT",
+        "notes": "Original insert.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_quick_strike_gold",
+        "name": "Quick Strike Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "/250; same printed insert numbering.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_quick_strike_platinum",
+        "name": "Quick Strike Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "/50; same printed insert numbering.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_head_of_the_class",
+        "name": "Head of the Class",
+        "kind": "INSERT",
+        "notes": "Second-year players.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_head_of_the_class_player_worn",
+        "name": "Head of the Class Player Worn",
+        "kind": "INSERT",
+        "notes": "Player-worn caps /100; Beckett confirms 25-card parallel, matched to base insert; unnumbered.",
+        "sourceUrl": "https://www.beckett.com/football/2001/ultra-head-of-the-class-player-worn-caps/"
+      },
+      {
+        "id": "2001_Ultra_Football_checklists",
+        "name": "Checklists",
+        "kind": "INSERT",
+        "notes": "Two unnumbered checklist cards.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4518/2001-Ultra"
+      },
+      {
+        "id": "2001_Ultra_Football_college_greats_previews",
+        "name": "College Greats Previews",
+        "kind": "INSERT",
+        "notes": "Full TCDB unnumbered checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/36900/2001-Ultra-College-Greats-Previews"
+      },
+      {
+        "id": "2001_Ultra_Football_sundays_best_jerseys",
+        "name": "Sunday's Best Jerseys",
+        "kind": "INSERT",
+        "notes": "Full TCDB unnumbered checklist; game-worn jerseys.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/36913/2001-Ultra-Sunday-s-Best-Jerseys"
+      }
+    ]
+  },
+  {
+    "productId": "2002_Ultra_Baseball",
+    "slug": "2002-ultra-baseball",
+    "sources": {
+      "BCP": "https://baseballcardpedia.com/index.php/2002_Ultra",
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2002-baseball",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/1580/2002-Ultra",
+      "TCDBTrueRC": "https://www.tcdb.com/Rookies.cfm/sid/1580/2002-Ultra"
+    },
+    "decision": "10-card hobby packs x 24; product set odds NULL pending proper Gold slot, subsets, serial and retail/hobby eligibility, no made-up pull rates.",
+    "sets": [
+      {
+        "id": "2002_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "285 genuine Gold counterparts. Normal #1-200 one per pack, All-Stars/Team Players 1:24, Prospects #251-285 /100. Original physical number same as base; G suffix is VCS registry identifier.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_checklists",
+        "name": "Printed Checklists (NNO)",
+        "kind": "INSERT",
+        "notes": "One authentic unnumbered original checklist #1-220, independent MCB and TCDB. Separate from 285 player base.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_rising_stars",
+        "name": "Rising Stars",
+        "kind": "INSERT",
+        "notes": "15 verified 1 RS to 15 RS numbered insert cards, hobby 1:12 retail 1:20.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_glove_works",
+        "name": "Glove Works",
+        "kind": "INSERT",
+        "notes": "15 verified 1 GW to 15 GW numbered insert cards, hobby 1:20 retail 1:36.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_hitting_machines",
+        "name": "Hitting Machines (Retail)",
+        "kind": "INSERT",
+        "notes": "25 verified numbered 1 HM-25 HM retail-only inserts, 1:20 retail; never in original hobby wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_fall_classic",
+        "name": "Fall Classic (Hobby)",
+        "kind": "INSERT",
+        "notes": "36 actually issued FC-numbered cards, hobby-only 1:20. The nominal 39-numbered checklist has nonexistent #11FC,#17FC,#30FC, excluded.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_hitting_machines_game_bat",
+        "name": "Hitting Machines Game Bat",
+        "kind": "INSERT",
+        "notes": "23 original physically unnumbered bat memorabilia, 1:81 hobby / 1:102 retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_hitting_machines_game_bat_platinum",
+        "name": "Hitting Machines Game Bat Platinum /25",
+        "kind": "PARALLEL",
+        "notes": "All 23 authentic hobby-only Platinum /25 versions of physically unnumbered Bat memorabilia.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_on_the_road_game_jersey",
+        "name": "On the Road Game Jersey",
+        "kind": "INSERT",
+        "notes": "14 original physically unnumbered game-used jersey cards, 1:93 hobby / 1:268 retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_on_the_road_game_jersey_platinum",
+        "name": "On the Road Game Jersey Platinum /25",
+        "kind": "PARALLEL",
+        "notes": "All 14 authentic /25 original hobby-only Platinum jersey parallels.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_fall_classic_memorabilia",
+        "name": "Fall Classic Memorabilia",
+        "kind": "INSERT",
+        "notes": "37 actual bat/jersey/pants material issues. Individually short-printed originals carry estimated print quantities, NOT serial numbering; hobby 1:113 retail 1:400.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_glove_works_memorabilia",
+        "name": "Glove Works Memorabilia",
+        "kind": "INSERT",
+        "notes": "Nine original game-used glove subjects with varying serial /100 to /450 including batting/fielding material variation notes.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_glove_works_memorabilia_platinum",
+        "name": "Glove Works Memorabilia Platinum /25",
+        "kind": "PARALLEL",
+        "notes": "All nine verified original Glove Works Memorabilia Platinum issues hobby-only /25.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_rising_stars_game_hat",
+        "name": "Rising Stars Game Hat /100",
+        "kind": "INSERT",
+        "notes": "Six actual original physically unnumbered game-used hat cards each numbered /100.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_rising_stars_game_hat_platinum",
+        "name": "Rising Stars Game Hat Platinum /25",
+        "kind": "PARALLEL",
+        "notes": "All six original Rising Stars game-used hat Platinum parallels hobby-only /25.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      },
+      {
+        "id": "2002_Ultra_Baseball_fall_classic_autographs",
+        "name": "Fall Classic Autographs",
+        "kind": "INSERT",
+        "notes": "20 original autographs, hobby 1:240; source labels SP and most as expired exchange cards.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2002_Ultra_Football",
+    "slug": "2002-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2002-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4584/2002-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4584/2002-Ultra",
+      "OriginalHobbyBox": "https://www.steelcitycollectibles.com/i/2002-fleer-ultra-football-hobby-box",
+      "MidwestCards": "https://www.midwestcards.com/products/2002-fleer-ultra-football-hobby-box",
+      "LeagueLeadersMEM": "https://www.tcdb.com/Checklist.cfm/sid/37619/2002-Ultra---League-Leaders-Memorabilia",
+      "GoldMedallion": "https://www.tcdb.com/Checklist.cfm/sid/37617/2002-Ultra---Gold-Medallion",
+      "LeagueLeadersPlatinum": "https://www.tcdb.com/ViewCard.cfm/sid/37620/cid/3798484/2002-Ultra-League-Leaders-Memorabilia-Platinum-Medallion-NNO-Marshall-Faulk",
+      "LogoRhythmMEM": "https://www.tcdb.com/ViewCard.cfm/sid/37622/cid/3798425/2002-Ultra-Logo-Rhythm-Memorabilia-NNO-Marshall-Faulk",
+      "SanDiegoMEM": "https://www.tcdb.com/ViewCard.cfm/sid/37624/cid/3798521/2002-Ultra-San-Diego-Bound-Memorabilia-NNO-Marshall-Faulk",
+      "SanDiegoPlatinum": "https://www.tcdb.com/ViewCard.cfm/sid/37625/cid/3798536/2002-Ultra-San-Diego-Bound-Memorabilia-Platinum-Medallion-NNO-Marshall-Faulk",
+      "GoldRC": "https://www.beckett.com/football/2002/ultra-gold-medallion/207-tj-duckett-2587678",
+      "GoldCrosscheck": "https://www.sportscardspro.com/console/football-cards-2002-ultra?sort=model-number",
+      "LogoTomlinson": "https://www.beckett.com/football/2002/ultra-logo-rhythm-memorabilia/9-ladainian-tomlinson-2587842",
+      "LogoGarcia": "https://www.ebay.com/itm/237097315504",
+      "Taylor": "https://forums.collectors.com/discussion/302761/need-help-need-a-complete-checklist",
+      "Vick": "https://www.sportscardforum.com/threads/144201-Need-this-checklist-plz%21%21%21"
+    },
+    "decision": "Six advertised hobby odds; no estimated serial-numbered parallel odds.",
+    "sets": [
+      {
+        "id": "2002_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Mirror base numbering; TCDB and SportsCardsPro confirm 240 parallel identities. #201–240 /100; aggregate odds unverified.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/37617/2002-Ultra---Gold-Medallion"
+      },
+      {
+        "id": "2002_Ultra_Football_league_leaders",
+        "name": "League Leaders",
+        "kind": "INSERT",
+        "notes": "Actual numbered checklist 1–27 LL; box advertises 26.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4584/2002-Ultra"
+      },
+      {
+        "id": "2002_Ultra_Football_league_leaders_memorabilia",
+        "name": "League Leaders Memorabilia",
+        "kind": "INSERT",
+        "notes": "Full TCDB checklist; unnumbered.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/37619/2002-Ultra---League-Leaders-Memorabilia"
+      },
+      {
+        "id": "2002_Ultra_Football_league_leaders_memorabilia_platinum",
+        "name": "League Leaders Memorabilia Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "/25; same-size parallel reconstructed from full memorabilia list, individual scan check pending.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/37620/cid/3798484/2002-Ultra-League-Leaders-Memorabilia-Platinum-Medallion-NNO-Marshall-Faulk"
+      },
+      {
+        "id": "2002_Ultra_Football_logo_rhythm",
+        "name": "Logo Rhythm",
+        "kind": "INSERT",
+        "notes": "Numbered 1–22 LR.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4584/2002-Ultra"
+      },
+      {
+        "id": "2002_Ultra_Football_logo_rhythm_memorabilia",
+        "name": "Logo Rhythm Memorabilia",
+        "kind": "INSERT",
+        "notes": "PARTIAL: 6 individually corroborated of 12; six unresolved.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/37622/cid/3798425/2002-Ultra-Logo-Rhythm-Memorabilia-NNO-Marshall-Faulk"
+      },
+      {
+        "id": "2002_Ultra_Football_san_diego_bound",
+        "name": "San Diego Bound",
+        "kind": "INSERT",
+        "notes": "Numbered 1–20 SB.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4584/2002-Ultra"
+      },
+      {
+        "id": "2002_Ultra_Football_san_diego_bound_memorabilia",
+        "name": "San Diego Bound Memorabilia",
+        "kind": "INSERT",
+        "notes": "PARTIAL: 9 individually corroborated of 15; Faulk SP.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/37624/cid/3798521/2002-Ultra-San-Diego-Bound-Memorabilia-NNO-Marshall-Faulk"
+      },
+      {
+        "id": "2002_Ultra_Football_san_diego_bound_memorabilia_platinum",
+        "name": "San Diego Bound Memorabilia Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "PARTIAL: 6 individually corroborated of 15; /25.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/37625/cid/3798536/2002-Ultra-San-Diego-Bound-Memorabilia-Platinum-Medallion-NNO-Marshall-Faulk"
+      }
+    ]
+  },
+  {
+    "productId": "2003_Ultra_Baseball",
+    "slug": "2003-ultra-baseball",
+    "sources": {
+      "BCP": "https://baseballcardpedia.com/index.php/2003_Ultra",
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2003-baseball",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/1667/2003-Ultra",
+      "TCDBRookies": "https://www.tcdb.com/Rookies.cfm/sid/1667/2003-Ultra",
+      "TCDBExternal": "https://www.tcdb.com/Checklist.cfm/sid/289946/2003-Fleer-Rookies-Greats-2003-Ultra-Rookie-Update"
+    },
+    "decision": "Hobby/retail 10 cards/pack x24 box; guaranteed Gold hobby only; subsets different frequency; two game-used per Hobby box; serial- and cross-product issues require per-slot and per-channel logic not available as integer ProductSet odds. Leave all oddsPerPack null to prevent fake odds.",
+    "sets": [
+      {
+        "id": "2003_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "250 original Gold Medallion, retaining base physical number. Hobby only: 1-200 one per pack, 201-220 SP 1:24, 221-250 SP 1:24. Not serial-numbered.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_rookie_update_external",
+        "name": "Ultra Rookie Update (Fleer Rookies & Greats ONLY)",
+        "kind": "INSERT",
+        "notes": "15 original U-251 to U-265 Ultra-design rookie update cards, serial /1500, exclusively packed in 2003 Fleer Rookies & Greats (Dec 2003), NOT 2003 Ultra wax.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/289946/2003-Fleer-Rookies-Greats-2003-Ultra-Rookie-Update"
+      },
+      {
+        "id": "2003_Ultra_Baseball_double_up",
+        "name": "Double Up",
+        "kind": "INSERT",
+        "notes": "Original 16 DU dual-player inserts, 1:8 hobby/retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_moonshots",
+        "name": "Moonshots",
+        "kind": "INSERT",
+        "notes": "Original 20 MS inserts, 1:12 hobby/retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_photo_effex",
+        "name": "Photo Effex",
+        "kind": "INSERT",
+        "notes": "Original 20 PE inserts, 1:12 hobby/retail.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_photo_effex_gold",
+        "name": "Photo Effex Gold /25",
+        "kind": "PARALLEL",
+        "notes": "All 20 original Photo Effex Gold serial /25, original PE numbers retained.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_when_it_was_a_game",
+        "name": "When It Was A Game",
+        "kind": "INSERT",
+        "notes": "Original 40 vintage/modern WG and WH insert cards, odds hobby 1:20 retail 1:12; historical teams accurately preserved.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_back_2_back",
+        "name": "Back 2 Back /1000",
+        "kind": "INSERT",
+        "notes": "Original 17 numbered B2B insert cards; each serial numbered /1000.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_moonshots_memorabilia",
+        "name": "Moonshots Memorabilia",
+        "kind": "INSERT",
+        "notes": "20 original game-used cards with source-printed letter IDs and exact material BAT/JSY/BASE/PANTS.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_back_2_back_memorabilia",
+        "name": "Back 2 Back Memorabilia /500",
+        "kind": "INSERT",
+        "notes": "17 original B2B memorabilia, exact original letter IDs and individual materials; all serial /500.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_back_2_back_memorabilia_gold",
+        "name": "Back 2 Back Memorabilia Gold /50",
+        "kind": "PARALLEL",
+        "notes": "17 authentic Gold game-used versions each numbered /50, retaining source letter code.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_double_up_memorabilia",
+        "name": "Double Up Memorabilia /100",
+        "kind": "INSERT",
+        "notes": "16 source-verified dual-player memorabilia with individual swatch materials; original printed DU numbers and serial /100.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_when_it_was_a_game_used",
+        "name": "When It Was A Game Used",
+        "kind": "INSERT",
+        "notes": "12 original game-used historical/modern cards, numbered /100, /150, /200 or /300 as appropriate, individually verified.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      },
+      {
+        "id": "2003_Ultra_Baseball_checklists",
+        "name": "2003 Ultra Printed Checklist (NNO)",
+        "kind": "INSERT",
+        "notes": "One actual unnumbered printed checklist, '2003 ULTRA MLB Checklist' front and Checklist: 1-186 detail, kept separate from numbered base.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2003_Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2003_Ultra_Football",
+    "slug": "2003-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2003-football",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra",
+      "OriginalHobbyBox": "https://www.steelcitycollectibles.com/i/2003-fleer-ultra-football-hobby-box",
+      "Gold": "https://www.tcdb.com/ViewCard.cfm/sid/38300/cid/3837540/2003-Ultra-Gold-Medallion-89-Clinton-Portis",
+      "Platinum": "https://www.tcdb.com/ViewCard.cfm/sid/38302/cid/3837754/2003-Ultra-Platinum-Medallion-89-Clinton-Portis",
+      "TouchdownUltraSwatch": "https://www.tcdb.com/Checklist.cfm/sid/38306/2003-",
+      "Update": "https://www.tcdb.com/Checklist.cfm/sid/289899/2003-Fleer-Tradition---2003-Ultra-Update"
+    },
+    "decision": "Four uniform insert odds populated. Tiered Gold/rookie collation and serial-numbered rarity pending; no guessed pack odds.",
+    "sets": [
+      {
+        "id": "2003_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Veterans 1:1, rookies 1:12; separate collation pending.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/38300/cid/3837540/2003-Ultra-Gold-Medallion-89-Clinton-Portis"
+      },
+      {
+        "id": "2003_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "All /100.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/38302/cid/3837754/2003-Ultra-Platinum-Medallion-89-Clinton-Portis"
+      },
+      {
+        "id": "2003_Ultra_Football_autographs",
+        "name": "Autographs",
+        "kind": "INSERT",
+        "notes": "Four advertised signers; unnumbered; three PR300, Larry Johnson PR350. College team metadata inferred pending scans.",
+        "sourceUrl": "https://www.steelcitycollectibles.com/i/2003-fleer-ultra-football-hobby-box"
+      },
+      {
+        "id": "2003_Ultra_Football_award_winners",
+        "name": "Award Winners",
+        "kind": "INSERT",
+        "notes": "1:12 hobby.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_award_winners_memorabilia",
+        "name": "Award Winners Memorabilia",
+        "kind": "INSERT",
+        "notes": "1:25 hobby; AW prefix.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_award_winners_ultraswatch",
+        "name": "Award Winners UltraSwatch Memorabilia",
+        "kind": "PARALLEL",
+        "notes": "AWU prefix; numbered to jersey number.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_checklists",
+        "name": "Checklists",
+        "kind": "INSERT",
+        "notes": "One corroborated unnumbered checklist; completeness pending.",
+        "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-2003-football"
+      },
+      {
+        "id": "2003_Ultra_Football_head_of_the_class",
+        "name": "Head of the Class",
+        "kind": "INSERT",
+        "notes": "/599.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_head_of_the_class_memorabilia",
+        "name": "Head of the Class Memorabilia",
+        "kind": "INSERT",
+        "notes": "Carson Palmer HC/CP /1500; other subjects not verified.",
+        "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-2003-football"
+      },
+      {
+        "id": "2003_Ultra_Football_touchdown_kings",
+        "name": "Touchdown Kings",
+        "kind": "INSERT",
+        "notes": "1:24 hobby.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_touchdown_kings_memorabilia",
+        "name": "Touchdown Kings Memorabilia",
+        "kind": "INSERT",
+        "notes": "1:26 hobby; TK prefix.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_touchdown_kings_career",
+        "name": "Touchdown Kings Career Touchdowns Memorabilia",
+        "kind": "PARALLEL",
+        "notes": "TK prefix; numbered to career TDs; individual print runs pending.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4637/2003-Ultra"
+      },
+      {
+        "id": "2003_Ultra_Football_touchdown_kings_ultraswatch",
+        "name": "Touchdown Kings UltraSwatch Memorabilia",
+        "kind": "PARALLEL",
+        "notes": "TKU prefix; jersey-number print runs from TCDB.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/38306/2003-"
+      }
+    ]
+  },
+  {
+    "productId": "2004_Ultra_Baseball",
+    "slug": "2004-ultra-baseball",
+    "sources": {
+      "BaseballCardPedia": "https://baseballcardpedia.com/index.php/2004_Ultra",
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2004-baseball",
+      "TCDB": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+    },
+    "decision": "No invented integer group odds: guaranteed Gold, multi-series 8x24 vs 5x12, separately seeded SP slots, serials, blaster-only variants, unique memorabilia and series restrictions need dedicated collation engine.",
+    "sets": [
+      {
+        "id": "2004_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Series One and Update Series; original 220/175 partition; genuine parallel. All 395 parallel the original #1-395 with unchanged original printed numbers. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Series One and Update Series; original 220/175 partition; genuine parallel. All 395 parallel the original #1-395 with unchanged original printed numbers. Numbered /66 Series One #1-220, /100 Update #221-382, /13 Lucky 13 #383-395. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_checklists",
+        "name": "Checklists",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_diamond_producers",
+        "name": "Diamond Producers",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_diamond_producers_game_used",
+        "name": "Diamond Producers Game Used",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. Physical serial /1000. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_diamond_producers_game_used_ultraswatch",
+        "name": "Diamond Producers Game Used UltraSwatch",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hr_kings_home_run_kings",
+        "name": "HR Kings (Home Run Kings)",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hitting_machines",
+        "name": "Hitting Machines",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hitting_machines_jerseys_silver",
+        "name": "Hitting Machines Jerseys Silver",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hitting_machines_patches_platinum",
+        "name": "Hitting Machines Patches Platinum",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /10. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_k_kings_strikeout_kings",
+        "name": "K Kings (Strikeout Kings)",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_collection_game_used",
+        "name": "Legendary 13 Collection Game Used",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /13. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_collection_game_used_masterpiece_autographed",
+        "name": "Legendary 13 Collection Game Used Masterpiece Autographed",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /1. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_dual_game_used_gold",
+        "name": "Legendary 13 Dual Game Used Gold",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_dual_game_used_masterpiece_autographed",
+        "name": "Legendary 13 Dual Game Used Masterpiece Autographed",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /1. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_dual_game_used_platinum_autographed",
+        "name": "Legendary 13 Dual Game Used Platinum Autographed",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /3. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_single_game_used_gold",
+        "name": "Legendary 13 Single Game Used Gold",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_single_game_used_masterpiece",
+        "name": "Legendary 13 Single Game Used Masterpiece",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /1. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_single_game_used_masterpiece_autographed",
+        "name": "Legendary 13 Single Game Used Masterpiece Autographed",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /1. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_single_game_used_platinum_autographed",
+        "name": "Legendary 13 Single Game Used Platinum Autographed",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /5. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_rbi_kings",
+        "name": "RBI Kings",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_season_crowns_autographs",
+        "name": "Season Crowns Autographs",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. Physical serial /150. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_season_crowns_game_used",
+        "name": "Season Crowns Game Used",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. Physical serial /399. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_turn_back_the_clock",
+        "name": "Turn Back the Clock",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_turn_back_the_clock_jerseys_copper",
+        "name": "Turn Back the Clock Jerseys Copper",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. 20 authentic source-listed jersey codes, omits erroneous duplicate TBC-HM. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_turn_back_the_clock_patches_platinum",
+        "name": "Turn Back the Clock Patches Platinum",
+        "kind": "INSERT",
+        "notes": "Update Series; original collector cards. Physical serial /25. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_ultra_kings",
+        "name": "Ultra Kings",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. Physical serial /33. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_ultra_performers",
+        "name": "Ultra Performers",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_ultra_performers_game_used",
+        "name": "Ultra Performers Game Used",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. Physical serial /500. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_ultra_performers_game_used_ultraswatch",
+        "name": "Ultra Performers Game Used UltraSwatch",
+        "kind": "INSERT",
+        "notes": "Series One; original collector cards. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hr_kings_home_run_kings_gold",
+        "name": "HR Kings (Home Run Kings) Gold",
+        "kind": "PARALLEL",
+        "notes": "Series One; genuine parallel. Physical serial /50. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hitting_machines_die_cut",
+        "name": "Hitting Machines Die Cut",
+        "kind": "PARALLEL",
+        "notes": "Update Series; genuine parallel. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_hitting_machines_jerseys_gold",
+        "name": "Hitting Machines Jerseys Gold",
+        "kind": "PARALLEL",
+        "notes": "Update Series; genuine parallel. Physical serial /50. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_k_kings_strikeout_kings_gold",
+        "name": "K Kings (Strikeout Kings) Gold",
+        "kind": "PARALLEL",
+        "notes": "Series One; genuine parallel. Physical serial /50. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_dual_game_used_masterpiece",
+        "name": "Legendary 13 Dual Game Used Masterpiece",
+        "kind": "PARALLEL",
+        "notes": "Update Series; genuine parallel. Physical serial /1. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_legendary_13_dual_game_used_platinum",
+        "name": "Legendary 13 Dual Game Used Platinum",
+        "kind": "PARALLEL",
+        "notes": "Update Series; genuine parallel. Physical serial /10. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_rbi_kings_gold",
+        "name": "RBI Kings Gold",
+        "kind": "PARALLEL",
+        "notes": "Series One; genuine parallel. Physical serial /50. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_season_crowns_autographs_gold",
+        "name": "Season Crowns Autographs Gold",
+        "kind": "PARALLEL",
+        "notes": "Series One; genuine parallel. Physical serial /25. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_season_crowns_game_used_gold",
+        "name": "Season Crowns Game Used Gold",
+        "kind": "PARALLEL",
+        "notes": "Series One; genuine parallel. Physical serial /99. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_season_crowns_game_used_platinum",
+        "name": "Season Crowns Game Used Platinum",
+        "kind": "PARALLEL",
+        "notes": "Series One; genuine parallel. Physical serial /25. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_turn_back_the_clock_jerseys_gold",
+        "name": "Turn Back the Clock Jerseys Gold",
+        "kind": "PARALLEL",
+        "notes": "Update Series; genuine parallel. Physical serial /99. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Baseball_turn_back_the_clock_jerseys_silver",
+        "name": "Turn Back the Clock Jerseys Silver",
+        "kind": "PARALLEL",
+        "notes": "Update Series; genuine parallel. Physical serial /199. ",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/1767/2004-Ultra"
+      }
+    ]
+  }
+]

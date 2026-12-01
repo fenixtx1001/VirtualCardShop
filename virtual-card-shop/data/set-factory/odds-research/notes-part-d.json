@@ -1,0 +1,733 @@
+[
+  {
+    "productId": "2004_Ultra_Football",
+    "slug": "2004-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2004-football",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/4692/2004-Ultra",
+      "OriginalHobbyBox": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html",
+      "HeritageRetail": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s",
+      "Gold": "https://www.tcdb.com/Checklist.cfm/sid/39264/2004-Ultra---Gold-Medallion",
+      "SeasonCrownsGold": "https://www.tcdb.com/Checklist.cfm/sid/39288/2004-",
+      "SeasonCrownsPlatinum": "https://www.tcdb.com/Checklist.cfm/sid/39289/2004-Ultra---Season-Crowns-Game-Used-Platinum",
+      "AutographGold": "https://www.tcdb.com/ViewCard.cfm/sid/39286/cid/3893567/2004-Ultra-Season-Crowns-Autographs-Gold-8-Philip-Rivers",
+      "Update": "https://www.tcdb.com/Inserts.cfm/sid/4658/2004-FleerTradition"
+    },
+    "decision": "Hobby standard insert odds only; no invented serial odds. Gold tiered collation pending.",
+    "sets": [
+      {
+        "id": "2004_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Mirror base; veterans 1:1 and rookies 1:8; no uniform odds.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/39264/2004-Ultra---Gold-Medallion"
+      },
+      {
+        "id": "2004_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Lucky 13 /13; all other cards /66.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/4692/2004-Ultra"
+      },
+      {
+        "id": "2004_Ultra_Football_checklists",
+        "name": "Checklists",
+        "kind": "INSERT",
+        "notes": "One verified NNO; completeness pending.",
+        "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-2004-football"
+      },
+      {
+        "id": "2004_Ultra_Football_gridiron_producers",
+        "name": "Gridiron Producers",
+        "kind": "INSERT",
+        "notes": "Hobby 1:144.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_gridiron_producers_game_used_copper",
+        "name": "Gridiron Producers Game Used Copper",
+        "kind": "INSERT",
+        "notes": "GP prefix; individual runs pending.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_gridiron_producers_game_used_gold",
+        "name": "Gridiron Producers Game Used Gold",
+        "kind": "PARALLEL",
+        "notes": "Mirror checklist; corroborated parallel and print run.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_gridiron_producers_game_used_platinum",
+        "name": "Gridiron Producers Game Used Platinum",
+        "kind": "PARALLEL",
+        "notes": "Mirror checklist; corroborated parallel and print run.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_gridiron_producers_game_used_ultraswatch",
+        "name": "Gridiron Producers Game Used UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Exact individual print runs pending.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_passing_kings",
+        "name": "Passing Kings",
+        "kind": "INSERT",
+        "notes": "Numbered 1–10 PA; Manning Family autograph separate.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_passing_kings_gold",
+        "name": "Passing Kings Gold",
+        "kind": "PARALLEL",
+        "notes": "10-card mirror.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/39273/2004-Ultra---Passing-Kings-Gold"
+      },
+      {
+        "id": "2004_Ultra_Football_passing_kings_manning_family",
+        "name": "Passing Kings Manning Family Autograph",
+        "kind": "INSERT",
+        "notes": "Unnumbered triple autograph; print run pending.",
+        "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-2004-football"
+      },
+      {
+        "id": "2004_Ultra_Football_receiving_kings",
+        "name": "Receiving Kings",
+        "kind": "INSERT",
+        "notes": "Hobby 1:32.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_receiving_kings_gold",
+        "name": "Receiving Kings Gold",
+        "kind": "PARALLEL",
+        "notes": "Mirror; verify scans.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_rushing_kings",
+        "name": "Rushing Kings",
+        "kind": "INSERT",
+        "notes": "Hobby 1:24.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_rushing_kings_gold",
+        "name": "Rushing Kings Gold",
+        "kind": "PARALLEL",
+        "notes": "Mirror; verify scans.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_season_crowns_autographs",
+        "name": "Season Crowns Autographs",
+        "kind": "INSERT",
+        "notes": "Actual checklist excludes #5.",
+        "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-2004-football"
+      },
+      {
+        "id": "2004_Ultra_Football_season_crowns_autographs_gold",
+        "name": "Season Crowns Autographs Gold",
+        "kind": "PARALLEL",
+        "notes": "Partial: #6,8,10,11,14,17,21 corroborated; 11 of 18 pending.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/39286/cid/3893567/2004-Ultra-Season-Crowns-Autographs-Gold-8-Philip-Rivers"
+      },
+      {
+        "id": "2004_Ultra_Football_season_crowns_game_used_copper",
+        "name": "Season Crowns Game Used Copper",
+        "kind": "INSERT",
+        "notes": "Actual Copper run corroborated by catalog; mirror.",
+        "sourceUrl": "https://www.beckett.com/football/2004/ultra-season-crowns-game-used-copper/12-corey-dillon-2773621"
+      },
+      {
+        "id": "2004_Ultra_Football_season_crowns_game_used_silver",
+        "name": "Season Crowns Game Used Silver",
+        "kind": "PARALLEL",
+        "notes": "50-card mirror.",
+        "sourceUrl": "https://www.beckett.com/football/2004/ultra-season-crowns-game-used-silver/"
+      },
+      {
+        "id": "2004_Ultra_Football_season_crowns_game_used_gold",
+        "name": "Season Crowns Game Used Gold",
+        "kind": "PARALLEL",
+        "notes": "50-card mirror corroborated by TCDB.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/39288/2004-"
+      },
+      {
+        "id": "2004_Ultra_Football_season_crowns_game_used_platinum",
+        "name": "Season Crowns Game Used Platinum",
+        "kind": "PARALLEL",
+        "notes": "Actual checklist SN29, unlike box advertising /25.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/39289/2004-Ultra---Season-Crowns-Game-Used-Platinum"
+      },
+      {
+        "id": "2004_Ultra_Football_three_kings_game_used",
+        "name": "Three Kings Game Used",
+        "kind": "INSERT",
+        "notes": "Triple memorabilia.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_ultra_performers",
+        "name": "Ultra Performers",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6; retail 1:8.",
+        "sourceUrl": "https://www.charmcitycards.com/2004-fleer-ultra-football-1625.html"
+      },
+      {
+        "id": "2004_Ultra_Football_ultra_performers_gold_die_cuts",
+        "name": "Ultra Performers Gold Die Cuts",
+        "kind": "PARALLEL",
+        "notes": "15-card mirror; print run pending.",
+        "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-2004-football"
+      },
+      {
+        "id": "2004_Ultra_Football_ultra_performers_game_used_copper",
+        "name": "Ultra Performers Game Used Copper",
+        "kind": "INSERT",
+        "notes": "UP prefix; individual runs pending.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_ultra_performers_game_used_gold",
+        "name": "Ultra Performers Game Used Gold",
+        "kind": "PARALLEL",
+        "notes": "15-card mirror.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_ultra_performers_game_used_platinum",
+        "name": "Ultra Performers Game Used Platinum",
+        "kind": "PARALLEL",
+        "notes": "15-card mirror.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      },
+      {
+        "id": "2004_Ultra_Football_ultra_performers_game_used_ultraswatch",
+        "name": "Ultra Performers Game Used UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Individual runs pending.",
+        "sourceUrl": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/2004-fleer-ultra-football-retail-factory-sealed-box/a/50051-52236.s"
+      }
+    ]
+  },
+  {
+    "productId": "2005_Ultra_Baseball",
+    "slug": "2005-ultra-baseball",
+    "sources": {
+      "BaseballCardPedia": "https://baseballcardpedia.com/index.php/2005_Ultra",
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2005-baseball",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/1883/2005-Ultra"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "2005_Ultra_Baseball_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_platinum_medallion",
+        "name": "Platinum Medallion /50",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader",
+        "name": "Follow The Leader",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader_die_cut",
+        "name": "Follow The Leader Die Cut",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_home_run_kings",
+        "name": "Home Run Kings",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_strikeout_kings",
+        "name": "Strikeout Kings",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_rbi_kings",
+        "name": "Rbi Kings",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_ultra_kings_gold",
+        "name": "Ultra Kings Gold /50",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_game_used_copper",
+        "name": "Season Crowns Game Used Copper",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_game_used_gold",
+        "name": "Season Crowns Game Used Gold",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_game_used_platinum_patch",
+        "name": "Season Crowns Game Used Platinum Patch",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_autographs_copper",
+        "name": "Season Crowns Autographs Copper",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_autographs_gold",
+        "name": "Season Crowns Autographs Gold",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_autographs_platinum",
+        "name": "Season Crowns Autographs Platinum",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_season_crowns_autographs_masterpiece",
+        "name": "Season Crowns Autographs Masterpiece",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader_jersey_copper",
+        "name": "Follow The Leader Jersey Copper",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader_jersey_red",
+        "name": "Follow The Leader Jersey Red",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader_jersey_gold",
+        "name": "Follow The Leader Jersey Gold",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader_jersey_platinum_patch",
+        "name": "Follow The Leader Jersey Platinum Patch",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_follow_the_leader_jersey_ultraswatch",
+        "name": "Follow The Leader Jersey UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_kings_jersey_gold",
+        "name": "Kings Jersey Gold",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_kings_jersey_platinum_patch",
+        "name": "Kings Jersey Platinum Patch",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_kings_jersey_gold_ultraswatch",
+        "name": "Kings Jersey Gold UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      },
+      {
+        "id": "2005_Ultra_Baseball_3_kings_triple_jersey_swatch",
+        "name": "3 Kings Triple Jersey Swatch",
+        "kind": "INSERT",
+        "notes": "Original issue; source-audited identity/number and original subject team; metadata captures genuine print cap and format restrictions. No invented pack odds or card visuals.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/2005_Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2005_Ultra_Football",
+    "slug": "2005-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2005-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4731/2005-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4731/2005-Ultra",
+      "OriginalHobbyBox": "https://www.charmcitycards.com/2005-fleer-ultra-football-1547.html",
+      "GoldAutographs": "https://www.tcdb.com/Checklist.cfm/sid/40395/2005-Ultra-All-Ultra-Team-Autographs-Gold",
+      "GoldJerseys": "https://www.tcdb.com/Checklist.cfm/sid/40398/2005-Ultra-All-Ultra-Team-Jerseys-Gold"
+    },
+    "decision": "Three uniform hobby insert odds populated. Combined memorabilia 1:12 and autographs 1:384 documented only; do not assign combined odds per family. Gold/rookie and retail collation pending.",
+    "sets": [
+      {
+        "id": "2005_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Mirror base; veterans 1:1, rookies 1:8; tiered collation pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40404/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Mirror base; 200 veterans /50; 13 Lucky 13 /13; 35 other rookies /25.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40405/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_all_ultra_team_autographs_gold",
+        "name": "All-Ultra Team Autographs Gold",
+        "kind": "INSERT",
+        "notes": "Full independent TCDB checklist and individual serial runs.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40395/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_all_ultra_team_autographs_masterpiece",
+        "name": "All-Ultra Team Autographs Masterpiece",
+        "kind": "PARALLEL",
+        "notes": "MyCardBatch separate checklist; AU prefix inferred from Gold.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40396/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_all_ultra_team_autographs_platinum",
+        "name": "All-Ultra Team Autographs Platinum",
+        "kind": "PARALLEL",
+        "notes": "MyCardBatch separate checklist; AU prefix inferred from Gold.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40397/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_all_ultra_team_jerseys_gold",
+        "name": "All-Ultra Team Jerseys Gold",
+        "kind": "INSERT",
+        "notes": "Full TCDB 49-card checklist crosscheck.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40398/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_all_ultra_team_jerseys_platinum",
+        "name": "All-Ultra Team Jerseys Platinum",
+        "kind": "PARALLEL",
+        "notes": "Shared 49-card checklist; exact membership pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40399/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_first_rounders",
+        "name": "First Rounders",
+        "kind": "INSERT",
+        "notes": "Hobby 1:12.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40400/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_first_rounders_jerseys_copper",
+        "name": "First Rounders Jerseys Copper",
+        "kind": "INSERT",
+        "notes": "Shared checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40401/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_first_rounders_jerseys_platinum",
+        "name": "First Rounders Jerseys Platinum",
+        "kind": "PARALLEL",
+        "notes": "Shared checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40402/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_first_rounders_jerseys_ultraswatch",
+        "name": "First Rounders Jerseys UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Separate MyCardBatch list; printed numbering requires scan check.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40403/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings",
+        "name": "TD Kings",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40410/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings_die_cuts",
+        "name": "TD Kings Die Cuts",
+        "kind": "PARALLEL",
+        "notes": "Retail die cut mirror; exact odds pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40411/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings_jerseys_copper",
+        "name": "TD Kings Jerseys Copper",
+        "kind": "INSERT",
+        "notes": "Shared checklist; exact print runs pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40412/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings_jerseys_gold",
+        "name": "TD Kings Jerseys Gold",
+        "kind": "PARALLEL",
+        "notes": "Shared checklist; sample TK/CP confirms /250.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40413/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings_jerseys_platinum",
+        "name": "TD Kings Jerseys Platinum",
+        "kind": "PARALLEL",
+        "notes": "Shared checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40414/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings_jerseys_red",
+        "name": "TD Kings Jerseys Red",
+        "kind": "PARALLEL",
+        "notes": "Shared checklist; exact print runs and distribution pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40415/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_td_kings_jerseys_ultraswatch",
+        "name": "TD Kings Jerseys UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Separate list; individual serial runs pending.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40416/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_ultra_sensations",
+        "name": "Ultra Sensations",
+        "kind": "INSERT",
+        "notes": "Hobby 1:24.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40406/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_ultra_sensations_jerseys_copper",
+        "name": "Ultra Sensations Jerseys Copper",
+        "kind": "INSERT",
+        "notes": "Shared checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40407/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_ultra_sensations_jerseys_platinum",
+        "name": "Ultra Sensations Jerseys Platinum",
+        "kind": "PARALLEL",
+        "notes": "Shared checklist.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40408/2005-Ultra"
+      },
+      {
+        "id": "2005_Ultra_Football_ultra_sensations_jerseys_ultraswatch",
+        "name": "Ultra Sensations Jerseys UltraSwatch",
+        "kind": "PARALLEL",
+        "notes": "Separate list; Aaron Brooks and Randy Moss team discrepancies require scan check.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/40409/2005-Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "2006_Ultra_Football",
+    "slug": "2006-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-2006-football",
+      "TCDB": "https://www.tcdb.com/Checklist.cfm/sid/4776/2006-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra",
+      "OriginalHobbyBox": "https://www.dacardworld.com/sports-cards/2006-fleer-ultra-football-hobby-box",
+      "SecondHobbySource": "https://www.midwestcards.com/products/2006-fleer-ultra-football-hobby-box"
+    },
+    "decision": "12 documented hobby odds populated (Autographics, Campus Classics, five standard and five jersey groups). Advertised Touchdown Kings and actual Scoring Kings naming mapping pending; no guessed odds. Rookie and Gold tier collation pending.",
+    "sets": [
+      {
+        "id": "2006_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "Veteran 1:1, regular rookies 1:24, Lucky 13 1:288; slot weighting pending.",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/42102/cid/4090078/2006-Ultra-Gold-Medallion-167-Brandon-Lloyd"
+      },
+      {
+        "id": "2006_Ultra_Football_platinum_medallion",
+        "name": "Platinum Medallion",
+        "kind": "PARALLEL",
+        "notes": "Lucky 13 /25; all others /99.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/42107/2006-"
+      },
+      {
+        "id": "2006_Ultra_Football_autographics",
+        "name": "Autographics",
+        "kind": "INSERT",
+        "notes": "Hobby 1:288.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_campus_classics",
+        "name": "Campus Classics",
+        "kind": "INSERT",
+        "notes": "Hobby 1:12; CC prefix independently confirmed.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/42099/2006-Ultra-Campus-Classics"
+      },
+      {
+        "id": "2006_Ultra_Football_campus_classics_autographs",
+        "name": "Campus Classics Autographs",
+        "kind": "INSERT",
+        "notes": "Separate 28-card checklist; CC prefix confirmed by card samples.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_head_of_the_class",
+        "name": "Head of the Class",
+        "kind": "INSERT",
+        "notes": "Distribution and odds unverified.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_kings_of_defense",
+        "name": "Kings of Defense",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_kings_of_defense_jerseys",
+        "name": "Kings of Defense Jerseys",
+        "kind": "INSERT",
+        "notes": "Hobby 1:72; separate jersey table.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_lucky_13_autographs",
+        "name": "Lucky 13 Autographs",
+        "kind": "INSERT",
+        "notes": "13-card source list; individual scan verification pending.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_postseason_performers",
+        "name": "Postseason Performers",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_postseason_performers_jerseys",
+        "name": "Postseason Performers Jerseys",
+        "kind": "INSERT",
+        "notes": "Hobby 1:72.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_rookie_autographs_target",
+        "name": "Rookie Autographs (Target Exclusive)",
+        "kind": "INSERT",
+        "notes": "Exclude from hobby collation. Independent TCDB 15-card list.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/42114/2006-Ultra-Rookie-Autographs"
+      },
+      {
+        "id": "2006_Ultra_Football_rookies_target",
+        "name": "Rookies (Target Exclusive)",
+        "kind": "INSERT",
+        "notes": "No foil and alternate images; exclude from hobby collation.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/42115/2006-Ultra-Rookies"
+      },
+      {
+        "id": "2006_Ultra_Football_scoring_kings",
+        "name": "Scoring Kings",
+        "kind": "INSERT",
+        "notes": "Advertised as Touchdown Kings 1:6; mapping not independently confirmed.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_scoring_kings_jerseys",
+        "name": "Scoring Kings Jerseys",
+        "kind": "INSERT",
+        "notes": "Advertised as Touchdown Kings Memorabilia 1:72; mapping not independently confirmed.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_achievements",
+        "name": "Ultra Achievements",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_achievements_jerseys",
+        "name": "Ultra Achievements Jerseys",
+        "kind": "INSERT",
+        "notes": "Hobby 1:72.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_award_winners",
+        "name": "Ultra Award Winners",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_award_winners_jerseys",
+        "name": "Ultra Award Winners Jerseys",
+        "kind": "INSERT",
+        "notes": "Hobby 1:72.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_dream_team",
+        "name": "Ultra Dream Team",
+        "kind": "INSERT",
+        "notes": "Distribution and odds unverified.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_stars",
+        "name": "Ultra Stars",
+        "kind": "INSERT",
+        "notes": "Hobby 1:6.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/42112/2006-"
+      },
+      {
+        "id": "2006_Ultra_Football_ultra_stars_jerseys",
+        "name": "Ultra Stars Jerseys",
+        "kind": "INSERT",
+        "notes": "Hobby 1:72.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4776/2006-Ultra"
+      }
+    ]
+  }
+]

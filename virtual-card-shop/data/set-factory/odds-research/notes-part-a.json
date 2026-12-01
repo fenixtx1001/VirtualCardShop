@@ -1,0 +1,700 @@
+[
+  {
+    "productId": "1990_Fleer_Baseball",
+    "slug": "1990-fleer-baseball",
+    "sources": {
+      "baseAndInserts": "https://baseballcardpedia.com/index.php/1990_Fleer",
+      "independentBaseAndTeams": "https://www.collectioncount.com/checklists/1990-fleer-baseball/",
+      "tcdbBase": "https://www.tcdb.com/ViewSet.cfm/sid/140/1990-Fleer",
+      "tcdbRookies": "https://www.tcdb.com/Rookies.cfm/sid/140/1990-Fleer",
+      "tcdbStickers": "https://www.tcdb.com/Checklist.cfm/sid/70924/1990-Fleer-Action-Series-Team-Stickers"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "1990_Fleer_Baseball_all_stars",
+        "name": "'90 Fleer All-Star Team",
+        "kind": "INSERT",
+        "notes": "U.S. standard wax 1:8 packs; also 33-card cello. Original printing errors retained as variants.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1990_Fleer"
+      },
+      {
+        "id": "1990_Fleer_Baseball_soaring_stars",
+        "name": "Soaring Stars",
+        "kind": "INSERT",
+        "notes": "43-card jumbo cello exclusive, 1:4 jumbo packs. Not inserted into standard wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1990_Fleer"
+      },
+      {
+        "id": "1990_Fleer_Baseball_league_standouts",
+        "name": "League Standouts",
+        "kind": "INSERT",
+        "notes": "45-card rack exclusive, one per rack. Not inserted into standard wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1990_Fleer"
+      },
+      {
+        "id": "1990_Fleer_Baseball_world_series",
+        "name": "World Series",
+        "kind": "INSERT",
+        "notes": "1989 World Series highlights; complete 12-card pack issued in factory sets only. Not wax-inserted.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1990_Fleer"
+      },
+      {
+        "id": "1990_Fleer_Baseball_box_bottoms",
+        "name": "Box Bottoms",
+        "kind": "INSERT",
+        "notes": "Six printed box panels A-F; cards C1-C28 obtained by cutting wax/cello box bottoms. Packaging issue; not wax pack pulls.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1990_Fleer"
+      },
+      {
+        "id": "1990_Fleer_Baseball_team_stickers",
+        "name": "Action Series Team Stickers",
+        "kind": "INSERT",
+        "notes": "One unnumbered team logo/quad-logo sticker per US wax pack; variants use VCS virtual identifiers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1990_Fleer"
+      }
+    ]
+  },
+  {
+    "productId": "1992_Pinnacle_Baseball",
+    "slug": "1992-pinnacle-baseball",
+    "sources": {
+      "BaseballCardPedia": "https://baseballcardpedia.com/index.php/1992_Pinnacle",
+      "MyCardBatch": "https://mycardbatch.com/checklists/pinnacle-1992-baseball",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/194/1992-Pinnacle",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/194/1992-Pinnacle",
+      "TCDBChecklist": "https://www.tcdb.com/Checklist.cfm/sid/194/1992-Pinnacle"
+    },
+    "decision": "Series One Team Pinnacle 1:100 original wax, Series Two Rookie Idols 1:100 wax, Team 2000 3 per 27-card SuperPack, Slugfest Series Two Wal-Mart exclusive. Do not conflate SuperPack vs wax and do not invent odds for Slugfest.",
+    "sets": [
+      {
+        "id": "1992_Pinnacle_Baseball_team_pinnacle",
+        "name": "Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "12 dual-front Series One wax-exclusive Chris Greco inserts; original odds 1:100.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/194/1992-Pinnacle"
+      },
+      {
+        "id": "1992_Pinnacle_Baseball_rookie_idols",
+        "name": "Rookie Idols",
+        "kind": "INSERT",
+        "notes": "18 dual-front Series Two wax-exclusive inserts; original odds 1:100.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/194/1992-Pinnacle"
+      },
+      {
+        "id": "1992_Pinnacle_Baseball_team_2000",
+        "name": "Team 2000",
+        "kind": "INSERT",
+        "notes": "Original 80 numbered players plus actual 27a and 27b printing variants (81 distinct physical subjects). SuperPacks only, 3 per pack; 1–40 Series One and 41–80 Series Two.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/194/1992-Pinnacle"
+      },
+      {
+        "id": "1992_Pinnacle_Baseball_slugfest",
+        "name": "Slugfest",
+        "kind": "INSERT",
+        "notes": "15 Series Two Wal-Mart SuperPack-only inserts, never wax; no sourced numeric odds.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/194/1992-Pinnacle"
+      },
+      {
+        "id": "1992_Pinnacle_Baseball_dealer_kit_samples",
+        "name": "Dealer Kit Samples (Promo Only)",
+        "kind": "INSERT",
+        "notes": "Eight original dealer samples with base-like numbering; promotional distribution ONLY, never in either series of packs.",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/194/1992-Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1993_Pinnacle_Baseball",
+    "slug": "1993-pinnacle-baseball",
+    "sources": {
+      "primary": "https://www.collectioncount.com/checklists/1993-score-pinnacle-baseball/",
+      "crosscheck": "https://baseballcardpedia.com/index.php/1993_Pinnacle",
+      "rookies": "https://www.tcdb.com/Rookies.cfm/sid/259/1993-Pinnacle",
+      "overview": "https://www.tcdb.com/ViewSet.cfm/sid/259/1993-Pinnacle",
+      "psa": "https://www.psacard.com/cardfacts/baseball-cards/1993-pinnacle/364"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "1993_Pinnacle_Baseball_team_pinnacle",
+        "name": "Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "Ten Series One wax inserts (1:90) plus B11 redemption-only bonus. Combined for collector integrity; odds disabled until card-level restriction available",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1993_Pinnacle"
+      },
+      {
+        "id": "1993_Pinnacle_Baseball_rookie_team_pinnacle",
+        "name": "Rookie Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "Series Two regular wax 1:90; disabled in combined wax draft pending series-aware collation",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1993_Pinnacle"
+      },
+      {
+        "id": "1993_Pinnacle_Baseball_expansion_opening_day",
+        "name": "Expansion Draft Opening Day",
+        "kind": "INSERT",
+        "notes": "Series Two hobby box-topper (one per box), also complete mail-in redemption; not in wax packs",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1993_Pinnacle"
+      },
+      {
+        "id": "1993_Pinnacle_Baseball_tribute",
+        "name": "Tribute",
+        "kind": "INSERT",
+        "notes": "Series Two regular wax 1:24; disabled until series-aware pack collation",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1993_Pinnacle"
+      },
+      {
+        "id": "1993_Pinnacle_Baseball_team_2001",
+        "name": "Team 2001",
+        "kind": "INSERT",
+        "notes": "Series One SuperPack exclusive, one per SuperPack; not in wax packs",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1993_Pinnacle"
+      },
+      {
+        "id": "1993_Pinnacle_Baseball_slugfest",
+        "name": "Slugfest",
+        "kind": "INSERT",
+        "notes": "Series Two SuperPack exclusive, one per SuperPack; not in wax packs",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1993_Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1994_Pinnacle_Baseball",
+    "slug": "1994-pinnacle-baseball",
+    "sources": {
+      "primary": "https://baseballcardpedia.com/index.php/1994_Pinnacle",
+      "crosscheck": "https://www.collectioncount.com/checklists/1994-score-pinnacle-baseball/",
+      "tcdbChecklist": "https://www.tcdb.com/Checklist.cfm/sid/384/1994-Pinnacle",
+      "tcdbRookies": "https://www.tcdb.com/Rookies.cfm/sid/384/1994-Pinnacle",
+      "tcdbInserts": "https://www.tcdb.com/Inserts.cfm/sid/384/1994-Pinnacle",
+      "beckett": "https://www.beckett.com/baseball/1994/pinnacle"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "1994_Pinnacle_Baseball_museum_collection",
+        "name": "Museum Collection",
+        "kind": "PARALLEL",
+        "notes": "Dufex foil; 6,500 made per card, unnumbered; 1:4 hobby in both physical series. Five cards in Series Two were issued via redemption vouchers.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_artists_proof",
+        "name": "Artist's Proof",
+        "kind": "PARALLEL",
+        "notes": "Foil Artist's Proof stamp, 1,000 per card, unnumbered; original 1:26 hobby packs, both series.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_rookie_team_pinnacle",
+        "name": "Rookie Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "Nine two-sided artist-rendered AL/NL pairings; Series One hobby 1:90, retail 1:72.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_team_pinnacle",
+        "name": "Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "Nine two-sided artist-rendered AL/NL pairings; Series Two hobby/retail 1:90.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_super_rookie",
+        "name": "Super Rookie",
+        "kind": "INSERT",
+        "notes": "Carlos Delgado #SR1 foilboard, Series Two case hit approximately 1:360 packs.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_tribute",
+        "name": "Tribute",
+        "kind": "INSERT",
+        "notes": "TR1-TR9 Series One and TR10-TR18 Series Two, 1:18 hobby packs.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_run_creators",
+        "name": "The Run Creators",
+        "kind": "INSERT",
+        "notes": "RC1–RC22 Series One SuperPacks; RC23–RC44 Series Two SuperPacks, 1:4 SuperPacks; never standard hobby/retail wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      },
+      {
+        "id": "1994_Pinnacle_Baseball_museum_redemptions",
+        "name": "Museum Collection Redemptions",
+        "kind": "INSERT",
+        "notes": "Distinct printed redemption vouchers for cards #279, #313, #328, #382, #387. Original redemption expired Dec 31, 1994; separate from finished parallel cards.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1994_Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1995_Pinnacle_Baseball",
+    "slug": "1995-pinnacle-baseball",
+    "sources": {
+      "baseCheck": "https://baseballcardpedia.com/index.php/1995_Pinnacle",
+      "independentBase": "https://www.collectioncount.com/checklists/1995-pinnacle-baseball/",
+      "independentChecklist": "https://www.keymancollectibles.com/baseballcards/score/1995pinnaclebaseballcardchecklist.htm",
+      "tcdb": "https://www.tcdb.com/ViewSet.cfm/sid/529/1995-Pinnacle",
+      "tcdbInserts": "https://www.tcdb.com/Inserts.cfm/sid/529/1995-Pinnacle",
+      "tcdbMuseum": "https://www.tcdb.com/Checklist.cfm/sid/533/1995-Pinnacle-MuseumCollection",
+      "tcdbArtists": "https://www.tcdb.com/Checklist.cfm/sid/530/1995-Pinnacle-Artists-Proofs",
+      "tcdbPinRedemptions": "https://www.tcdb.com/Checklist.cfm/sid/10642/1995-Pinnacle-Team-Pinnacle-Collector-Pins-Redemptions",
+      "tcdbPinExchanges": "https://www.tcdb.com/Checklist.cfm/sid/10643/1995-Pinnacle-Team-Pinnacle-Collector-Pins-Exchange"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "1995_Pinnacle_Baseball_museum_collection",
+        "name": "Museum Collection",
+        "kind": "PARALLEL",
+        "notes": "Authentic Dufex pattern emanating from team logo, 1:4 regular wax each series, 1:3 jumbo. Not serial numbered.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_artists_proof",
+        "name": "Artist's Proof",
+        "kind": "PARALLEL",
+        "notes": "Silver foil seam/nameplate and Artist's Proof stamp, 1:36 regular wax; NOT jumbo; unpublished print quantity.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_museum_redemptions",
+        "name": "Museum Collection Redemptions",
+        "kind": "INSERT",
+        "notes": "Seven actual voucher cards from Series Two, redemption expired 12/31/95, not finished Museum Collection foil cards",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_eta_95",
+        "name": "E.T.A. '95",
+        "kind": "INSERT",
+        "notes": "ETA1–ETA6. Series One hobby only, 1:24",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_gate_attractions",
+        "name": "Gate Attractions",
+        "kind": "INSERT",
+        "notes": "GA01–GA18. Series Two jumbo-only, 1:12 jumbo",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_new_blood",
+        "name": "New Blood",
+        "kind": "INSERT",
+        "notes": "NB1–NB9. Series Two hobby/retail, 1:90",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_pinnacle_performers",
+        "name": "Pinnacle Performers",
+        "kind": "INSERT",
+        "notes": "PP1–PP18. Series One jumbo-only, 1:12 jumbo",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_red_hot",
+        "name": "Red Hot",
+        "kind": "INSERT",
+        "notes": "RH1–RH25. Series Two hobby/retail, 1:8",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_white_hot",
+        "name": "White Hot",
+        "kind": "INSERT",
+        "notes": "WH1–WH25. Series Two hobby only, no verified pack odds; Dufex re-design of Red Hot",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_team_pinnacle_front",
+        "name": "Team Pinnacle - Front Dufex",
+        "kind": "INSERT",
+        "notes": "TP1–TP9, double-sided AL/NL pairing, front (AL) Dufex one of two actual printed versions; original 1:90 Series One",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_team_pinnacle_back",
+        "name": "Team Pinnacle - Back Dufex",
+        "kind": "INSERT",
+        "notes": "TP1–TP9 same printed number, back (NL) Dufex opposite actual printed version",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_pin_redemptions",
+        "name": "Team Pinnacle Pin Redemptions",
+        "kind": "INSERT",
+        "notes": "18 unnumbered physical cards inserted Series Two wax 1:48 or jumbo 1:36. Virtual PIN identifiers, not printed",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_pin_exchanges",
+        "name": "Team Pinnacle Pin Exchanges",
+        "kind": "INSERT",
+        "notes": "18 distinct TCDB-documented mail-in-only exchange cards; not pack-inserted. Virtual EX identifiers, not printed",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      },
+      {
+        "id": "1995_Pinnacle_Baseball_upstarts",
+        "name": "Upstarts",
+        "kind": "INSERT",
+        "notes": "US1–US30 Series One hobby/retail 1:8. US22 SAMPLE promo excluded",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1995_Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1995_Ultra_Football",
+    "slug": "1995-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-1995-football",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/3625/1995-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra",
+      "TCDBGold": "https://www.tcdb.com/Checklist.cfm/sid/34033/1995-Ultra-Gold-Medallion",
+      "Beckett": "https://www.beckett.com/football/1995/ultra"
+    },
+    "decision": "Original TCDB group-level pull rates annotated for original Series and format, Gold insert parallels separately documented but specific original rates not verified. All ProductSet.oddsPerPack NULL intentionally to avoid fabricated single-pool rarity or accidental promotion of advanced promos, hot-packs and retailer-only inserts into wax.",
+    "sets": [
+      {
+        "id": "1995_Ultra_Football_gold_medallion",
+        "name": "Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "550 authentic base parallels with original printed card numbers. Foil Gold Medallion Edition #1-350 one per Series One pack, #351-550 one per Ultra Extra pack. Original series-specific selection required.",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34033/1995-Ultra-Gold-Medallion"
+      },
+      {
+        "id": "1995_Ultra_Football_1st_rounders",
+        "name": "1st Rounders",
+        "kind": "INSERT",
+        "notes": "Series One standard packs; original odds 1:7. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_2nd_year_standouts",
+        "name": "2nd Year Standouts",
+        "kind": "INSERT",
+        "notes": "Series One standard packs; original odds 1:5. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_all_rookie_team",
+        "name": "All Rookie Team",
+        "kind": "INSERT",
+        "notes": "Ultra Extra Series Two packs; original odds 1:55. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_all_rookie_team_hot_pack",
+        "name": "All Rookie Team Hot Pack",
+        "kind": "INSERT",
+        "notes": "Ultra Extra Series Two Hot Pack-only card, authentic Hot Pack print on front and back; complete 10-card Hot Pack odds 1:360 packs, NOT per-card pack probability. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_award_winners",
+        "name": "Award Winners",
+        "kind": "INSERT",
+        "notes": "Series One standard packs; original odds 1:5. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_magna_force",
+        "name": "Magna Force",
+        "kind": "INSERT",
+        "notes": "Ultra Extra Series Two Hobby-only packs; original odds 1:20. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_rising_stars",
+        "name": "Rising Stars",
+        "kind": "INSERT",
+        "notes": "Series One standard packs; original odds 1:37. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_touchdown_kings",
+        "name": "Touchdown Kings",
+        "kind": "INSERT",
+        "notes": "Series One foil-only packs; original odds 1:7. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_achievements",
+        "name": "Ultra Achievements",
+        "kind": "INSERT",
+        "notes": "Series One standard packs; original odds 1:7. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_overdrive",
+        "name": "Ultra Overdrive",
+        "kind": "INSERT",
+        "notes": "Ultra Extra Series Two Retail-only packs; original odds 1:20. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_stars",
+        "name": "Ultra Stars",
+        "kind": "INSERT",
+        "notes": "Series One Jumbo-only packs; original odds 1:7. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultrabilities",
+        "name": "Ultrabilities",
+        "kind": "INSERT",
+        "notes": "Ultra Extra Series Two packs; original odds 1:5. Actual published odds and channel are annotations only; product-set group odds NULL until conditional pack slot implementation.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_1st_rounders_gold_medallion",
+        "name": "1st Rounders Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_2nd_year_standouts_gold_medallion",
+        "name": "2nd Year Standouts Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_award_winners_gold_medallion",
+        "name": "Award Winners Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_rising_stars_gold_medallion",
+        "name": "Rising Stars Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_touchdown_kings_gold_medallion",
+        "name": "Touchdown Kings Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_achievements_gold_medallion",
+        "name": "Ultra Achievements Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_stars_gold_medallion",
+        "name": "Ultra Stars Gold Medallion",
+        "kind": "PARALLEL",
+        "notes": "TCDB-authenticated printed Gold Medallion insert alternative, inherited exact original insert printed code, subject and team; foil design must use insert template, never base template.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_extra_series_ii_promo_sheet",
+        "name": "Ultra Extra Series II Promo Sheet",
+        "kind": "INSERT",
+        "notes": "PROMO-ONLY: official advance promotional sheet/singles or printed stat-line proof, NEVER eligible for original packs, boxes, or grading lotteries.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_ultra_extra_series_ii_promo_sheet_singles",
+        "name": "Ultra Extra Series II Promo Sheet Singles",
+        "kind": "INSERT",
+        "notes": "PROMO-ONLY: official advance promotional sheet/singles or printed stat-line proof, NEVER eligible for original packs, boxes, or grading lotteries.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      },
+      {
+        "id": "1995_Ultra_Football_bam_morris_prototype_promo",
+        "name": "Bam Morris Prototype (Promo Only)",
+        "kind": "INSERT",
+        "notes": "PROMO-ONLY: official advance promotional sheet/singles or printed stat-line proof, NEVER eligible for original packs, boxes, or grading lotteries.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3625/1995-Ultra"
+      }
+    ]
+  },
+  {
+    "productId": "1996_Pinnacle_Baseball",
+    "slug": "1996-pinnacle-baseball",
+    "sources": {
+      "baseAndParallelChecklist": "https://baseballcardpedia.com/index.php/1996_Pinnacle",
+      "independentBase": "https://www.collectioncount.com/checklists/1996-pinnacle-baseball/",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/733/1996-Pinnacle",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/733/1996-Pinnacle",
+      "keyman": "https://keymancollectibles.com/baseballcards/score/1996pinnaclebaseballcardchecklist.htm"
+    },
+    "decision": null,
+    "sets": [
+      {
+        "id": "1996_Pinnacle_Baseball_starburst",
+        "name": "Starburst",
+        "kind": "PARALLEL",
+        "notes": "200-card silver Dufex *partial* parallel, 100 per physical series; #1–100 'of 100', #101–200 'of 200'. Not 400 cards.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_starburst_artists_proof",
+        "name": "Starburst Artist's Proof",
+        "kind": "PARALLEL",
+        "notes": "200-card AP Dufex variation with print 'Artist's Proof', same subjects/numbers as Starburst.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_foil",
+        "name": "Foil",
+        "kind": "PARALLEL",
+        "notes": "Series Two retail SuperPack exclusive chrome-style foil, 200 cards with two #305 versions. Not sold in hobby/retail wax.",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_cal_ripken_tribute",
+        "name": "Cal Ripken Jr. Tribute",
+        "kind": "INSERT",
+        "notes": "Single tribute insert, Series One hobby/retail 1:150",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_power",
+        "name": "Power",
+        "kind": "INSERT",
+        "notes": "Power cutout with holographic foil, Series One hobby/retail 1:35, jumbo 1:29",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_team_pinnacle",
+        "name": "Team Pinnacle",
+        "kind": "INSERT",
+        "notes": "Dual-sided AL front Dufex/NL back foil, only one printing, Series One hobby/retail 1:72",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_essence_of_the_game",
+        "name": "Essence of the Game",
+        "kind": "INSERT",
+        "notes": "Acetate etch, Series One hobby-only 1:23",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_first_rate",
+        "name": "First Rate",
+        "kind": "INSERT",
+        "notes": "Dufex, Series One retail-only 1:23",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_team_tomorrow",
+        "name": "Team Tomorrow",
+        "kind": "INSERT",
+        "notes": "Dufex, Series One jumbo-only 1:19",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_christie_brinkley",
+        "name": "Christie Brinkley Collection",
+        "kind": "INSERT",
+        "notes": "Original Spring Training celebrity-photographed Series Two, hobby/retail 1:23, jumbo 1:19, SuperPack 1:32",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_team_spirit",
+        "name": "Team Spirit",
+        "kind": "INSERT",
+        "notes": "Foil embossed ball, Series Two hobby/retail 1:72, jumbo 1:60, SuperPack 1:103",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_project_stardom",
+        "name": "Project Stardom",
+        "kind": "INSERT",
+        "notes": "Blue Dufex, Series Two hobby-only 1:35",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_slugfest",
+        "name": "Slugfest",
+        "kind": "INSERT",
+        "notes": "Silver/black Dufex, Series Two retail-only 1:35",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      },
+      {
+        "id": "1996_Pinnacle_Baseball_skylines",
+        "name": "Skylines",
+        "kind": "INSERT",
+        "notes": "Acetate skyline, Series Two jumbo-only 1:29, retail SuperPack 1:50",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1996_Pinnacle"
+      }
+    ]
+  },
+  {
+    "productId": "1996_Ultra_Football",
+    "slug": "1996-ultra-football",
+    "sources": {
+      "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-1996-football",
+      "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/3875/1996-Ultra",
+      "TCDBChecklist": "https://www.tcdb.com/Checklist.cfm/sid/3875/1996-Ultra",
+      "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra",
+      "Beckett": "https://www.beckett.com/football/1996/ultra/"
+    },
+    "decision": "Original published TCDB group odds: All-Rookies 1:180 (die-cut), Mr. Momentum 1:10, Pulsating 1:20, Sledgehammer 1:15 HOBBY ONLY, Ultra Rookies 1:3. Do not invent any per-card rate or encode hobby-only inserts as universal group odds. ALL ProductSet.oddsPerPack NULL.",
+    "sets": [
+      {
+        "id": "1996_Ultra_Football_all_rookies",
+        "name": "All Rookies",
+        "kind": "INSERT",
+        "notes": "Authentic die-cut insert; published TCDB odds 1:180 packs. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      },
+      {
+        "id": "1996_Ultra_Football_mr_momentum",
+        "name": "Mr Momentum",
+        "kind": "INSERT",
+        "notes": "Original insert; published TCDB odds 1:10 packs. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      },
+      {
+        "id": "1996_Ultra_Football_pulsating",
+        "name": "Pulsating",
+        "kind": "INSERT",
+        "notes": "Original insert; published TCDB odds 1:20 packs. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      },
+      {
+        "id": "1996_Ultra_Football_sledgehammer",
+        "name": "Sledgehammer",
+        "kind": "INSERT",
+        "notes": "Hobby ONLY; original published TCDB odds 1:15 Hobby packs. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      },
+      {
+        "id": "1996_Ultra_Football_ultra_rookies",
+        "name": "Ultra Rookies",
+        "kind": "INSERT",
+        "notes": "Original insert; published TCDB odds 1:3 packs; separate rookie inserts, not base RCs. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      },
+      {
+        "id": "1996_Ultra_Football_sample_sheet_singles",
+        "name": "Sample Sheet Singles (Promo Only)",
+        "kind": "INSERT",
+        "notes": "Three separate dealer promotion singles, never issued in wax packs. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      },
+      {
+        "id": "1996_Ultra_Football_dealer_promo_sheet",
+        "name": "Dealer Promotional Sheet (Promo Only)",
+        "kind": "INSERT",
+        "notes": "One original dealer promotional three-up sheet, printed S1 / S2 / S3; never pack-issued. Actual family-level published odds are NOT globally assignable to mixed Hobby/Retail packs in current VCS model.",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3875/1996-Ultra"
+      }
+    ]
+  }
+]

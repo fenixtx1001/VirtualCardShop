@@ -6,6 +6,7 @@ import path from "node:path";
 import { Gradeability, Prisma } from "@prisma/client";
 import { prisma } from "../src/lib/prisma";
 import { seedMissingTierPrices } from "../src/lib/seed-tier-pricing";
+import { validateOddsResearch, type OddsResearch } from "../src/lib/set-factory-odds-research";
 
 type ManifestCard = {
   cardNumber: string;
@@ -40,6 +41,7 @@ type SetManifest = {
     isBase: boolean;
     isInsert: boolean;
     oddsPerPack?: number | null;
+    oddsResearch?: OddsResearch | null;
     defaultGradeability?: Gradeability;
     pricing?: {
       commonPrice?: number | null;
@@ -269,11 +271,13 @@ async function main() {
     where: { id: manifest.productSet.id },
     select: { id: true },
   });
-  if (!existingProductSet && !manifest.productSet.isBase &&
-      (!manifest.productSet.isInsert ||
-       !Number.isInteger(manifest.productSet.oddsPerPack) ||
-       (manifest.productSet.oddsPerPack ?? 0) <= 0)) {
-    throw new Error("New non-base Product Sets must be marked as inserts and have positive integer oddsPerPack. Research or document an estimate; exclude non-pack issues from the pack manifest.");
+  if (!existingProductSet) {
+    validateOddsResearch({
+      id: manifest.productSet.id,
+      isBase: manifest.productSet.isBase,
+      oddsPerPack: manifest.productSet.oddsPerPack,
+      oddsResearch: manifest.productSet.oddsResearch,
+    });
   }
   const existingCards = await prisma.card.findMany({
     where: { productSetId: manifest.productSet.id },
@@ -300,6 +304,7 @@ async function main() {
     productSetId: manifest.productSet.id,
     product: existingProduct ? "update-preserving-release-and-pricing" : "create-unreleased",
     productSet: existingProductSet ? "update-preserving-pricing" : "create",
+    oddsEvidence: manifest.productSet.oddsResearch?.status ?? (existingProductSet ? "LEGACY" : "BASE"),
     totalCards: manifest.cards.length,
     insertedCards,
     updatedCards,

@@ -8,6 +8,7 @@ import { Gradeability, Prisma } from "@prisma/client";
 import { parse } from "csv-parse/sync";
 import { prisma } from "../src/lib/prisma";
 import { seedMissingTierPrices } from "../src/lib/seed-tier-pricing";
+import { validateOddsResearch, type OddsResearch } from "../src/lib/set-factory-odds-research";
 
 type ProductSetKind = "BASE" | "INSERT" | "PARALLEL";
 
@@ -35,6 +36,7 @@ type BundleProductSet = {
   name?: string | null;
   kind: ProductSetKind;
   oddsPerPack?: number | null;
+  oddsResearch?: OddsResearch | null;
   defaultGradeability?: Gradeability;
   sourceUrl?: string | null;
   expectedCards: number;
@@ -351,9 +353,15 @@ async function main() {
       where: { id: productSet.id },
       select: { id: true, isBase: true, isInsert: true, oddsPerPack: true },
     });
-    if (!existingProductSet && productSet.kind !== "BASE" &&
-        !(Number.isInteger(productSet.oddsPerPack) && (productSet.oddsPerPack ?? 0) > 0)) {
-      throw new Error(`New ${productSet.kind} ${productSet.id} requires positive integer oddsPerPack. Research or document an estimate; exclude non-pack issues from the pack bundle.`);
+    if (!existingProductSet) {
+      // Set Factory v2 research gate: no more undocumented or invented odds.
+      // Legacy staged sets keep their preexisting odds until explicit review.
+      validateOddsResearch({
+        id: productSet.id,
+        isBase: productSet.kind === "BASE",
+        oddsPerPack: productSet.oddsPerPack,
+        oddsResearch: productSet.oddsResearch,
+      });
     }
     const existingCards = await prisma.card.findMany({
       where: { productSetId: productSet.id },
@@ -373,6 +381,7 @@ async function main() {
       productSetId: productSet.id,
       kind: productSet.kind,
       oddsPerPack: productSet.oddsPerPack ?? null,
+      oddsEvidence: productSet.oddsResearch?.status ?? (existingProductSet ? "LEGACY" : "BASE"),
       cards: cards.length,
       action: existingProductSet ? "update-preserving-pricing" : "create",
       insertedCards: inserted,
