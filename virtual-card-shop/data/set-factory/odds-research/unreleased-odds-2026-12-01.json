@@ -3468,10 +3468,10 @@
       "productSetId": "2002_Topps_Baseball_Prime_Cuts_Autograph_Relics",
       "name": "Prime Cuts Autograph Relics",
       "cards": 8,
-      "oddsPerPack": 17854,
+      "oddsPerPack": 16221,
       "classification": "ESTIMATED",
       "confidence": "MEDIUM",
-      "evidence": "Original Series One hobby1:88678 (1 card), Series Two hobby1:8927 (7 cards); 50/50-series virtual mix -> ~1:17854",
+      "evidence": "Estimated 50/50 Series One (hobby 1:88678) and Series Two (hobby 1:8927) mixture: harmonic mixture 1:16221",
       "originalPublishedOdds": null,
       "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Topps",
       "sourceManifest": null
