@@ -1,63 +1,71 @@
-# Set Factory odds review policy
+# Set Factory: authentic collectible cards, playable VCS odds
 
-## Audit from December 1, 2026
+## Operating principle (December 1, 2026)
 
-See unreleased-odds-2026-12-01.json. It records all unreleased ProductSet inserts that were missing odds, with researched or modeled 1:X probabilities, evidence level, channel restrictions, source links and specific exclusions. Companion notes-part-a through notes-part-d preserve the original source-manifest provenance. Product sets with pre-existing positive odds were not targeted.
+**Packs are currently the only entry point for collectible cards in VCS.** The source of an authentic physical card does **not** determine whether it can be introduced into the VCS universe. Give authentic collector cards in the product checklist playable odds **even if the original real-world issue was mail-in, redemption-only, factory-set, promo, jumbo/SuperPack, retail/Target-exclusive, dealer sample, or cross-product**. Preserve the real historical distribution in research notes and label VCS-only rates clearly as gameplay choices. This includes sealed/oversized *individual card* variants and actual box-bottom cutout cards, where individually catalogued.
 
-VCS currently rolls each insert set independently at one integer 1:X chance, **not** manufacturer-specific Hobby/Retail, Series One/Two, Jumbo, SuperPacks, bonus pack slots, short-print subject odds or redemptions. The documented rate can be used verbatim only when the virtual standard product matches the original pack format. Otherwise a combined virtual rate must be clearly marked ESTIMATED. No published rate is ever inferred solely from a card's serial number.
+Exclude an entry only if it is not an individual card/cardlike collectible (multi-up promo sheet, tin packaging, non-card offer) or the owner has explicitly elected to exclude it. A VCS-only pull of a redemption card does not imply an active real-world redemption or reward.
 
-PUBLISHED: Documented group-level odds for a stated pack format and a real source URL.
-ESTIMATED: Game-play approximation; written estimateMethod explains which historical rates, per-card serial print runs, physical pack-volume proxy, or comparable family were used. A print volume proxy is NOT a historical manufacturing count.
-EXCLUDED: No standard pack hit for dealer samples, mail-ins, factory-set exclusives, jumbo/SuperPack-only when Product uses wax, magazine exclusives, external product cards, or other nonstandard distribution. Leave oddsPerPack null.
+### Research statuses for new sets
 
-## New Set Factory bundles/manifests: required research
+- **PUBLISHED:** original documented family-level 1:X odds for the modeled physical format; cite the real source URL and specify packFormat.
+- **ESTIMATED:** virtual odds estimated from documented historical family rates, serial runs, series mixes, and contextual evidence; explain estimateMethod. Still intended to approximate original wax distribution.
+- **VCS_ONLY:** authentic card originally issued outside the modeled packs; add a reasonably scarce VCS-only pull rate that reflects the item's scarcity, prestige and collector appeal. Require the originalDistribution, evidence, estimated game probability, estimateMethod, and packFormat="VCS standard packs (virtual inclusion)". This is *never* a manufacturer claim.
+- **EXCLUDED:** no VCS pack odds only for NON_CARD (packaging, sheet, etc.) or OWNER_EXCLUDED (intentional user choice). Must set excludedBecause and leave oddsPerPack null.
 
-For every NEW, non-base product set, perform historical pack-channel research first and include oddsResearch. Set Factory V2 and legacy V1 importers validate it before creation; existing product set odds and existing card pricing continue to be preserved.
+### Historical audit and addendum
 
-Example sourced insert (V2 bundle productSets entry):
+- [unreleased-odds-2026-12-01.json](./unreleased-odds-2026-12-01.json) is the immutable initial audit of 363 missing odds among 599 unreleased insert sets. It assigned 296 preliminary positive odds and initially excluded 67.
+- [virtual-nonpack-odds-2026-12-01.json](./virtual-nonpack-odds-2026-12-01.json) is the explicit follow-up review of all 67 initially excluded sets. It proposes VCS-only rates for **64 real card groups** and retains just **3 non-card exclusions**: the 1995 Ultra Football intact promo sheet, 1996 Ultra Football dealer three-up sheet, and Roberto Clemente tins. The addendum preserves original distribution notes, source references, the virtual rate and per-family estimateMethod.
+- [notes-part-a.json](./notes-part-a.json), [notes-part-b.json](./notes-part-b.json), [notes-part-c.json](./notes-part-c.json), and [notes-part-d.json](./notes-part-d.json) preserve original Set Factory source notes. Raw manifests remain in data/set-factory.
+- The two review files are complementary: they preserve what changed and why rather than silently rewriting the previous research history.
+
+### Examples for future Set Factory V2 bundles
+
+Original hobby insert (real, sourced odds):
 
     {
-      "key": "rising-stars",
-      "id": "2002_Ultra_Baseball_rising_stars",
-      "kind": "INSERT",
-      "oddsPerPack": 12,
+      "kind": "INSERT", "oddsPerPack": 12,
       "oddsResearch": {
         "status": "PUBLISHED",
         "sourceUrl": "https://baseballcardpedia.com/index.php/2002_Ultra",
-        "evidence": "Original hobby 1:12, retail 1:20. Default virtual product is hobby.",
-        "packFormat": "Standard hobby wax"
+        "evidence": "Rising Stars hobby odds 1:12, retail 1:20.",
+        "packFormat": "Original hobby wax"
       }
     }
 
-Example unpublished, estimated:
+Genuine mail-in autograph represented as a virtual chase card:
 
     {
-      "key": "game-used",
-      "id": "New_Future_Set_game_used",
-      "kind": "INSERT",
-      "oddsPerPack": 144,
+      "kind": "INSERT", "oddsPerPack": 12000,
       "oddsResearch": {
-        "status": "ESTIMATED",
-        "evidence": "No published group odds; 20-card memorabilia family.",
-        "estimateMethod": "Conservative ~one hit in six 24-pack hobby boxes based on comparable products.",
-        "packFormat": "Standard hobby wax"
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4163/1997-Ultra",
+        "evidence": "Dan Marino Lucky 13 mail-in autograph, 100 hand-signed copies.",
+        "originalDistribution": "Originally redeemed by mail, never inserted as an autograph in a pack.",
+        "estimateMethod": "Virtual 1:12000 chase rate deliberately selected for a 100-copy autograph.",
+        "packFormat": "VCS standard packs (virtual inclusion)"
       }
     }
 
-Example non-pack collectible:
+Physical promotional sheet (not a single card):
 
     {
-      "key": "dealer-sample",
-      "id": "New_Future_Set_dealer_sample",
-      "kind": "INSERT",
-      "oddsPerPack": null,
+      "kind": "INSERT", "oddsPerPack": null,
       "oddsResearch": {
         "status": "EXCLUDED",
-        "evidence": "Dealer-only card, never inserted into standard packs.",
-        "packFormat": "No pack: dealer promotion"
+        "evidence": "Intact three-up dealer promotional sheet; not an individual card.",
+        "excludedBecause": "NON_CARD",
+        "packFormat": "No packs: promotional display sheet"
       }
     }
 
-Review points before release: original series and channel conditions, special guaranteed slots, true print-run weighting, sum of independent group hit rates and number of cards per pack, authentic scans, price-tier review. Confirm rare modeled rates individually. A positive oddsPerPack makes that group eligible for VCS ripping; null excludes it. The importer NEVER rewrites an existing owner's per-pack odds on a later bundle import.
+The V1 and V2 importers enforce this research gate for **newly created** non-base sets. Re-importing an existing product set never overwrites an owner's established odds. All original pack formats, channel restrictions, serial caps, and color/series distinctions remain factual notes, even when the gameplay 1:X rate is intentionally different.
 
-The active audit separates evidence from gameplay approximations, and low-confidence values are intended for confirmation in Admin Product Sets before flipping Released.
+### Guarded retroactive updates and release QA
+
+Run npm run odds:unreleased to dry-run historical sourced/estimated rates; run npm run odds:virtual to dry-run the supplementary VCS-only proposals. Both have explicit --apply commands and write only to **still-unreleased** insert sets with NULL/zero odds. They do not affect existing positive odds, release flags, tier values or card prices.
+
+The pack engine independently rolls a chance for every configured ProductSet and cannot yet simulate separate physical channels, guaranteed inserts, full redemption mechanics or authentic replacement slots. Before releasing a product, review the overall expected insert count per pack and high-end chase rates in Admin Product Sets; retain special original distribution as historical information instead of implying VCS follows actual publisher packaging.
+
+This policy prioritizes authentic collector content, discoverability and enjoyment, without passing invented virtual odds off as published manufacturing odds.
