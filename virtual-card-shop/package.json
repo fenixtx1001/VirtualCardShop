@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "prisma generate && npm run test:aliases && npm run test:pricing && npm run test:boxes && next build",
+    "build": "prisma generate && npm run test:aliases && npm run test:pricing && npm run test:boxes && npm run test:set-odds && next build",
     "start": "next start",
     "lint": "eslint",
     "import:set": "tsx scripts/import-set-manifest.ts",
@@ -12,7 +12,8 @@
     "import:set-images": "tsx scripts/import-set-images.ts",
     "test:aliases": "tsx --test tests/player-tier-aliases.test.ts",
     "test:pricing": "tsx --test tests/initial-pricing.test.ts",
-    "test:boxes": "tsx --test tests/box-accounting.test.ts"
+    "test:boxes": "tsx --test tests/box-accounting.test.ts",
+    "test:set-odds": "tsx --test tests/set-factory-odds-research.test.ts"
   },
   "dependencies": {
     "@auth/prisma-adapter": "^2.11.1",
