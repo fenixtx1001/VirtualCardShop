@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1965-topps-baseball-cards-2",
+    "secondary": "https://baseballcardpedia.com/index.php/1965_Topps",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/64/1965-Topps",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/64/1965-Topps",
+    "variations": "https://t206cards.com/checklists/1965-topps/",
+    "embossed": "https://www.tcdb.com/Checklist.cfm/sid/9000/1965-Topps-Golden-Embossed-All-Stars",
+    "embossedSecondary": "https://keymancollectibles.com/baseballcards/1965toppsembossedchecklist.htm",
+    "transfers": "https://www.tcdb.com/Checklist.cfm/sid/10095/1965-Topps-Hot-Iron-Transfers",
+    "transfersSecondary": "https://keymancollectibles.com/baseballcards/1965toppstransfersinsertchecklist.htm",
+    "salesman": "https://www.tcdb.com/Checklist.cfm/sid/441505/1965-",
+    "packDistribution": "https://baseballcardpedia.com/index.php/1965_Topps",
+    "insertDistribution": "https://www.psacard.com/articles/articleview/4444/forty-years-young-look-1965-topps-baseball-card-set"
+  },
+  "decisions": {
+    "checklist": "One 598-number base checklist, 72 numbered Golden Embossed, 72 distinct unnumbered transfer subjects, two unnumbered dealer panels. Base checklist variation pairs #79 and #508 retained as metadata; Ron Hunt transfer has two position printings retained as one subject. Canadian O-Pee-Chee is a separate product, not included. Historical team names preserved.",
+    "verification": "Base number/subject list transcribed from Cardboard Connection and visually compared against BaseballCardPedia; team affiliations sourced from Cardboard Connection and selected TCDB/T206 checks; both insert checklists compared against KeyMan and TCDB, preferring agreement for transfer subjects (Cardboard Connection repeats Dean Chance and omits others). Salesman panels checked TCDB and BCP. Full individual RC and independent team comparison still reviewable.",
+    "scarcity": "Single flat base pool; seven series retained in variant metadata. Catalogues disagree on the exact 44 short prints; record union of source-listed numbers as catalog-dependent, not 51 confirmed short prints. Print variations are not separate collectible SKUs.",
+    "rookies": "Solo RCs marked when corroborated; multi-player RC names marked individually only where independently supported. Remaining multi-player RC labels require additional reconciliation; do not blanket mark veteran names.",
+    "odds": "Historical six-card wax, 24 packs/box; PSA describes transfers in three series, embossed in separate series. No aggregate published odds or exact pack volumes. Model each as a one-slot 1:2 estimate (3/7 and assumed complementary four series, nearest integer). Actual transfer strips have three subjects; VCS models one subject per hit; independent rolls can overlap and both consume slots. Dealer panels virtual-only 1:240.",
+    "pricing": "Seed new product sets from verified historical price vectors, unverified until owner review."
+  },
+  "product": {
+    "id": "1965_Topps_Baseball",
+    "year": 1965,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 6,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1965-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1965_Topps_Baseball_Base",
+      "name": "1965 Topps",
+      "kind": "BASE",
+      "expectedCards": 598,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1965-topps-baseball-cards-2"
+    },
+    {
+      "key": "embossed",
+      "id": "1965_Topps_Baseball_Golden_Embossed_All_Stars",
+      "name": "Golden Embossed All-Stars",
+      "kind": "INSERT",
+      "expectedCards": 72,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9000/1965-Topps-Golden-Embossed-All-Stars",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.psacard.com/articles/articleview/4444/forty-years-young-look-1965-topps-baseball-card-set",
+        "evidence": "PSA reports embossed cards and transfers issued in different wax series; TCDB confirms specially marked packs. No full-product insertion denominator published.",
+        "packFormat": "Six-card five-cent wax, 24 packs per box",
+        "estimateMethod": "Assume approximately equal series volumes and complementary marked packs; 4/7 rounded to nearest integer denominator 2; one slot per hit."
+      }
+    },
+    {
+      "key": "transfers",
+      "id": "1965_Topps_Baseball_Hot_Iron_Transfers",
+      "name": "Hot-Iron Transfers",
+      "kind": "INSERT",
+      "expectedCards": 72,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10095/1965-Topps-Hot-Iron-Transfers",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.psacard.com/articles/articleview/4444/forty-years-young-look-1965-topps-baseball-card-set",
+        "evidence": "PSA identifies three series with transfers in 24-subject groups; TCDB documents a strip of three in marked packs.",
+        "packFormat": "Six-card five-cent wax, 24 packs per box",
+        "estimateMethod": "Assume equal series volume: three of seven series, 3/7 rounded to 1:2; one virtual subject per hit rather than three physical subjects."
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1965_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441505/1965-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441505/1965-",
+        "evidence": "Two dealer solicitation panels listed by TCDB and BaseballCardPedia; not original wax inserts.",
+        "packFormat": "VCS six-slot wax model",
+        "estimateMethod": "One virtual dealer-panel hit per ten 24-pack boxes on average; policy allocation not historical probability.",
+        "originalDistribution": "Dealer advertising panels used to solicit retailer orders."
+      }
+    }
+  ]
+}
