@@ -36,6 +36,13 @@ export const PLAYER_TIER_ALIASES: readonly PlayerTierAlias[] = Object.freeze([
   { sport: "Baseball", alias: "rod carew iv", canonicalName: "Rod Carew", normalizedName: "rod carew", targetId: 4253 },
   { sport: "Baseball", alias: "rod carew v", canonicalName: "Rod Carew", normalizedName: "rod carew", targetId: 4253 },
   { sport: "Basketball", alias: "jim rodgers", canonicalName: "Jimmy Rodgers", normalizedName: "jimmy rodgers", targetId: 143974 },
+  // Owner-approved 1965–67 Topps aliases, 2026-12-02.
+  {"sport":"Baseball","alias":"dick reese","canonicalName":"Rich Reese","normalizedName":"rich reese","targetId":236007},
+  {"sport":"Baseball","alias":"joe jay","canonicalName":"Joey Jay","normalizedName":"joey jay","targetId":312029},
+  {"sport":"Baseball","alias":"joel horlen","canonicalName":"Joe Horlen","normalizedName":"joe horlen","targetId":236080},
+  {"sport":"Baseball","alias":"johnny odom","canonicalName":"John Odom","normalizedName":"john odom","targetId":172963},
+  {"sport":"Baseball","alias":"mudcat grant","canonicalName":"Jim Grant","normalizedName":"jim grant","targetId":235568},
+  {"sport":"Baseball","alias":"sandy alomar sr","canonicalName":"Sandy Alomar","normalizedName":"sandy alomar","targetId":605},
 ]);
 const key = (sport: string, name: string) => sport.trim() + "::" + name;
 
