@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1966-topps-baseball-cards-2",
+    "secondary": "https://baseballcardpedia.com/index.php/1966_Topps",
+    "crossReference": "https://t206cards.com/checklists/1966-topps/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/65/1966-Topps",
+    "individualRookieReference": "https://ww.keymancollectibles.com/baseballcards/1966toppsbaseballcardchecklist.htm",
+    "rub": "https://www.beckett.com/baseball/1966/topps-rub-offs/",
+    "sales": "https://www.tcdb.com/Checklist.cfm/sid/441506/1966-Topps-Salesman-Samples"
+  },
+  "decisions": {
+    "checklist": "598 numbered base slots, 100 player rub-offs plus 20 team pennants, four dealer panels. Checklist variation families remain metadata; independently corroborated counts, key cards and many subject names. No separate Venezuelan, OPC or Punch-Outs product.",
+    "scarcity": "Flat base draw, preserve original print series and documented DP/SP flags; catalogs conflict on individual short prints and rookie labels, so metadata is reviewable. Checklist block ranges differ from production series.",
+    "rookies": "Sources disagree on many RC labels; conservative individual flags where evidence supports them, remaining labels require owner review. No blanket rookie-star suffix.",
+    "odds": "Five-card wax model, 36 packs/box; Rub-Off replaces one virtual base slot despite historical bonus format. Dealer sample rate virtual-only, 1:360 (one per ten boxes), no published pack rate.",
+    "verification": "Structural validation and selective cross-source reconciliation, not exhaustive independently compared row-by-row; card and team metadata reviewable. Rub-off player teams use period affiliations where source listing unavailable.",
+    "pricing": "Initial six-tier reference prices unverified."
+  },
+  "product": {
+    "id": "1966_Topps_Baseball",
+    "year": 1966,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1966-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1966_Topps_Baseball_Base",
+      "name": "1966 Topps",
+      "kind": "BASE",
+      "expectedCards": 598,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1966-topps-baseball-cards-2"
+    },
+    {
+      "key": "rub",
+      "id": "1966_Topps_Baseball_Rub_Offs",
+      "name": "Rub-Offs",
+      "kind": "INSERT",
+      "expectedCards": 120,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.beckett.com/baseball/1966/topps-rub-offs/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.beckett.com/baseball/1966/topps-rub-offs/",
+        "evidence": "Beckett and BaseballCardPedia document one rub-off in wax packs; TCDB qualifies specially marked packs.",
+        "packFormat": "Five-card marked wax pack"
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1966_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441506/1966-Topps-Salesman-Samples",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441506/1966-Topps-Salesman-Samples",
+        "evidence": "Four retailer solicitation panels catalogued by TCDB, not originally pack-issued.",
+        "packFormat": "VCS five-card wax model",
+        "estimateMethod": "One virtual panel hit per ten 36-pack boxes as a conservative chase allocation.",
+        "originalDistribution": "Dealer promotional panels used to solicit retailer orders."
+      }
+    }
+  ]
+}
