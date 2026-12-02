@@ -1,0 +1,3057 @@
+{
+  "status": "RESEARCH_STAGING",
+  "sources": [
+    "https://www.cardboardconnection.com/1967-topps-baseball-cards-2",
+    "https://baseballcardpedia.com/index.php/1967_Topps",
+    "https://t206cards.com/checklists/1967-topps/",
+    "https://www.tcdb.com/Rookies.cfm/sid/66/1967-Topps"
+  ],
+  "notes": "Working transcription, not yet importable; individual rookie flags require reconciliation.",
+  "cards": [
+    {
+      "n": 1,
+      "player": "Frank Robinson / Hank Bauer / Brooks Robinson",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 2,
+      "player": "Jack Hamilton",
+      "team": "New York Mets"
+    },
+    {
+      "n": 3,
+      "player": "Duke Sims",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 4,
+      "player": "Hal Lanier",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 5,
+      "player": "Whitey Ford",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 6,
+      "player": "Dick Simpson",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 7,
+      "player": "Don McMahon",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 8,
+      "player": "Chuck Harrison",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 9,
+      "player": "Ron Hansen",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 10,
+      "player": "Matty Alou",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 11,
+      "player": "Barry Moore RC",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 12,
+      "player": "Jimmy Campanis RC / Bill Singer",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 13,
+      "player": "Joe Sparma",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 14,
+      "player": "Phil Linz",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 15,
+      "player": "Earl Battey",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 16,
+      "player": "Bill Hands",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 17,
+      "player": "Jim Gosger",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 18,
+      "player": "Gene Oliver",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 19,
+      "player": "Jim McGlothlin",
+      "team": "California Angels"
+    },
+    {
+      "n": 20,
+      "player": "Orlando Cepeda",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 21,
+      "player": "Dave Bristol",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 22,
+      "player": "Gene Brabender",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 23,
+      "player": "Larry Elliot",
+      "team": "New York Mets"
+    },
+    {
+      "n": 24,
+      "player": "Bob Allen",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 25,
+      "player": "Elston Howard",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 26,
+      "player": "Bob Priddy",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 27,
+      "player": "Bob Saverine",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 28,
+      "player": "Barry Latman",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 29,
+      "player": "Tommy McCraw",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 30,
+      "player": "Al Kaline",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 31,
+      "player": "Jim Brewer",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 32,
+      "player": "Bob Bailey",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 33,
+      "player": "Sal Bando RC / Randy Schwartz RC",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 34,
+      "player": "Pete Cimino",
+      "team": "California Angels"
+    },
+    {
+      "n": 35,
+      "player": "Rico Carty",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 36,
+      "player": "Bob Tillman",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 37,
+      "player": "Rick Wise",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 38,
+      "player": "Bob Johnson",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 39,
+      "player": "Curt Simmons",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 40,
+      "player": "Rick Reichardt",
+      "team": "California Angels"
+    },
+    {
+      "n": 41,
+      "player": "Joe Hoerner",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 42,
+      "player": "New York Mets",
+      "team": "New York Mets"
+    },
+    {
+      "n": 43,
+      "player": "Chico Salmon",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 44,
+      "player": "Joe Nuxhall",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 45,
+      "player": "Roger Maris",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 46,
+      "player": "Lindy McDaniel",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 47,
+      "player": "Ken McMullen",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 48,
+      "player": "Bill Freehan",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 49,
+      "player": "Roy Face",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 50,
+      "player": "Tony Oliva",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 51,
+      "player": "Dave Adlesh RC / Wes Bales RC",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 52,
+      "player": "Dennis Higgins",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 53,
+      "player": "Clay Dalrymple",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 54,
+      "player": "Dick Green",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 55,
+      "player": "Don Drysdale",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 56,
+      "player": "Jose Tartabull",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 57,
+      "player": "Pat Jarvis RC",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 58,
+      "player": "Paul Schaal",
+      "team": "California Angels"
+    },
+    {
+      "n": 59,
+      "player": "Ralph Terry",
+      "team": "New York Mets"
+    },
+    {
+      "n": 60,
+      "player": "Luis Aparicio",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 61,
+      "player": "Gordy Coleman",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 62,
+      "player": "1st Series Checklist 1-109",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 63,
+      "player": "Lou Brock / Curt Flood",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 64,
+      "player": "Fred Valentine",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 65,
+      "player": "Tom Haller",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 66,
+      "player": "Manny Mota",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 67,
+      "player": "Ken Berry",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 68,
+      "player": "Bob Buhl",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 69,
+      "player": "Vic Davalillo",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 70,
+      "player": "Ron Santo",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 71,
+      "player": "Camilo Pascual",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 72,
+      "player": "George Korince RC / Tom Matchick RC",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 73,
+      "player": "Rusty Staub",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 74,
+      "player": "Wes Stock",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 75,
+      "player": "George Scott",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 76,
+      "player": "Jim Barbieri RC",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 77,
+      "player": "Dooley Womack",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 78,
+      "player": "Pat Corrales",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 79,
+      "player": "Bubba Morton",
+      "team": "California Angels"
+    },
+    {
+      "n": 80,
+      "player": "Jim Maloney",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 81,
+      "player": "Eddie Stanky",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 82,
+      "player": "Steve Barber",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 83,
+      "player": "Ollie Brown",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 84,
+      "player": "Tommie Sisk",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 85,
+      "player": "Johnny Callison",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 86,
+      "player": "Mike McCormick",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 87,
+      "player": "George Altman",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 88,
+      "player": "Mickey Lolich",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 89,
+      "player": "Felix Millan RC",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 90,
+      "player": "Jim Nash RC",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 91,
+      "player": "Johnny Lewis",
+      "team": "New York Mets"
+    },
+    {
+      "n": 92,
+      "player": "Ray Washburn",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 93,
+      "player": "Stan Bahnsen RC / Bobby Murcer",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 94,
+      "player": "Ron Fairly",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 95,
+      "player": "Sonny Siebert",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 96,
+      "player": "Art Shamsky",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 97,
+      "player": "Mike Cuellar",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 98,
+      "player": "Rich Rollins",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 99,
+      "player": "Lee Stange",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 100,
+      "player": "Frank Robinson",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 101,
+      "player": "Ken Johnson",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 102,
+      "player": "Philadelphia Phillies",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 103,
+      "player": "2nd Series Checklist 110-196",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 104,
+      "player": "Minnie Rojas RC",
+      "team": "California Angels"
+    },
+    {
+      "n": 105,
+      "player": "Ken Boyer",
+      "team": "New York Mets"
+    },
+    {
+      "n": 106,
+      "player": "Randy Hundley",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 107,
+      "player": "Joe Horlen",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 108,
+      "player": "Alex Johnson",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 109,
+      "player": "Rocky Colavito / Leon Wagner",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 110,
+      "player": "Jack Aker",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 111,
+      "player": "John Kennedy",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 112,
+      "player": "Dave Wickersham",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 113,
+      "player": "Dave Nicholson",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 114,
+      "player": "Jack Baldschun",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 115,
+      "player": "Paul Casanova RC",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 116,
+      "player": "Herman Franks",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 117,
+      "player": "Darrell Brandon",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 118,
+      "player": "Bernie Allen",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 119,
+      "player": "Wade Blasingame",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 120,
+      "player": "Floyd Robinson",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 121,
+      "player": "Ed Bressoud",
+      "team": "New York Mets"
+    },
+    {
+      "n": 122,
+      "player": "George Brunet",
+      "team": "California Angels"
+    },
+    {
+      "n": 123,
+      "player": "Jim Price RC / Luke Walker RC",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 124,
+      "player": "Jimmy Stewart",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 125,
+      "player": "Moe Drabowsky",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 126,
+      "player": "Tony Taylor",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 127,
+      "player": "John O'Donoghue",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 128,
+      "player": "Ed Spiezio",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 129,
+      "player": "Phil Roof",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 130,
+      "player": "Phil Regan",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 131,
+      "player": "New York Yankees",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 132,
+      "player": "Ozzie Virgil Sr",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 133,
+      "player": "Ron Kline",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 134,
+      "player": "Gates Brown",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 135,
+      "player": "Deron Johnson",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 136,
+      "player": "Carroll Sembera",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 137,
+      "player": "Ron Clark RC / Jim Ollom RC",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 138,
+      "player": "Dick Kelley",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 139,
+      "player": "Dalton Jones",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 140,
+      "player": "Willie Stargell",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 141,
+      "player": "John Miller",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 142,
+      "player": "Jackie Brandt",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 143,
+      "player": "Pete Ward / Don Buford",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 144,
+      "player": "Bill Hepler",
+      "team": "New York Mets"
+    },
+    {
+      "n": 145,
+      "player": "Larry Brown",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 146,
+      "player": "Steve Carlton",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 147,
+      "player": "Tom Egan",
+      "team": "California Angels"
+    },
+    {
+      "n": 148,
+      "player": "Adolfo Phillips",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 149,
+      "player": "Joe Moeller",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 150,
+      "player": "Mickey Mantle",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 151,
+      "player": "Moe Mows Down 11",
+      "team": "Baltimore Orioles / Los Angeles Dodgers"
+    },
+    {
+      "n": 152,
+      "player": "Palmer Blanks Dodgers",
+      "team": "Baltimore Orioles / Los Angeles Dodgers"
+    },
+    {
+      "n": 153,
+      "player": "Blair's Homer Defeats LA",
+      "team": "Baltimore Orioles / Los Angeles Dodgers"
+    },
+    {
+      "n": 154,
+      "player": "Orioles Win 4th Straight",
+      "team": "Baltimore Orioles / Los Angeles Dodgers"
+    },
+    {
+      "n": 155,
+      "player": "The Winners Celebrate",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 156,
+      "player": "Ron Herbel",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 157,
+      "player": "Danny Cater",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 158,
+      "player": "Jimmie Coker",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 159,
+      "player": "Bruce Howard",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 160,
+      "player": "Willie Davis",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 161,
+      "player": "Dick Williams",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 162,
+      "player": "Billy O'Dell",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 163,
+      "player": "Vic Roznovsky",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 164,
+      "player": "Dwight Siebler",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 165,
+      "player": "Cleon Jones",
+      "team": "New York Mets"
+    },
+    {
+      "n": 166,
+      "player": "Eddie Mathews",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 167,
+      "player": "Joe Coleman RC / Tim Cullen RC",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 168,
+      "player": "Ray Culp",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 169,
+      "player": "Horace Clarke",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 170,
+      "player": "Dick McAuliffe",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 171,
+      "player": "Cal Koonce",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 172,
+      "player": "Bill Heath",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 173,
+      "player": "St. Louis Cardinals",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 174,
+      "player": "Dick Radatz",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 175,
+      "player": "Bobby Knoop",
+      "team": "California Angels"
+    },
+    {
+      "n": 176,
+      "player": "Sammy Ellis",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 177,
+      "player": "Tito Fuentes",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 178,
+      "player": "John Buzhardt",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 179,
+      "player": "Charles Vaughan RC / Cecil Upshaw RC",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 180,
+      "player": "Curt Blefary",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 181,
+      "player": "Terry Fox",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 182,
+      "player": "Ed Charles",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 183,
+      "player": "Jim Pagliaroni",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 184,
+      "player": "George Thomas",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 185,
+      "player": "Ken Holtzman RC",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 186,
+      "player": "Ed Kranepool / Ron Swoboda",
+      "team": "New York Mets"
+    },
+    {
+      "n": 187,
+      "player": "Pedro Ramos",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 188,
+      "player": "Ken Harrelson",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 189,
+      "player": "Chuck Hinton",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 190,
+      "player": "Turk Farrell",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 191,
+      "player": "3rd Series Checklist 197-283",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 192,
+      "player": "Fred Gladding",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 193,
+      "player": "Jose Cardenal",
+      "team": "California Angels"
+    },
+    {
+      "n": 194,
+      "player": "Bob Allison",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 195,
+      "player": "Al Jackson",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 196,
+      "player": "Johnny Romano",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 197,
+      "player": "Ron Perranoski",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 198,
+      "player": "Chuck Hiller",
+      "team": "New York Mets"
+    },
+    {
+      "n": 199,
+      "player": "Billy Hitchcock",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 200,
+      "player": "Willie Mays",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 201,
+      "player": "Hal Reniff",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 202,
+      "player": "Johnny Edwards",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 203,
+      "player": "Al McBean",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 204,
+      "player": "Mike Epstein RC / Tom Phoebus RC",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 205,
+      "player": "Dick Groat",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 206,
+      "player": "Dennis Bennett",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 207,
+      "player": "John Orsino",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 208,
+      "player": "Jack Lamabe",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 209,
+      "player": "Joe Nossek",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 210,
+      "player": "Bob Gibson",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 211,
+      "player": "Minnesota Twins",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 212,
+      "player": "Chris Zachary",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 213,
+      "player": "Jay Johnstone RC",
+      "team": "California Angels"
+    },
+    {
+      "n": 214,
+      "player": "Tom Kelley",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 215,
+      "player": "Ernie Banks",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 216,
+      "player": "Norm Cash / Al Kaline",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 217,
+      "player": "Rob Gardner",
+      "team": "New York Mets"
+    },
+    {
+      "n": 218,
+      "player": "Wes Parker",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 219,
+      "player": "Clay Carroll",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 220,
+      "player": "Jim Hart",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 221,
+      "player": "Woodie Fryman",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 222,
+      "player": "Darrell Osteen / Lee May",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 223,
+      "player": "Mike Ryan",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 224,
+      "player": "Walt Bond",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 225,
+      "player": "Mel Stottlemyre",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 226,
+      "player": "Julian Javier",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 227,
+      "player": "Paul Lindblad",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 228,
+      "player": "Gil Hodges",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 229,
+      "player": "Larry Jackson",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 230,
+      "player": "Boog Powell",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 231,
+      "player": "John Bateman",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 232,
+      "player": "Don Buford",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 233,
+      "player": "Gary Peters / Joe Horlen / Steve Hargan",
+      "team": "Chicago White Sox / Cleveland Indians"
+    },
+    {
+      "n": 234,
+      "player": "Sandy Koufax / Mike Cuellar / Juan Marichal",
+      "team": "Los Angeles Dodgers / Houston Astros / San Francisco Giants"
+    },
+    {
+      "n": 235,
+      "player": "Jim Kaat / Denny McLain / Earl Wilson",
+      "team": "Minnesota Twins / Detroit Tigers"
+    },
+    {
+      "n": 236,
+      "player": "Sandy Koufax / Juan Marichal / Bob Gibson / Gaylord Perry",
+      "team": "Los Angeles Dodgers / San Francisco Giants / St. Louis Cardinals"
+    },
+    {
+      "n": 237,
+      "player": "Sam McDowell / Jim Kaat / Earl Wilson",
+      "team": "Cleveland Indians / Minnesota Twins / Detroit Tigers"
+    },
+    {
+      "n": 238,
+      "player": "Sandy Koufax / Jim Bunning / Bob Veale",
+      "team": "Los Angeles Dodgers / Philadelphia Phillies / Pittsburgh Pirates"
+    },
+    {
+      "n": 239,
+      "player": "Frank Robinson / Tony Oliva / Al Kaline",
+      "team": "Baltimore Orioles / Minnesota Twins / Detroit Tigers"
+    },
+    {
+      "n": 240,
+      "player": "Matty Alou / Felipe Alou / Rico Carty",
+      "team": "Pittsburgh Pirates / Atlanta Braves"
+    },
+    {
+      "n": 241,
+      "player": "Frank Robinson / Harmon Killebrew / Boog Powell",
+      "team": "Baltimore Orioles / Minnesota Twins"
+    },
+    {
+      "n": 242,
+      "player": "Hank Aaron / Roberto Clemente / Richie Allen",
+      "team": "Atlanta Braves / Pittsburgh Pirates / Philadelphia Phillies"
+    },
+    {
+      "n": 243,
+      "player": "Frank Robinson / Harmon Killebrew / Boog Powell",
+      "team": "Baltimore Orioles / Minnesota Twins"
+    },
+    {
+      "n": 244,
+      "player": "Hank Aaron / Richie Allen / Willie Mays",
+      "team": "Atlanta Braves / Philadelphia Phillies / San Francisco Giants"
+    },
+    {
+      "n": 245,
+      "player": "Curt Flood",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 246,
+      "player": "Jim Perry",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 247,
+      "player": "Jerry Lumpe",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 248,
+      "player": "Gene Mauch",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 249,
+      "player": "Nick Willhite",
+      "team": "California Angels"
+    },
+    {
+      "n": 250,
+      "player": "Hank Aaron",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 251,
+      "player": "Woodie Held",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 252,
+      "player": "Bob Bolin",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 253,
+      "player": "Bill Davis / Gus Gil RC",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 254,
+      "player": "Milt Pappas",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 255,
+      "player": "Frank Howard",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 256,
+      "player": "Bob Hendley",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 257,
+      "player": "Charley Smith",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 258,
+      "player": "Lee Maye",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 259,
+      "player": "Don Dennis",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 260,
+      "player": "Jim Lefebvre",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 261,
+      "player": "John Wyatt",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 262,
+      "player": "Kansas City Athletics",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 263,
+      "player": "Hank Aguirre",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 264,
+      "player": "Ron Swoboda",
+      "team": "New York Mets"
+    },
+    {
+      "n": 265,
+      "player": "Lew Burdette",
+      "team": "California Angels"
+    },
+    {
+      "n": 266,
+      "player": "Willie Stargell / Donn Clendenon",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 267,
+      "player": "Don Schwall",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 268,
+      "player": "John Briggs",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 269,
+      "player": "Don Nottebart",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 270,
+      "player": "Zoilo Versalles",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 271,
+      "player": "Eddie Watt",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 272,
+      "player": "Bill Connors RC / Dave Dowling RC",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 273,
+      "player": "Dick Lines RC",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 274,
+      "player": "Bob Aspromonte",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 275,
+      "player": "Fred Whitfield",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 276,
+      "player": "Bruce Brubaker",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 277,
+      "player": "Steve Whitaker RC",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 278,
+      "player": "4th Series Checklist 284-370",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 279,
+      "player": "Frank Linzy",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 280,
+      "player": "Tony Conigliaro",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 281,
+      "player": "Bob Rodgers",
+      "team": "California Angels"
+    },
+    {
+      "n": 282,
+      "player": "John Odom",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 283,
+      "player": "Gene Alley",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 284,
+      "player": "Johnny Podres",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 285,
+      "player": "Lou Brock",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 286,
+      "player": "Wayne Causey",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 287,
+      "player": "Greg Goossen / Bart Shirley RC",
+      "team": "New York Mets"
+    },
+    {
+      "n": 288,
+      "player": "Denny Lemaster",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 289,
+      "player": "Tom Tresh",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 290,
+      "player": "Bill White",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 291,
+      "player": "Jim Hannan",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 292,
+      "player": "Don Pavletich",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 293,
+      "player": "Ed Kirkpatrick",
+      "team": "California Angels"
+    },
+    {
+      "n": 294,
+      "player": "Walt Alston",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 295,
+      "player": "Sam McDowell",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 296,
+      "player": "Glenn Beckert",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 297,
+      "player": "Dave Morehead",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 298,
+      "player": "Ron Davis RC",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 299,
+      "player": "Norm Siebern",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 300,
+      "player": "Jim Kaat",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 301,
+      "player": "Jesse Gonder",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 302,
+      "player": "Baltimore Orioles",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 303,
+      "player": "Gil Blanco",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 304,
+      "player": "Phil Gagliano",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 305,
+      "player": "Earl Wilson",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 306,
+      "player": "Bud Harrelson RC",
+      "team": "New York Mets"
+    },
+    {
+      "n": 307,
+      "player": "Jim Beauchamp",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 308,
+      "player": "Al Downing",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 309,
+      "player": "Johnny Callison / Richie Allen",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 310,
+      "player": "Gary Peters",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 311,
+      "player": "Ed Brinkman",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 312,
+      "player": "Don Mincher",
+      "team": "California Angels"
+    },
+    {
+      "n": 313,
+      "player": "Bob Lee",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 314,
+      "player": "Mike Andrews RC / Reggie Smith RC",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 315,
+      "player": "Billy Williams",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 316,
+      "player": "Jack Kralick",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 317,
+      "player": "Cesar Tovar",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 318,
+      "player": "Dave Giusti",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 319,
+      "player": "Paul Blair",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 320,
+      "player": "Gaylord Perry",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 321,
+      "player": "Mayo Smith",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 322,
+      "player": "Jose Pagan",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 323,
+      "player": "Mike Hershberger",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 324,
+      "player": "Hal Woodeshick",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 325,
+      "player": "Chico Cardenas",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 326,
+      "player": "Bob Uecker",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 327,
+      "player": "California Angels",
+      "team": "California Angels"
+    },
+    {
+      "n": 328,
+      "player": "Clete Boyer",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 329,
+      "player": "Charley Lau",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 330,
+      "player": "Claude Osteen",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 331,
+      "player": "Joe Foy",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 332,
+      "player": "Jesus Alou",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 333,
+      "player": "Fergie Jenkins",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 334,
+      "player": "Harmon Killebrew / Bob Allison",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 335,
+      "player": "Bob Veale",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 336,
+      "player": "Joe Azcue",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 337,
+      "player": "Joe Morgan",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 338,
+      "player": "Bob Locker",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 339,
+      "player": "Chico Ruiz",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 340,
+      "player": "Joe Pepitone",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 341,
+      "player": "Dick Dietz RC / Bill Sorrell RC",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 342,
+      "player": "Hank Fischer",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 343,
+      "player": "Tom Satriano",
+      "team": "California Angels"
+    },
+    {
+      "n": 344,
+      "player": "Ossie Chavarria RC",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 345,
+      "player": "Stu Miller",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 346,
+      "player": "Jim Hickman",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 347,
+      "player": "Grady Hatton",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 348,
+      "player": "Tug McGraw",
+      "team": "New York Mets"
+    },
+    {
+      "n": 349,
+      "player": "Bob Chance",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 350,
+      "player": "Joe Torre",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 351,
+      "player": "Vern Law",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 352,
+      "player": "Ray Oyler",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 353,
+      "player": "Bill McCool",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 354,
+      "player": "Chicago Cubs",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 355,
+      "player": "Carl Yastrzemski",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 356,
+      "player": "Larry Jaster",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 357,
+      "player": "Bill Skowron",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 358,
+      "player": "Ruben Amaro",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 359,
+      "player": "Dick Ellsworth",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 360,
+      "player": "Leon Wagner",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 361,
+      "player": "5th Series Checklist 371-457",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 362,
+      "player": "Darold Knowles",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 363,
+      "player": "Davey Johnson",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 364,
+      "player": "Claude Raymond",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 365,
+      "player": "John Roseboro",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 366,
+      "player": "Andy Kosco",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 367,
+      "player": "Bill Kelso RC / Don Wallace RC",
+      "team": "California Angels"
+    },
+    {
+      "n": 368,
+      "player": "Jack Hiatt",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 369,
+      "player": "Jim Hunter",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 370,
+      "player": "Tommy Davis",
+      "team": "New York Mets"
+    },
+    {
+      "n": 371,
+      "player": "Jim Lonborg",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 372,
+      "player": "Mike de la Hoz",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 373,
+      "player": "Duane Josephson / Fred Klages RC",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 374,
+      "player": "Mel Queen",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 375,
+      "player": "Jake Gibbs",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 376,
+      "player": "Don Lock",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 377,
+      "player": "Luis Tiant",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 378,
+      "player": "Detroit Tigers",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 379,
+      "player": "Jerry May",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 380,
+      "player": "Dean Chance",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 381,
+      "player": "Dick Schofield",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 382,
+      "player": "Dave McNally",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 383,
+      "player": "Ken Henderson",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 384,
+      "player": "Jim Cosman RC / Dick Hughes RC",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 385,
+      "player": "Jim Fregosi",
+      "team": "California Angels"
+    },
+    {
+      "n": 386,
+      "player": "Dick Selma",
+      "team": "New York Mets"
+    },
+    {
+      "n": 387,
+      "player": "Cap Peterson",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 388,
+      "player": "Arnold Earley",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 389,
+      "player": "Alvin Dark",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 390,
+      "player": "Jim Wynn",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 391,
+      "player": "Wilbur Wood",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 392,
+      "player": "Tommy Harper",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 393,
+      "player": "Jim Bouton",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 394,
+      "player": "Jake Wood",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 395,
+      "player": "Chris Short",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 396,
+      "player": "Denis Menke / Tony Cloninger",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 397,
+      "player": "Willie Smith",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 398,
+      "player": "Jeff Torborg",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 399,
+      "player": "Al Worthington",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 400,
+      "player": "Roberto Clemente",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 401,
+      "player": "Jim Coates",
+      "team": "California Angels"
+    },
+    {
+      "n": 402,
+      "player": "Grant Jackson / Bill Wilson RC",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 403,
+      "player": "Dick Nen",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 404,
+      "player": "Nelson Briles",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 405,
+      "player": "Russ Snyder",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 406,
+      "player": "Lee Elia",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 407,
+      "player": "Cincinnati Reds",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 408,
+      "player": "Jim Northrup",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 409,
+      "player": "Ray Sadecki",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 410,
+      "player": "Lou Johnson",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 411,
+      "player": "Dick Howser",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 412,
+      "player": "Norm Miller RC / Doug Rader RC",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 413,
+      "player": "Jerry Grote",
+      "team": "New York Mets"
+    },
+    {
+      "n": 414,
+      "player": "Casey Cox",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 415,
+      "player": "Sonny Jackson",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 416,
+      "player": "Roger Repoz",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 417,
+      "player": "Bob Bruce",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 418,
+      "player": "Sam Mele",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 419,
+      "player": "Don Kessinger",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 420,
+      "player": "Denny McLain",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 421,
+      "player": "Dal Maxvill",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 422,
+      "player": "Hoyt Wilhelm",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 423,
+      "player": "Willie Mays / Willie McCovey",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 424,
+      "player": "Pedro Gonzalez",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 425,
+      "player": "Pete Mikkelsen",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 426,
+      "player": "Lou Clinton",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 427,
+      "player": "Ruben Gomez",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 428,
+      "player": "Tom Hutton RC / Gene Michael RC",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 429,
+      "player": "Garry Roggenburk",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 430,
+      "player": "Pete Rose",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 431,
+      "player": "Ted Uhlaender",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 432,
+      "player": "Jimmie Hall",
+      "team": "California Angels"
+    },
+    {
+      "n": 433,
+      "player": "Al Luplow",
+      "team": "New York Mets"
+    },
+    {
+      "n": 434,
+      "player": "Eddie Fisher",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 435,
+      "player": "Mack Jones",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 436,
+      "player": "Pete Ward",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 437,
+      "player": "Washington Senators",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 438,
+      "player": "Chuck Dobson",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 439,
+      "player": "Byron Browne",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 440,
+      "player": "Steve Hargan",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 441,
+      "player": "Jim Davenport",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 442,
+      "player": "Bill Robinson RC / Joe Verbanic RC",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 443,
+      "player": "Tito Francona",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 444,
+      "player": "George Smith",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 445,
+      "player": "Don Sutton",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 446,
+      "player": "Russ Nixon",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 447,
+      "player": "Bo Belinsky",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 448,
+      "player": "Harry Walker",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 449,
+      "player": "Orlando Pena",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 450,
+      "player": "Richie Allen",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 451,
+      "player": "Fred Newman",
+      "team": "California Angels"
+    },
+    {
+      "n": 452,
+      "player": "Ed Kranepool",
+      "team": "New York Mets"
+    },
+    {
+      "n": 453,
+      "player": "Aurelio Monteagudo",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 454,
+      "player": "6th Series Checklist 458-533",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 455,
+      "player": "Tommie Agee",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 456,
+      "player": "Phil Niekro",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 457,
+      "player": "Andy Etchebarren",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 458,
+      "player": "Lee Thomas",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 459,
+      "player": "Dick Bosman / Pete Craig RC",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 460,
+      "player": "Harmon Killebrew",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 461,
+      "player": "Bob Miller",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 462,
+      "player": "Bob Barton",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 463,
+      "player": "Sam McDowell / Sonny Siebert",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 464,
+      "player": "Dan Coombs",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 465,
+      "player": "Willie Horton",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 466,
+      "player": "Bobby Wine",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 467,
+      "player": "Jim O'Toole",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 468,
+      "player": "Ralph Houk",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 469,
+      "player": "Len Gabrielson",
+      "team": "California Angels"
+    },
+    {
+      "n": 470,
+      "player": "Bob Shaw",
+      "team": "New York Mets"
+    },
+    {
+      "n": 471,
+      "player": "Rene Lachemann",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 472,
+      "player": "John Gelnar RC / George Spriggs RC",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 473,
+      "player": "Jose Santiago",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 474,
+      "player": "Bob Tolan",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 475,
+      "player": "Jim Palmer",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 476,
+      "player": "Tony Perez",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 477,
+      "player": "Atlanta Braves",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 478,
+      "player": "Bob Humphreys",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 479,
+      "player": "Gary Bell",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 480,
+      "player": "Willie McCovey",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 481,
+      "player": "Leo Durocher",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 482,
+      "player": "Bill Monbouquette",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 483,
+      "player": "Jim Landis",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 484,
+      "player": "Jerry Adair",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 485,
+      "player": "Tim McCarver",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 486,
+      "player": "Rich Reese / Bill Whitby RC",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 487,
+      "player": "Tommie Reynolds",
+      "team": "New York Mets"
+    },
+    {
+      "n": 488,
+      "player": "Gerry Arrigo",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 489,
+      "player": "Doug Clemens",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 490,
+      "player": "Tony Cloninger",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 491,
+      "player": "Sam Bowens",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 492,
+      "player": "Pittsburgh Pirates",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 493,
+      "player": "Phil Ortega",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 494,
+      "player": "Bill Rigney",
+      "team": "California Angels"
+    },
+    {
+      "n": 495,
+      "player": "Fritz Peterson",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 496,
+      "player": "Orlando McFarlane",
+      "team": "California Angels"
+    },
+    {
+      "n": 497,
+      "player": "Ron Campbell RC",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 498,
+      "player": "Larry Dierker",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 499,
+      "player": "George Culver RC / Jose Vidal RC",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 500,
+      "player": "Juan Marichal",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 501,
+      "player": "Jerry Zimmerman",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 502,
+      "player": "Derrell Griffith",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 503,
+      "player": "Los Angeles Dodgers",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 504,
+      "player": "Orlando Martinez RC",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 505,
+      "player": "Tommy Helms",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 506,
+      "player": "Smoky Burgess",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 507,
+      "player": "Ed Barnowski RC / Larry Haney RC",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 508,
+      "player": "Dick Hall",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 509,
+      "player": "Jim King",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 510,
+      "player": "Bill Mazeroski",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 511,
+      "player": "Don Wert",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 512,
+      "player": "Red Schoendienst",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 513,
+      "player": "Marcelino Lopez",
+      "team": "California Angels"
+    },
+    {
+      "n": 514,
+      "player": "John Werhas",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 515,
+      "player": "Bert Campaneris",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 516,
+      "player": "San Francisco Giants",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 517,
+      "player": "Fred Talbot",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 518,
+      "player": "Denis Menke",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 519,
+      "player": "Ted Davidson",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 520,
+      "player": "Max Alvis",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 521,
+      "player": "Boog Powell / Curt Blefary",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 522,
+      "player": "John Stephenson",
+      "team": "New York Mets"
+    },
+    {
+      "n": 523,
+      "player": "Jim Merritt",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 524,
+      "player": "Felix Mantilla",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 525,
+      "player": "Ron Hunt",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 526,
+      "player": "Pat Dobson RC / George Korince",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 527,
+      "player": "Dennis Ribant",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 528,
+      "player": "Rico Petrocelli",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 529,
+      "player": "Gary Wagner",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 530,
+      "player": "Felipe Alou",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 531,
+      "player": "7th Series Checklist 534-609",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 532,
+      "player": "Jim Hicks RC",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 533,
+      "player": "Jack Fisher",
+      "team": "New York Mets"
+    },
+    {
+      "n": 534,
+      "player": "Hank Bauer",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 535,
+      "player": "Donn Clendenon",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 536,
+      "player": "Joe Niekro RC / Paul Popovich RC",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 537,
+      "player": "Chuck Estrada",
+      "team": "New York Mets"
+    },
+    {
+      "n": 538,
+      "player": "J.C. Martin",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 539,
+      "player": "Dick Egan",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 540,
+      "player": "Norm Cash",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 541,
+      "player": "Joe Gibbon",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 542,
+      "player": "Rick Monday RC / Tony Pierce RC",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 543,
+      "player": "Dan Schneider",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 544,
+      "player": "Cleveland Indians",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 545,
+      "player": "Mudcat Grant",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 546,
+      "player": "Woody Woodward",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 547,
+      "player": "Russ Gibson RC / Bill Rohr RC",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 548,
+      "player": "Tony Gonzalez",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 549,
+      "player": "Jack Sanford",
+      "team": "California Angels"
+    },
+    {
+      "n": 550,
+      "player": "Vada Pinson",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 551,
+      "player": "Doug Camilli",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 552,
+      "player": "Ted Savage",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 553,
+      "player": "Mike Hegan / Thad Tillotson RC",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 554,
+      "player": "Andre Rodgers",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 555,
+      "player": "Don Cardwell",
+      "team": "New York Mets"
+    },
+    {
+      "n": 556,
+      "player": "Al Weis",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 557,
+      "player": "Al Ferrara",
+      "team": "Los Angeles Dodgers"
+    },
+    {
+      "n": 558,
+      "player": "Mark Belanger RC / Bill Dillman RC",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 559,
+      "player": "Dick Tracewski",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 560,
+      "player": "Jim Bunning",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 561,
+      "player": "Sandy Alomar Sr",
+      "team": "New York Mets"
+    },
+    {
+      "n": 562,
+      "player": "Steve Blass",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 563,
+      "player": "Joe Adcock",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 564,
+      "player": "Alonzo Harris RC / Aaron Pointer RC",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 565,
+      "player": "Lew Krausse",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 566,
+      "player": "Gary Geiger",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 567,
+      "player": "Steve Hamilton",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 568,
+      "player": "John Sullivan",
+      "team": "New York Mets"
+    },
+    {
+      "n": 569,
+      "player": "Rod Carew RC / Hank Allen RC",
+      "team": "Minnesota Twins / Washington Senators"
+    },
+    {
+      "n": 570,
+      "player": "Maury Wills",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 571,
+      "player": "Larry Sherry",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 572,
+      "player": "Don Demeter",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 573,
+      "player": "Chicago White Sox",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 574,
+      "player": "Jerry Buchek",
+      "team": "New York Mets"
+    },
+    {
+      "n": 575,
+      "player": "Dave Boswell",
+      "team": "Minnesota Twins"
+    },
+    {
+      "n": 576,
+      "player": "Ramon Hernandez RC / Norm Gigon RC",
+      "team": "Atlanta Braves / Chicago Cubs"
+    },
+    {
+      "n": 577,
+      "player": "Bill Short",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 578,
+      "player": "John Boccabella",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 579,
+      "player": "Bill Henry",
+      "team": "San Francisco Giants"
+    },
+    {
+      "n": 580,
+      "player": "Rocky Colavito",
+      "team": "Cleveland Indians"
+    },
+    {
+      "n": 581,
+      "player": "Bill Denehy RC / Tom Seaver RC",
+      "team": "New York Mets"
+    },
+    {
+      "n": 582,
+      "player": "Jim Owens",
+      "team": "Houston Astros"
+    },
+    {
+      "n": 583,
+      "player": "Ray Barker",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 584,
+      "player": "Jim Piersall",
+      "team": "California Angels"
+    },
+    {
+      "n": 585,
+      "player": "Wally Bunker",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 586,
+      "player": "Manny Jimenez",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 587,
+      "player": "Don Shaw RC / Gary Sutherland RC",
+      "team": "New York Mets / Philadelphia Phillies"
+    },
+    {
+      "n": 588,
+      "player": "Johnny Klippstein",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 589,
+      "player": "Dave Ricketts",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 590,
+      "player": "Pete Richert",
+      "team": "Washington Senators"
+    },
+    {
+      "n": 591,
+      "player": "Ty Cline",
+      "team": "Atlanta Braves"
+    },
+    {
+      "n": 592,
+      "player": "Jim Shellenback RC / Ron Willis RC",
+      "team": "Pittsburgh Pirates / St. Louis Cardinals"
+    },
+    {
+      "n": 593,
+      "player": "Wes Westrum",
+      "team": "New York Mets"
+    },
+    {
+      "n": 594,
+      "player": "Dan Osinski",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 595,
+      "player": "Cookie Rojas",
+      "team": "Philadelphia Phillies"
+    },
+    {
+      "n": 596,
+      "player": "Galen Cisco",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 597,
+      "player": "Ted Abernathy",
+      "team": "Cincinnati Reds"
+    },
+    {
+      "n": 598,
+      "player": "Walt Williams RC / Ed Stroud RC",
+      "team": "Chicago White Sox"
+    },
+    {
+      "n": 599,
+      "player": "Bob Duliba",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 600,
+      "player": "Brooks Robinson",
+      "team": "Baltimore Orioles"
+    },
+    {
+      "n": 601,
+      "player": "Billy Bryan",
+      "team": "New York Yankees"
+    },
+    {
+      "n": 602,
+      "player": "Juan Pizarro",
+      "team": "Pittsburgh Pirates"
+    },
+    {
+      "n": 603,
+      "player": "Tim Talton RC / Ramon Webster RC",
+      "team": "Kansas City Athletics"
+    },
+    {
+      "n": 604,
+      "player": "Boston Red Sox",
+      "team": "Boston Red Sox"
+    },
+    {
+      "n": 605,
+      "player": "Mike Shannon",
+      "team": "St. Louis Cardinals"
+    },
+    {
+      "n": 606,
+      "player": "Ron Taylor",
+      "team": "New York Mets"
+    },
+    {
+      "n": 607,
+      "player": "Mickey Stanley",
+      "team": "Detroit Tigers"
+    },
+    {
+      "n": 608,
+      "player": "Rich Nye RC / John Upham RC",
+      "team": "Chicago Cubs"
+    },
+    {
+      "n": 609,
+      "player": "Tommy John",
+      "team": "Chicago White Sox"
+    }
+  ]
+}
