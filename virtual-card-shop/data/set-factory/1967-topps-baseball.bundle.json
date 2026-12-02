@@ -72,7 +72,9 @@
         "status": "VCS_ONLY",
         "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441556/1967-Topps-Salesman-Samples",
         "evidence": "Dealer advertising panels, not pack issued; 1:240 virtual allocation (one per ten 24-pack boxes on average), not historical odds.",
-        "packFormat": "VCS five-slot wax model"
+        "packFormat": "VCS five-slot wax model",
+        "estimateMethod": "Choose one virtual dealer-panel hit per ten standard boxes; scarcity policy, not empirical print run.",
+        "originalDistribution": "Dealer and salesman advertising panels, not wax packs."
       }
     },
     {
@@ -86,7 +88,9 @@
         "status": "VCS_ONLY",
         "sourceUrl": "https://sports.ha.com/itm/baseball-cards/singles-1960-1969-/1967-topps-roger-maris-yankees-blank-back-proof-45-sgc-70-ex-55/a/151545-42028.s",
         "evidence": "Maris blank-back Yankees proof documented by Heritage; PSA documents unnumbered unfolded thicker-stock Clemente pin-up. 1:1200 virtual allocation, not historical odds.",
-        "packFormat": "VCS five-slot wax model"
+        "packFormat": "VCS five-slot wax model",
+        "estimateMethod": "Choose one virtual proof/sample hit per fifty standard boxes; scarcity policy, not empirical print run.",
+        "originalDistribution": "Preproduction proof and unusual unfolded sample, not regular wax packs."
       }
     }
   ]
