@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1967-topps-baseball-cards-2/amp",
+    "secondary": "https://www.keymancollectibles.com/baseballcards/1967toppsbaseballcardchecklist.htm",
+    "master": "https://t206cards.com/checklists/1967-topps/",
+    "variations": "https://www.beckett.com/news/1967-topps-baseball-errors-and-variations/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/66/1967-Topps",
+    "posters": "https://www.psacard.com/cardfacts/baseball-cards/1967-topps-pin-ups/5099",
+    "salesman": "https://www.tcdb.com/Checklist.cfm/sid/441556/1967-Topps-Salesman-Samples",
+    "proof": "https://sports.ha.com/itm/baseball-cards/singles-1960-1969-/1967-topps-roger-maris-yankees-blank-back-proof-45-sgc-70-ex-55/a/151545-42028.s"
+  },
+  "decisions": {
+    "base": "609 continuous numbered cards in one pool; series and scarcity recorded as metadata, no individual print-variant SKUs; 17 variation families preserved. Fifth-series DP list from Cardboard Connection; sources differ on DP definitions. Team follows traded version for Priddy and McCormick.",
+    "rookies": "Card-level rookie lists reconciled where earlier issues verified; individual rookie labels remain reviewable where catalogs disagree.",
+    "pack": "Five slots and 24 packs/box; guaranteed pin-up consumes a slot in VCS, unlike physical bonus; remaining slots subject to rare virtual insert allocations. Nonpack pieces deliberately virtual-only. Separate Venezuelan, OPC and test products excluded.",
+    "verification": "Numbered checklist fully transcribed from Cardboard Connection; counts, key cards, subsets, variation families and selected disputed entries cross-checked with other sources. Not an exhaustive independent second-source match of all names and teams.",
+    "pricing": "Initialize with verified reference vectors; remain unverified for owner review."
+  },
+  "product": {
+    "id": "1967_Topps_Baseball",
+    "year": 1967,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1967-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1967_Topps_Baseball_Base",
+      "name": "1967 Topps",
+      "kind": "BASE",
+      "expectedCards": 609,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1967-topps-baseball-cards-2/amp"
+    },
+    {
+      "key": "posters",
+      "id": "1967_Topps_Baseball_All_Star_Pin_Ups",
+      "name": "All-Star Pin-Up Posters",
+      "kind": "INSERT",
+      "expectedCards": 32,
+      "oddsPerPack": 1,
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.psacard.com/cardfacts/baseball-cards/1967-topps-pin-ups/5099",
+        "evidence": "PSA and KeyMan report one folded pin-up per wax pack; TCDB specifies marked packs.",
+        "packFormat": "Five-card wax pack; VCS models poster-marked wax"
+      }
+    },
+    {
+      "key": "salesman",
+      "id": "1967_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 240,
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441556/1967-Topps-Salesman-Samples",
+        "evidence": "Dealer advertising panels, not pack issued; 1:240 virtual allocation (one per ten 24-pack boxes on average), not historical odds.",
+        "packFormat": "VCS five-slot wax model",
+        "estimateMethod": "Choose one virtual dealer-panel hit per ten standard boxes; scarcity policy, not empirical print run.",
+        "originalDistribution": "Dealer and salesman advertising panels, not wax packs."
+      }
+    },
+    {
+      "key": "proofs",
+      "id": "1967_Topps_Baseball_Proofs",
+      "name": "Proofs and Unnumbered Samples",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 1200,
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://sports.ha.com/itm/baseball-cards/singles-1960-1969-/1967-topps-roger-maris-yankees-blank-back-proof-45-sgc-70-ex-55/a/151545-42028.s",
+        "evidence": "Maris blank-back Yankees proof documented by Heritage; PSA documents unnumbered unfolded thicker-stock Clemente pin-up. 1:1200 virtual allocation, not historical odds.",
+        "packFormat": "VCS five-slot wax model",
+        "estimateMethod": "Choose one virtual proof/sample hit per fifty standard boxes; scarcity policy, not empirical print run.",
+        "originalDistribution": "Preproduction proof and unusual unfolded sample, not regular wax packs."
+      }
+    }
+  ]
+}
