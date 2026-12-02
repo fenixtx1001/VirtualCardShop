@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "tcdb": "https://www.tcdb.com/ViewSet.cfm/sid/2626/1997-98-FlairShowcase",
+    "checklist": "https://www.tcdb.com/Checklist.cfm/sid/2626/1997-98-Flair-Showcase",
+    "secondary": "https://mycardbatch.com/checklists/flair-showcase-1997-basketball",
+    "psa": "https://www.psacard.com/cardfacts/basketball-cards/1997-flair-showcase-legacy-collection/14306",
+    "pack": "https://www.steelcitycollectibles.com/i/1997-98-fleer-flair-showcase-basketball-hobby-box",
+    "rowRates": "https://reignmancollection.wordpress.com/flair-flair-showcase/",
+    "legacyComparable": "https://www.cardboardconnection.com/1996-97-flair-showcase-basketball-cards",
+    "masterpieceComparable": "https://baseballcardpedia.com/index.php/1997_Flair_Showcase",
+    "thirdChecklist": "https://api.getwaxroom.com/sports-card-database/basketball/1997-fleer-flair-showcase"
+  },
+  "decisions": {
+    "identity": "1997–98 Flair Showcase Basketball, hobby configuration.",
+    "checklist": "80 base player/team pairs cross-checked TCDB and MyCardBatch; 12 Wave of the Future player/team pairs and authentic WF suffix cross-checked; parallel families mirror 80 numbered subjects, Legacy /100 and Masterpieces /1; individual parallel checklists linked. Separate checklist and two promotional entries explicitly modeled, subject to owner review.",
+    "odds": "Preserve collector-facing rows and within-row scarcity metadata. VCS flat within each ProductSet; Row 2 capped to one hit; Row 0, Legacy and Masterpiece use estimated production not published physical odds. Independent insert rolls can exceed pack capacity at very low probability; no engine changes. Promo and checklist rates are reviewable estimates. Physical one-of-one status is metadata, not global copy cap.",
+    "pricing": "Seed missing six-tier default prices via verified-history helper; owner verification, images and release pending."
+  },
+  "product": {
+    "id": "1997_Flair_Showcase_Basketball",
+    "year": 1997,
+    "brand": "Flair Showcase",
+    "sport": "Basketball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1997-98-flair-showcase-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1997_Flair_Showcase_Basketball_Base",
+      "name": "Row 3",
+      "kind": "BASE",
+      "expectedCards": 80,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2626/1997-98-Flair-Showcase",
+      "notes": "Historical groups #1–20 1:0.9, #21–40 1:1.1, #41–60 1:1.5, #61–80 1:2. VCS flat base pool."
+    },
+    {
+      "key": "row_2",
+      "id": "1997_Flair_Showcase_Basketball_row_2",
+      "name": "Row 2 (Style)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9059/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/2626/1997-98-FlairShowcase",
+        "evidence": "Four documented group rates 1:3, 1:2.5, 1:4, 1:3.5.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Aggregate expected 1.269 per pack; one hit per ProductSet cap at 1:1."
+      }
+    },
+    {
+      "key": "row_1",
+      "id": "1997_Flair_Showcase_Basketball_row_1",
+      "name": "Row 1 (Grace)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 3,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9058/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/2626/1997-98-FlairShowcase",
+        "evidence": "Four documented group rates 1:16, 1:24, 1:6, 1:10.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Sum probabilities 0.3708, nearest positive integer denominator 3."
+      }
+    },
+    {
+      "key": "row_0",
+      "id": "1997_Flair_Showcase_Basketball_row_0",
+      "name": "Row 0 (Showcase)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 13,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9057/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9057/1997-98-Flair-Showcase",
+        "evidence": "Four 20-card groups /250, /500, /1000, /2000; 75000 total copies.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Estimate 960000 packs using prior-year Legacy aggregate 1:30 and current 32000 Legacy copies; 960000/75000=12.8, round to 13. Not a published rate."
+      }
+    },
+    {
+      "key": "legacy_row_0",
+      "id": "1997_Flair_Showcase_Basketball_legacy_row_0",
+      "name": "Legacy Collection Row 0 (Showcase)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25767/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25767/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 100; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Prior-year aggregate 1:30 as comparable; four equal 8000-copy rows, each 1:120."
+      }
+    },
+    {
+      "key": "legacy_row_1",
+      "id": "1997_Flair_Showcase_Basketball_legacy_row_1",
+      "name": "Legacy Collection Row 1 (Grace)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25768/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25768/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 100; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Prior-year aggregate 1:30 as comparable; four equal 8000-copy rows, each 1:120."
+      }
+    },
+    {
+      "key": "legacy_row_2",
+      "id": "1997_Flair_Showcase_Basketball_legacy_row_2",
+      "name": "Legacy Collection Row 2 (Style)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25769/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25769/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 100; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Prior-year aggregate 1:30 as comparable; four equal 8000-copy rows, each 1:120."
+      }
+    },
+    {
+      "key": "legacy_row_3",
+      "id": "1997_Flair_Showcase_Basketball_legacy_row_3",
+      "name": "Legacy Collection Row 3",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25770/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25770/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 100; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Prior-year aggregate 1:30 as comparable; four equal 8000-copy rows, each 1:120."
+      }
+    },
+    {
+      "key": "masterpiece_row_0",
+      "id": "1997_Flair_Showcase_Basketball_masterpiece_row_0",
+      "name": "Masterpiece Legacy Collection Row 0 (Showcase)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 12000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25771/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25771/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 1; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Same estimated 960000-pack denominator, 80 copies in row; each 1:12000. Virtual rate does not enforce physical one-copy cap."
+      }
+    },
+    {
+      "key": "masterpiece_row_1",
+      "id": "1997_Flair_Showcase_Basketball_masterpiece_row_1",
+      "name": "Masterpiece Legacy Collection Row 1 (Grace)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 12000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25772/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25772/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 1; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Same estimated 960000-pack denominator, 80 copies in row; each 1:12000. Virtual rate does not enforce physical one-copy cap."
+      }
+    },
+    {
+      "key": "masterpiece_row_2",
+      "id": "1997_Flair_Showcase_Basketball_masterpiece_row_2",
+      "name": "Masterpiece Legacy Collection Row 2 (Style)",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 12000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25773/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25773/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 1; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Same estimated 960000-pack denominator, 80 copies in row; each 1:12000. Virtual rate does not enforce physical one-copy cap."
+      }
+    },
+    {
+      "key": "masterpiece_row_3",
+      "id": "1997_Flair_Showcase_Basketball_masterpiece_row_3",
+      "name": "Masterpiece Legacy Collection Row 3",
+      "kind": "PARALLEL",
+      "expectedCards": 80,
+      "oddsPerPack": 12000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25774/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25774/1997-98-Flair-Showcase",
+        "evidence": "80 subjects in this row, each serial numbered to 1; four complete rows.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Same estimated 960000-pack denominator, 80 copies in row; each 1:12000. Virtual rate does not enforce physical one-copy cap."
+      }
+    },
+    {
+      "key": "wave_of_the_future",
+      "id": "1997_Flair_Showcase_Basketball_wave_of_the_future",
+      "name": "Wave of the Future",
+      "kind": "INSERT",
+      "expectedCards": 12,
+      "oddsPerPack": 20,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25775/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2626/1997-98-Flair-Showcase",
+        "evidence": "Published 1:20 packs in TCDB related-set index.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box"
+      }
+    },
+    {
+      "key": "checklist",
+      "id": "1997_Flair_Showcase_Basketball_checklist",
+      "name": "Checklist",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2626/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2626/1997-98-Flair-Showcase",
+        "evidence": "TCDB identifies one unnumbered checklist as a separate insert; physical distribution not documented.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Virtual draft estimate of one per hobby box pending owner review."
+      }
+    },
+    {
+      "key": "grant_hill_promo",
+      "id": "1997_Flair_Showcase_Basketball_grant_hill_promo",
+      "name": "Grant Hill Promo",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2626/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2626/1997-98-Flair-Showcase",
+        "evidence": "TCDB identifies an unnumbered Grant Hill promotional card separately from the main checklist.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Virtual chase estimate of one per five hobby boxes; no claim of original pack insertion.",
+        "originalDistribution": "Non-pack promotional issue."
+      }
+    },
+    {
+      "key": "grant_hill_perforated_strip",
+      "id": "1997_Flair_Showcase_Basketball_grant_hill_perforated_strip",
+      "name": "Grant Hill Perforated Strip",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/139770/1997-98-Flair-Showcase",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/139770/1997-98-Flair-Showcase",
+        "evidence": "TCDB catalogues one numbered Grant Hill perforated strip card; independent MyCardBatch confirms #2.",
+        "packFormat": "Hobby, five cards per pack, 24 packs per box",
+        "estimateMethod": "Virtual chase estimate of one per five hobby boxes; model one catalogued strip card, not four invented separate rows.",
+        "originalDistribution": "Promotional perforated strip, not standard pack insert."
+      }
+    }
+  ]
+}
