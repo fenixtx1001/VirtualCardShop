@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "MyCardBatch": "https://mycardbatch.com/checklists/fleer-ultra-1993-football",
+    "TCDB": "https://www.tcdb.com/ViewSet.cfm/sid/3375/1993-Ultra",
+    "TCDBInserts": "https://www.tcdb.com/Inserts.cfm/sid/3375/1993-Ultra",
+    "Beckett": "https://www.beckett.com/football/1993/ultra/",
+    "BeckettIrvin": "https://www.beckett.com/football/1993/ultra-michael-irvin/",
+    "Dealer": "https://bbcexchange.com/products/1993-fleer-ultra-football-complete-set-w-inserts-500-nm-mt-mt",
+    "LeagueLeadersValues": "https://www.sportscardspro.com/console/football-cards-1993-ultra-league-leaders",
+    "TCDBRookies": "https://www.tcdb.com/Rookies.cfm/sid/3375/1993-Ultra"
+  },
+  "decisions": {
+    "checklist": "500 numbered base cards and seven TCDB insert families; 572 total MCB records. Five physical checklists #496–500; #500 teamless as cataloged. No fabricated parallels.",
+    "verification": "All numbered entries transcribed from MCB full checklist, contiguous numbering and source count validated. TCDB and Beckett corroborate base count and seven insert groups; select individual insert checklists independently checked. Not an exhaustive independent row-by-row comparison; some TCDB endpoints inaccessible. All 68 MCB rookie numbers exactly match TCDB's complete 68-card RC list. Beckett reports 66 without identifying differences; retain independently corroborated 68. Mark Carrier Chicago Bears safety vs Cleveland Browns receiver follow existing VCS printed-name convention; no new tier/alias changes.",
+    "odds": "14 standard retail cards and 36 packs/box, 19-card jumbo historical alternative. Irvin #1–10 published 1:12; #11–12 added to blended VCS pool. Other odds estimated from adjacent VCS runs and distribution evidence, jumbo-only stars virtualized per owner policy.",
+    "pricing": "Seed base and award pricing from owner-verified 1992 reference; other inserts adjacent-year estimates. No manual values or verified pricing flags."
+  },
+  "product": {
+    "id": "1993_Ultra_Football",
+    "year": 1993,
+    "brand": "Ultra",
+    "sport": "Football",
+    "cardsPerPack": 14,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "COUNTS_VERIFIED_ROW_AUDIT_PENDING",
+    "rookies": "MCB_TCDB_68_EXACT_NUMBER_MATCH_BECKETT_66_COUNT_DISCREPANCY",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "packCollation": "BLENDED_VCS_ESTIMATES_REVIEW",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1993-ultra-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1993_Ultra_Football_Base",
+      "name": "1993 Ultra",
+      "kind": "BASE",
+      "expectedCards": 500,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/fleer-ultra-1993-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.6,
+        "star2Price": 1,
+        "star3Price": 2,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "all-rookie",
+      "id": "1993_Ultra_Football_All_Rookie_Series",
+      "name": "All-Rookie Series",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3376/1993-Ultra-All-Rookie-Series",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3376/1993-Ultra-All-Rookie-Series",
+        "evidence": "Regular pack insert; adjacent 1994 First Rounders 1:4 and Second Year Standouts 1:10; intermediate conservative 1:8.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Regular pack insert; adjacent 1994 First Rounders 1:4 and Second Year Standouts 1:10; intermediate conservative 1:8."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "star1Price": 2.5,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "award-winners",
+      "id": "1993_Ultra_Football_Award_Winners",
+      "name": "Award Winners",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3377/1993-Ultra-Award-Winners",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3377/1993-Ultra-Award-Winners",
+        "evidence": "Same count and category as verified adjacent 1992 VCS set, 1:6.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Same count and category as verified adjacent 1992 VCS set, 1:6."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "league-leaders",
+      "id": "1993_Ultra_Football_League_Leaders",
+      "name": "League Leaders",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3375/1993-Ultra",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3375/1993-Ultra",
+        "evidence": "Random pack distribution confirmed; 1:8 estimated by adjacent-year standard insert scarcity and values.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Random pack distribution confirmed; 1:8 estimated by adjacent-year standard insert scarcity and values."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "irvin",
+      "id": "1993_Ultra_Football_Michael_Irvin_Performance_Highlights",
+      "name": "Michael Irvin Performance Highlights",
+      "kind": "INSERT",
+      "expectedCards": 12,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.beckett.com/football/1993/ultra-michael-irvin/",
+      "oddsResearch": {
+        "status": "PUBLISHED_WITH_VIRTUAL_EXTENSION",
+        "sourceUrl": "https://www.beckett.com/football/1993/ultra-michael-irvin/",
+        "evidence": "Published 1:12 for #1–10; #11–12 mail-in only originally. VCS blended 12-card pool at 1:12 per owner policy; not historical per-card collation.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Published 1:12 for #1–10; #11–12 mail-in only originally. VCS blended 12-card pool at 1:12 per owner policy; not historical per-card collation."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.67,
+        "star1Price": 4,
+        "star2Price": 5.33,
+        "star3Price": 8,
+        "unlistedStarPrice": 2.67
+      }
+    },
+    {
+      "key": "irvin-auto",
+      "id": "1993_Ultra_Football_Michael_Irvin_Performance_Highlights_Autographed",
+      "name": "Michael Irvin Performance Highlights Autographed",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/314412/1993-Ultra---Michael-Irvin-Performance-Highlights-Autographed",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/314412/1993-Ultra---Michael-Irvin-Performance-Highlights-Autographed",
+        "evidence": "Fleer embossed pack autograph confirmed, no authenticated numeric odds located; use adjacent 1992 signature chase 1:2000.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Fleer embossed pack autograph confirmed, no authenticated numeric odds located; use adjacent 1992 signature chase 1:2000."
+      },
+      "pricingDefaults": {
+        "commonPrice": 30,
+        "semiStarPrice": 36,
+        "star1Price": 60,
+        "star2Price": 150,
+        "star3Price": 240,
+        "unlistedStarPrice": 45
+      }
+    },
+    {
+      "key": "touchdown-kings",
+      "id": "1993_Ultra_Football_Touchdown_Kings",
+      "name": "Touchdown Kings",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3375/1993-Ultra",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3375/1993-Ultra",
+        "evidence": "Regular 14- and 19-card pack insert; adjacent 1994 VCS 1:36, one hit per 36-pack box estimate.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Regular 14- and 19-card pack insert; adjacent 1994 VCS 1:36, one hit per 36-pack box estimate."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 10,
+        "unlistedStarPrice": 5
+      }
+    },
+    {
+      "key": "ultra-stars",
+      "id": "1993_Ultra_Football_Ultra_Stars",
+      "name": "Ultra Stars",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 16,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3379/1993-Ultra-Ultra-Stars",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3379/1993-Ultra-Ultra-Stars",
+        "evidence": "Originally jumbo-only; one unified virtual pack format with 1:16 estimated using adjacent 1994 VCS jumbo-exclusive Ultra Stars. No claim of historical standard pack odds.",
+        "packFormat": "14-card VCS standard pack",
+        "estimateMethod": "Originally jumbo-only; one unified virtual pack format with 1:16 estimated using adjacent 1994 VCS jumbo-exclusive Ultra Stars. No claim of historical standard pack odds."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 8,
+        "unlistedStarPrice": 2
+      }
+    }
+  ]
+}
