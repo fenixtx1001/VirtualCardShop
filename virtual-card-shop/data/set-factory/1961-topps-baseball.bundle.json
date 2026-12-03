@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1961-topps-baseball-cards-2",
+    "independent": "https://t206cards.com/checklists/1961-topps/",
+    "secondary": "https://www.thebaseballcube.com/content/checklist/1/",
+    "stamp": "https://keymancollectibles.com/baseballcards/1961toppsstampsinsert.htm",
+    "rub": "https://www.tcdb.com/Checklist.cfm/sid/10091/1961-Topps-Magic-Rub-Offs",
+    "sales": "https://www.tcdb.com/Checklist.cfm/sid/441502/1961-Topps---Salesman-Samples",
+    "packFormat": "https://www.sportscollectorsdaily.com/vintage-pack-facts-1961-topps-baseball/",
+    "psa": "https://www.psacard.com/cardfacts/baseball-cards/1961-topps/247",
+    "stampSecondary": "https://www.beckett.com/baseball/1961/topps-stamps",
+    "stampTCDB": "https://www.tcdb.com/Checklist.cfm/sid/10092/1961-Topps-Stamps"
+  },
+  "decisions": {
+    "checklist": "587 base cards; #426, #587, #588 absent; duplicate printed #463 represented by Jack Fisher #463 and Braves team #463b. Printing variants retained in metadata. 208 individual stamps including two Kaline colors; 36 Magic Rub-Offs; seven known dealer panels. Exclude separate Dice Game test issue and stamp album.",
+    "verification": "Base manually transcribed from Cardboard Connection and cross-checked against T206Cards (CC BY 4.0) for counts, series, major subsets, numbering, and available individual rows; stamp subjects/team groups checked against KeyMan, rub-offs against TCDB and Cardboard Connection, panels from TCDB. Independent exhaustive row-by-row and individual rookie/affiliation audit not completed; RC flags provisional where sources differ, exact individual stamp colors pending. Historical Joe Morgan identity needs separate tier review; no blanket alias. Disputed rookie flags explicitly withheld where only one of the consulted catalogs identifies RC. Some stamp colors are documented by KeyMan; complete color-by-color audit pending.",
+    "scarcity": "Flat base pool, seven series retained in metadata; series 6 semi-high and series 7 high; no unsupported card-specific SP flags.",
+    "odds": "Five-card nickel wax, 24 packs per box. One stamp slot per virtual pack, estimated from reported two-stamp panel per wax pack; exact series mix unknown. Rub-offs documented first-series packs only; assume equal series volume, one eligible series of seven, 1:7 estimated. Both consume one VCS slot; dealer panels virtual-only 1:240. Separate Dice Game excluded as distinct test issue.",
+    "pricing": "Seed six-tier estimates from complete verified reference vectors; owner review required."
+  },
+  "product": {
+    "id": "1961_Topps_Baseball",
+    "year": 1961,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1961-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1961_Topps_Baseball_Base",
+      "name": "1961 Topps",
+      "kind": "BASE",
+      "expectedCards": 587,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1961-topps-baseball-cards-2"
+    },
+    {
+      "key": "stamps",
+      "id": "1961_Topps_Baseball_Stamps",
+      "name": "Stamps",
+      "kind": "INSERT",
+      "expectedCards": 208,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://keymancollectibles.com/baseballcards/1961toppsstampsinsert.htm",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://keymancollectibles.com/baseballcards/1961toppsstampsinsert.htm",
+        "evidence": "TCDB and KeyMan describe two-stamp panels included in wax packs, but exact distribution across series is unconfirmed.",
+        "packFormat": "Five-card nickel wax, 24 packs per box",
+        "estimateMethod": "Collapse historical two-stamp panel to one virtual stamp slot per pack as approximate distribution."
+      }
+    },
+    {
+      "key": "rub",
+      "id": "1961_Topps_Baseball_Magic_Rub_Offs",
+      "name": "Magic Rub-Offs",
+      "kind": "INSERT",
+      "expectedCards": 36,
+      "oddsPerPack": 7,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10091/1961-Topps-Magic-Rub-Offs",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1961-topps-baseball-cards-2",
+        "evidence": "Cardboard Connection documents first-series packs containing Magic Rub-Offs; TCDB specifies specially marked packs.",
+        "packFormat": "Five-card nickel wax, 24 packs per box",
+        "estimateMethod": "Assume equal volumes and one rub-off per eligible first-series pack, one of seven series; 1:7 approximate blended odds."
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1961_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 7,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441502/1961-Topps---Salesman-Samples",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441502/1961-Topps---Salesman-Samples",
+        "evidence": "TCDB documents seven promotional three-card dealer panels.",
+        "packFormat": "Five-slot VCS nickel wax model",
+        "estimateMethod": "One virtual sample per ten boxes, consistent with prior vintage policy.",
+        "originalDistribution": "Retailer advertising panels, not distributed in packs."
+      }
+    }
+  ]
+}
