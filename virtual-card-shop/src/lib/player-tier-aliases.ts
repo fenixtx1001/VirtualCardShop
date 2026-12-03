@@ -46,6 +46,8 @@ export const PLAYER_TIER_ALIASES: readonly PlayerTierAlias[] = Object.freeze([
   // Owner-approved Batch 011, 1964 Topps Baseball.
   {"sport":"Baseball","alias":"johnny orsino","canonicalName":"John Orsino","normalizedName":"john orsino","targetId":312034},
   {"sport":"Baseball","alias":"bob lillis","canonicalName":"Bob Lillis MGR","normalizedName":"bob lillis mgr","targetId":4399},
+  // Owner-approved 1964 Topps spelling reconciliation.
+  {"sport":"Baseball","alias":"tony la russa","canonicalName":"Tony LaRussa","normalizedName":"tony larussa","targetId":5273},
 ]);
 const key = (sport: string, name: string) => sport.trim() + "::" + name;
 
