@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://www.cardboardconnection.com/1987-topps-football-cards",
+    "independent": "https://api.getwaxroom.com/sports-card-database/football/1987-topps",
+    "tcdb": "https://www.tcdb.com/ViewSet.cfm/sid/3240/1987-Topps",
+    "tcdbInserts": "https://www.tcdb.com/Inserts.cfm/sid/3240/1987-Topps",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/3240/1987-Topps",
+    "pack": "https://www.sportscollectorsdaily.com/1987-topps-football-return-to-normalcy/",
+    "yard": "https://www.beckett.com/football/1987/topps-1000-yard-club/",
+    "singles": "https://www.psacard.com/cardfacts/football-cards/1987-topps-box-bottoms-hand-cut/18670",
+    "panels": "https://www.tcdb.com/Checklist.cfm/sid/204195/1987-Topps---Wax-Box-Bottom-Panels",
+    "variations": "https://www.collectioncount.com/checklists/1987-topps-football/"
+  },
+  "decisions": {
+    "checklist": "396 base, 24 glossy 1000 Yard Club, 16 cut singles and 4 intact panels. All 440 numbered identities compared across Cardboard Connection and CardGrader; team blocks derived from published checklist order and cross-checked available TCDB excerpts. Actual team leader captions used, #230 corrected to Tony Franklin from TCDB. Three physical checklists have no team. 132 copyright printing variants retained as metadata rather than separate slots; source list recorded per card.",
+    "verification": "Full numbered identity comparisons across the two lists; selected spelling corrections and caption differences resolved from CardGrader/TCDB. TCDB panel subjects exact. 69 explicitly identified RCs from accessible source rows; full TCDB 147 variation-inclusive rookie records and CollectionCount 94 distinct rookies not fully reconciled; do not certify exhaustive rookie/uncorrected-error metadata. Same-name players remain consistent with existing VCS printed-name conventions; no tier or alias edits.",
+    "odds": "16 total slots, 36 packs. Published 15 base + 1 glossy; box-bottom pools virtualized, so virtual hits may replace base slots. Panels and singles alternate physical forms modeled separately.",
+    "pricing": "Unverified estimates anchored to owner-verified 1986/1988 Topps references; no manual card book values."
+  },
+  "product": {
+    "id": "1987_Topps_Football",
+    "year": 1987,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 16,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "NUMBERED_IDENTITIES_VERIFIED_RC_ERROR_METADATA_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1987-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1987_Topps_Football_Base",
+      "name": "1987 Topps",
+      "kind": "BASE",
+      "expectedCards": 396,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1987-topps-football-cards",
+      "pricingDefaults": {
+        "commonPrice": 0.15,
+        "semiStarPrice": 0.4,
+        "star1Price": 2,
+        "star2Price": 3.5,
+        "star3Price": 6,
+        "unlistedStarPrice": 0.6
+      }
+    },
+    {
+      "key": "yard",
+      "id": "1987_Topps_Football_1000_Yard_Club",
+      "name": "1000 Yard Club",
+      "kind": "INSERT",
+      "expectedCards": 24,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.beckett.com/football/1987/topps-1000-yard-club/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.beckett.com/football/1987/topps-1000-yard-club/",
+        "evidence": "One glossy insert per wax pack.",
+        "packFormat": "16 cards / 36 packs",
+        "estimateMethod": "One glossy insert per wax pack."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "singles",
+      "id": "1987_Topps_Football_Wax_Box_Bottom_Singles",
+      "name": "Wax Box Bottom Singles",
+      "kind": "INSERT",
+      "expectedCards": 16,
+      "oddsPerPack": 9,
+      "sourceUrl": "https://www.psacard.com/cardfacts/football-cards/1987-topps-box-bottoms-hand-cut/18670",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.psacard.com/cardfacts/football-cards/1987-topps-box-bottoms-hand-cut/18670",
+        "evidence": "Four cuttable singles per 36-pack box; virtual 1:9.",
+        "packFormat": "16 cards / 36 packs",
+        "estimateMethod": "Four cuttable singles per 36-pack box; virtual 1:9."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "panels",
+      "id": "1987_Topps_Football_Wax_Box_Bottom_Panels",
+      "name": "Wax Box Bottom Panels",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/204195/1987-Topps---Wax-Box-Bottom-Panels",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/204195/1987-Topps---Wax-Box-Bottom-Panels",
+        "evidence": "One intact panel per box; virtual 1:36. Singles and intact panels are alternate physical forms but independent virtual pools; intentionally not a claim of historical collation.",
+        "packFormat": "16 cards / 36 packs",
+        "estimateMethod": "One intact panel per box; virtual 1:36. Singles and intact panels are alternate physical forms but independent virtual pools; intentionally not a claim of historical collation."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 4
+      }
+    }
+  ]
+}
