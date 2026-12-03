@@ -1,0 +1,282 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1996-football",
+    "independent": "https://api.getwaxroom.com/sports-card-database/football/1996-topps",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3860/1996-Topps",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3860/1996-Topps",
+    "collectionCount": "https://www.collectioncount.com/checklists/1996-topps-football/",
+    "pack": "https://bbcexchange.com/products/1996-topps-football-box-h",
+    "beckett": "https://marketplace.beckett.com/item/21/1996-topps-80-dave-brown_14037040",
+    "anniversary": "https://www.tcdb.com/Checklist.cfm/sid/3861/1996-Topps-40th-Anniversary-Commemorative",
+    "sweepstakes": "https://www.tcdb.com/Checklist.cfm/sid/112175/1996-Topps---40th-Anniversary-Sweepstakes",
+    "broadway": "https://www.tcdb.com/Checklist.cfm/sid/3862/1996-Topps-Broadway-s-Review",
+    "masters": "https://www.tcdb.com/Checklist.cfm/sid/3868/1996-Topps-Hobby-Masters",
+    "namath": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-",
+    "turf": "https://www.tcdb.com/Checklist.cfm/sid/3874/1996-Topps-Turf-Warriors",
+    "promos": "https://www.tcdb.com/Checklist.cfm/sid/387400/1996-Topps-Promos",
+    "cyber": "https://www.tcdb.com/ViewCard.cfm/sid/3860/cid/10656999/1996-Topps-NNO-Topps-Cyber-Promo",
+    "namathBeckett": "https://marketplace.beckett.com/item/1277/1996-topps-namath-reprints-9-joe-namath-1972_92377460"
+  },
+  "decisions": {
+    "checklist": "440 numbered base, 7 named insert families, 6 promo variants and one standalone Cyber Promo. 591 total. MCB undercounts 40 sweepstakes years; TCDB full list and CardGrader confirm 41. No base parallel; Chrome separate. NNO-year synthetic IDs prevent collision. TCDB and Beckett confirm ten standard Namath reprints, including two printed #100 cards (1969 and 1972); synthetic ID 100-1972 for the second. MCB and CardGrader collapse the duplicate number.",
+    "verification": "Base card numbers and names transcribed from MCB and cross-referenced CardGrader across the complete numbered list. Teams from MCB; independent exhaustive team field audit not completed. 31 RC numbers and all subset bounds crosschecked with CollectionCount. Draft Picks RC flag in variant. Anniversary and Broadway exact subject lists verified against TCDB; sweepstakes all 41; other insert subjects cross-referenced MCB and CardGrader. TCDB direct promo and Cyber detail pages inaccessible; catalog and independent data corroborate but no exhaustive third-source scan review. No player tier or alias edits. Full TCDB Namath checklist subsequently retrieved and verified.",
+    "odds": "11-card hobby foil, 36 packs. Six published hobby odds; original-size Namath and no-print-code promos virtual rates; Cyber estimated. Non-player sweepstakes and promo subjects have no team and no redemption value. Format-specific retail and HTA odds documented but not simulated.",
+    "pricing": "Provisional tier defaults; no price approval or per-card manual book values. Namath insert values uniform across tier to accommodate single subject; estimates only."
+  },
+  "product": {
+    "id": "1996_Topps_Football",
+    "year": 1996,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 11,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "NUMBERED_IDENTITIES_CROSSCHECKED_TEAM_FIELD_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1996-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1996_Topps_Football_Base",
+      "name": "1996 Topps",
+      "kind": "BASE",
+      "expectedCards": 440,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1996-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "anniversary",
+      "id": "1996_Topps_Football_40th_Anniversary_Commemorative",
+      "name": "40th Anniversary Commemorative",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3861/1996-Topps-40th-Anniversary-Commemorative",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3861/1996-Topps-40th-Anniversary-Commemorative",
+        "evidence": "Hobby 1:6; retail 1:4; HTA 1:1.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "Hobby 1:6; retail 1:4; HTA 1:1."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "sweepstakes",
+      "id": "1996_Topps_Football_40th_Anniversary_Sweepstakes",
+      "name": "40th Anniversary Sweepstakes",
+      "kind": "INSERT",
+      "expectedCards": 41,
+      "oddsPerPack": 27,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/112175/1996-Topps---40th-Anniversary-Sweepstakes",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/112175/1996-Topps---40th-Anniversary-Sweepstakes",
+        "evidence": "Hobby 1:27; retail 1:108; HTA 1:72. Collectible only; no virtual redemption benefit assumed.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "Hobby 1:27; retail 1:108; HTA 1:72. Collectible only; no virtual redemption benefit assumed."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.75
+      }
+    },
+    {
+      "key": "broadway",
+      "id": "1996_Topps_Football_Broadways_Review",
+      "name": "Broadway's Review",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3862/1996-Topps-Broadway-s-Review",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3862/1996-Topps-Broadway-s-Review",
+        "evidence": "Hobby 1:12; retail 1:8; special retail 1:6; HTA 1:3.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "Hobby 1:12; retail 1:8; special retail 1:6; HTA 1:3."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "masters",
+      "id": "1996_Topps_Football_Hobby_Masters",
+      "name": "Hobby Masters",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3868/1996-Topps-Hobby-Masters",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3868/1996-Topps-Hobby-Masters",
+        "evidence": "Hobby 1:36; HTA 1:10.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "Hobby 1:36; HTA 1:10."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "namath",
+      "id": "1996_Topps_Football_Joe_Namath_Reprints",
+      "name": "Joe Namath Reprints",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 18,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-Topps-Joe-Namath-Reprints",
+        "evidence": "Hobby 1:18; retail 1:12; HTA 1:5; four per cereal factory set.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "Hobby 1:18; retail 1:12; HTA 1:5; four per cereal factory set."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 1.5,
+        "star1Price": 1.5,
+        "star2Price": 1.5,
+        "star3Price": 1.5,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "namath-original",
+      "id": "1996_Topps_Football_Joe_Namath_Reprint_Original_Size",
+      "name": "Joe Namath Reprint (Original Size)",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 180,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3860/1996-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3860/1996-Topps",
+        "evidence": "One per factory set; estimate one per five hobby boxes for virtual inclusion.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "One per factory set; estimate one per five hobby boxes for virtual inclusion."
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 8,
+        "star1Price": 8,
+        "star2Price": 8,
+        "star3Price": 8,
+        "unlistedStarPrice": 8
+      }
+    },
+    {
+      "key": "turf",
+      "id": "1996_Topps_Football_Turf_Warriors",
+      "name": "Turf Warriors",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3874/1996-Topps-Turf-Warriors",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3874/1996-Topps-Turf-Warriors",
+        "evidence": "Hobby 1:36; retail 1:24; special retail 1:18.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "Hobby 1:36; retail 1:24; special retail 1:18."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 2.5,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 4
+      }
+    },
+    {
+      "key": "promos",
+      "id": "1996_Topps_Football_Promos",
+      "name": "Promos",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/387400/1996-Topps-Promos",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/387400/1996-Topps-Promos",
+        "evidence": "No-print-code promotional samples; estimate one per 240 packs.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "No-print-code promotional samples; estimate one per 240 packs."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "cyber",
+      "id": "1996_Topps_Football_Cyber_Promo",
+      "name": "Topps Cyber Promo",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/3860/cid/10656999/1996-Topps-NNO-Topps-Cyber-Promo",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/3860/cid/10656999/1996-Topps-NNO-Topps-Cyber-Promo",
+        "evidence": "TCDB catalogs a single unnumbered insert; original insertion frequency not found. Conservative 1:240 virtual estimate.",
+        "packFormat": "11-card hobby, 36 packs per box",
+        "estimateMethod": "TCDB catalogs a single unnumbered insert; original insertion frequency not found. Conservative 1:240 virtual estimate."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4,
+        "unlistedStarPrice": 1.5
+      }
+    }
+  ]
+}
