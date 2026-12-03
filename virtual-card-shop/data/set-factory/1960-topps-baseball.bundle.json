@@ -12,13 +12,15 @@
     "paper": "https://online.flippingbook.com/view/811197496/50/",
     "paperSecondary": "https://www.thetoppsarchives.com/2023/09/?m=0",
     "sales": "https://www.tcdb.com/Checklist.cfm/sid/441501/1960-Topps---Salesman-Samples",
-    "salesAdditional": "https://online.flippingbook.com/view/811197496/50/",
+    "salesAdditional": "https://bid.loveofthegameauctions.com/bids/bidplace?itemid=48290",
     "proof": "https://www.tcdb.com/Checklist.cfm/sid/461517/1960-Topps-Proofs",
-    "proofSecondary": "https://www.thetoppsarchives.com/2018/12/all-proof-you-need.html?showComment=1593296964037"
+    "proofSecondary": "https://www.thetoppsarchives.com/2018/12/all-proof-you-need.html?showComment=1593296964037",
+    "albumOffer": "https://bid.loveofthegameauctions.com/bids/bidplace?itemid=48759",
+    "ballot": "https://bid.loveofthegameauctions.com/bids/bidplace?itemid=48253"
   },
   "decisions": {
-    "checklist": "572 consecutive base cards. 66 Series 5 back-stock variations documented in metadata (not separate SKUs); 3 paper premium/ballot inserts; 8 TCDB dealer panels plus 1 auction-documented Mazeroski/Wynn sample (other subject(s) unverified). 3 documented preproduction logo proofs. Exclude separately sold tattoos, Bazooka, Venezuelan and redeemed premiums; paper offer slips are collectibles.",
-    "verification": "Base manually transcribed from Cardboard Connection numbered checklist, cross-checked major ranges/counts, key rookie identities and subset boundaries against T206Cards, PSA, KeyMan and TCDB. Full independent row-by-row comparison, some RC designations, individual coach names, and ninth promotional panel composition remain pending. Team field populated; coach group names follow source. Do not consider all historical fields fully verified. Exact Joe Morgan identity and Bob Miller, Ken Hunt, Hal Smith distinguished. Nine doubtful RC designations withheld pending verification; remaining RC labels from catalog are provisional where no independent confirmation. T206Cards.com CC BY 4.0 factual checklist reference.",
+    "checklist": "572 consecutive base cards. 66 Series 5 back-stock variations documented in metadata (not separate SKUs); 3 paper premium/ballot inserts; 8 TCDB dealer panels plus 1 auction-documented Johnny Antonelli / Bill Mazeroski / Early Wynn sample, independently confirmed from auction lot 225. 3 documented preproduction logo proofs. Exclude separately sold tattoos, Bazooka, Venezuelan and redeemed premiums; paper offer slips are collectibles.",
+    "verification": "Base manually transcribed from Cardboard Connection numbered checklist, cross-checked major ranges/counts, key rookie identities and subset boundaries against T206Cards, PSA, KeyMan and TCDB. Full independent row-by-row comparison, some RC designations, individual coach names remain pending. Team field populated; coach group names follow source. Do not consider all historical fields fully verified. Exact Joe Morgan identity and Bob Miller, Ken Hunt, Hal Smith distinguished. Nine initially uncertain RC labels independently corroborated by T206Cards and restored; other RC labels remain provisional where no individual second-source check performed. Ninth panel composition independently confirmed from auction lot description. T206Cards.com CC BY 4.0 factual checklist reference.",
     "scarcity": "Seven series 110/88/88/88/66/66/66. Flat base pool per collector checklist policy. Series 7 high numbers; series 5 white backs scarcer. Proofs are separate nonpack items, not base variants.",
     "odds": "Six-card nickel wax, 24 packs/box. Three paper inserts documented; no published insertion frequency or format-specific print run. Estimated 1:48 collective paper inserts (one per two boxes, conservative based on rarity and known surviving offer/ballot sales; may be affected by mail-in attrition). Salesman sample virtual-only 1:240; proof virtual-only 1:1200, five times rarer than samples given limited proof distribution. One slot per insert, expected base slots 6-1/48-1/240-1/1200≈5.974. No historical exact odds asserted.",
     "pricing": "Seed six-tier defaults from complete verified comparable vectors; unverified."
@@ -79,7 +81,7 @@
       "oddsResearch": {
         "status": "VCS_ONLY",
         "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441501/1960-Topps---Salesman-Samples",
-        "evidence": "Eight panels cataloged by TCDB and one additional Mazeroski/Wynn sample in Topps anniversary auction.",
+        "evidence": "Eight TCDB panels plus ninth confirmed by auction lot 225, Johnny Antonelli / Bill Mazeroski / Early Wynn.",
         "packFormat": "Six-slot VCS nickel wax model",
         "estimateMethod": "One virtual panel per ten 24-pack boxes, consistent with previous vintage imports.",
         "originalDistribution": "Salesmen's retail advertising panels, not pack issued."
