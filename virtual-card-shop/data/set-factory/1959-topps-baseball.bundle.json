@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1959-topps-baseball-cards-2",
+    "independent": "https://t206cards.com/checklists/1959-topps/",
+    "secondary": "https://baseballcardpedia.com/index.php/1959_Topps",
+    "almanac": "https://www.baseball-almanac.com/baseball_cards/baseball_cards_oneset.php?s=1959top01",
+    "psa": "https://www.psacard.com/articles/articleview/5771/1959-topps-baseball-card-set-bring-pizazz",
+    "tcdb": "https://www.tcdb.com/Inserts.cfm/sid/43/1959-Topps",
+    "sales": "https://www.tcdb.com/Checklist.cfm/sid/10059/1959-",
+    "transfer": "https://www.tcdb.com/Checklist.cfm/sid/238270/1959-Topps-Hot-Iron-Transfers",
+    "archive": "https://www.thetoppsarchives.com/2013/01/hot-hot-hot.html",
+    "beckett": "https://www.beckett.com/baseball/1959/topps/"
+  },
+  "decisions": {
+    "checklist": "572 consecutive base cards, 16 team checklists, 31 Rookie Stars, 10 Baseball Thrills, 22 All-Stars. 14 dealer panels cataloged by TCDB, seven corroborated by BCP. Two felt pennant offer versions. Hot-Iron Transfers withheld because full checklist cannot be retrieved; archive confirms mail-order premiums. Do not mark complete or release until resolved. Venezuelan printing separate product.",
+    "verification": "Transcribed numbered factual card identities and teams from published Cardboard Connection and T206Cards lists, checked all number positions against source excerpts, cross-checked overlapping rows and key rookie tags. Independent exhaustive second-source verification of each row and individual RC designation incomplete; some earlier card issues may alter RC status. Bob Smith #83 requires identity review, no new tier or alias authorized.",
+    "scarcity": "Flat base pool; seven series 110/88/88/88/66/66/66. Series 3 gray/white stock variants and printing/correction metadata. Low and high number premiums noted. No fabricated separate parallel.",
+    "odds": "BaseballCardPedia lists five-card nickel wax, 24 packs per box; Beckett says six cards. Choose five-card wax per BCP and CollectionCount; discrepancy retained. Felt pennant offer 1:48 estimated combined from rare surviving paper premiums, Canadian version included in virtual pool, not a historical odds claim. Dealer panels 1:240 VCS-only. Transfers pending, no invented subjects. Expected base slots 5-1/48-1/240=4.975 if independent insert rolls each consume one slot.",
+    "pricing": "Seed unverified estimates from complete owner-verified references."
+  },
+  "product": {
+    "id": "1959_Topps_Baseball",
+    "year": 1959,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1959-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1959_Topps_Baseball_Base",
+      "name": "1959 Topps",
+      "kind": "BASE",
+      "expectedCards": 572,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1959-topps-baseball-cards-2"
+    },
+    {
+      "key": "offers",
+      "id": "1959_Topps_Baseball_Felt_Pennant_Offers",
+      "name": "Felt Pennant Offers",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/43/1959-Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/43/1959-Topps",
+        "evidence": "TCDB catalogs two paper offer versions. PSA documents the pennant wrapper-redemption promotion. No published insertion rates or channel quantities.",
+        "packFormat": "Five-card nickel wax, 24 packs per box; blended VCS model",
+        "estimateMethod": "One offer per two boxes as conservative virtual estimate based on scarce paper premiums; blends US and Canadian offers, not historical aggregate odds."
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1959_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 14,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10059/1959-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10059/1959-",
+        "evidence": "Fourteen distinct panels cataloged by TCDB; seven corroborated by BaseballCardPedia and Cardboard Connection.",
+        "packFormat": "Five-slot VCS nickel wax model",
+        "estimateMethod": "One virtual panel per ten boxes of 24 packs, consistent with owner policy.",
+        "originalDistribution": "Retailer promotional samples, not pack issued."
+      }
+    }
+  ]
+}
