@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1989-football",
+    "independent": "https://www.cardboardconnection.com/1989-topps-football-cards",
+    "tcdb": "https://www.tcdb.com/ViewSet.cfm/sid/3245/1989-Topps",
+    "tcdbInserts": "https://www.tcdb.com/Inserts.cfm/sid/3245/1989-Topps",
+    "yard": "https://www.tcdb.com/Checklist.cfm/sid/9359/1989-",
+    "singles": "https://www.tcdb.com/Checklist.cfm/sid/9802/1989-Topps-Wax-Box-Bottom-Singles",
+    "panels": "https://www.tcdb.com/Checklist.cfm/sid/254509/1989-Topps-Wax-Box-Bottom-Panels",
+    "panelCrosscheck": "https://api.getwaxroom.com/sports-card-database/football/1989-topps",
+    "variations": "https://www.collectioncount.com/checklists/1989-topps-football/",
+    "beckett": "https://www.beckett.com/football/1989/topps/"
+  },
+  "decisions": {
+    "checklist": "396 base, 24 glossy 1000 Yard Club, 16 lettered cut singles, 4 intact panels; 440 records. Topps Traded separate product. 28 Team Leaders and three checklists remain in base. 132 copyright-back variants and seven Rodney Holman #32 front printings documented, not duplicated as separate pools.",
+    "verification": "Transcribed numbered identities and teams from MyCardBatch; visually compared base list to Cardboard Connection across complete numbering, including alternate names Danny/Daniel Stubbs and John/Jumbo Elliott. All 24 glossy identities crosschecked, all 16 paired singles and four exact panel groupings crosschecked against CardGrader. TCDB catalog confirms three insert families; full panel/singles checklist endpoints blocked, but indexed TCDB excerpts corroborate. 114 MCB rookie flags retained; Beckett reports 92 and CollectionCount 114, not fully reconciled. Full print variant row list and all ten uncorrected error annotations not retrieved. Same-name identities distinguished in metadata; no player tier or alias changes.",
+    "odds": "36 wax packs of 15 base plus one glossy per CollectionCount. Product 16 total slots; virtual box bottom hits may replace base. Cello packs not modeled separately.",
+    "pricing": "Unverified adjacent 1988 and 1987 Topps VCS seed estimates; no manual book values."
+  },
+  "product": {
+    "id": "1989_Topps_Football",
+    "year": 1989,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 16,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "NUMBERED_IDENTITIES_CROSSCHECKED_ROOKIE_VARIANT_METADATA_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1989-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1989_Topps_Football_Base",
+      "name": "1989 Topps",
+      "kind": "BASE",
+      "expectedCards": 396,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1989-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "yard",
+      "id": "1989_Topps_Football_1000_Yard_Club",
+      "name": "1000 Yard Club",
+      "kind": "INSERT",
+      "expectedCards": 24,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9359/1989-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9359/1989-",
+        "evidence": "One glossy insert per wax pack, documented by Cardboard Connection and CollectionCount.",
+        "packFormat": "16 total cards / 36 packs",
+        "estimateMethod": "One glossy insert per wax pack, documented by Cardboard Connection and CollectionCount."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "singles",
+      "id": "1989_Topps_Football_Wax_Box_Bottom_Singles",
+      "name": "Wax Box Bottom Singles",
+      "kind": "INSERT",
+      "expectedCards": 16,
+      "oddsPerPack": 9,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9802/1989-Topps-Wax-Box-Bottom-Singles",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9802/1989-Topps-Wax-Box-Bottom-Singles",
+        "evidence": "Four singles per 36-pack wax box, converted to 1:9 virtual odds.",
+        "packFormat": "16 total cards / 36 packs",
+        "estimateMethod": "Four singles per 36-pack wax box, converted to 1:9 virtual odds."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "panels",
+      "id": "1989_Topps_Football_Wax_Box_Bottom_Panels",
+      "name": "Wax Box Bottom Panels",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/254509/1989-Topps-Wax-Box-Bottom-Panels",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/254509/1989-Topps-Wax-Box-Bottom-Panels",
+        "evidence": "One intact panel per box, converted to 1:36. Alternate physical forms modeled as independent virtual pools, not historical collation.",
+        "packFormat": "16 total cards / 36 packs",
+        "estimateMethod": "One intact panel per box, converted to 1:36. Alternate physical forms modeled as independent virtual pools, not historical collation."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 4
+      }
+    }
+  ]
+}
