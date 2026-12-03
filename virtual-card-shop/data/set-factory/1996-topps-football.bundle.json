@@ -13,14 +13,15 @@
     "sweepstakes": "https://www.tcdb.com/Checklist.cfm/sid/112175/1996-Topps---40th-Anniversary-Sweepstakes",
     "broadway": "https://www.tcdb.com/Checklist.cfm/sid/3862/1996-Topps-Broadway-s-Review",
     "masters": "https://www.tcdb.com/Checklist.cfm/sid/3868/1996-Topps-Hobby-Masters",
-    "namath": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-Topps-Joe-Namath-Reprints",
+    "namath": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-",
     "turf": "https://www.tcdb.com/Checklist.cfm/sid/3874/1996-Topps-Turf-Warriors",
     "promos": "https://www.tcdb.com/Checklist.cfm/sid/387400/1996-Topps-Promos",
-    "cyber": "https://www.tcdb.com/ViewCard.cfm/sid/3860/cid/10656999/1996-Topps-NNO-Topps-Cyber-Promo"
+    "cyber": "https://www.tcdb.com/ViewCard.cfm/sid/3860/cid/10656999/1996-Topps-NNO-Topps-Cyber-Promo",
+    "namathBeckett": "https://marketplace.beckett.com/item/1277/1996-topps-namath-reprints-9-joe-namath-1972_92377460"
   },
   "decisions": {
-    "checklist": "440 numbered base, 7 named insert families, 6 promo variants and one standalone Cyber Promo. 590 total. MCB undercounts 40 sweepstakes years; TCDB full list and CardGrader confirm 41. No base parallel; Chrome separate. NNO-year synthetic IDs prevent collision.",
-    "verification": "Base card numbers and names transcribed from MCB and cross-referenced CardGrader across the complete numbered list. Teams from MCB; independent exhaustive team field audit not completed. 31 RC numbers and all subset bounds crosschecked with CollectionCount. Draft Picks RC flag in variant. Anniversary and Broadway exact subject lists verified against TCDB; sweepstakes all 41; other insert subjects cross-referenced MCB and CardGrader. TCDB direct promo, Namath and Cyber detail pages inaccessible; catalog and independent data corroborate but no exhaustive third-source scan review. No player tier or alias edits.",
+    "checklist": "440 numbered base, 7 named insert families, 6 promo variants and one standalone Cyber Promo. 591 total. MCB undercounts 40 sweepstakes years; TCDB full list and CardGrader confirm 41. No base parallel; Chrome separate. NNO-year synthetic IDs prevent collision. TCDB and Beckett confirm ten standard Namath reprints, including two printed #100 cards (1969 and 1972); synthetic ID 100-1972 for the second. MCB and CardGrader collapse the duplicate number.",
+    "verification": "Base card numbers and names transcribed from MCB and cross-referenced CardGrader across the complete numbered list. Teams from MCB; independent exhaustive team field audit not completed. 31 RC numbers and all subset bounds crosschecked with CollectionCount. Draft Picks RC flag in variant. Anniversary and Broadway exact subject lists verified against TCDB; sweepstakes all 41; other insert subjects cross-referenced MCB and CardGrader. TCDB direct promo and Cyber detail pages inaccessible; catalog and independent data corroborate but no exhaustive third-source scan review. No player tier or alias edits. Full TCDB Namath checklist subsequently retrieved and verified.",
     "odds": "11-card hobby foil, 36 packs. Six published hobby odds; original-size Namath and no-print-code promos virtual rates; Cyber estimated. Non-player sweepstakes and promo subjects have no team and no redemption value. Format-specific retail and HTA odds documented but not simulated.",
     "pricing": "Provisional tier defaults; no price approval or per-card manual book values. Namath insert values uniform across tier to accommodate single subject; estimates only."
   },
@@ -162,9 +163,9 @@
       "id": "1996_Topps_Football_Joe_Namath_Reprints",
       "name": "Joe Namath Reprints",
       "kind": "INSERT",
-      "expectedCards": 9,
+      "expectedCards": 10,
       "oddsPerPack": 18,
-      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-Topps-Joe-Namath-Reprints",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-",
       "oddsResearch": {
         "status": "PUBLISHED",
         "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3873/1996-Topps-Joe-Namath-Reprints",
