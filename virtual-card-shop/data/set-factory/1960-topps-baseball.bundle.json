@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1960-topps-baseball-cards-2",
+    "independent": "https://t206cards.com/checklists/1960-topps/",
+    "secondary": "https://keymancollectibles.com/baseballcards/1960toppsbaseballcardchecklist.htm",
+    "almanac": "https://www.baseball-almanac.com/baseball_cards/baseball_cards_oneset.php?s=1960top01",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/47/1960-Topps",
+    "packFormat": "https://baseballcardpedia.com/index.php/1960_Topps",
+    "rookies": "https://www.psacard.com/articles/articleview/4553/collecting-1960-topps-baseball-card-set",
+    "paper": "https://online.flippingbook.com/view/811197496/50/",
+    "paperSecondary": "https://www.thetoppsarchives.com/2023/09/?m=0",
+    "sales": "https://www.tcdb.com/Checklist.cfm/sid/441501/1960-Topps---Salesman-Samples",
+    "salesAdditional": "https://online.flippingbook.com/view/811197496/50/",
+    "proof": "https://www.tcdb.com/Checklist.cfm/sid/461517/1960-Topps-Proofs",
+    "proofSecondary": "https://www.thetoppsarchives.com/2018/12/all-proof-you-need.html?showComment=1593296964037"
+  },
+  "decisions": {
+    "checklist": "572 consecutive base cards. 66 Series 5 back-stock variations documented in metadata (not separate SKUs); 3 paper premium/ballot inserts; 8 TCDB dealer panels plus 1 auction-documented Mazeroski/Wynn sample (other subject(s) unverified). 3 documented preproduction logo proofs. Exclude separately sold tattoos, Bazooka, Venezuelan and redeemed premiums; paper offer slips are collectibles.",
+    "verification": "Base manually transcribed from Cardboard Connection numbered checklist, cross-checked major ranges/counts, key rookie identities and subset boundaries against T206Cards, PSA, KeyMan and TCDB. Full independent row-by-row comparison, some RC designations, individual coach names, and ninth promotional panel composition remain pending. Team field populated; coach group names follow source. Do not consider all historical fields fully verified. Exact Joe Morgan identity and Bob Miller, Ken Hunt, Hal Smith distinguished. Nine doubtful RC designations withheld pending verification; remaining RC labels from catalog are provisional where no independent confirmation. T206Cards.com CC BY 4.0 factual checklist reference.",
+    "scarcity": "Seven series 110/88/88/88/66/66/66. Flat base pool per collector checklist policy. Series 7 high numbers; series 5 white backs scarcer. Proofs are separate nonpack items, not base variants.",
+    "odds": "Six-card nickel wax, 24 packs/box. Three paper inserts documented; no published insertion frequency or format-specific print run. Estimated 1:48 collective paper inserts (one per two boxes, conservative based on rarity and known surviving offer/ballot sales; may be affected by mail-in attrition). Salesman sample virtual-only 1:240; proof virtual-only 1:1200, five times rarer than samples given limited proof distribution. One slot per insert, expected base slots 6-1/48-1/240-1/1200≈5.974. No historical exact odds asserted.",
+    "pricing": "Seed six-tier defaults from complete verified comparable vectors; unverified."
+  },
+  "product": {
+    "id": "1960_Topps_Baseball",
+    "year": 1960,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 6,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1960-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1960_Topps_Baseball_Base",
+      "name": "1960 Topps",
+      "kind": "BASE",
+      "expectedCards": 572,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1960-topps-baseball-cards-2"
+    },
+    {
+      "key": "paper",
+      "id": "1960_Topps_Baseball_Paper_Inserts",
+      "name": "Paper Inserts",
+      "kind": "INSERT",
+      "expectedCards": 3,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://online.flippingbook.com/view/811197496/50/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://online.flippingbook.com/view/811197496/50/",
+        "evidence": "Topps anniversary auction catalog documents three distinct paper pack inserts; PSA confirms ballot and wax offer. Exact original odds and channel volumes unknown.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "One paper insert per two boxes in VCS; conservative estimate based on scarce surviving paper premiums and ballot. No actual distribution rate established."
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1960_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441501/1960-Topps---Salesman-Samples",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441501/1960-Topps---Salesman-Samples",
+        "evidence": "Eight panels cataloged by TCDB and one additional Mazeroski/Wynn sample in Topps anniversary auction.",
+        "packFormat": "Six-slot VCS nickel wax model",
+        "estimateMethod": "One virtual panel per ten 24-pack boxes, consistent with previous vintage imports.",
+        "originalDistribution": "Salesmen's retail advertising panels, not pack issued."
+      }
+    },
+    {
+      "key": "proofs",
+      "id": "1960_Topps_Baseball_Proofs",
+      "name": "Proofs",
+      "kind": "INSERT",
+      "expectedCards": 3,
+      "oddsPerPack": 1200,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/461517/1960-Topps-Proofs",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/461517/1960-Topps-Proofs",
+        "evidence": "TCDB catalogs three preproduction team-logo proofs; Topps Archives confirms proof-sheet origins, not pack variations.",
+        "packFormat": "Six-slot VCS nickel wax model",
+        "estimateMethod": "One proof per 50 boxes, five times rarer than dealer samples; virtual policy estimate.",
+        "originalDistribution": "Preproduction proof sheets, not ordinary retail pack distribution."
+      }
+    }
+  ]
+}
