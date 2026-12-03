@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1962-topps-baseball-cards-2",
+    "secondary": "https://baseballcardpedia.com/index.php/1962_Topps",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/55/1962-Topps",
+    "independent": "https://www.baseball-almanac.com/baseball_cards/baseball_cards_oneset.php?s=1962top01",
+    "variations": "https://t206cards.com/checklists/1962-topps/",
+    "rookies": "https://www.psacard.com/articles/articleview/4374/psa-set-registry-grainy-gems-look-1962-topps-baseball-card",
+    "rookieParade": "https://www.tcdb.com/Notes.cfm/sid/55/1962-Topps?Note=RP",
+    "stamps": "https://www.tcdb.com/Checklist.cfm/sid/10093/1962-Topps-Stamps",
+    "sales": "https://www.tcdb.com/Checklist.cfm/sid/58103/1962-",
+    "packFormat": "https://www.sportscollectorsdaily.com/vintage-pack-facts-1962-topps-baseball/",
+    "separateBucks": "https://www.tcdb.com/Checklist.cfm/sid/58011/1962-Topps-Baseball-Bucks",
+    "independentChecklist": "https://keymancollectibles.com/baseballcards/1962toppsbaseballcardchecklist.htm",
+    "stampVerification": "https://keymancollectibles.com/baseballcards/1962toppsstampsinsertchecklist.htm",
+    "distinctMiller": "https://www.sportscollectorsdaily.com/1962-topps-baseball-stamp-connections-part-3/"
+  },
+  "decisions": {
+    "checklist": "598 conventional numbered base entries plus two distinct Hal Reniff #139 misnumbered pose cards (139a/b); Ruth #139 retained under 139. Other printing and pose variations metadata only. 201 individual stamps (200 standard subjects plus Roy Sievers Kansas City error), nine TCDB-documented advertising panels. Seven panels corroborated by BCP. Stamp panels not duplicated as a second checklist; model individual stamps, not panel pairings; separately sold album is not a card. Exclude separately packaged Baseball Bucks and Venezuelan issue.",
+    "verification": "Transcribed full numbered checklist and stamp team groupings from Cardboard Connection; independently checked major subsets, key rookie subjects, advertising panel list and #139 numbering against BaseballCardPedia, TCDB, PSA, Baseball Almanac, T206Cards. Base row-by-row independent second-source verification, disputed individual rookie status and some exact historical team affiliations are not yet complete. RC suffixes provisional where catalog disagreement remains; do not confuse structural completeness with independent historical verification. KeyMan cross-check used for checklist identity, RC discrepancies, stamp count and error variant; Bob L. Miller #293 and Bob G. Miller #572 explicitly separated. 18 team cards present in source numbered list, not 20. Team field is populated, but independently verifying every historical affiliation and individual RC remains outstanding.",
+    "scarcity": "Flat base pool; seven print series, green-tint second series print variants, cataloged high-series short prints retained in metadata. Distinct misnumbered Reniff poses represented as base IDs 139a and 139b per 600-card catalog convention; 598 conventional count preserved in notes.",
+    "odds": "Five-card nickel wax 24 packs/box. One two-stamp panel per specially marked wax; sources describe mid-series insertion but no exact all-series volumes. Estimate one individual stamp in every two VCS packs assuming three middle series of seven and equal volume, rounded 7/3 to 2; historical pair collapsed to one slot. Dealer panels 1:240 virtual-only, consistent with owner policy. No invented exact historical aggregate odds.",
+    "pricing": "Seed tier defaults from owner-verified references, unverified until review."
+  },
+  "product": {
+    "id": "1962_Topps_Baseball",
+    "year": 1962,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1962-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1962_Topps_Baseball_Base",
+      "name": "1962 Topps",
+      "kind": "BASE",
+      "expectedCards": 600,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1962-topps-baseball-cards-2"
+    },
+    {
+      "key": "stamps",
+      "id": "1962_Topps_Baseball_Stamps",
+      "name": "Stamps",
+      "kind": "INSERT",
+      "expectedCards": 201,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10093/1962-Topps-Stamps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1962_Topps",
+        "evidence": "BaseballCardPedia reports two-stamp panels in specially marked mid-series nickel wax packs; TCDB and Cardboard Connection confirm panel format. Aggregate distribution unknown.",
+        "packFormat": "Five-card nickel wax, 24 packs per box; VCS individual stamp slot",
+        "estimateMethod": "Assume three middle series of seven and equal pack volumes; 3/7 rounds to 1:2 probability of a stamp slot. Historical pair represented as one virtual stamp."
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1962_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/58103/1962-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/58103/1962-",
+        "evidence": "TCDB catalogs nine retailer advertising panels; seven corroborated by BaseballCardPedia. Not pack-distributed.",
+        "packFormat": "Five-slot VCS nickel wax model",
+        "estimateMethod": "One virtual panel per ten boxes of 24 packs, consistent with prior vintage sample policy.",
+        "originalDistribution": "Promotional panels supplied to salesmen to solicit retailer orders."
+      }
+    }
+  ]
+}
