@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1995-football",
+    "independent": "https://www.collectioncount.com/checklists/1995-topps-football/",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3615/1995-Topps",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+    "mystery": "https://www.tcdb.com/Checklist.cfm/sid/3620/1995-Topps---Mystery-Finest",
+    "mysteryRefractors": "https://www.tcdb.com/Checklist.cfm/sid/34028/1995-Topps---Mystery-Finest-Refractors",
+    "panthers": "https://www.beckett.com/football/1995/topps-factory-panthers/",
+    "jaguars": "https://www.psacard.com/psasetregistry/football/company-sets/1995-topps-jaguars-inaugural/setrevisions/53547",
+    "pack1": "https://www.midwestcards.com/products/1995-topps-series-1-football-hobby-pack",
+    "pack2": "https://www.midwestcards.com/products/1995-topps-series-2-football-hobby-pack",
+    "box": "https://www.steelcitycollectibles.com/i/1995-topps-series-2-football-hobby-box"
+  },
+  "decisions": {
+    "checklist": "1711 cards, 20 pools, all TCDB 13 insert and 6 parallel families plus base. 468 base incl 436b Ellis Johnson printed 436. Hit List #123 instead of #17. Both 468-card factory parallels and 15-card stamped Power Booster sets. Mystery 27 unnumbered subjects each, synthetic NNO-name keys.",
+    "verification": "Base and most numbered inserts transcribed from MCB; TCDB and CollectionCount confirm scope, subset bounds, same-name traps, 42 RC count, error numbering. Exact Mystery Finest and refractor subjects confirmed from full TCDB lists. Factory parallel full counts corroborated by TCDB, Beckett, PSA, parent-derived; full independent row-by-row audit of all base and numbered insert fields not completed. Factory checklist stamp physical status disputed by CollectionCount UI; included to honor TCDB 468 count. No player tier changes.",
+    "odds": "Unified pack model, 13 cards (S1 13, S2 12), 36 packs. Series weights 248/468 and 220/468; odds rounded nearest integer. Retail exclusives included virtually. Factory estimates are not historical pack odds. TCDB chosen over retailer summary on Hit List and Mystery Refractors discrepancies. Factory redemption collectible only.",
+    "pricing": "Provisional tier estimates anchored to neighboring products; no individual book values or price approval."
+  },
+  "product": {
+    "id": "1995_Topps_Football",
+    "year": 1995,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 13,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_AND_MYSTERY_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1995-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1995_Topps_Football_Base",
+      "name": "1995 Topps",
+      "kind": "BASE",
+      "expectedCards": 468,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "panthers",
+      "id": "1995_Topps_Football_Carolina_Panthers",
+      "name": "Carolina Panthers Inaugural Season",
+      "kind": "INSERT",
+      "expectedCards": 468,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "4000 complete stamped sets; virtual 1:8 per pool.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "4000 complete stamped sets; virtual 1:8 per pool."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 3,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "jaguars",
+      "id": "1995_Topps_Football_Jacksonville_Jaguars",
+      "name": "Jacksonville Jaguars Inaugural Season",
+      "kind": "INSERT",
+      "expectedCards": 468,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "4000 complete stamped sets; virtual 1:8 per pool.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "4000 complete stamped sets; virtual 1:8 per pool."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 3,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "yard",
+      "id": "1995_Topps_Football_Yard_Club_Power_Boosters",
+      "name": "1000/3000 Yard Club Power Boosters",
+      "kind": "INSERT",
+      "expectedCards": 41,
+      "oddsPerPack": 68,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:36 S1 hobby, weight 248/468 -> 1:68.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:36 S1 hobby, weight 248/468 -> 1:68."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "panthers-power",
+      "id": "1995_Topps_Football_Carolina_Panthers_Power_Boosters",
+      "name": "Carolina Panthers Power Boosters",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 77,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:36 S2 hobby, weight 220/468 -> 1:77.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:36 S2 hobby, weight 220/468 -> 1:77."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "jaguars-power",
+      "id": "1995_Topps_Football_Jacksonville_Jaguars_Power_Boosters",
+      "name": "Jacksonville Jaguars Power Boosters",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 77,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:36 S2 hobby, weight 220/468 -> 1:77.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:36 S2 hobby, weight 220/468 -> 1:77."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "panthers-factory",
+      "id": "1995_Topps_Football_Carolina_Panthers_Factory_Power_Boosters",
+      "name": "Carolina Panthers Power Boosters (Factory Set)",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 180,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "Five per 4000 stamped factory sets; virtual 1:180.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "Five per 4000 stamped factory sets; virtual 1:180."
+      },
+      "pricingDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 5,
+        "star1Price": 10,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 7
+      }
+    },
+    {
+      "key": "jaguars-factory",
+      "id": "1995_Topps_Football_Jacksonville_Jaguars_Factory_Power_Boosters",
+      "name": "Jacksonville Jaguars Power Boosters (Factory Set)",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 180,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "Five per 4000 stamped factory sets; virtual 1:180.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "Five per 4000 stamped factory sets; virtual 1:180."
+      },
+      "pricingDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 5,
+        "star1Price": 10,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 7
+      }
+    },
+    {
+      "key": "air",
+      "id": "1995_Topps_Football_Air_Raid",
+      "name": "Air Raid",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 51,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:24 S2 retail, weight 220/468 -> 1:51 virtual retail inclusion.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:24 S2 retail, weight 220/468 -> 1:51 virtual retail inclusion."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 3,
+        "star2Price": 5,
+        "star3Price": 8,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "all-pro",
+      "id": "1995_Topps_Football_All_Pros",
+      "name": "All-Pros",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 17,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:8 S2 hobby -> 1:17.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:8 S2 hobby -> 1:17."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "finest",
+      "id": "1995_Topps_Football_Finest_Boosters",
+      "name": "Finest Boosters",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 77,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:36 S2 hobby -> 1:77.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:36 S2 hobby -> 1:77."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "finest-ref",
+      "id": "1995_Topps_Football_Finest_Boosters_Refractors",
+      "name": "Finest Boosters Refractors",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 77,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "TCDB 1:36 S2 hobby -> 1:77; retail 1:432.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "TCDB 1:36 S2 hobby -> 1:77; retail 1:432."
+      },
+      "pricingDefaults": {
+        "commonPrice": 6,
+        "semiStarPrice": 10,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 100,
+        "unlistedStarPrice": 15
+      }
+    },
+    {
+      "key": "florida",
+      "id": "1995_Topps_Football_Florida_Hotbed",
+      "name": "Florida Hotbed",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:1 special S2 retail -> 1:2 virtual blend.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:1 special S2 retail -> 1:2 virtual blend."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "hit",
+      "id": "1995_Topps_Football_Hit_List",
+      "name": "Hit List",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "TCDB 1:4 S1 -> 1:8; Midwest listing says 1:6, discrepancy recorded.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "TCDB 1:4 S1 -> 1:8; Midwest listing says 1:6, discrepancy recorded."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "mystery",
+      "id": "1995_Topps_Football_Mystery_Finest",
+      "name": "Mystery Finest",
+      "kind": "INSERT",
+      "expectedCards": 27,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:36 hobby both series.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:36 hobby both series."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 10,
+        "star3Price": 15,
+        "unlistedStarPrice": 5
+      }
+    },
+    {
+      "key": "mystery-ref",
+      "id": "1995_Topps_Football_Mystery_Finest_Refractors",
+      "name": "Mystery Finest Refractors",
+      "kind": "INSERT",
+      "expectedCards": 27,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:360 hobby both series per TCDB; retailer description differs.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:360 hobby both series per TCDB; retailer description differs."
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 15,
+        "star1Price": 40,
+        "star2Price": 80,
+        "star3Price": 150,
+        "unlistedStarPrice": 20
+      }
+    },
+    {
+      "key": "redemption",
+      "id": "1995_Topps_Football_Mystery_Finest_Refractors_Redemption",
+      "name": "Mystery Finest Refractors Redemption",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 1980,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:1980 packs; collectible without redemption reward.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:1980 packs; collectible without redemption reward."
+      },
+      "pricingDefaults": {
+        "commonPrice": 20,
+        "semiStarPrice": 20,
+        "star1Price": 20,
+        "star2Price": 20,
+        "star3Price": 20,
+        "unlistedStarPrice": 20
+      }
+    },
+    {
+      "key": "profiles",
+      "id": "1995_Topps_Football_Profiles",
+      "name": "ProFiles by Steve Young",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 26,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:12 S2 hobby -> 1:26.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:12 S2 hobby -> 1:26."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 3,
+        "star2Price": 5,
+        "star3Price": 8,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "soph",
+      "id": "1995_Topps_Football_Sensational_Sophomores",
+      "name": "Sensational Sophomores",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 45,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:24 S1 retail -> 1:45 virtual retail inclusion.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:24 S1 retail -> 1:45 virtual retail inclusion."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "yester",
+      "id": "1995_Topps_Football_Yesteryear",
+      "name": "Yesteryear",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 136,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3615/1995-Topps",
+        "evidence": "1:72 S1 hobby -> 1:136.",
+        "packFormat": "Unified 13 cards / 36 packs",
+        "estimateMethod": "1:72 S1 hobby -> 1:136."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    }
+  ]
+}
