@@ -8,11 +8,12 @@
     "Beckett": "https://www.beckett.com/football/1993/ultra/",
     "BeckettIrvin": "https://www.beckett.com/football/1993/ultra-michael-irvin/",
     "Dealer": "https://bbcexchange.com/products/1993-fleer-ultra-football-complete-set-w-inserts-500-nm-mt-mt",
-    "LeagueLeadersValues": "https://www.sportscardspro.com/console/football-cards-1993-ultra-league-leaders"
+    "LeagueLeadersValues": "https://www.sportscardspro.com/console/football-cards-1993-ultra-league-leaders",
+    "TCDBRookies": "https://www.tcdb.com/Rookies.cfm/sid/3375/1993-Ultra"
   },
   "decisions": {
     "checklist": "500 numbered base cards and seven TCDB insert families; 572 total MCB records. Five physical checklists #496–500; #500 teamless as cataloged. No fabricated parallels.",
-    "verification": "All numbered entries transcribed from MCB full checklist, contiguous numbering and source count validated. TCDB and Beckett corroborate base count and seven insert groups; select individual insert checklists independently checked. Not an exhaustive independent row-by-row comparison; some TCDB endpoints inaccessible. Rookie count MCB 68 vs Beckett 66; preserve source designation pending discrepancy review. Mark Carrier Chicago Bears safety vs Cleveland Browns receiver follow existing VCS printed-name convention; no new tier/alias changes.",
+    "verification": "All numbered entries transcribed from MCB full checklist, contiguous numbering and source count validated. TCDB and Beckett corroborate base count and seven insert groups; select individual insert checklists independently checked. Not an exhaustive independent row-by-row comparison; some TCDB endpoints inaccessible. All 68 MCB rookie numbers exactly match TCDB's complete 68-card RC list. Beckett reports 66 without identifying differences; retain independently corroborated 68. Mark Carrier Chicago Bears safety vs Cleveland Browns receiver follow existing VCS printed-name convention; no new tier/alias changes.",
     "odds": "14 standard retail cards and 36 packs/box, 19-card jumbo historical alternative. Irvin #1–10 published 1:12; #11–12 added to blended VCS pool. Other odds estimated from adjacent VCS runs and distribution evidence, jumbo-only stars virtualized per owner policy.",
     "pricing": "Seed base and award pricing from owner-verified 1992 reference; other inserts adjacent-year estimates. No manual values or verified pricing flags."
   },
@@ -29,7 +30,7 @@
   },
   "review": {
     "checklists": "COUNTS_VERIFIED_ROW_AUDIT_PENDING",
-    "rookies": "MCB_68_BECKETT_66_REVIEW",
+    "rookies": "MCB_TCDB_68_EXACT_NUMBER_MATCH_BECKETT_66_COUNT_DISCREPANCY",
     "cardImages": "PENDING",
     "packArt": "PENDING",
     "pricing": "PENDING",
