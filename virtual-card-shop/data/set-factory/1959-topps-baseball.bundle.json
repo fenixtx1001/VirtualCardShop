@@ -11,13 +11,17 @@
     "sales": "https://www.tcdb.com/Checklist.cfm/sid/10059/1959-",
     "transfer": "https://www.tcdb.com/Checklist.cfm/sid/238270/1959-Topps-Hot-Iron-Transfers",
     "archive": "https://www.thetoppsarchives.com/2013/01/hot-hot-hot.html",
-    "beckett": "https://www.beckett.com/baseball/1959/topps/"
+    "beckett": "https://www.beckett.com/baseball/1959/topps/",
+    "packEvidence": "https://www.sportscollectorsdaily.com/vintage-pack-facts-1959-topps-baseball/",
+    "bobMiller": "https://www.psacard.com/cardfacts/baseball-cards/1959-topps/bob-miller-379/27038",
+    "bobSmith": "https://www.tcdb.com/Person.cfm/pid/5457/Bob-Smith",
+    "rookieTCDB": "https://www.tcdb.com/Rookies.cfm/sid/43/1959-Topps"
   },
   "decisions": {
     "checklist": "572 consecutive base cards, 16 team checklists, 31 Rookie Stars, 10 Baseball Thrills, 22 All-Stars. 14 dealer panels cataloged by TCDB, seven corroborated by BCP. Two felt pennant offer versions. Hot-Iron Transfers withheld because full checklist cannot be retrieved; archive confirms mail-order premiums. Do not mark complete or release until resolved. Venezuelan printing separate product.",
-    "verification": "Transcribed numbered factual card identities and teams from published Cardboard Connection and T206Cards lists, checked all number positions against source excerpts, cross-checked overlapping rows and key rookie tags. Independent exhaustive second-source verification of each row and individual RC designation incomplete; some earlier card issues may alter RC status. Bob Smith #83 requires identity review, no new tier or alias authorized.",
+    "verification": "Transcribed numbered factual card identities and teams from published Cardboard Connection and T206Cards lists, checked all number positions against source excerpts, cross-checked overlapping rows and key rookie tags. Independent exhaustive second-source verification of each row and individual RC designation incomplete; some earlier card issues may alter RC status. Bob Gilchrist Smith #83 and Bob John Miller #379 verified with individual catalog identity references; display names disambiguated. No new tier or alias authorized.",
     "scarcity": "Flat base pool; seven series 110/88/88/88/66/66/66. Series 3 gray/white stock variants and printing/correction metadata. Low and high number premiums noted. No fabricated separate parallel.",
-    "odds": "BaseballCardPedia lists five-card nickel wax, 24 packs per box; Beckett says six cards. Choose five-card wax per BCP and CollectionCount; discrepancy retained. Felt pennant offer 1:48 estimated combined from rare surviving paper premiums, Canadian version included in virtual pool, not a historical odds claim. Dealer panels 1:240 VCS-only. Transfers pending, no invented subjects. Expected base slots 5-1/48-1/240=4.975 if independent insert rolls each consume one slot.",
+    "odds": "BaseballCardPedia lists five-card nickel wax, 24 packs per box; Beckett says six cards. Choose five-card wax per BCP, Sports Collectors Daily and CollectionCount; discrepancy retained. Felt pennant offer 1:48 estimated combined from rare surviving paper premiums, Canadian version included in virtual pool, not a historical odds claim. Dealer panels 1:240 VCS-only. Transfers pending, no invented subjects. Expected base slots 5-1/48-1/240=4.975 if independent insert rolls each consume one slot.",
     "pricing": "Seed unverified estimates from complete owner-verified references."
   },
   "product": {
@@ -36,7 +40,8 @@
     "packImage": "PENDING",
     "cardImages": "PENDING",
     "pricing": "PENDING",
-    "release": "DRAFT"
+    "release": "DRAFT",
+    "historicalChecklist": "PENDING_HOT_IRON_TRANSFERS"
   },
   "cardsFile": "1959-topps-baseball.cards.csv",
   "productSets": [
