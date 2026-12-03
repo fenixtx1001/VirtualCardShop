@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1964-topps-baseball-cards-2",
+    "secondary": "https://baseballcardpedia.com/index.php/1964_Topps",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/61/1964-Topps",
+    "independent": "https://t206cards.com/checklists/1964-topps/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/61/1964-Topps",
+    "coins": "https://www.tcdb.com/Checklist.cfm/sid/58056/1964-",
+    "sales": "https://www.tcdb.com/Gallery.cfm/sid/441504/1964-Topps---Salesman-Samples",
+    "salesSecondary": "https://lifetimetopps.wordpress.com/2013/04/",
+    "packFormat": "https://lifetimetopps.wordpress.com/2013/03/11/a-look-back-at-1964-topps/"
+  },
+  "decisions": {
+    "checklist": "587 numbered base slots and 164 numbered coins, plus eight distinct known salesman panels (six listed by BaseballCardPedia and Beckett/Lifetime Topps; TCDB documents four, two of which overlap). Base #4 and #517 variations and coin #131/#161/#162 variants are retained in metadata, not separate SKUs. Other separately distributed products (Giants, Stand-Ups, Venezuelan, Bazooka, Photo Tattoos) excluded.",
+    "verification": "Transcribed numbered base and coins from Cardboard Connection; counts, series, subset counts, main rookies and variations cross-checked against TCDB, BaseballCardPedia and T206Cards. Panel compositions reconciled against TCDB, BaseballCardPedia and Lifetime Topps. Exhaustive independent second-source individual team/name/RC comparison not completed; rookie tags are reviewable. Multi-subject panel metadata uses original front subjects; back sample is not a separate subject.",
+    "scarcity": "Flat base pool; preserve original series 1–7; 371–522 semi-high and 523–587 high; no invented individual short-print flags.",
+    "odds": "Five-card nickel wax, 24 packs/box. Historical coins 1 per eligible marked wax in series 3–5, 2 per cello. Equal series volume assumption 3/7 ~ 1:2 blended whole-product virtual chance. Coin consumes one VCS slot (historically extra); dealer sample 1:240 virtual-only per owner policy. No exact historical aggregate rate published.",
+    "pricing": "Seed six-tier defaults from owner-verified reference sets; leave unverified."
+  },
+  "product": {
+    "id": "1964_Topps_Baseball",
+    "year": 1964,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1964-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1964_Topps_Baseball_Base",
+      "name": "1964 Topps",
+      "kind": "BASE",
+      "expectedCards": 587,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1964-topps-baseball-cards-2"
+    },
+    {
+      "key": "coins",
+      "id": "1964_Topps_Baseball_Coins",
+      "name": "Coins",
+      "kind": "INSERT",
+      "expectedCards": 164,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/58056/1964-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/58056/1964-",
+        "evidence": "TCDB reports one coin per five-cent wax pack in series 3–5; two coins per ten-cent cello. No overall pack volume by series published.",
+        "packFormat": "Five-card nickel wax, 24 packs per box",
+        "estimateMethod": "Equal volumes across seven series: three eligible series out of seven; round 7/3 to nearest positive integer denominator 2."
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1964_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 8,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Gallery.cfm/sid/441504/1964-Topps---Salesman-Samples",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Gallery.cfm/sid/441504/1964-Topps---Salesman-Samples",
+        "evidence": "Eight known unique dealer panel compositions across Beckett/Lifetime Topps, BaseballCardPedia and TCDB, originally distributed to retailers.",
+        "packFormat": "VCS five-slot wax model",
+        "estimateMethod": "One virtual sample per ten 24-pack boxes; policy estimate rather than physical odds.",
+        "originalDistribution": "Three-card promotional panels used by salesmen to solicit retailer orders."
+      }
+    }
+  ]
+}
