@@ -48,6 +48,10 @@ export const PLAYER_TIER_ALIASES: readonly PlayerTierAlias[] = Object.freeze([
   {"sport":"Baseball","alias":"bob lillis","canonicalName":"Bob Lillis MGR","normalizedName":"bob lillis mgr","targetId":4399},
   // Owner-approved 1964 Topps spelling reconciliation.
   {"sport":"Baseball","alias":"tony la russa","canonicalName":"Tony LaRussa","normalizedName":"tony larussa","targetId":5273},
+  // Owner-approved Batch 012, 1963 Topps Baseball.
+  {"sport":"Baseball","alias":"charley james","canonicalName":"Charlie James","normalizedName":"charlie james","targetId":311903},
+  {"sport":"Baseball","alias":"jim lemon","canonicalName":"Jim Lemon MGR","normalizedName":"jim lemon mgr","targetId":275269},
+  {"sport":"Baseball","alias":"billy gardner","canonicalName":"Billy Gardner MGR","normalizedName":"billy gardner mgr","targetId":4511},
 ]);
 const key = (sport: string, name: string) => sport.trim() + "::" + name;
 
