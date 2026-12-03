@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://t206cards.com/checklists/1958-topps/",
+    "independent": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+    "tcdb": "https://www.tcdb.com/ViewSet.cfm/sid/40/1958-Topps",
+    "psa": "https://www.psacard.com/articles/articleview/9298/psa-set-registry-collecting-1958-topps-baseball-card-about-maris-musial-moving-teams",
+    "bcp": "https://www.baseballcardpedia.com/index.php/1958_Topps",
+    "felt": "https://www.tcdb.com/Checklist.cfm/sid/377331/1958-Topps-Felt-Team-Emblems-BF113-",
+    "feltEvidence": "https://keymancollectibles.com/miscellaneous/bazookatoppsfelts.htm",
+    "sales": "https://www.tcdb.com/Checklist.cfm/sid/441500/1958-Topps-Salesman-Samples",
+    "salesIndependent": "https://www.sportscardspro.com/console/baseball-cards-1958-topps-salesman-panel",
+    "smith": "https://t206cards.com/checklists/1958-topps/bob-smith-226",
+    "smith2": "https://nitacrystal.blogspot.com/2012/04/now-pitching-for-scranton-bob-smith.html",
+    "miller": "https://www.psacard.com/cardfacts/baseball-cards/1958-topps/bob-miller-326/26356"
+  },
+  "decisions": {
+    "checklist": "494 base cards 1–495 except unissued 145; 33 yellow variants, four numerical team checklist backs, one Herrera error, two paper ads = 534 PSA master records. 16 1958 BF113 felt emblems and six TCDB salesman panels additionally included. Two granular Beckett Herrera truncation degrees HERRE/HERR documented but not separate slots pending separate verification; PSA master scope chosen. All-Stars 475–495 in base.",
+    "verification": "Transcribed factual card identities and teams from T206 and Cardboard Connection; compared overlapping published rows and corrected obvious source typos. TCDB and PSA corroborate numbering and series; all 16 felt subjects and six panel identities confirmed from TCDB. Exhaustive independent row-by-row RC and variation audit not mechanically completed; keep unreleased. Bob Gilchrist Smith #226, Bob Walkup Smith #445 and Bob John Miller #326 differentiated. No player tier/alias changes.",
+    "scarcity": "Six series 88/87/88/88/88/55, first series scarcer; base pool flat until reviewed. All-Star triple prints and four short prints annotated, no separate invented print variants.",
+    "odds": "Six-card nickel wax, 24 packs per box per PSA and BaseballCardPedia. All insert rates estimated or virtual, not historical rates; independent roll per set. Expected base slots 6 minus sum of inverse insert odds.",
+    "pricing": "Adjacent-year base, paper and salesman pricing defaults copied; other tier seeds estimated; no pricing approval or manual book values."
+  },
+  "product": {
+    "id": "1958_Topps_Baseball",
+    "year": 1958,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 6,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT",
+    "historicalChecklist": "PENDING_EXHAUSTIVE_ROW_AND_GRANULAR_VARIANT_REVIEW"
+  },
+  "cardsFile": "1958-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1958_Topps_Baseball_Base",
+      "name": "1958 Topps",
+      "kind": "BASE",
+      "expectedCards": 494,
+      "oddsPerPack": null,
+      "sourceUrl": "https://t206cards.com/checklists/1958-topps/",
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 15,
+        "star2Price": 30,
+        "star3Price": 50,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "yellow",
+      "id": "1958_Topps_Baseball_Yellow_Letter_Variations",
+      "name": "Yellow Letter Variations",
+      "kind": "INSERT",
+      "expectedCards": 33,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://t206cards.com/checklists/1958-topps/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://t206cards.com/checklists/1958-topps/",
+        "evidence": "33 documented print variants; scarcer than white lettering. One per 24-pack box as a virtual estimate, not observed distribution.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "33 documented print variants; scarcer than white lettering. One per 24-pack box as a virtual estimate, not observed distribution."
+      },
+      "pricingDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 6,
+        "star1Price": 25,
+        "star2Price": 50,
+        "star3Price": 100,
+        "unlistedStarPrice": 15
+      }
+    },
+    {
+      "key": "numeric",
+      "id": "1958_Topps_Baseball_Numerical_Checklist_Backs",
+      "name": "Numerical Checklist Backs",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+        "evidence": "Four rarer team checklist backs; one per three boxes.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "Four rarer team checklist backs; one per three boxes."
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "star1Price": 15,
+        "star2Price": 25,
+        "star3Price": 40,
+        "unlistedStarPrice": 10
+      }
+    },
+    {
+      "key": "herrer",
+      "id": "1958_Topps_Baseball_Herrera_Error",
+      "name": "Herrera Error",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 480,
+      "sourceUrl": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+        "evidence": "Rare nameplate error; one per twenty boxes, conservative virtual rate.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "Rare nameplate error; one per twenty boxes, conservative virtual rate."
+      },
+      "pricingDefaults": {
+        "commonPrice": 50,
+        "semiStarPrice": 100,
+        "star1Price": 250,
+        "star2Price": 300,
+        "star3Price": 500,
+        "unlistedStarPrice": 150
+      }
+    },
+    {
+      "key": "ads",
+      "id": "1958_Topps_Baseball_Paper_Inserts",
+      "name": "Paper Inserts",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1958-topps-baseball-cards-2",
+        "evidence": "Two scarce paper ads, no published frequency. One per two boxes combined.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "Two scarce paper ads, no published frequency. One per two boxes combined."
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 10,
+        "star3Price": 15,
+        "unlistedStarPrice": 5
+      }
+    },
+    {
+      "key": "felts",
+      "id": "1958_Topps_Baseball_Felt_Team_Emblems",
+      "name": "Felt Team Emblems (BF113)",
+      "kind": "INSERT",
+      "expectedCards": 16,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/377331/1958-Topps-Felt-Team-Emblems-BF113-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/377331/1958-Topps-Felt-Team-Emblems-BF113-",
+        "evidence": "Mail-order redemption premiums, not random pack inserts. One per five boxes in virtual pool.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "Mail-order redemption premiums, not random pack inserts. One per five boxes in virtual pool."
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "star1Price": 15,
+        "star2Price": 25,
+        "star3Price": 40,
+        "unlistedStarPrice": 10
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1958_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441500/1958-Topps-Salesman-Samples",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/441500/1958-Topps-Salesman-Samples",
+        "evidence": "Retailer samples not originally pack issued. One per ten boxes, matching adjacent year precedent.",
+        "packFormat": "Six-card nickel wax, 24 packs per box",
+        "estimateMethod": "Retailer samples not originally pack issued. One per ten boxes, matching adjacent year precedent."
+      },
+      "pricingDefaults": {
+        "commonPrice": 6,
+        "semiStarPrice": 12,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 100,
+        "unlistedStarPrice": 20
+      }
+    }
+  ]
+}
