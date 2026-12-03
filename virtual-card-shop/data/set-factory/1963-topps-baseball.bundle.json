@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.cardboardconnection.com/1963-topps-baseball-cards-2",
+    "secondary": "https://www.throwbacksportscards.com/1963-topps-baseball-card-set-details",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/60/1963-Topps",
+    "independent": "https://t206cards.com/checklists/1963-topps/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/60/1963-Topps",
+    "peel": "https://www.tcdb.com/Checklist.cfm/sid/9738/1963-Topps---Peel-Offs",
+    "sales": "https://www.hobbymonitor.com/release/1963-topps-baseball",
+    "salesSecondary": "https://www.tcdb.com/Checklist.cfm/sid/441503/1963-Topps-Salesman-Samples",
+    "packFormat": "https://www.sportscollectorsdaily.com/vintage-pack-facts-1963-topps-baseball/",
+    "series": "https://www.thetoppsarchives.com/2026/05/topps-topics-studies-in-uncut-sheet.html?m=0"
+  },
+  "decisions": {
+    "checklist": "576 base numbers; 46 distinct unnumbered stickers; 4 three-card dealer panels (12 subjects, not 12 collectible panel SKUs). Base and sticker back variants retained as metadata. Separate Venezuelan and other issues excluded.",
+    "verification": "Base numbered checklist transcribed from Throwback and compared at available ranges with Cardboard Connection, Card Checklist HQ and independent catalog references; 20 Rookie Stars card numbers confirmed via PSA. Individual RC tags and affiliations are provisional where earlier card history and multi-player team records have not been exhaustively verified. Do not treat structural count checks as independent full row audit.",
+    "scarcity": "Actual print ranges 1–109,110–196,197–283,284–370,371–446,447–511,512–576 from uncut-sheet research. Flat base pool; series scarcity and five cataloged SPs in metadata. Catalogs disagree on exact print variations and SP designations.",
+    "odds": "Five-card nickel wax and 24 packs/box; one Peel-Off per wax pack published, modeled as one of five VCS slots. Dealer panel virtual-only 1:240, one per ten boxes in expectation. No physical odds for non-pack dealer samples.",
+    "pricing": "Seed six-tier defaults from owner-verified reference sets; leave unverified."
+  },
+  "product": {
+    "id": "1963_Topps_Baseball",
+    "year": 1963,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1963-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1963_Topps_Baseball_Base",
+      "name": "1963 Topps",
+      "kind": "BASE",
+      "expectedCards": 576,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1963-topps-baseball-cards-2"
+    },
+    {
+      "key": "peel",
+      "id": "1963_Topps_Baseball_Peel_Offs",
+      "name": "Peel-Offs",
+      "kind": "INSERT",
+      "expectedCards": 46,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9738/1963-Topps---Peel-Offs",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9738/1963-Topps---Peel-Offs",
+        "evidence": "TCDB and Cardboard Connection report one Peel-Off sticker in each wax pack.",
+        "packFormat": "Five-card nickel wax, 24 packs per box"
+      }
+    },
+    {
+      "key": "sales",
+      "id": "1963_Topps_Baseball_Salesman_Samples",
+      "name": "Salesman Samples",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.hobbymonitor.com/release/1963-topps-baseball",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.hobbymonitor.com/release/1963-topps-baseball",
+        "evidence": "HobbyMonitor lists four panel numbers with three subjects each; TCDB individual card entries corroborate all four. Original dealer distribution, not packs.",
+        "packFormat": "VCS five-slot wax model",
+        "estimateMethod": "One virtual panel per ten 24-pack boxes; consistent with existing vintage dealer sample odds.",
+        "originalDistribution": "Promotional panels used by salesmen to solicit retailer orders."
+      }
+    }
+  ]
+}
