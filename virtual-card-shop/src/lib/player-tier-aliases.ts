@@ -43,6 +43,9 @@ export const PLAYER_TIER_ALIASES: readonly PlayerTierAlias[] = Object.freeze([
   {"sport":"Baseball","alias":"johnny odom","canonicalName":"John Odom","normalizedName":"john odom","targetId":172963},
   {"sport":"Baseball","alias":"mudcat grant","canonicalName":"Jim Grant","normalizedName":"jim grant","targetId":235568},
   {"sport":"Baseball","alias":"sandy alomar sr","canonicalName":"Sandy Alomar","normalizedName":"sandy alomar","targetId":605},
+  // Owner-approved Batch 011, 1964 Topps Baseball.
+  {"sport":"Baseball","alias":"johnny orsino","canonicalName":"John Orsino","normalizedName":"john orsino","targetId":312034},
+  {"sport":"Baseball","alias":"bob lillis","canonicalName":"Bob Lillis MGR","normalizedName":"bob lillis mgr","targetId":4399},
 ]);
 const key = (sport: string, name: string) => sport.trim() + "::" + name;
 
