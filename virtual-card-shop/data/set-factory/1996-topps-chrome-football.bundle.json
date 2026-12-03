@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-chrome-1996-football",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3863/1996-Topps-Chrome",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3863/1996-Topps-Chrome",
+    "independent": "https://api.getwaxroom.com/sports-card-database/football/1996-topps-chrome",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/3863/1996-Topps-Chrome",
+    "refractors": "https://www.tcdb.com/Checklist.cfm/sid/34236/1996-",
+    "psa": "https://www.psacard.com/psasetregistry/football/company-sets/1996-topps-chrome-refractor/composition/24505",
+    "anniversary": "https://www.tcdb.com/Checklist.cfm/sid/3864/1996-Topps-Chrome-40th-Anniversary-Commemorative",
+    "anniversaryRefractors": "https://www.tcdb.com/Checklist.cfm/sid/34235/1996-Topps-Chrome-40th-Anniversary-Commemorative-Refractors",
+    "tide": "https://www.tcdb.com/Checklist.cfm/sid/3865/1996-Topps-Chrome-Tide-Turners",
+    "tideRefractors": "https://www.tcdb.com/Checklist.cfm/sid/34237/1996-Topps-Chrome---Tide-Turners-Refractors",
+    "pack": "https://www.steelcitycollectibles.com/i/1996-topps-chrome-football-hobby-box",
+    "packIndependent": "https://sports.ha.com/itm/football-cards/unopened-packs-display-boxes/1996-topps-chrome-football-hobby-factory-sealed-box/a/50066-81708.s",
+    "price": "https://www.sportscardspro.com/console/football-cards-1996-topps-chrome?sort=model-number&view=table"
+  },
+  "decisions": {
+    "checklist": "165 numbered base including #165 checklist; 165 full base refractors, 40 anniversary and 40 refractors, 15 TT-numbered Tide Turners and 15 refractors. All six pools total 440. No invented colors or serial numbering. Flagship paper product separate.",
+    "verification": "All 165 base names/numbers transcribed from MCB and cross-referenced CardGrader list; TCDB first-page base and refractor rows and PSA excerpt corroborate. 16 rookie numbers exactly match TCDB (122 and 150–164); 150–164 Draft Picks. Both insert family lists MCB, TCDB refractor excerpts and catalog counts corroborate; full second-page and regular-insert TCDB endpoints intermittently inaccessible, so exhaustive independent row/team verification incomplete. #80 Glyn Milburn base TCDB and MCB Detroit, TCDB refractor Denver; retain Detroit on matching parallel pending printed-card verification. #111 James Stewart Jacksonville as listed, PSA James O. Stewart. Refractors use exactly variant Refractor and same parent number/subject, including checklist; all five non-base pools marked isInsert for odds following 2000 Bowman Chrome precedent. 16 rookie subjects preserved across parallel subset (Draft Picks or Rookie).",
+    "odds": "All five non-base rates published on TCDB, 4 cards per pack and 24 packs per box corroborated by Heritage and Steel City. No estimated odds.",
+    "pricing": "Unverified tier seeds anchored to 1995 Finest VCS pricing and illustrative raw Chrome prices; especially high-end refractors and rookies need manual review. No verified individual book values."
+  },
+  "product": {
+    "id": "1996_Topps_Chrome_Football",
+    "year": 1996,
+    "brand": "Topps Chrome",
+    "sport": "Football",
+    "cardsPerPack": 4,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_AND_ROOKIES_VERIFIED_ROW_TEAM_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1996-topps-chrome-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1996_Topps_Chrome_Football_Base",
+      "name": "1996 Topps Chrome",
+      "kind": "BASE",
+      "expectedCards": 165,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-chrome-1996-football",
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 2,
+        "star2Price": 3.5,
+        "star3Price": 5,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "refractors",
+      "id": "1996_Topps_Chrome_Football_Refractors",
+      "name": "Refractors",
+      "kind": "INSERT",
+      "expectedCards": 165,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34236/1996-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3863/1996-Topps-Chrome",
+        "evidence": "Catalog states 1:12 packs",
+        "packFormat": "4 cards / 24 packs",
+        "estimateMethod": "None; published"
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "star1Price": 25,
+        "star2Price": 60,
+        "star3Price": 100,
+        "unlistedStarPrice": 12
+      }
+    },
+    {
+      "key": "anniversary",
+      "id": "1996_Topps_Chrome_Football_40th_Anniversary_Commemorative",
+      "name": "40th Anniversary Commemorative",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3864/1996-Topps-Chrome-40th-Anniversary-Commemorative",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3863/1996-Topps-Chrome",
+        "evidence": "Catalog states 1:8 packs",
+        "packFormat": "4 cards / 24 packs",
+        "estimateMethod": "None; published"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "anniversary-refractors",
+      "id": "1996_Topps_Chrome_Football_40th_Anniversary_Commemorative_Refractors",
+      "name": "40th Anniversary Commemorative Refractors",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34235/1996-Topps-Chrome-40th-Anniversary-Commemorative-Refractors",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3863/1996-Topps-Chrome",
+        "evidence": "Catalog states 1:24 packs",
+        "packFormat": "4 cards / 24 packs",
+        "estimateMethod": "None; published"
+      },
+      "pricingDefaults": {
+        "commonPrice": 5,
+        "semiStarPrice": 10,
+        "star1Price": 25,
+        "star2Price": 50,
+        "star3Price": 90,
+        "unlistedStarPrice": 15
+      }
+    },
+    {
+      "key": "tide",
+      "id": "1996_Topps_Chrome_Football_Tide_Turners",
+      "name": "Tide Turners",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3865/1996-Topps-Chrome-Tide-Turners",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3863/1996-Topps-Chrome",
+        "evidence": "Catalog states 1:12 packs",
+        "packFormat": "4 cards / 24 packs",
+        "estimateMethod": "None; published"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 2.5,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 12,
+        "unlistedStarPrice": 4
+      }
+    },
+    {
+      "key": "tide-refractors",
+      "id": "1996_Topps_Chrome_Football_Tide_Turners_Refractors",
+      "name": "Tide Turners Refractors",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/34237/1996-Topps-Chrome---Tide-Turners-Refractors",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3863/1996-Topps-Chrome",
+        "evidence": "Catalog states 1:48 packs",
+        "packFormat": "4 cards / 24 packs",
+        "estimateMethod": "None; published"
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 15,
+        "star1Price": 35,
+        "star2Price": 75,
+        "star3Price": 150,
+        "unlistedStarPrice": 20
+      }
+    }
+  ]
+}
