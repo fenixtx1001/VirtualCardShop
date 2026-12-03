@@ -29,8 +29,13 @@ const fake = {
 };
 (globalThis as any).prisma = fake;
 
-test("A001, C002 and vintage registry exact sport scope, 35 mappings, collision and chain protection", () => {
-  assert.equal(PLAYER_TIER_ALIASES.length, 35);
+test("A001, C002 and vintage registry exact sport scope, 38 mappings, collision and chain protection", () => {
+  assert.equal(PLAYER_TIER_ALIASES.length, 38);
+  for (const [alias, id] of [["charley james",311903],["jim lemon",275269],["billy gardner",4511]] as const) {
+    assert.equal(approvedAliasFor("Baseball",alias)?.targetId,id);
+    assert.equal(approvedAliasFor("Football",alias),undefined);
+  }
+  for (const key of ["earl averill jr","earl averill","billy g smith","billy smith"]) assert.equal(approvedAliasFor("Baseball",key),undefined);
   assert.deepEqual(approvedAliasFor("Baseball","tony la russa"), {sport:"Baseball",alias:"tony la russa",canonicalName:"Tony LaRussa",normalizedName:"tony larussa",targetId:5273});
   assert.equal(approvedAliasFor("Football","tony la russa"),undefined);
   assert.equal(approvedAliasFor("Baseball","tony la russa mgr"),undefined);
