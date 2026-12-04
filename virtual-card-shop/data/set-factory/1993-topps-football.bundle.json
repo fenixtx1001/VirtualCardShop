@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1993-football",
+    "independent": "https://www.collectioncount.com/checklists/1993-topps-football/",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3373/1993-Topps",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3373/1993-Topps",
+    "gold": "https://www.tcdb.com/Checklist.cfm/sid/33711/1993-Topps-Gold",
+    "beckett": "https://www.beckett.com/football/1993/topps",
+    "goldBeckett": "https://opg.beckett.com/football/1993/topps-gold",
+    "blackGold": "https://www.beckett.com/football/1993/topps-black-gold/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/3373/1993-Topps"
+  },
+  "decisions": {
+    "checklist": "660 base + 660 Gold + 44 Black Gold + seven redemptions + seven exchange cards. Four Gold checklist replacements (#329 Mathis, #330 Wojciechowski, #659 Chaffey, #660 Mack). Framed 44-card sweepstakes sheet not imported as separate collectible because physical checklist details not verified.",
+    "verification": "Base numbered identities transcribed from MCB; independent catalog and accessible checklist rows crosschecked, full independent row-by-row audit not complete. All 44 Black Gold subjects verified against TCDB; both seven-card redemption families corroborated. Gold four replacements individually verified; remainder parent-derived with accessible TCDB comparisons. 49 unique MCB rookie flags after removing repeated subjects; TCDB and CollectionCount report 49, Beckett 48. Exact rookie numbering audit incomplete. Same-name players distinguished where identified; no tier changes.",
+    "odds": "15 total cards (14 base plus Gold), 36 packs per box. Gold and Black Gold published; redemption estimated, exchange virtual; no virtual redemption rewards.",
+    "pricing": "Unverified tier seeds anchored to neighboring 1994 Topps VCS product; no manual card book values."
+  },
+  "product": {
+    "id": "1993_Topps_Football",
+    "year": 1993,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 15,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_VERIFIED_INDEPENDENT_ROW_AND_ROOKIE_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1993-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1993_Topps_Football_Base",
+      "name": "1993 Topps",
+      "kind": "BASE",
+      "expectedCards": 660,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1993-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "gold",
+      "id": "1993_Topps_Football_Gold",
+      "name": "Topps Gold",
+      "kind": "INSERT",
+      "expectedCards": 660,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33711/1993-Topps-Gold",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33711/1993-Topps-Gold",
+        "evidence": "One Gold per pack, both series.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "One Gold per pack, both series."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "black-gold",
+      "id": "1993_Topps_Football_Black_Gold",
+      "name": "Black Gold",
+      "kind": "INSERT",
+      "expectedCards": 44,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.beckett.com/football/1993/topps-black-gold/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.beckett.com/football/1993/topps-black-gold/",
+        "evidence": "1:72 packs; #1–22 S1, #23–44 S2, both series same odds.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "1:72 packs; #1–22 S1, #23–44 S2, both series same odds."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "redemptions",
+      "id": "1993_Topps_Football_Black_Gold_Winners_Redemptions",
+      "name": "Black Gold Winners Redemptions",
+      "kind": "INSERT",
+      "expectedCards": 7,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3373/1993-Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3373/1993-Topps",
+        "evidence": "Randomly inserted, no confirmed rate. Conservative virtual 1:360; no redemption benefit.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Randomly inserted, no confirmed rate. Conservative virtual 1:360; no redemption benefit."
+      },
+      "pricingDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 5,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "exchange",
+      "id": "1993_Topps_Football_Black_Gold_Winners_Redeemed_Exchange",
+      "name": "Black Gold Winners Redeemed/Exchange",
+      "kind": "INSERT",
+      "expectedCards": 7,
+      "oddsPerPack": 720,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3373/1993-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/3373/1993-Topps",
+        "evidence": "Originally mail-in exchange; virtual 1:720.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Originally mail-in exchange; virtual 1:720."
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 6,
+        "star1Price": 10,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 8
+      }
+    }
+  ]
+}
