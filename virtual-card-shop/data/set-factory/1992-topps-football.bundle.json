@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1992-football",
+    "independent": "https://www.collectioncount.com/checklists/1992-topps-football/",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3309/1992-Topps",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3309/1992-Topps",
+    "gold": "https://www.tcdb.com/Checklist.cfm/sid/25530/1992-Topps-Gold",
+    "goldPSA": "https://www.psacard.com/psasetregistry/football/company-sets/1992-topps-gold/composition/3008",
+    "goldReplacements": "https://www.psacard.com/psasetregistry/football/company-sets/1992-topps-gold/imagegallery/33494",
+    "goldBeckett": "https://opg.beckett.com/football/1992/topps-gold",
+    "beckett": "https://opg.beckett.com/football/1992/topps",
+    "yard": "https://www.tcdb.com/Checklist.cfm/sid/3310/1992-Topps-1000-Yard-Club",
+    "yardGold": "https://www.tcdb.com/Checklist.cfm/sid/33578/1992-Topps---1000-Yard-Club-Gold",
+    "yardBeckett": "https://www.beckett.com/football/1992/topps-1000-yard-club/",
+    "draft": "https://www.tcdb.com/Checklist.cfm/sid/33579/1992-Topps-No-1-Draft-Picks-of-the-90s",
+    "pack": "https://www.beckett.com/news/cheap-wax-wednesday-box-breaks-1992-topps-series-1-football/",
+    "errors": "https://www.tcdb.com/Errors.cfm/sid/3309/1992-Topps",
+    "article": "https://www.sportscollectorsdaily.com/1992-topps-football-set-overview/",
+    "draftIndependent": "https://www.sportscardspro.com/console/football-cards-1992-topps-no1-draft-pick",
+    "yardIndependent": "https://www.sportscardspro.com/console/football-cards-1992-topps-1000-yard-club?sort=model-number",
+    "baseSecondary": "https://api.getwaxroom.com/sports-card-database/football/1992-topps"
+  },
+  "decisions": {
+    "checklist": "759 numbered base + 759 Gold + 20 1000 Yard Club + 20 Gold Yard Club + 4 No. 1 Draft Picks + 1 documented corrected printing = 1563. Seven Gold-only checklist replacement players included: Freeman McNeil, David Daniels, Chris Hakel, Ottis Anderson, Shawn Moore, Mike Mooney, Curtis Whitley. Copyright line and asterisk printings not modeled as distinct collectibles; #737 intended number preserved with printed #37 error metadata. Standard and Gold #229 not assumed to share the corrected printing.",
+    "verification": "All 759 base numbers and teams transcribed from MCB, crosschecked scope and key card numbers with Beckett and CollectionCount; accessible PSA Gold rows used for sample subject cross-check and seven checklist replacements individually researched. MCB 20-card Yard Club list matches TCDB Gold list exactly; both distribution formats corroborated by Beckett. All four Draft Picks subjects corroborated by indexed TCDB excerpts and SportsCardsPro. Independent TCDB complete Gold Yard Club checklist matches the numbered regular Yard Club subjects; SportsCardsPro also corroborates regular Yard Club. CardGrader high-number and late-series base identity excerpts agree with MCB. 106 MCB rookie flags, seven Draft Picks retained, compared with CollectionCount 106 and Beckett 104. Full independent row-by-row team and rookie audit not completed. Twenty-three uncorrected errors reported; not all annotated. No player-tier changes.",
+    "odds": "15-card wax, 36 packs. Topps Gold published 1:1. Other pools virtual wax odds, not original historical rates. Three series 330/330/99, high series reported short-printed; unified base pool, no independent print run ratio established.",
+    "pricing": "Unverified preliminary tier defaults based on adjacent 1993 Topps and Gold pricing; no individual book values or approval."
+  },
+  "product": {
+    "id": "1992_Topps_Football",
+    "year": 1992,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 15,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_AND_GOLD_REPLACEMENTS_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1992-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1992_Topps_Football_Base",
+      "name": "1992 Topps",
+      "kind": "BASE",
+      "expectedCards": 759,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1992-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "gold",
+      "id": "1992_Topps_Football_Gold",
+      "name": "Topps Gold",
+      "kind": "INSERT",
+      "expectedCards": 759,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25530/1992-Topps-Gold",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25530/1992-Topps-Gold",
+        "evidence": "Beckett and TCDB one per wax pack, three per rack; 20 per regular factory set and 10 per high-series factory set.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Beckett and TCDB one per wax pack, three per rack; 20 per regular factory set and 10 per high-series factory set."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 2,
+        "star2Price": 3.5,
+        "star3Price": 6,
+        "unlistedStarPrice": 1.25
+      }
+    },
+    {
+      "key": "yard",
+      "id": "1992_Topps_Football_1000_Yard_Club",
+      "name": "1000 Yard Club",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3310/1992-Topps-1000-Yard-Club",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3310/1992-Topps-1000-Yard-Club",
+        "evidence": "Originally three per jumbo pack; no wax insertion. Virtual 1:2 approximates an occasional wax-sized hit, not historical collation.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Originally three per jumbo pack; no wax insertion. Virtual 1:2 approximates an occasional wax-sized hit, not historical collation."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "yard-gold",
+      "id": "1992_Topps_Football_1000_Yard_Club_Gold",
+      "name": "1000 Yard Club Gold",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33578/1992-Topps---1000-Yard-Club-Gold",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33578/1992-Topps---1000-Yard-Club-Gold",
+        "evidence": "Random factory-set inserts; original rate unspecified. Estimated one per two VCS boxes.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Random factory-set inserts; original rate unspecified. Estimated one per two VCS boxes."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "draft",
+      "id": "1992_Topps_Football_No_1_Draft_Picks",
+      "name": "No. 1 Draft Picks of the 90s",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33579/1992-Topps-No-1-Draft-Picks-of-the-90s",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33579/1992-Topps-No-1-Draft-Picks-of-the-90s",
+        "evidence": "Four per high-series factory set, no confirmed wax odds. Virtual one per box.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Four per high-series factory set, no confirmed wax odds. Virtual one per box."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "correction",
+      "id": "1992_Topps_Football_Corrected_Printing",
+      "name": "Corrected Printing",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.collectioncount.com/checklists/1992-topps-football/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.collectioncount.com/checklists/1992-topps-football/",
+        "evidence": "One documented correction, #229b. Actual frequency unknown, virtual 1:120; base retains error printing.",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "One documented correction, #229b. Actual frequency unknown, virtual 1:120; base retains error printing."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4,
+        "unlistedStarPrice": 1.5
+      }
+    }
+  ]
+}
