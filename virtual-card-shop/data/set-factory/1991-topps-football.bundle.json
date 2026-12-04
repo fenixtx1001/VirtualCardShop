@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1991-football",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3273/1991-Topps",
+    "scope": "https://www.tcdb.com/ViewSet.cfm/sid/3273/1991-Topps",
+    "independent": "https://www.collectioncount.com/checklists/1991-topps-football/",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3273/1991-Topps-1000-Yard-Club",
+    "yard": "https://www.tcdb.com/Checklist.cfm/sid/33426/1991-Topps---1000-Yard-Club",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/3273/1991-Topps",
+    "corrections": "https://www.tcdb.com/Checklist.cfm/sid/3273/1991-Topps?PageIndex=5",
+    "misnumber": "https://www.tcdb.com/ViewCard.cfm/sid/3273/cid/840144/1991-Topps-462-Terance-Mathis",
+    "independentRetail": "https://footballcardshop.com/by-set/1991-topps",
+    "pack": "https://www.nw-sportscards.com/products/1991-topps-football-box"
+  },
+  "decisions": {
+    "checklist": "660 base (no actual #462; Terance Mathis printed #460, unique VCS identifier 460-Mathis), 18 glossy 1000 Yard Club, 2 corrected printings; 680 total. 28 team leader cards, 5 checklist cards. No Traded/Tiffany or box bottoms. 143 copyright-line base numbers and both Yard Club asterisk printings not modeled separately. #460 Tuaolo logo-less and #602 alternate stat layout noted, not separate slots pending scope review.",
+    "verification": "Transcribed 659 unique numbered MCB rows and restored omitted Mathis from TCDB. All 18 Yard Club subjects independently match TCDB, both corrected printings verified on TCDB page 5 and CollectionCount. TCDB page 5 and page 7 crosschecked entire displayed rows, other pages and retail listing spot-checked. 79 MCB rookie flags, 27 Draft Pick subset assignments including RC. CollectionCount reports 79, TCDB first rookie page corroborates matching numbers through #516; second rookie page retrieval unavailable. Full independent row-by-row team/subset and minor printing audit pending. Same-name players distinguished in metadata. No tier changes.",
+    "odds": "16 total cards per retail pack and 36 packs/box (TCDB and retailer); one glossy guaranteed. CollectionCount reports conflicting 15 vs 16 counts, treated as 15 base + one glossy. Corrections virtual 1:120; no actual frequency assumed.",
+    "pricing": "Preliminary unverified tier defaults based on adjacent 1988–1992 Topps VCS products; no individual book values."
+  },
+  "product": {
+    "id": "1991_Topps_Football",
+    "year": 1991,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 16,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_INSERT_AND_CORRECTION_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1991-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1991_Topps_Football_Base",
+      "name": "1991 Topps",
+      "kind": "BASE",
+      "expectedCards": 660,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1991-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.15,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.25
+      }
+    },
+    {
+      "key": "yard",
+      "id": "1991_Topps_Football_1000_Yard_Club",
+      "name": "1000 Yard Club",
+      "kind": "INSERT",
+      "expectedCards": 18,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33426/1991-Topps---1000-Yard-Club",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/33426/1991-Topps---1000-Yard-Club",
+        "evidence": "TCDB and CollectionCount report one per pack; 18 subject numbers match MCB.",
+        "packFormat": "16 cards / 36 packs",
+        "estimateMethod": "TCDB and CollectionCount report one per pack; 18 subject numbers match MCB."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 2,
+        "star3Price": 3,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "corrections",
+      "id": "1991_Topps_Football_Corrected_Printings",
+      "name": "Corrected Printings",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3273/1991-Topps?PageIndex=5",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3273/1991-Topps?PageIndex=5",
+        "evidence": "Two documented corrected printings, #457 and #480; original frequency unknown. Estimated one per 120 virtual packs.",
+        "packFormat": "16 cards / 36 packs",
+        "estimateMethod": "Two documented corrected printings, #457 and #480; original frequency unknown. Estimated one per 120 virtual packs."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4,
+        "unlistedStarPrice": 1.5
+      }
+    }
+  ]
+}
