@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1994-football",
+    "independent": "https://www.collectioncount.com/checklists/1994-topps-football/",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/3463/1994-Topps",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/3463/1994-Topps",
+    "effects": "https://www.tcdb.com/Checklist.cfm/sid/25531/1994-",
+    "effectsOdds": "https://www.beckett.com/football/1994/topps-special-effects/",
+    "allPro": "https://www.tcdb.com/Checklist.cfm/sid/3465/1994-Topps-All-Pros",
+    "finest": "https://www.tcdb.com/Checklist.cfm/sid/3464/1994-Topps---Finest-1000/3000-Yd-Club",
+    "allProOdds": "https://marketplace.beckett.com/item/1274/1994-topps-all-pros-8-jerry-rice_99622771",
+    "odds": "https://gateway.ipfs.cybernode.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/1994_Topps.html",
+    "promo": "https://www.collectibles.com/football-cards/sets/1994-topps",
+    "promo9": "https://www.steelcitycollectibles.com/i/1994-topps-football-9-card-uncut-promo-sheet",
+    "promo9se": "https://www.steelcitycollectibles.com/i/1994-topps-football-9-card-uncut-special-effects-promo-sheet",
+    "beckett": "https://www.beckett.com/football/1994/topps",
+    "psa": "https://www.psacard.com/psasetregistry/football/company-sets/1994-topps-special-effects/composition/9616"
+  },
+  "decisions": {
+    "checklist": "660 base, 660 Special Effects, 25 All-Pros, 32 Finest Yard Club, 3 intact promo panels. Total 1380. MCB collapses Natrone Means because Cornelius Bennett printed #450 at intended #202; restore Means #450 and distinguish Bennett #450b. Four checklist parallels included per 660 catalog scope and documented #660 Special Effects listing; actual unique finish disputed. Nine-card promo sheets confirmed in both finishes; three-card panel catalogued by Collectibles. Separate Archives and cross-brand NFL Back-to-School release excluded.",
+    "verification": "Transcribed all numbered base rows from MCB plus missing Natrone Means corroborated by CollectionCount and Pylon Elemental. Both named insert lists independently match CollectionCount in order. All 70 MCB RC flags agree with CollectionCount total (21 first series,49 second). Exact RC number and Draft Pick vs Rookie subset secondary audit incomplete. Special Effects parent-derived and 660 count corroborated; exhaustive independent row-by-row audit of base and parallel not completed. Mark Carrier #165 safety and #172 receiver distinguished in variant; no tier changes. 14 uncorrected errors reported, not all annotated.",
+    "odds": "12-card retail foil, 36 packs. Special Effects published 1:2; All-Pros reported 1:36; Finest 1:36 secondary historical summary, series allocation unconfirmed. Virtual promo 1:240. No independent physical wrapper confirmation for insert odds. Unified product.",
+    "pricing": "Provisional adjacent-year VCS estimates, unverified."
+  },
+  "product": {
+    "id": "1994_Topps_Football",
+    "year": 1994,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 12,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_AND_INSERT_SUBJECTS_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1994-topps-football.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1994_Topps_Football_Base",
+      "name": "1994 Topps",
+      "kind": "BASE",
+      "expectedCards": 660,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1994-football",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "effects",
+      "id": "1994_Topps_Football_Special_Effects",
+      "name": "Special Effects",
+      "kind": "INSERT",
+      "expectedCards": 660,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25531/1994-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.beckett.com/football/1994/topps-special-effects/",
+        "evidence": "Beckett reports 1:2 foil packs; two per rack pack.",
+        "packFormat": "12 cards / 36 packs",
+        "estimateMethod": "Beckett reports 1:2 foil packs; two per rack pack."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "all-pro",
+      "id": "1994_Topps_Football_All_Pros",
+      "name": "All-Pros",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3465/1994-Topps-All-Pros",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://marketplace.beckett.com/item/1274/1994-topps-all-pros-8-jerry-rice_99622771",
+        "evidence": "Beckett marketplace states 1:36 packs; series restriction not confirmed.",
+        "packFormat": "12 cards / 36 packs",
+        "estimateMethod": "Beckett marketplace states 1:36 packs; series restriction not confirmed."
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "finest",
+      "id": "1994_Topps_Football_Finest_Yard_Club",
+      "name": "Finest 1000/3000 Yd Club",
+      "kind": "INSERT",
+      "expectedCards": 32,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/3464/1994-Topps---Finest-1000/3000-Yd-Club",
+      "oddsResearch": {
+        "status": "SECONDARY_REPORTED",
+        "sourceUrl": "https://gateway.ipfs.cybernode.ai/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/1994_Topps.html",
+        "evidence": "Historical secondary summary reports 1:36 packs; no original wrapper or series restriction independently verified.",
+        "packFormat": "12 cards / 36 packs",
+        "estimateMethod": "Historical secondary summary reports 1:36 packs; no original wrapper or series restriction independently verified."
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "promo",
+      "id": "1994_Topps_Football_Promo_Panels",
+      "name": "Promo Panels",
+      "kind": "INSERT",
+      "expectedCards": 3,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.collectibles.com/football-cards/sets/1994-topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.collectibles.com/football-cards/sets/1994-topps",
+        "evidence": "Uncut dealer promo panels; no original pack insertion. Conservative virtual 1:240. Two nine-card finishes and one three-card format documented. Three-card finish not confirmed.",
+        "packFormat": "12 cards / 36 packs",
+        "estimateMethod": "Uncut dealer promo panels; no original pack insertion. Conservative virtual 1:240. Two nine-card finishes and one three-card format documented. Three-card finish not confirmed."
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 6,
+        "star1Price": 10,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 8
+      }
+    }
+  ]
+}
