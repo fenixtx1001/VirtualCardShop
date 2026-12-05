@@ -156,3 +156,59 @@ test("AT-002 resolves 65 exact approved subjects and rejects changed card contex
     assert.equal(approvedCardTier(sport, player, { ...card, player: player + " changed" }), null);
   }
 });
+
+test("AT-003 resolves each of 41 exact 1963 Topps Baseball card choices", async () => {
+  const { approvedCardTier } = await import("../src/lib/card-tier-assignments");
+  const approved = [
+    [232848,"Baseball","1963_Topps_Baseball_Base","537","Pedro Gonzalez RC / Ken McMullen RC / Pete Rose RC / Al Weis RC","STAR_3"],
+    [232314,"Baseball","1963_Topps_Baseball_Base","3","Willie Mays / Hank Aaron / Frank Robinson / Ernie Banks / Orlando Cepeda","STAR_2"],
+    [232449,"Baseball","1963_Topps_Baseball_Base","138","Willie Mays / Stan Musial","STAR_2"],
+    [232484,"Baseball","1963_Topps_Baseball_Base","173","Tom Tresh / Mickey Mantle / Bobby Richardson","STAR_2"],
+    [232539,"Baseball","1963_Topps_Baseball_Base","228","Max Alvis RC / Bob Bailey RC / Ed Kranepool RC / Tony Oliva RC","STAR_2"],
+    [232553,"Baseball","1963_Topps_Baseball_Base","242","Ernie Banks / Hank Aaron","STAR_2"],
+    [232723,"Baseball","1963_Topps_Baseball_Base","412","Johnny Podres / Don Drysdale / Sandy Koufax","STAR_2"],
+    [232864,"Baseball","1963_Topps_Baseball_Base","553","Brock Davis RC / Jim Gosger RC / John Herrnstein RC / Willie Stargell RC","STAR_2"],
+    [232312,"Baseball","1963_Topps_Baseball_Base","1","Tommy Davis / Frank Robinson / Stan Musial / Bill White / Hank Aaron","STAR_1"],
+    [232313,"Baseball","1963_Topps_Baseball_Base","2","Pete Runnels / Mickey Mantle / Floyd Robinson / Chuck Hinton / Norm Siebern","STAR_1"],
+    [232329,"Baseball","1963_Topps_Baseball_Base","18","Smoky Burgess / Dick Stuart / Roberto Clemente / Bob Skinner","STAR_1"],
+    [232480,"Baseball","1963_Topps_Baseball_Base","169","Dick Egan RC / Julio Navarro / Gaylord Perry / Tommie Sisk RC","STAR_1"],
+    [232777,"Baseball","1963_Topps_Baseball_Base","466","Nate Oliver RC / Tony Martinez RC / Jerry Robinson RC / Bill Freehan RC","STAR_1"],
+    [232807,"Baseball","1963_Topps_Baseball_Base","496","Steve Dalkowski RC / Fred Newman RC / Carl Bouldin RC / Jack Smith RC","STAR_1"],
+    [232855,"Baseball","1963_Topps_Baseball_Base","544","Duke Carmel / Bill Haas RC / Dick Phillips RC / Rusty Staub RC","STAR_1"],
+    [232315,"Baseball","1963_Topps_Baseball_Base","4","Harmon Killebrew / Norm Cash / Rocky Colavito / Leon Wagner / Jim Gentile / Roger Maris","SEMI_STAR"],
+    [232316,"Baseball","1963_Topps_Baseball_Base","5","Sandy Koufax / Bob Shaw / Bob Purkey / Don Drysdale / Bob Gibson","SEMI_STAR"],
+    [232317,"Baseball","1963_Topps_Baseball_Base","6","Hank Aguirre / Robin Roberts / Whitey Ford / Dean Chance / Eddie Fisher","SEMI_STAR"],
+    [232318,"Baseball","1963_Topps_Baseball_Base","7","Don Drysdale / Jack Sanford / Bob Purkey / Joe Jay / Art Mahaffey / Billy O'Dell","SEMI_STAR"],
+    [232319,"Baseball","1963_Topps_Baseball_Base","8","Ralph Terry / Dick Donovan / Ray Herbert / Camilo Pascual / Jim Bunning","SEMI_STAR"],
+    [232320,"Baseball","1963_Topps_Baseball_Base","9","Don Drysdale / Sandy Koufax / Bob Gibson / Dick Farrell / Billy O'Dell","SEMI_STAR"],
+    [232321,"Baseball","1963_Topps_Baseball_Base","10","Camilo Pascual / Jim Bunning / Ralph Terry / Jim Kaat / Juan Pizarro","SEMI_STAR"],
+    [232354,"Baseball","1963_Topps_Baseball_Base","43","Casey Stengel / Gene Woodling","SEMI_STAR"],
+    [232365,"Baseball","1963_Topps_Baseball_Base","54","Nelson Mathews RC / Harry Fanok RC / Dave DeBusschere RC / Jack Cullen RC","SEMI_STAR"],
+    [232379,"Baseball","1963_Topps_Baseball_Base","68","Duke Snider / Gil Hodges","SEMI_STAR"],
+    [232519,"Baseball","1963_Topps_Baseball_Base","208","Ron Herbel RC / John Miller RC / Ron Taylor / Wally Wolf RC","SEMI_STAR"],
+    [232635,"Baseball","1963_Topps_Baseball_Base","324","George Williams RC / Pete Ward RC / Vic Davalillo RC / Phil Roof RC","SEMI_STAR"],
+    [232642,"Baseball","1963_Topps_Baseball_Base","331","Bill Stafford / Billy Pierce","SEMI_STAR"],
+    [232833,"Baseball","1963_Topps_Baseball_Base","522","Mel Nelson RC / Gary Peters / Art Quirk / Jim Roland RC","SEMI_STAR"],
+    [232860,"Baseball","1963_Topps_Baseball_Base","549","Marcelino Lopez RC / Pete Lovrich RC / Elmo Plaskett RC / Paul Ratliff RC","SEMI_STAR"],
+    [232869,"Baseball","1963_Topps_Baseball_Base","558","Bill Faul RC / Ron Hunt RC / Bob Lipski RC / Al Moran RC","SEMI_STAR"],
+    [232873,"Baseball","1963_Topps_Baseball_Base","562","Randy Cardinal RC / Dave McNally RC / Don Rowe RC / Ken Rowe RC","SEMI_STAR"],
+    [232340,"Baseball","1963_Topps_Baseball_Base","29","Sammy Ellis RC / Ray Culp RC / Jesse Gonder RC / John Boozer RC","COMMON"],
+    [232469,"Baseball","1963_Topps_Baseball_Base","158","Rogelio Alvarez RC / Dave Roberts RC / Bob Saverine RC / Tommy Harper RC","COMMON"],
+    [232529,"Baseball","1963_Topps_Baseball_Base","218","Frank Lary / Don Mossi / Jim Bunning","COMMON"],
+    [232564,"Baseball","1963_Topps_Baseball_Base","253","Len Gabrielson RC / Pete Jernigan RC / Deacon Jones RC / John Wojcik RC","COMMON"],
+    [232610,"Baseball","1963_Topps_Baseball_Base","299","Dave Morehead RC / Bob Dustal RC / Dan Schneider RC / Tom Butters RC","COMMON"],
+    [232617,"Baseball","1963_Topps_Baseball_Base","306","Earl Battey / Elston Howard","COMMON"],
+    [232697,"Baseball","1963_Topps_Baseball_Base","386","Ed Kirkpatrick RC / John Bateman RC / Garry Roggenburk RC / Larry Bearnarth RC","COMMON"],
+    [232703,"Baseball","1963_Topps_Baseball_Base","392","Johnny Romano / Tito Francona","COMMON"],
+    [232718,"Baseball","1963_Topps_Baseball_Base","407","Frank Kostro RC / Chico Ruiz RC / Dick Simpson RC / Larry Elliot RC","COMMON"],
+  ] as const;
+  assert.equal(new Set(approved.map(row => row[0])).size, 41);
+  for (const [id, sport, productSetId, cardNumber, player, tier] of approved) {
+    const card = { id, productSetId, cardNumber, player };
+    assert.equal(approvedCardTier(sport, player, card), tier);
+    assert.equal(approvedCardTier(sport, player, { ...card, id: -1 }), null);
+    assert.equal(approvedCardTier(sport, player, { ...card, productSetId: "1963_Topps_Baseball_Salesman_Samples" }), null);
+    assert.equal(approvedCardTier(sport, player, { ...card, cardNumber: cardNumber + "-other" }), null);
+    assert.equal(approvedCardTier(sport, player, { ...card, player: player + " changed" }), null);
+  }
+});
