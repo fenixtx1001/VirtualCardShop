@@ -1,7 +1,6 @@
 import type { Prisma } from "@prisma/client";
 import { PRICE_FIELDS, type PriceVector } from "./pricing-advisor";
-import { resolveCardTierIdentity, resolvedProfileMatches, defaultPriceForTier } from "./player-tiers";
-import { effectivePlayerTier } from "./player-tier-cleanup";
+import { resolveCardTierIdentity, effectiveTierForCard, defaultPriceForTier } from "./player-tiers";
 
 export type PricingCard = {id:number; player:string; team:string|null; cardNumber:string; bookValue:number};
 export type PricingSet = PriceVector & {id:string; productId:string; product:{sport:string|null;year:number|null}};
@@ -33,7 +32,7 @@ export async function planTierPriceApplication(db:Pick<Prisma.TransactionClient,
  for(let i=0;i<cards.length;i++){
   const card=cards[i], identity=identities[i],profile=byKey.get(identity.normalizedName);
   if(mode==="fillBlankPrices"&&card.bookValue!==0){summary.skippedAlreadyPriced++;if(card.bookValue>0)summary.pricedCards++;continue;}
-  const tier=!identity.blocked&&identity.canonicalName&&profile&&resolvedProfileMatches(sport,identity.normalizedName,profile)?effectivePlayerTier(profile):null;
+  const tier = effectiveTierForCard(sport, card.player, identity, profile, { ...card, productSetId: set.id, year: set.product.year });
   const price=defaultPriceForTier(set,tier);
   if(!tier){summary.skippedNoTier++;if(card.bookValue>0)summary.pricedCards++;continue;}
   if(price===null||!Number.isFinite(price)||price<=0){summary.skippedNoPrice++;if(card.bookValue>0)summary.pricedCards++;continue;}

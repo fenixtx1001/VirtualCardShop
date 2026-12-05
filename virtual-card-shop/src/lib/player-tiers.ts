@@ -1,8 +1,9 @@
-import { PlayerTier, PrismaClient } from "@prisma/client";
+import type { PlayerTier, PrismaClient } from "@prisma/client";
 import { prisma } from "@/lib/prisma";
 import { approvedAliasFor, protectedAliasTarget, aliasTargetMatches } from "@/lib/player-tier-aliases";
 import { protectedLiteral, cleanupTarget, effectivePlayerTier } from "@/lib/player-tier-cleanup";
 import { contextualAssignment, contextProfileMatches, contextualTarget, type CardTierContext, type ProfilePreimage } from "@/lib/player-tier-c003";
+import { approvedCardTier } from "@/lib/card-tier-assignments";
 
 type ProductSetWithDefaults = {
   commonPrice: number | null;
@@ -235,6 +236,21 @@ export function resolvedProfileMatches(sport:string,key:string,profile:ProfilePr
   return !target||aliasTargetMatches(target,profile);
 }
 
+// Keep ordinary and protected identities on their existing path; use an approved
+// card tier only when a valid effective player tier is unavailable.
+export function effectiveTierForCard(
+  sport: string,
+  player: string | null | undefined,
+  identity: Awaited<ReturnType<typeof resolveCardTierIdentity>>,
+  profile: Parameters<typeof effectivePlayerTier>[0] | null | undefined,
+  card?: CardTierContext,
+): PlayerTier | null {
+  if (identity.blocked || !identity.canonicalName || (profile && !resolvedProfileMatches(sport, identity.normalizedName, profile))) return null;
+  const tier = profile ? effectivePlayerTier(profile) : null;
+  if (tier || identity.target || identity.contextual) return tier;
+  return approvedCardTier(sport, player, card);
+}
+
 export function tierLabel(tier: PlayerTier | null | undefined) {
   switch (tier) {
     case "COMMON":
@@ -371,7 +387,8 @@ export async function getDefaultPriceForPlayer(params: {
   }
 
   const sport = productSet.product?.sport?.trim() || "";
-  const identity = await resolveCardTierIdentity(sport, params.player,params.card?{...params.card,productSetId:params.productSetId,year:productSet.product?.year}:undefined);
+  const card = params.card ? { ...params.card, productSetId: params.productSetId, year: productSet.product?.year } : undefined;
+  const identity = await resolveCardTierIdentity(sport, params.player, card);
   canonicalName = identity.canonicalName;
   normalizedName = identity.normalizedName;
   if(identity.blocked)return {ok:false,normalizedName,canonicalName,sport:sport||null,tier:null,defaultPrice:null,reason:"ambiguous-identity"} satisfies DefaultPriceResult;
@@ -392,7 +409,8 @@ export async function getDefaultPriceForPlayer(params: {
     },
   });
 
-  if (!profile || !resolvedProfileMatches(sport,normalizedName,profile)) {
+  const effectiveTier = effectiveTierForCard(sport, params.player, identity, profile, card);
+  if (!effectiveTier && (!profile || !resolvedProfileMatches(sport,normalizedName,profile))) {
     return {
       ok: false,
       normalizedName,
@@ -404,13 +422,12 @@ export async function getDefaultPriceForPlayer(params: {
     } satisfies DefaultPriceResult;
   }
 
-  const effectiveTier = effectivePlayerTier(profile);
   if (!effectiveTier) {
     return {
       ok: false,
       normalizedName,
-      canonicalName: profile.canonicalName,
-      sport: profile.sport || null,
+      canonicalName: profile?.canonicalName ?? canonicalName,
+      sport: (profile?.sport ?? sport) || null,
       tier: null,
       defaultPrice: null,
       reason: "unassigned-tier",
@@ -422,8 +439,8 @@ export async function getDefaultPriceForPlayer(params: {
     return {
       ok: false,
       normalizedName,
-      canonicalName: profile.canonicalName,
-      sport: profile.sport || null,
+      canonicalName: profile?.canonicalName ?? canonicalName,
+      sport: (profile?.sport ?? sport) || null,
       tier: effectiveTier,
       defaultPrice: null,
       reason: "no-price-for-tier",
@@ -433,8 +450,8 @@ export async function getDefaultPriceForPlayer(params: {
   return {
     ok: true,
     normalizedName,
-    canonicalName: profile.canonicalName,
-    sport: profile.sport || null,
+    canonicalName: profile?.canonicalName ?? canonicalName,
+    sport: (profile?.sport ?? sport) || null,
     tier: effectiveTier,
     defaultPrice,
     reason: "ok",
