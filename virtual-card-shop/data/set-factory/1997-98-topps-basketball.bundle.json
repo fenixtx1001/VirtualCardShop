@@ -13,12 +13,13 @@
     "autographs": "https://www.beckett.com/basketball/1997-98/topps-autographs/",
     "pack1": "https://bbcexchange.com/products/1997-98-topps-basketball-series-1-box-h",
     "pack2": "https://bbcexchange.com/products/1997-98-topps-basketball-series-2-box-h",
-    "beckett": "https://opg.beckett.com/basketball/1997-98/topps"
+    "beckett": "https://opg.beckett.com/basketball/1997-98/topps",
+    "autoTCDB": "https://www.tcdb.com/Checklist.cfm/sid/2703/1997-98-Topps---Certified-Autographs"
   },
   "decisions": {
     "checklist": "All 18 TCDB related set families plus one subscription offer card, 20 pools total. Both parallel checklists derived from base per TCDB scope. MCB unnumbered redemption collapsed to one; restored all 29 individually differentiated draft slots from TCDB/Beckett and verified all 29 DP exchange rows. Olivier Saint-Jean printed name retained; later Tariq Abdul-Wahad documented. Gold stamp errors not separately modeled; Hakeem auto redemption as a distribution method, separate physical redemption card not sufficiently verified. Chrome excluded.",
-    "verification": "Full MCB numbered base and insert checklists transcribed. TCDB and CollectionCount corroborate scope, odds, parallel exclusions and 27 rookies in S2; TCDB complete Draft Pick Exchange verifies all 29 subjects and teams. Beckett and TCDB confirm 29 draft redemption cards. TCDB independent individual checklist pages intermittently inaccessible; full second-source row audit and individual rookie numbers pending. No player tiers or aliases changed.",
-    "odds": "Equal mix of 110-card series; double denominators for series-exclusive hobby inserts, 1:7.2 blended Springfield. Canadian and retail inclusion virtual. Mail-in, dealer and subscription offer virtual. 11 total cards / 36 packs per BBCE both series and Beckett; other listings report 10 S1; unified 11. All redemption/offer cards collectible only.",
+    "verification": "Full MCB numbered base and insert checklists transcribed. TCDB and CollectionCount corroborate scope, odds, parallel exclusions and 27 rookies in S2; TCDB complete Draft Pick Exchange verifies all 29 subjects and teams. Beckett and TCDB confirm 29 draft redemption cards. TCDB independent individual checklist pages intermittently inaccessible; full second-source row audit and individual rookie numbers pending. No player tiers or aliases changed. Independently confirmed all 29 redemption-to-exchange pairings and all eight Certified Autographs subjects and numbers against complete TCDB checklists.",
+    "odds": "Equal mix of 110-card series; double denominators for series-exclusive hobby inserts, 1:7.2 blended Springfield rounded to 1:7 to fit integer VCS schema. Canadian and retail inclusion virtual. Mail-in, dealer and subscription offer virtual. 11 total cards / 36 packs per BBCE both series and Beckett; other listings report 10 S1; unified 11. All redemption/offer cards collectible only.",
     "pricing": "Provisional tier seed defaults; not verified, premium rookies and refractors require individual review."
   },
   "product": {
@@ -64,14 +65,14 @@
       "name": "Minted in Springfield",
       "kind": "INSERT",
       "expectedCards": 218,
-      "oddsPerPack": 7.2,
+      "oddsPerPack": 7,
       "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
       "oddsResearch": {
         "status": "NORMALIZED",
         "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
-        "evidence": "S1 1:6; S2 1:9; equal mixture 1:7.2",
+        "evidence": "S1 1:6; S2 1:9; equal mixture exact 1:7.2, rounded to 1:7 because VCS stores integer denominators.",
         "packFormat": "11 cards / 36 packs",
-        "estimateMethod": "S1 1:6; S2 1:9; equal mixture 1:7.2"
+        "estimateMethod": "S1 1:6; S2 1:9; equal mixture exact 1:7.2, rounded to 1:7 because VCS stores integer denominators."
       },
       "pricingDefaults": {
         "commonPrice": 0.75,
