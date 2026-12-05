@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "checklist": "https://www.cardboardconnection.com/1997-skybox-metal-universe-basketball",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+    "autographics": "https://www.tcdb.com/Checklist.cfm/sid/25791/1997-98-",
+    "centuryMarks": "https://www.tcdb.com/Checklist.cfm/sid/25792/1997-98-SkyBox-Premium-Autographics-Century-Marks",
+    "pack": "https://www.sportscardradio.com/199798-skybox-metal-universe-basketball-box-checklist/",
+    "pmg": "https://www.beckett.com/basketball/1997-98/metal-universe-precious-metal-gems/"
+  },
+  "decisions": {
+    "identity": "Original Metal Universe, not Championship. Hobby 8 cards/24 packs per box.",
+    "checklist": "125 base, 246 PMG, 45 Reebok, 80 other numbered inserts, 236 shared autographs, 1 sample. Five base RCs only. Unnumbered autograph IDs are internal NNO-name keys; Stackhouse versions team-qualified. TCDB uses Charles Outlaw; collector synonym Bo Outlaw retained. TCDB Gold Universe #2 Seattle, Platinum Portrait #6 New York and #9 Vancouver used; conflicting source team tags require scan review before approval.",
+    "verification": "Full candidate assembled from Cardboard Connection, TCDB, Sports Card Radio and Beckett. Independent remaining parallel row and image/team discrepancy checks pending. DO NOT IMPORT until validation and odds collation/EV review are complete.",
+    "odds": "All denominators positive; PMG 9:1 ratio; Reebok independent roll approximation; Gold Universe and sample virtual inclusions; estimates not published.",
+    "pricing": "Pending verified-history seed helper; owner verification pending."
+  },
+  "product": {
+    "id": "1997_Metal_Universe_Basketball",
+    "year": 1997,
+    "brand": "Metal Universe",
+    "sport": "Basketball",
+    "cardsPerPack": 8,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "PENDING",
+    "checklists": "CANDIDATE_PENDING_FINAL_INDEPENDENT_AUDIT",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1997-98-metal-universe-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1997_Metal_Universe_Basketball_base",
+      "name": "1997-98 Metal Universe",
+      "kind": "BASE",
+      "expectedCards": 125,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2654/1997-98-MetalUniverse"
+    },
+    {
+      "key": "pmg_red",
+      "id": "1997_Metal_Universe_Basketball_pmg_red",
+      "name": "Precious Metal Gems Red",
+      "kind": "PARALLEL",
+      "expectedCards": 123,
+      "oddsPerPack": 90,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+        "evidence": "123 subjects; 90 red and 10 emerald per subject; no published overall odds found.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Approximate 996300 pack production scenario, similar order of magnitude to prior 1997-98 Flair Showcase estimate; denominators 90 and 810 maintain exact 9:1 rarity. Not a measured production figure."
+      }
+    },
+    {
+      "key": "pmg_emerald",
+      "id": "1997_Metal_Universe_Basketball_pmg_emerald",
+      "name": "Precious Metal Gems Emerald",
+      "kind": "PARALLEL",
+      "expectedCards": 123,
+      "oddsPerPack": 810,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+        "evidence": "123 subjects; 90 red and 10 emerald per subject; no published overall odds found.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Approximate 996300 pack production scenario, similar order of magnitude to prior 1997-98 Flair Showcase estimate; denominators 90 and 810 maintain exact 9:1 rarity. Not a measured production figure."
+      }
+    },
+    {
+      "key": "reebok_bronze",
+      "id": "1997_Metal_Universe_Basketball_reebok_bronze",
+      "name": "Reebok Bronze",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+        "evidence": "One Reebok of any color per physical pack; no documented color split.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Provisional bronze 1:1, silver 1:12, gold 1:48. Independent VCS rolls average 1.104 Reebok cards per pack, not exact physical exclusivity; requires collation review."
+      }
+    },
+    {
+      "key": "reebok_silver",
+      "id": "1997_Metal_Universe_Basketball_reebok_silver",
+      "name": "Reebok Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+        "evidence": "One Reebok of any color per physical pack; no documented color split.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Provisional bronze 1:1, silver 1:12, gold 1:48. Independent VCS rolls average 1.104 Reebok cards per pack, not exact physical exclusivity; requires collation review."
+      }
+    },
+    {
+      "key": "reebok_gold",
+      "id": "1997_Metal_Universe_Basketball_reebok_gold",
+      "name": "Reebok Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+        "evidence": "One Reebok of any color per physical pack; no documented color split.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Provisional bronze 1:1, silver 1:12, gold 1:48. Independent VCS rolls average 1.104 Reebok cards per pack, not exact physical exclusivity; requires collation review."
+      }
+    },
+    {
+      "key": "gold_universe",
+      "id": "1997_Metal_Universe_Basketball_gold_universe",
+      "name": "Gold Universe",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 192,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2655/1997-98-Metal-Universe---Gold-Universe",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2655/1997-98-Metal-Universe---Gold-Universe",
+        "evidence": "Retail-only. TCDB 1:192 retail, Cardboard Connection 1:120 retail.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Use conservative 1:192 virtual rate; not hobby odds."
+      }
+    },
+    {
+      "key": "planet_metal",
+      "id": "1997_Metal_Universe_Basketball_planet_metal",
+      "name": "Planet Metal",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2656/1997-98-Metal-Universe---Planet-Metal",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2656/1997-98-Metal-Universe---Planet-Metal",
+        "evidence": "1:24 hobby packs.",
+        "packFormat": "Hobby 8 cards, 24 packs per box"
+      }
+    },
+    {
+      "key": "platinum_portraits",
+      "id": "1997_Metal_Universe_Basketball_platinum_portraits",
+      "name": "Platinum Portraits",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2657/1997-98-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2657/1997-98-",
+        "evidence": "1:288 hobby packs.",
+        "packFormat": "Hobby 8 cards, 24 packs per box"
+      }
+    },
+    {
+      "key": "silver_slam",
+      "id": "1997_Metal_Universe_Basketball_silver_slam",
+      "name": "Silver Slam",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2659/1997-98-Metal-Universe---Silver-Slam",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2659/1997-98-Metal-Universe---Silver-Slam",
+        "evidence": "1:6 hobby packs.",
+        "packFormat": "Hobby 8 cards, 24 packs per box"
+      }
+    },
+    {
+      "key": "titanium",
+      "id": "1997_Metal_Universe_Basketball_titanium",
+      "name": "Titanium",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2660/1997-98-Metal-Universe---Titanium",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2660/1997-98-Metal-Universe---Titanium",
+        "evidence": "1:72 hobby packs.",
+        "packFormat": "Hobby 8 cards, 24 packs per box"
+      }
+    },
+    {
+      "key": "autographics",
+      "id": "1997_Metal_Universe_Basketball_autographics",
+      "name": "Autographics",
+      "kind": "INSERT",
+      "expectedCards": 117,
+      "oddsPerPack": 96,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25791/1997-98-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25791/1997-98-",
+        "evidence": "Metal Universe-specific hobby odds 1:96 per product insert index and Cardboard Connection.",
+        "packFormat": "Hobby 8 cards, 24 packs per box"
+      }
+    },
+    {
+      "key": "autographics_century_marks",
+      "id": "1997_Metal_Universe_Basketball_autographics_century_marks",
+      "name": "Autographics Century Marks",
+      "kind": "PARALLEL",
+      "expectedCards": 119,
+      "oddsPerPack": 576,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25792/1997-98-SkyBox-Premium-Autographics-Century-Marks",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25792/1997-98-SkyBox-Premium-Autographics-Century-Marks",
+        "evidence": "119 subjects /100 across six products; no Metal Universe-specific rate found.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "Assume comparable six-product distribution and roughly one million packs per product; 6 million / 11900 = 504. Choose conservative 576 (one per six regular autograph odds intervals) pending review."
+      }
+    },
+    {
+      "key": "sample",
+      "id": "1997_Metal_Universe_Basketball_sample",
+      "name": "Grant Hill Sample",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.cardboardconnection.com/1997-skybox-metal-universe-basketball",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.cardboardconnection.com/1997-skybox-metal-universe-basketball",
+        "evidence": "Separately issued promo sample, not a physical pack insert.",
+        "packFormat": "Hobby 8 cards, 24 packs per box",
+        "estimateMethod": "One per five virtual hobby boxes as owner-approved general non-pack inclusion policy."
+      }
+    }
+  ]
+}
