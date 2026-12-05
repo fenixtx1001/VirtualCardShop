@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://www.cardboardconnection.com/1980-81-topps-basketball-cards",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/2031/1980-81-Topps",
+    "tcdb2": "https://www.tcdb.com/Checklist.cfm/sid/2031/1980-81-Topps?PageIndex=2",
+    "singles": "https://www.tcdb.com/Checklist.cfm/sid/95214/1980-81-",
+    "errors": "https://www.tcdb.com/Errors.cfm/sid/2031/1980-81-Topps",
+    "posters": "https://www.tcdb.com/Checklist.cfm/sid/25504/1980-81-",
+    "posterScans": "https://images.oldbaseball.com/Common/ShowSet.php?fileset=1980-81+Topps+Posters&genre=Basketball&setname=1980-81+Topps+Posters",
+    "collectionCount": "https://www.collectioncount.com/checklists/1980-81-topps-basketball/",
+    "beckett": "https://www.beckett.com/news/1980-81-topps-basketball-to-separate-or-not-to-separate/"
+  },
+  "decisions": {
+    "checklist": "176 intact panels, 264 separated minis, two intact Jams Silas error printings, 16 team posters. Canonical sorted numerical IDs preserve combination identity without claiming left-to-right order, with player/team lists corresponding to numbers. Famous Bird/Erving/Magic combination 34-139-174 records printed order in variant. Corrected Silas #206 in base, error panels separate. Separated minis are separate virtual collectibles, not physical tear mechanic; single Jams variant not separately catalogued pending singles-specific confirmation.",
+    "verification": "Transcribed full Cardboard Connection numbered minis and 176 panel combinations, validated every mini occurs twice. TCDB and CollectionCount confirm scope; accessible TCDB panel and mini entries spot-checked, all two error combinations and 16 poster numbers independently confirmed. CC #264 team Denver corrected to San Diego per TCDB. Full second-source individual fields and physical order audit incomplete. Multi-player cards retain all subjects in one player field; tier assignment may require manual overrides. No global player tier changes.",
+    "odds": "Seven intact panels plus one poster per wax pack, 36 packs/box; 8 total VCS slots. Posters guaranteed 1:1; separated minis virtual 1:2, errors virtual 1:72; original relative error frequency unknown. Virtual pools may replace intact slots according to current pack engine.",
+    "pricing": "Unverified provisional tier prices; iconic Bird/Erving/Johnson requires manual individual price override. No existing player tiers changed."
+  },
+  "product": {
+    "id": "1980_Topps_Basketball",
+    "year": 1980,
+    "brand": "Topps",
+    "sport": "Basketball",
+    "cardsPerPack": 8,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_AND_COMPOSITION_VERIFIED_INDEPENDENT_ROW_AND_ORDER_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1980-81-topps-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1980_Topps_Basketball_base",
+      "name": "1980-81 Topps",
+      "kind": "BASE",
+      "expectedCards": 176,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1980-81-topps-basketball-cards",
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30,
+        "unlistedStarPrice": 5
+      }
+    },
+    {
+      "key": "singles",
+      "id": "1980_Topps_Basketball_singles",
+      "name": "Separated Mini Cards",
+      "kind": "INSERT",
+      "expectedCards": 264,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/95214/1980-81-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/95214/1980-81-",
+        "evidence": "Separated from intact cards; virtual pool only",
+        "packFormat": "7 intact panels + poster / 36 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "errors",
+      "id": "1980_Topps_Basketball_errors",
+      "name": "James Silas Error Panels",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Errors.cfm/sid/2031/1980-81-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Errors.cfm/sid/2031/1980-81-Topps",
+        "evidence": "Two documented error panels; no known frequency",
+        "packFormat": "7 intact panels + poster / 36 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "posters",
+      "id": "1980_Topps_Basketball_posters",
+      "name": "Team Posters",
+      "kind": "INSERT",
+      "expectedCards": 16,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25504/1980-81-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.cardboardconnection.com/1980-81-topps-basketball-cards",
+        "evidence": "One poster per wax pack",
+        "packFormat": "7 intact panels + poster / 36 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 2,
+        "star1Price": 2,
+        "star2Price": 2,
+        "star3Price": 2,
+        "unlistedStarPrice": 2
+      }
+    }
+  ]
+}
