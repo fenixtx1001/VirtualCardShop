@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "checklist": "https://www.cardboardconnection.com/1996-97-topps-chrome-basketball-cards",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/2563/1996-97-Topps-Chrome",
+    "beckett": "https://www.beckett.com/basketball/1996-97/topps-chrome/",
+    "season": "https://www.tcdb.com/Checklist.cfm/sid/2566/1996-97-",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/2563/1996-97-Topps-Chrome",
+    "checklist111": "https://www.psacard.com/psasetregistry/basketball/company-sets/1996-97-topps-chrome/imagegallery/393343",
+    "refractor111": "https://www.sportscardspro.com/game/basketball-cards-1996-topps-chrome/checklist-refractor-111",
+    "youthquake": "https://www.tcdb.com/Checklist.cfm/sid/2567/1996-97-Topps-Chrome---Youthquake",
+    "pack": "https://bbcexchange.com/products/1996-97-topps-chrome-basketball-box-r-bbce"
+  },
+  "decisions": {
+    "checklist": "220 numbered base and matching refractors, three inserts. Reused flagship identities after comparison with Chrome checklist; #34 and #115 team changes, #221 excluded. Season's Best #3 Orlando per TCDB (Cardboard Connection says Lakers); #8 Denver. No separate greening/printing variants.",
+    "verification": "Scope and odds corroborated by TCDB and Cardboard Connection; base and insert subjects compared with Cardboard Connection. Beckett confirms 23 rookies. Independent exhaustive second-source row audit pending. Follow-up: all 23 Chrome RC numbers individually match TCDB; all 220 base/refractor pairings structurally match. #111 checklist covers #1–220, independently confirmed by PSA, with authentic refractor confirmed by SportsCardsPro. All 15 Youthquake and 25 Season's Best subjects compared with TCDB; full Cardboard Connection base and ProFiles checklist inspected. TCDB base/refractor endpoints inaccessible for exhaustive second-source row reconciliation.",
+    "odds": "Single retail series, 4 cards per pack, 20 packs per box. Season's Best 1:6 per TCDB insert checklist and Cardboard Connection; TCDB overview trivia conflicts at 1:16.",
+    "pricing": "Unverified preliminary tier seeds; premium rookies require individual pricing."
+  },
+  "product": {
+    "id": "1996_Topps_Chrome_Basketball",
+    "year": 1996,
+    "brand": "Topps Chrome",
+    "sport": "Basketball",
+    "cardsPerPack": 4,
+    "packsPerBox": 20,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1996-97-topps-chrome-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1996_Topps_Chrome_Basketball_base",
+      "name": "1996-97 Topps Chrome",
+      "kind": "BASE",
+      "expectedCards": 220,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1996-97-topps-chrome-basketball-cards",
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "refractors",
+      "id": "1996_Topps_Chrome_Basketball_refractors",
+      "name": "Refractors",
+      "kind": "INSERT",
+      "expectedCards": 220,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.cardboardconnection.com/1996-97-topps-chrome-basketball-cards",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2563/1996-97-Topps-Chrome",
+        "evidence": "1:12 per TCDB insert listing and Cardboard Connection",
+        "packFormat": "4 cards / 20 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 5,
+        "semiStarPrice": 10,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 120,
+        "unlistedStarPrice": 15
+      }
+    },
+    {
+      "key": "profiles",
+      "id": "1996_Topps_Chrome_Basketball_profiles",
+      "name": "ProFiles by David Robinson",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.cardboardconnection.com/1996-97-topps-chrome-basketball-cards",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2563/1996-97-Topps-Chrome",
+        "evidence": "1:8 per TCDB insert listing and Cardboard Connection",
+        "packFormat": "4 cards / 20 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "season",
+      "id": "1996_Topps_Chrome_Basketball_season",
+      "name": "Season's Best",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.cardboardconnection.com/1996-97-topps-chrome-basketball-cards",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2563/1996-97-Topps-Chrome",
+        "evidence": "1:6 per TCDB insert listing and Cardboard Connection",
+        "packFormat": "4 cards / 20 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "youth",
+      "id": "1996_Topps_Chrome_Basketball_youth",
+      "name": "Youthquake",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.cardboardconnection.com/1996-97-topps-chrome-basketball-cards",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2563/1996-97-Topps-Chrome",
+        "evidence": "1:12 per TCDB insert listing and Cardboard Connection",
+        "packFormat": "4 cards / 20 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 6,
+        "star1Price": 15,
+        "star2Price": 30,
+        "star3Price": 60,
+        "unlistedStarPrice": 8
+      }
+    }
+  ]
+}
