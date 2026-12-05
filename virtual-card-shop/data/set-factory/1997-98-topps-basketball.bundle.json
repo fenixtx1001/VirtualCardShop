@@ -1,0 +1,518 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1997-basketball",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/2701/1997-98-Topps",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+    "independent": "https://www.collectioncount.com/checklists/1997-98-topps-basketball/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/2701/1997-98-Topps",
+    "exchange": "https://www.tcdb.com/Checklist.cfm/sid/2708/1997-98-Topps-Draft-Pick-Exchange",
+    "redemptions": "https://www.beckett.com/basketball/1997-98/topps-draft-redemption/",
+    "redemptionTCDB": "https://www.tcdb.com/Checklist.cfm/sid/243111/1997-98-Topps---1997-NBA-Draft-Redemptions",
+    "autographs": "https://www.beckett.com/basketball/1997-98/topps-autographs/",
+    "pack1": "https://bbcexchange.com/products/1997-98-topps-basketball-series-1-box-h",
+    "pack2": "https://bbcexchange.com/products/1997-98-topps-basketball-series-2-box-h",
+    "beckett": "https://opg.beckett.com/basketball/1997-98/topps"
+  },
+  "decisions": {
+    "checklist": "All 18 TCDB related set families plus one subscription offer card, 20 pools total. Both parallel checklists derived from base per TCDB scope. MCB unnumbered redemption collapsed to one; restored all 29 individually differentiated draft slots from TCDB/Beckett and verified all 29 DP exchange rows. Olivier Saint-Jean printed name retained; later Tariq Abdul-Wahad documented. Gold stamp errors not separately modeled; Hakeem auto redemption as a distribution method, separate physical redemption card not sufficiently verified. Chrome excluded.",
+    "verification": "Full MCB numbered base and insert checklists transcribed. TCDB and CollectionCount corroborate scope, odds, parallel exclusions and 27 rookies in S2; TCDB complete Draft Pick Exchange verifies all 29 subjects and teams. Beckett and TCDB confirm 29 draft redemption cards. TCDB independent individual checklist pages intermittently inaccessible; full second-source row audit and individual rookie numbers pending. No player tiers or aliases changed.",
+    "odds": "Equal mix of 110-card series; double denominators for series-exclusive hobby inserts, 1:7.2 blended Springfield. Canadian and retail inclusion virtual. Mail-in, dealer and subscription offer virtual. 11 total cards / 36 packs per BBCE both series and Beckett; other listings report 10 S1; unified 11. All redemption/offer cards collectible only.",
+    "pricing": "Provisional tier seed defaults; not verified, premium rookies and refractors require individual review."
+  },
+  "product": {
+    "id": "1997_Topps_Basketball",
+    "year": 1997,
+    "brand": "Topps",
+    "sport": "Basketball",
+    "cardsPerPack": 11,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1997-98-topps-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1997_Topps_Basketball_base",
+      "name": "1997-98 Topps",
+      "kind": "BASE",
+      "expectedCards": 220,
+      "oddsPerPack": null,
+      "sourceUrl": "https://mycardbatch.com/checklists/topps-1997-basketball",
+      "pricingDefaults": {
+        "commonPrice": 0.15,
+        "semiStarPrice": 0.4,
+        "star1Price": 1.5,
+        "star2Price": 3,
+        "star3Price": 6,
+        "unlistedStarPrice": 0.75
+      }
+    },
+    {
+      "key": "minted",
+      "id": "1997_Topps_Basketball_minted",
+      "name": "Minted in Springfield",
+      "kind": "INSERT",
+      "expectedCards": 218,
+      "oddsPerPack": 7.2,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 1:6; S2 1:9; equal mixture 1:7.2",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 1:6; S2 1:9; equal mixture 1:7.2"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "opc",
+      "id": "1997_Topps_Basketball_opc",
+      "name": "O-Pee-Chee",
+      "kind": "INSERT",
+      "expectedCards": 220,
+      "oddsPerPack": 3,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "Canadian exclusive, published 1:3 in Canadian packs; retain rate in VCS hybrid product",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "Canadian exclusive, published 1:3 in Canadian packs; retain rate in VCS hybrid product"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 3,
+        "star2Price": 6,
+        "star3Price": 12,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "redemption",
+      "id": "1997_Topps_Basketball_redemption",
+      "name": "1997 NBA Draft Redemptions",
+      "kind": "INSERT",
+      "expectedCards": 29,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 hobby 1:12",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 hobby 1:12"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "bound",
+      "id": "1997_Topps_Basketball_bound",
+      "name": "Bound for Glory",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 hobby 1:36",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 hobby 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "auto",
+      "id": "1997_Topps_Basketball_auto",
+      "name": "Certified Autographs",
+      "kind": "INSERT",
+      "expectedCards": 8,
+      "oddsPerPack": 424,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 hobby 1:212; Hakeem also distributed via mail-in",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 hobby 1:212; Hakeem also distributed via mail-in"
+      },
+      "pricingDefaults": {
+        "commonPrice": 15,
+        "semiStarPrice": 25,
+        "star1Price": 60,
+        "star2Price": 120,
+        "star3Price": 240,
+        "unlistedStarPrice": 40
+      }
+    },
+    {
+      "key": "clutch",
+      "id": "1997_Topps_Basketball_clutch",
+      "name": "Clutch Time",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S2 hobby 1:36",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S2 hobby 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "destiny",
+      "id": "1997_Topps_Basketball_destiny",
+      "name": "Destiny",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S2 retail 1:18; virtual blended 1:36",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S2 retail 1:18; virtual blended 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "fantastic",
+      "id": "1997_Topps_Basketball_fantastic",
+      "name": "Fantastic 15",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 retail 1:36; virtual blended 1:72",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 retail 1:36; virtual blended 1:72"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "generations",
+      "id": "1997_Topps_Basketball_generations",
+      "name": "Generations",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S2 1:36",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S2 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "generations-ref",
+      "id": "1997_Topps_Basketball_generations_ref",
+      "name": "Generations Refractors",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S2 1:144",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S2 1:144"
+      },
+      "pricingDefaults": {
+        "commonPrice": 10,
+        "semiStarPrice": 20,
+        "star1Price": 50,
+        "star2Price": 100,
+        "star3Price": 200,
+        "unlistedStarPrice": 30
+      }
+    },
+    {
+      "key": "inside",
+      "id": "1997_Topps_Basketball_inside",
+      "name": "NBA Inside Stuff Top 10",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S2 1:36",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S2 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "new-school",
+      "id": "1997_Topps_Basketball_new_school",
+      "name": "New School",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S2 hobby 1:36; retail 1:18",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S2 hobby 1:36; retail 1:18"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "rock",
+      "id": "1997_Topps_Basketball_rock",
+      "name": "Rock Stars",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 1:36",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "rock-ref",
+      "id": "1997_Topps_Basketball_rock_ref",
+      "name": "Rock Stars Refractors",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 1:144",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 1:144"
+      },
+      "pricingDefaults": {
+        "commonPrice": 10,
+        "semiStarPrice": 20,
+        "star1Price": 50,
+        "star2Price": 100,
+        "star3Price": 200,
+        "unlistedStarPrice": 30
+      }
+    },
+    {
+      "key": "season",
+      "id": "1997_Topps_Basketball_season",
+      "name": "Season's Best",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 32,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "S1 1:16",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "S1 1:16"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 2.5
+      }
+    },
+    {
+      "key": "topps40",
+      "id": "1997_Topps_Basketball_topps40",
+      "name": "Topps 40",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "Both series 1:12",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "Both series 1:12"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 2.5
+      }
+    },
+    {
+      "key": "exchange",
+      "id": "1997_Topps_Basketball_exchange",
+      "name": "Draft Pick Exchange",
+      "kind": "INSERT",
+      "expectedCards": 29,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "Mail-in, virtual 1:72",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "Mail-in, virtual 1:72"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "promos",
+      "id": "1997_Topps_Basketball_promos",
+      "name": "Promos",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "Dealer promo pack, virtual 1:240",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "Dealer promo pack, virtual 1:240"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "offer",
+      "id": "1997_Topps_Basketball_offer",
+      "name": "NBA Inside Stuff Magazine Subscription Offer",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2701/1997-98-Topps",
+        "evidence": "Offer card, no verified original odds; virtual 1:72",
+        "packFormat": "11 cards / 36 packs",
+        "estimateMethod": "Offer card, no verified original odds; virtual 1:72"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.25,
+        "star2Price": 0.25,
+        "star3Price": 0.25,
+        "unlistedStarPrice": 0.25
+      }
+    }
+  ]
+}
