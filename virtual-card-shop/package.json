@@ -13,7 +13,7 @@
     "odds:virtual": "tsx scripts/apply-virtual-nonpack-odds.ts",
     "import:set-images": "tsx scripts/import-set-images.ts",
     "test:aliases": "tsx --test tests/player-tier-aliases.test.ts",
-    "test:pricing": "tsx --test tests/initial-pricing.test.ts",
+    "test:pricing": "tsx --test tests/initial-pricing.test.ts tests/atlas-card-tiers.test.ts",
     "test:boxes": "tsx --test tests/box-accounting.test.ts",
     "test:set-odds": "tsx --test tests/set-factory-odds-research.test.ts"
   },
