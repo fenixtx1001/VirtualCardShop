@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/hoops-1989-basketball",
+    "independent": "https://www.cardboardconnection.com/1989-nba-hoops-basketball-cards",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/2075/1989-90-Hoops",
+    "errors": "https://www.tcdb.com/Errors.cfm/sid/2075/1989-90-Hoops",
+    "announcers": "https://www.tcdb.com/Checklist.cfm/sid/105603/1989-90-Hoops---Announcers",
+    "booklets": "https://www.tcdb.com/Checklist.cfm/sid/25507/1989-90-Hoops-Checklists",
+    "panels": "https://www.tcdb.com/Checklist.cfm/sid/125542/1989-90-Hoops-All-Star-Panels-Perforated",
+    "program": "https://basketballcardmuseum.com/archive/1989-hoops",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/2075/1989-90-Hoops",
+    "odds": "https://www.sportscardradio.com/1989-90-nba-hoops-basketball-checklist/",
+    "beckett": "https://www.beckett.com/basketball/1989-90/hoops/",
+    "pack": "https://www.pristineauction.com/a8130923-1989-90-Hoops-Series-1-Basketball-Wax-Box-BBCE"
+  },
+  "decisions": {
+    "checklist": "352 regular base + rare 353a as its own pool, six corrected printings, mail-order 353b, two folded checklist booklets, 43 unsigned announcer promos (42 people including Bill Raftery twice), one Rick Barry autograph, 24 perforated All-Star program cards, four intact panels. TCDB header 42 announcers counts distinct people; 44 physical entries match Cardboard Connection. Four intact panels identified by panel number only, individual composition not independently verified. Sears Superstars is a separately sold 100-card product, excluded. No fake card designs or images.",
+    "verification": "Base numbered list transcribed from MyCardBatch and cross-referenced against Cardboard Connection. All 87 TCDB rookie numbers individually matched; Beckett counts 58, definitions differ. All six error/correction pairs and both 353 variants verified via TCDB; both booklets independently confirmed, expanded range 1–353 per TCDB. All 44 announcer physical entries and 24 perforated All-Star subjects confirmed by TCDB and Cardboard Connection. Four intact panels documented, membership not confirmed. Series 1 SP labels from accessible Cardboard Connection sections, exhaustive SP and uncorrected error audit pending. No global tier changes.",
+    "odds": "15 cards per pack, 36 packs per box. Original no standard inserts. Extended series repeats most Series 1 cards; base pool unified, no individual SP weighting. Rare 353a reported 1:72 in extended series, estimated 1:144 in equal mixture. All other non-base odds virtual estimates; no redemption mechanic.",
+    "pricing": "Unverified provisional pricing; Robinson rookie, championship SP, announcer promos and auto require individual review."
+  },
+  "product": {
+    "id": "1989_90_Hoops_Basketball",
+    "year": 1989,
+    "brand": "Hoops",
+    "sport": "Basketball",
+    "cardsPerPack": 15,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_AND_ROOKIE_NUMBERS_VERIFIED_PANEL_COMPOSITION_AND_EXHAUSTIVE_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1989-90-hoops-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1989_90_Hoops_Basketball_base",
+      "name": "1989-90 Hoops",
+      "kind": "BASE",
+      "expectedCards": 352,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2075/1989-90-Hoops",
+      "pricingDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 3,
+        "unlistedStarPrice": 0.4
+      }
+    },
+    {
+      "key": "champion",
+      "id": "1989_90_Hoops_Basketball_champion",
+      "name": "Detroit Pistons Champions SP",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 144,
+      "sourceUrl": "https://www.sportscardradio.com/1989-90-nba-hoops-basketball-checklist/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.sportscardradio.com/1989-90-nba-hoops-basketball-checklist/",
+        "evidence": "Reported Series 2 rate believed 1:72; virtual equal series mix -> 1:144, not confirmed wrapper odds",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Reported Series 2 rate believed 1:72; virtual equal series mix -> 1:144, not confirmed wrapper odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 10,
+        "semiStarPrice": 10,
+        "star1Price": 10,
+        "star2Price": 10,
+        "star3Price": 10,
+        "unlistedStarPrice": 10
+      }
+    },
+    {
+      "key": "champion-mail",
+      "id": "1989_90_Hoops_Basketball_champion_mail",
+      "name": "Detroit Pistons Champions Mail-in",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Errors.cfm/sid/2075/1989-90-Hoops",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Errors.cfm/sid/2075/1989-90-Hoops",
+        "evidence": "Mail-in logo variant; virtual odds",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Mail-in logo variant; virtual odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1,
+        "star1Price": 1,
+        "star2Price": 1,
+        "star3Price": 1,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "corrections",
+      "id": "1989_90_Hoops_Basketball_corrections",
+      "name": "Corrected Printings",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Errors.cfm/sid/2075/1989-90-Hoops",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Errors.cfm/sid/2075/1989-90-Hoops",
+        "evidence": "Original frequencies unknown; virtual correction pool",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Original frequencies unknown; virtual correction pool"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "star1Price": 1.5,
+        "star2Price": 3,
+        "star3Price": 5,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "booklets",
+      "id": "1989_90_Hoops_Basketball_booklets",
+      "name": "Checklist Booklets",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25507/1989-90-Hoops-Checklists",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25507/1989-90-Hoops-Checklists",
+        "evidence": "Mail-order folded checklists; virtual odds",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Mail-order folded checklists; virtual odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 2,
+        "star1Price": 2,
+        "star2Price": 2,
+        "star3Price": 2,
+        "unlistedStarPrice": 2
+      }
+    },
+    {
+      "key": "announcers",
+      "id": "1989_90_Hoops_Basketball_announcers",
+      "name": "Announcers Promos",
+      "kind": "INSERT",
+      "expectedCards": 43,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/105603/1989-90-Hoops---Announcers",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/105603/1989-90-Hoops---Announcers",
+        "evidence": "Reported 200–1000 per announcer; virtual odds",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Reported 200–1000 per announcer; virtual odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 6,
+        "star1Price": 12,
+        "star2Price": 25,
+        "star3Price": 50,
+        "unlistedStarPrice": 8
+      }
+    },
+    {
+      "key": "announcer-auto",
+      "id": "1989_90_Hoops_Basketball_announcer_auto",
+      "name": "Announcers Rick Barry Autograph",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 3000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/105603/1989-90-Hoops---Announcers",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/105603/1989-90-Hoops---Announcers",
+        "evidence": "Reported 100 signed cards; virtual odds",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Reported 100 signed cards; virtual odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 60,
+        "semiStarPrice": 60,
+        "star1Price": 60,
+        "star2Price": 60,
+        "star3Price": 60,
+        "unlistedStarPrice": 60
+      }
+    },
+    {
+      "key": "allstar-perforated",
+      "id": "1989_90_Hoops_Basketball_allstar_perforated",
+      "name": "All-Star Program Perforated",
+      "kind": "INSERT",
+      "expectedCards": 24,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/125542/1989-90-Hoops-All-Star-Panels-Perforated",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/125542/1989-90-Hoops-All-Star-Panels-Perforated",
+        "evidence": "Program issue, reported 15000 sets; virtual odds",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Program issue, reported 15000 sets; virtual odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "allstar-intact",
+      "id": "1989_90_Hoops_Basketball_allstar_intact",
+      "name": "All-Star Program Intact Panels",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 144,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/125542/1989-90-Hoops-All-Star-Panels-Perforated",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/125542/1989-90-Hoops-All-Star-Panels-Perforated",
+        "evidence": "Four intact program panels; virtual odds; panel compositions pending",
+        "packFormat": "15 cards / 36 packs",
+        "estimateMethod": "Four intact program panels; virtual odds; panel compositions pending"
+      },
+      "pricingDefaults": {
+        "commonPrice": 6,
+        "semiStarPrice": 8,
+        "star1Price": 15,
+        "star2Price": 30,
+        "star3Price": 60,
+        "unlistedStarPrice": 10
+      }
+    }
+  ]
+}
