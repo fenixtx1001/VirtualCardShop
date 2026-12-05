@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "checklist": "https://www.cardboardconnection.com/1997-98-topps-chrome-basketball-cards",
+    "teams": "https://mycardbatch.com/checklists/topps-chrome-1997-basketball",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+    "baseTCDB": "https://www.tcdb.com/Checklist.cfm/sid/2705/1997-98-Topps-Chrome",
+    "pack": "https://www.steelcitycollectibles.com/i/1997-98-topps-chrome-basketball-hobby-box",
+    "baseParent": "virtual-card-shop/data/set-factory/1997-98-topps-basketball.cards.csv"
+  },
+  "decisions": {
+    "checklist": "220 base including three Chrome-specific checklist subjects #51 Bulls championship, #110 Karl Malone MVP and #220 Dikembe Mutombo DPOY; #195 John Thomas Knicks; 220 base refractors, 15 Destiny + 15 refractors, 29 Season's Best + 29 refractors, 39 Topps 40 + 39 refractors. Season's Best uses numeric card numbers, six design subsets, no #8. Topps 40 no T40-7. Destiny D12 Phoenix Suns. No flagship-only inserts. No invented greening variants.",
+    "verification": "All 303 numbered non-parallel records compared against full Chrome Cardboard Connection and MyCardBatch checklists; all 27 rookie numbers cross-referenced between these sources. TCDB confirms scope, odds, three distinct checklist cards and complete Destiny Refractors and Topps 40 numbered subjects; Season's Best accessible TCDB rows crosschecked. All 303 parent/refractor pairs generated and validated. Full independent refractor row-by-row audit against TCDB pending; TCDB printable and rookie endpoints inaccessible. No player tiers/aliases changed.",
+    "odds": "Single series, 4 cards/pack, 24 packs/box. All seven published odds corroborated by TCDB and Steel City. No series normalization or virtual estimates.",
+    "pricing": "Unverified provisional tier seeds; premium rookies and refractors require individual overrides."
+  },
+  "product": {
+    "id": "1997_Topps_Chrome_Basketball",
+    "year": 1997,
+    "brand": "Topps Chrome",
+    "sport": "Basketball",
+    "cardsPerPack": 4,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "NUMBERED_PARENT_CHECKLISTS_VERIFIED_INDEPENDENT_REFRACTOR_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1997-98-topps-chrome-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1997_Topps_Chrome_Basketball_base",
+      "name": "1997-98 Topps Chrome",
+      "kind": "BASE",
+      "expectedCards": 220,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2705/1997-98-Topps-Chrome",
+      "pricingDefaults": {
+        "commonPrice": 0.4,
+        "semiStarPrice": 0.8,
+        "star1Price": 3,
+        "star2Price": 6,
+        "star3Price": 12,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "refractors",
+      "id": "1997_Topps_Chrome_Basketball_refractors",
+      "name": "Refractors",
+      "kind": "INSERT",
+      "expectedCards": 220,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25825/1997-98-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:12 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "star1Price": 25,
+        "star2Price": 50,
+        "star3Price": 100,
+        "unlistedStarPrice": 12
+      }
+    },
+    {
+      "key": "destiny",
+      "id": "1997_Topps_Chrome_Basketball_destiny",
+      "name": "Destiny",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25823/1997-98-Topps-Chrome---Destiny",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:12 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "destiny-ref",
+      "id": "1997_Topps_Chrome_Basketball_destiny_ref",
+      "name": "Destiny Refractors",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25824/1997-98-Topps-Chrome---Destiny-Refractors",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:48 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 10,
+        "semiStarPrice": 20,
+        "star1Price": 50,
+        "star2Price": 100,
+        "star3Price": 200,
+        "unlistedStarPrice": 30
+      }
+    },
+    {
+      "key": "season",
+      "id": "1997_Topps_Chrome_Basketball_season",
+      "name": "Season's Best",
+      "kind": "INSERT",
+      "expectedCards": 29,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25826/1997-98-Topps-Chrome-Seasons-Best",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:8 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 3,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30,
+        "unlistedStarPrice": 5
+      }
+    },
+    {
+      "key": "season-ref",
+      "id": "1997_Topps_Chrome_Basketball_season_ref",
+      "name": "Season's Best Refractors",
+      "kind": "INSERT",
+      "expectedCards": 29,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:24 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 6,
+        "semiStarPrice": 12,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 120,
+        "unlistedStarPrice": 18
+      }
+    },
+    {
+      "key": "topps40",
+      "id": "1997_Topps_Chrome_Basketball_topps40",
+      "name": "Topps 40",
+      "kind": "INSERT",
+      "expectedCards": 39,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25828/1997-98-Topps-Chrome-Topps-40",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:6 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 5,
+        "star2Price": 10,
+        "star3Price": 20,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "topps40-ref",
+      "id": "1997_Topps_Chrome_Basketball_topps40_ref",
+      "name": "Topps 40 Refractors",
+      "kind": "INSERT",
+      "expectedCards": 39,
+      "oddsPerPack": 18,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2705/1997-98-Topps-Chrome",
+        "evidence": "1:18 per TCDB and Steel City hobby box",
+        "packFormat": "4 cards / 24 packs"
+      },
+      "pricingDefaults": {
+        "commonPrice": 5,
+        "semiStarPrice": 10,
+        "star1Price": 25,
+        "star2Price": 50,
+        "star3Price": 100,
+        "unlistedStarPrice": 15
+      }
+    }
+  ]
+}
