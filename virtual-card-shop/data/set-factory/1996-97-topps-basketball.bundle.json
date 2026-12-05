@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://mycardbatch.com/checklists/topps-1996-basketball",
+    "tcdb": "https://www.tcdb.com/Checklist.cfm/sid/2562/1996-97-",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+    "independent": "https://www.collectioncount.com/checklists/1996-97-topps-basketball/",
+    "beckett": "https://opg.beckett.com/basketball/1996-97/topps",
+    "pack": "https://sports.ha.com/itm/basketball-cards/unopened-packs-display-boxes/1996-topps-basketball-series-2-hobby-factory-sealed-box/a/50054-52343.s",
+    "auto": "https://www.tcdb.com/Checklist.cfm/sid/25665/1996-97-Topps-Stars---Reprint-Autographs"
+  },
+  "decisions": {
+    "checklist": "221 base incl short print #111, 220 NBA at 50 (no #111), all 20 related TCDB families plus 10 shared Topps Stars autograph cards documented in hobby factory sets. 856 cards in 22 pools. 29 draft redemptions and 29 Super Teams unnumbered cards given unique synthetic IDs; 27 exchanges exclude DP14 and DP23. 22 subjects per champion family, conference redemption distributes 11 at a time. 25 Finest reprints numbered nonconsecutively, remaining 25 belong to Stadium Club. No Chrome cards. Autographs also distributed in Stars; shared issue must be considered when creating Stars.",
+    "verification": "All base rows transcribed from MCB, TCDB accessible base excerpts and CollectionCount scope/rookie counts crosschecked. Complete Finest Reprints, Hobby Masters, Super Teams, draft redemption rows and Champion bordered refractor list independently retrieved; TCDB confirms other family scope and parent relationships. Some independent checklist pages intermittently inaccessible; exhaustive individual row/team/parallel audit incomplete. 23 base rookies flagged. #111 short print stored as variant metadata without separate weight. Player aliases/tiers unchanged.",
+    "odds": "11 cards / 36 packs unified standard hobby; equal series weights (111 vs 110) so double denominator for series-exclusive hits. Retail and jumbo exclusives virtual blended at double published denominators; not literal hobby odds. Mail-in, promo and factory auto estimates virtual. Historical Hobby Masters thick insert reduces physical card count by one; not modeled separately. All redemption cards collectible only.",
+    "pricing": "Provisional tier seeds; valuable Kobe/Nash/Iverson rookies and refractors require individual review. No pricing approval or per-card values."
+  },
+  "product": {
+    "id": "1996_Topps_Basketball",
+    "year": 1996,
+    "brand": "Topps",
+    "sport": "Basketball",
+    "cardsPerPack": 11,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "SCOPE_VERIFIED_FULL_INDEPENDENT_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packArt": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1996-97-topps-basketball.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1996_Topps_Basketball_base",
+      "name": "1996-97 Topps",
+      "kind": "BASE",
+      "expectedCards": 221,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2562/1996-97-",
+      "pricingDefaults": {
+        "commonPrice": 0.2,
+        "semiStarPrice": 0.5,
+        "star1Price": 2,
+        "star2Price": 4,
+        "star3Price": 8,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "nba50",
+      "id": "1996_Topps_Basketball_nba50",
+      "name": "NBA at 50",
+      "kind": "INSERT",
+      "expectedCards": 220,
+      "oddsPerPack": 3,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:3 both series",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:3 both series"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30,
+        "unlistedStarPrice": 4
+      }
+    },
+    {
+      "key": "draft-redemption",
+      "id": "1996_Topps_Basketball_draft_redemption",
+      "name": "1996 NBA Draft Redemptions",
+      "kind": "INSERT",
+      "expectedCards": 29,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/226887/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:18 S1; equal series mix -> 1:36",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:18 S1; equal series mix -> 1:36"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10,
+        "unlistedStarPrice": 3
+      }
+    },
+    {
+      "key": "draft-exchange",
+      "id": "1996_Topps_Basketball_draft_exchange",
+      "name": "Draft Pick Exchange",
+      "kind": "INSERT",
+      "expectedCards": 27,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2568/1996-97-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "Mail-in; 1:72 virtual; no DP14/23",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "Mail-in; 1:72 virtual; no DP14/23"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "reprints",
+      "id": "1996_Topps_Basketball_reprints",
+      "name": "Finest Reprints",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2569/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:36 S2 -> 1:72",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:36 S2 -> 1:72"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "reprints-ref",
+      "id": "1996_Topps_Basketball_reprints_ref",
+      "name": "Finest Reprints Refractors",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:144 S2 -> 1:288",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:144 S2 -> 1:288"
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 15,
+        "star1Price": 35,
+        "star2Price": 70,
+        "star3Price": 125,
+        "unlistedStarPrice": 20
+      }
+    },
+    {
+      "key": "masters",
+      "id": "1996_Topps_Basketball_masters",
+      "name": "Hobby Masters",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2570/1996-97-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:36 each series; thick card replaces two base cards historically",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:36 each series; thick card replaces two base cards historically"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "court",
+      "id": "1996_Topps_Basketball_court",
+      "name": "Holding Court",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2571/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:36 S1 -> 1:72",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:36 S1 -> 1:72"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "court-ref",
+      "id": "1996_Topps_Basketball_court_ref",
+      "name": "Holding Court Refractors",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 216,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:108 S1 -> 1:216",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:108 S1 -> 1:216"
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 15,
+        "star1Price": 40,
+        "star2Price": 80,
+        "star3Price": 150,
+        "unlistedStarPrice": 20
+      }
+    },
+    {
+      "key": "myst-bordered",
+      "id": "1996_Topps_Basketball_myst_bordered",
+      "name": "Mystery Finest Bordered",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2572/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:36 S2 -> 1:72",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:36 S2 -> 1:72"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "myst-bordered-ref",
+      "id": "1996_Topps_Basketball_myst_bordered_ref",
+      "name": "Mystery Finest Bordered Refractors",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 132,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:66 S2 jumbo -> 1:132 virtual inclusion; no confirmed standard hobby odds",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:66 S2 jumbo -> 1:132 virtual inclusion; no confirmed standard hobby odds"
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 15,
+        "star1Price": 40,
+        "star2Price": 80,
+        "star3Price": 150,
+        "unlistedStarPrice": 20
+      }
+    },
+    {
+      "key": "myst-borderless",
+      "id": "1996_Topps_Basketball_myst_borderless",
+      "name": "Mystery Finest Borderless",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 144,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25717/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:72 S2 -> 1:144",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:72 S2 -> 1:144"
+      },
+      "pricingDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 7,
+        "star1Price": 15,
+        "star2Price": 30,
+        "star3Price": 50,
+        "unlistedStarPrice": 10
+      }
+    },
+    {
+      "key": "myst-borderless-ref",
+      "id": "1996_Topps_Basketball_myst_borderless_ref",
+      "name": "Mystery Finest Borderless Refractors",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 432,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:216 S2 -> 1:432",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:216 S2 -> 1:432"
+      },
+      "pricingDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 25,
+        "star1Price": 60,
+        "star2Price": 125,
+        "star3Price": 250,
+        "unlistedStarPrice": 35
+      }
+    },
+    {
+      "key": "profiles",
+      "id": "1996_Topps_Basketball_profiles",
+      "name": "ProFiles by David Robinson",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2577/1996-97-",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:12 both series",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:12 both series"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 2.5
+      }
+    },
+    {
+      "key": "season",
+      "id": "1996_Topps_Basketball_season",
+      "name": "Season's Best",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 16,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2578/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:8 S1 -> 1:16",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:8 S1 -> 1:16"
+      },
+      "pricingDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 2.5
+      }
+    },
+    {
+      "key": "super-teams",
+      "id": "1996_Topps_Basketball_super_teams",
+      "name": "Super Teams",
+      "kind": "INSERT",
+      "expectedCards": 29,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2579/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:36 S1 -> 1:72; collectible only",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:36 S1 -> 1:72; collectible only"
+      },
+      "pricingDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1,
+        "star1Price": 1,
+        "star2Price": 1,
+        "star3Price": 1,
+        "unlistedStarPrice": 1
+      }
+    },
+    {
+      "key": "youth",
+      "id": "1996_Topps_Basketball_youth",
+      "name": "Youthquake",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2580/1996-97-",
+      "oddsResearch": {
+        "status": "NORMALIZED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "1:36 S2 retail -> 1:72 virtual inclusion",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "1:36 S2 retail -> 1:72 virtual inclusion"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 10,
+        "star2Price": 20,
+        "star3Price": 40,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "champ-bordered",
+      "id": "1996_Topps_Basketball_champ_bordered",
+      "name": "Super Team Champion Mystery Finest Bordered",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25721/1996-97-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "Mail-in division winners; virtual 1:240",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "Mail-in division winners; virtual 1:240"
+      },
+      "pricingDefaults": {
+        "commonPrice": 5,
+        "semiStarPrice": 10,
+        "star1Price": 25,
+        "star2Price": 50,
+        "star3Price": 100,
+        "unlistedStarPrice": 15
+      }
+    },
+    {
+      "key": "champ-bordered-ref",
+      "id": "1996_Topps_Basketball_champ_bordered_ref",
+      "name": "Super Team Champion Mystery Finest Bordered Refractors",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 720,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25722/1996-97-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "Mail-in NBA champion or lottery; virtual 1:720",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "Mail-in NBA champion or lottery; virtual 1:720"
+      },
+      "pricingDefaults": {
+        "commonPrice": 15,
+        "semiStarPrice": 30,
+        "star1Price": 75,
+        "star2Price": 150,
+        "star3Price": 300,
+        "unlistedStarPrice": 40
+      }
+    },
+    {
+      "key": "champ-borderless",
+      "id": "1996_Topps_Basketball_champ_borderless",
+      "name": "Super Team Champion Mystery Finest Borderless",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25720/1996-97-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "Two 11-card conference pools form 22-card checklist; virtual 1:360",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "Two 11-card conference pools form 22-card checklist; virtual 1:360"
+      },
+      "pricingDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 15,
+        "star1Price": 40,
+        "star2Price": 80,
+        "star3Price": 150,
+        "unlistedStarPrice": 20
+      }
+    },
+    {
+      "key": "promos",
+      "id": "1996_Topps_Basketball_promos",
+      "name": "Promos",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 240,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/296580/1996-97-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "Dealer samples; virtual 1:240",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "Dealer samples; virtual 1:240"
+      },
+      "pricingDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 4,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 25,
+        "unlistedStarPrice": 6
+      }
+    },
+    {
+      "key": "auto",
+      "id": "1996_Topps_Basketball_auto",
+      "name": "NBA Stars Reprint Autographs (Factory Set)",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 720,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25665/1996-97-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2562/1996-97-Topps---Season's-Best",
+        "evidence": "One per hobby factory set; shared Topps Stars issue, virtual 1:720. Avoid double cataloging if Stars is created later.",
+        "packFormat": "Unified 11 cards / 36 packs",
+        "estimateMethod": "One per hobby factory set; shared Topps Stars issue, virtual 1:720. Avoid double cataloging if Stars is created later."
+      },
+      "pricingDefaults": {
+        "commonPrice": 30,
+        "semiStarPrice": 50,
+        "star1Price": 100,
+        "star2Price": 200,
+        "star3Price": 400,
+        "unlistedStarPrice": 75
+      }
+    }
+  ]
+}
