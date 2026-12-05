@@ -11,9 +11,9 @@
   },
   "decisions": {
     "identity": "Original Metal Universe, not Championship. Hobby 8 cards/24 packs per box.",
-    "checklist": "125 base, 246 PMG, 45 Reebok, 80 other numbered inserts, 236 shared autographs, 1 sample. Five base RCs only. Unnumbered autograph IDs are internal NNO-name keys; Stackhouse versions team-qualified. TCDB uses Charles Outlaw; collector synonym Bo Outlaw retained. TCDB Gold Universe #2 Seattle, Platinum Portrait #6 New York and #9 Vancouver used; conflicting source team tags require scan review before approval.",
-    "verification": "Full candidate assembled from Cardboard Connection, TCDB, Sports Card Radio and Beckett. Independent remaining parallel row and image/team discrepancy checks pending. DO NOT IMPORT until validation and odds collation/EV review are complete.",
-    "odds": "All denominators positive; PMG 9:1 ratio; Reebok independent roll approximation; Gold Universe and sample virtual inclusions; estimates not published.",
+    "checklist": "125 base, 246 PMG, 45 Reebok, 80 other numbered inserts, 236 shared autographs, 1 sample. Five base RCs only. Unnumbered autograph IDs are internal NNO-name keys; Stackhouse versions team-qualified. TCDB uses Charles Outlaw; collector synonym Bo Outlaw retained. TCDB Gold Universe #2 Seattle, Platinum Portrait #6 Toronto and #9 Vancouver used; conflicting historical catalog team tags resolved using contemporary team and alternate catalog evidence; original scans pending.",
+    "verification": "All 14 checklist counts and card-number uniqueness verified. Full numbered checklist assembled from Cardboard Connection, TCDB, Sports Card Radio and Beckett; PSA corroborates PMG subject count. Full independent parallel row-by-row and original scan audit remains pending. Unreleased draft only.",
+    "odds": "All denominators positive; PMG 9:1 ratio; Reebok independent roll approximation; Gold Universe and sample virtual inclusions; estimates not published. Independent insert draws average 1.367901 per pack, with modeled probability of more than eight successful insert rolls 1.765e-12. Reebok color exclusivity cannot be represented by current independent integer odds.",
     "pricing": "Pending verified-history seed helper; owner verification pending."
   },
   "product": {
@@ -28,8 +28,8 @@
     "released": false
   },
   "review": {
-    "teamData": "PENDING",
-    "checklists": "CANDIDATE_PENDING_FINAL_INDEPENDENT_AUDIT",
+    "teamData": "CATALOG_RECONCILED_SCAN_PENDING",
+    "checklists": "COUNT_AND_STRUCTURE_VERIFIED_INDEPENDENT_ROW_AUDIT_PENDING",
     "packImage": "PENDING",
     "cardImages": "PENDING",
     "pricing": "PENDING",
@@ -53,7 +53,7 @@
       "kind": "PARALLEL",
       "expectedCards": 123,
       "oddsPerPack": 90,
-      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25785/1997-98-Metal-Universe-Precious-Metal-Gems-Red",
       "oddsResearch": {
         "status": "ESTIMATED",
         "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
@@ -69,7 +69,7 @@
       "kind": "PARALLEL",
       "expectedCards": 123,
       "oddsPerPack": 810,
-      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/25786/1997-98-Metal-Universe---Precious-Metal-Gems-Emerald",
       "oddsResearch": {
         "status": "ESTIMATED",
         "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
@@ -85,7 +85,7 @@
       "kind": "PARALLEL",
       "expectedCards": 15,
       "oddsPerPack": 1,
-      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2658/1997-98-Metal-Universe---Reebok-Bronze",
       "oddsResearch": {
         "status": "ESTIMATED",
         "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
@@ -101,7 +101,7 @@
       "kind": "PARALLEL",
       "expectedCards": 15,
       "oddsPerPack": 12,
-      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/119245/1997-98-Metal-Universe---Reebok-Silver",
       "oddsResearch": {
         "status": "ESTIMATED",
         "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/2654/1997-98-Metal-Universe",
@@ -139,7 +139,8 @@
         "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/2655/1997-98-Metal-Universe---Gold-Universe",
         "evidence": "Retail-only. TCDB 1:192 retail, Cardboard Connection 1:120 retail.",
         "packFormat": "Hobby 8 cards, 24 packs per box",
-        "estimateMethod": "Use conservative 1:192 virtual rate; not hobby odds."
+        "estimateMethod": "Use conservative 1:192 virtual rate; not hobby odds.",
+        "originalDistribution": "Retail-only pack insert, not a hobby pack insert."
       }
     },
     {
@@ -246,7 +247,8 @@
         "sourceUrl": "https://www.cardboardconnection.com/1997-skybox-metal-universe-basketball",
         "evidence": "Separately issued promo sample, not a physical pack insert.",
         "packFormat": "Hobby 8 cards, 24 packs per box",
-        "estimateMethod": "One per five virtual hobby boxes as owner-approved general non-pack inclusion policy."
+        "estimateMethod": "One per five virtual hobby boxes, per VCS non-pack inclusion convention.",
+        "originalDistribution": "Separately issued promotional sample, not a physical pack insert."
       }
     }
   ]
