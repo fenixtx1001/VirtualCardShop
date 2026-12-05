@@ -212,3 +212,101 @@ test("AT-003 resolves each of 41 exact 1963 Topps Baseball card choices", async 
     assert.equal(approvedCardTier(sport, player, { ...card, player: player + " changed" }), null);
   }
 });
+
+test("AT-004 resolves the 80 approved 1964 Topps Baseball base card tiers only", async () => {
+  const { approvedCardTier } = await import("../src/lib/card-tier-assignments");
+  const approved = [
+    [231553,"1","Sandy Koufax / Dick Ellsworth / Bob Friend","STAR_1"],
+    [231554,"2","Gary Peters / Juan Pizarro / Camilo Pascual","SEMI_STAR"],
+    [231555,"3","Sandy Koufax / Juan Marichal / Warren Spahn / Jim Maloney","STAR_1"],
+    [231556,"4","Whitey Ford / Camilo Pascual / Jim Bouton","SEMI_STAR"],
+    [231557,"5","Sandy Koufax / Jim Maloney / Don Drysdale","STAR_1"],
+    [231558,"6","Camilo Pascual / Jim Bunning / Dick Stigman","SEMI_STAR"],
+    [231559,"7","Tommy Davis / Roberto Clemente / Dick Groat / Hank Aaron","STAR_1"],
+    [231560,"8","Carl Yastrzemski / Al Kaline / Rich Rollins","UNLISTED_STAR"],
+    [231561,"9","Hank Aaron / Willie McCovey / Willie Mays / Orlando Cepeda","STAR_1"],
+    [231562,"10","Harmon Killebrew / Dick Stuart / Bob Allison","SEMI_STAR"],
+    [231563,"11","Hank Aaron / Ken Boyer / Bill White","UNLISTED_STAR"],
+    [231564,"12","Dick Stuart / Al Kaline / Harmon Killebrew","SEMI_STAR"],
+    [231566,"14","Dick Nen RC / Nick Willhite RC","COMMON"],
+    [231585,"33","Sammy Ellis / Mel Queen RC","COMMON"],
+    [231593,"41","Willie McCovey / Leon Wagner","SEMI_STAR"],
+    [231599,"47","Jesus Alou RC / Ron Herbel","COMMON"],
+    [231613,"61","Bob Rodgers / Ed Sadowski","COMMON"],
+    [231626,"74","Bob Priddy RC / Tom Butters","COMMON"],
+    [231633,"81","Nellie Fox / Harmon Killebrew","SEMI_STAR"],
+    [231646,"94","Jim Britton RC / Larry Maxie RC","COMMON"],
+    [231659,"107","Bruce Howard RC / Frank Kreutzer RC","COMMON"],
+    [231668,"116","Jay Ward RC / Tony Oliva","SEMI_STAR"],
+    [231679,"127","Aubrey Gatewood RC / Dick Simpson","COMMON"],
+    [231698,"146","Tommy John RC / Bob Chance RC","STAR_1"],
+    [231714,"162","Dick Sisler / Vada Pinson","COMMON"],
+    [231719,"167","Mike Brumley Sr RC / Lou Piniella RC","STAR_1"],
+    [231734,"182","Carl Yastrzemski / Chuck Schilling","SEMI_STAR"],
+    [231744,"192","John Boccabella RC / Billy Cowan RC","COMMON"],
+    [231753,"201","Sam Bowens RC / Wally Bunker RC","COMMON"],
+    [231771,"219","Al Downing / Jim Bouton","COMMON"],
+    [231778,"226","Jerry Grote RC / Larry Yellen RC","COMMON"],
+    [231795,"243","Richie Allen RC / John Herrnstein","STAR_1"],
+    [231814,"262","Mike Shannon RC / Harry Fanok","SEMI_STAR"],
+    [231820,"268","Danny Murtaugh / Bill Virdon","COMMON"],
+    [231833,"281","Jake Gibbs / Tom Metcalf RC","COMMON"],
+    [231839,"287","Tony Conigliaro RC / Bill Spanswick RC","STAR_1"],
+    [231858,"306","Willie Mays / Orlando Cepeda","STAR_2"],
+    [231864,"312","Fritz Fisher RC / Fred Gladding RC","COMMON"],
+    [231883,"331","Roger Maris / Norm Cash / Mickey Mantle / Al Kaline","STAR_2"],
+    [231889,"337","Al Ferrara RC / Jeff Torborg RC","COMMON"],
+    [231908,"356","Bill McCool RC / Chico Ruiz RC","COMMON"],
+    [231920,"368","Fritz Ackley RC / Don Buford RC","COMMON"],
+    [231930,"378","Woody Woodward RC / Jack Smith","COMMON"],
+    [231940,"388","John O'Donoghue RC / George Williams","COMMON"],
+    [231945,"393","Casey Stengel / Ed Kranepool","SEMI_STAR"],
+    [231950,"398","Bill Haas / Dick Smith","COMMON"],
+    [231960,"408","Jim Stewart RC / Fred Burdette RC","COMMON"],
+    [231970,"418","Darold Knowles RC / Buster Narum RC","COMMON"],
+    [231975,"423","Hank Aaron / Willie Mays","STAR_2"],
+    [231980,"428","Archie Skeen RC / Pete Smith RC","COMMON"],
+    [232004,"452","Gil Garrido RC / Jim Ray Hart RC","COMMON"],
+    [232008,"456","Wes Parker RC / John Werhas RC","COMMON"],
+    [232011,"459","Pete Charton RC / Dalton Jones RC","COMMON"],
+    [232018,"466","Dick Green RC / Aurelio Monteagudo RC","COMMON"],
+    [232021,"469","Fred Norman RC / Sterling Slaughter RC","COMMON"],
+    [232028,"476","Rico Carty RC / Dick Kelley RC","SEMI_STAR"],
+    [232031,"479","Dave Bakenhaster RC / Johnny Lewis RC","COMMON"],
+    [232034,"482","John Briggs RC / Danny Cater RC","COMMON"],
+    [232040,"488","Pete Mikkelsen RC / Bob Meyer RC","COMMON"],
+    [232044,"492","Jim Beauchamp RC / Mike White RC","COMMON"],
+    [232051,"499","Chico Salmon RC / Gordon Seyfried RC","COMMON"],
+    [232054,"502","Bobby Knoop RC / Bob Lee RC","COMMON"],
+    [232061,"509","Gene Alley RC / Orlando McFarlane RC","COMMON"],
+    [232064,"512","Willie Horton RC / Joe Sparma RC","SEMI_STAR"],
+    [232068,"516","Gerry Arrigo RC / Dwight Siebler RC","COMMON"],
+    [232076,"524","Jim Dickson RC / Bobby Klaus RC","COMMON"],
+    [232080,"528","Dave Duncan RC / Tommie Reynolds RC","COMMON"],
+    [232084,"532","Bud Bloomfield / Joe Nossek RC","COMMON"],
+    [232088,"536","Larry Elliot / John Stephenson RC","COMMON"],
+    [232093,"541","Phil Roof / Phil Niekro RC","STAR_2"],
+    [232096,"544","Steve Hertz RC / Joe Hoerner RC","COMMON"],
+    [232100,"548","Wayne Schurr RC / Paul Speckenbach RC","COMMON"],
+    [232104,"552","Tom Kelley RC / Sonny Siebert RC","COMMON"],
+    [232108,"556","Steve Dillon RC / Ron Locke RC","COMMON"],
+    [232113,"561","Dave Bennett RC / Rick Wise RC","COMMON"],
+    [232116,"564","Joe McCabe RC / Jerry McNertney RC","COMMON"],
+    [232120,"568","Phil Gagliano RC / Cap Peterson RC","COMMON"],
+    [232124,"572","Dave Gray RC / Dick Egan","COMMON"],
+    [232128,"576","Jerry Hinsley RC / Bill Wakefield RC","COMMON"],
+    [232133,"581","Pedro Gonzalez / Archie Moore RC","COMMON"],
+  ] as const;
+  assert.equal(approved.length, 80);
+  assert.equal(new Set(approved.map(row => row[0])).size, 80);
+  assert.equal(new Set(approved.map(row => row[1])).size, 80);
+  for (const [id, cardNumber, player, tier] of approved) {
+    const card = { id, productSetId: "1964_Topps_Baseball_Base", cardNumber, player };
+    assert.equal(approvedCardTier("Baseball", player, card), tier);
+    assert.equal(approvedCardTier("Football", player, card), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, id: -1 }), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, productSetId: "other-set" }), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, cardNumber: cardNumber + "a" }), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, player: player + " changed" }), null);
+  }
+});
