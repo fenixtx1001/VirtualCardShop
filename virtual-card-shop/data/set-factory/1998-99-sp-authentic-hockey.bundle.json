@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/5503/1998-99-SP-Authentic",
+    "secondary": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-sp-authentic.436779/",
+    "third": "https://www.checklistcenter.com/ninja-update-1998-99-sp-authentic/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/5503/1998-99-SP-Authentic",
+    "power": "https://www.tcdb.com/Checklist.cfm/sid/48970/1998-99-SP-Authentic-Power-Shift",
+    "sott": "https://www.tcdb.com/Checklist.cfm/sid/48971/1998-99-SP-Authentic-Sign-of-the-Times",
+    "gold": "https://www.tcdb.com/Checklist.cfm/sid/48972/1998-99-SP-Authentic---Sign-of-the-Times-Gold",
+    "red": "https://www.tcdb.com/Checklist.cfm/sid/48969/1998-99-SP-Authentic---Authentics",
+    "stat": "https://www.tcdb.com/Checklist.cfm/sid/48974/1998-99-SP-Authentic---Stat-Masters",
+    "great": "https://www.tcdb.com/Checklist.cfm/sid/314084/1998-99-SP-Authentic---Year-of-the-Great-One-Autograph/Jersey",
+    "pack": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-sp-authentic-hockey-hobby-box",
+    "pastime": "https://pastimesports.ca/products/1998-99-upper-deck-sp-authentic-hockey-hobby-box",
+    "collector": "https://matthewmccallumonline.com/autographs/auto_1999_ud_sp_authentic.html"
+  },
+  "decisions": {
+    "identity": "One series, 135 cards, 5 cards/pack and 24 packs/box. Excludes flagship and SPx. Future Watch is within the numbered base #91–135 /2000; no separate checklist. Power Shift mirrors all 135 /500.",
+    "checklists": "Base names 1–135 compared with Hobby Insider and Checklistcenter; TCDB rookie index verifies 35 true RCs and supplies Chris Drury, Marty Reasoner and Charlie Stephens which Hobby Insider misses. TCDB matches base 1–100 and all true RCs; all 45 Future Watch subjects listed. 49 issued SOTT and 49 gold per TCDB/Hobby Insider; Checklistcenter advertises 50 including David Morisset DM; collector with 49 actual cards reports Morisset unconfirmed and Derek MacKenzie printed DM though catalogued DMA. Do not invent Morisset autograph; use catalogued DMA with note. Patrick Roy and Peter Reynolds both PR per TCDB; internal PRa/b with printed code preserved. Gold print runs per TCDB/Hobby Insider; 15 Canada prospect signatures /100. Stat Masters SO25 /600 per TCDB/Hobby Insider, Checklistcenter /500, scan pending. Snapshots SS01–30 normalized two-digit TCDB convention (SS04, SS09 corroborated); full TCDB gallery unavailable but both Hobby Insider and Checklistcenter agree on subjects. 17 redemption cards (not redeemed memorabilia) per TCDB and two checklist sources; 16 unnumbered use VCS IDs; SYd catalogued separately. Gretzky SP Authentic branded /40 corroborated TCDB and Hobby Insider. No known separate nonpack issue. Selected exact printed-code/serial details remain unresolved; catalogued scope is complete to available evidence.",
+    "odds": "Published 1:11 Snapshots; 1:697 redemption TCDB/Hobby Insider vs retailer 1:864. SOTT 1:23 veterans and prospects separately retailer/Checklistcenter, combined 1:12 rounded. Keep combined collector set intact. Production estimates based on redemption scenario: 570000 packs, not manufacturing data. Gretzky retailer 1:287 conflicts with /40 and total supply, estimated from scenario instead. No VCS-only nonpack rates needed. Future Watch numbered base remains flattened under collector checklist integrity rule; no verified per-pack odds for that subset, no false 1:2000. VCS does not enforce per-player print scarcity or global serial caps. Expected insert hits per pack 0.3410.",
+    "pricing": "Initial six-tier defaults via verified history, individual rookie premiums and rare signature pricing not yet applied; owner review pending."
+  },
+  "product": {
+    "id": "1998_99_SP_Authentic_Hockey",
+    "year": 1998,
+    "brand": "SP Authentic",
+    "sport": "Hockey",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "VERIFIED_TCDB_35",
+    "checklists": "CATALOG_SCOPE_CROSSCHECKED_DM_UNCONFIRMED_EXCLUDED_CODE_SERIAL_SCAN_PENDING",
+    "pricing": "PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1998-99-sp-authentic-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1998_99_SP_Authentic_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 135,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5503/1998-99-SP-Authentic"
+    },
+    {
+      "key": "Power_Shift",
+      "id": "1998_99_SP_Authentic_Hockey_Power_Shift",
+      "name": "Power Shift",
+      "kind": "PARALLEL",
+      "expectedCards": 135,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48970/1998-99-SP-Authentic-Power-Shift",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48970/1998-99-SP-Authentic-Power-Shift",
+        "evidence": "135 cards /500 including Future Watch; no published pack odds located.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box",
+        "estimateMethod": "Illustrative 570000 hobby packs: known 770 redemption copies plus assumed 50 for the unquantified Yzerman two-card prize, times catalog rate 697, rounded to nearest 10000. Divide by 67500 copies; not verified production; alternate retailer redemption odds 1:864."
+      }
+    },
+    {
+      "key": "Sign_of_the_Times",
+      "id": "1998_99_SP_Authentic_Hockey_Sign_of_the_Times",
+      "name": "Sign of the Times",
+      "kind": "INSERT",
+      "expectedCards": 49,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48971/1998-99-SP-Authentic-Sign-of-the-Times",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48971/1998-99-SP-Authentic-Sign-of-the-Times",
+        "evidence": "TCDB 49 issued subjects; both hobby listings and Checklistcenter report 1:23 veterans and 1:23 prospects separately.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box",
+        "estimateMethod": "Combined two 1:23 categories: 2/23 = 1:11.5; rounded to 1:12. Equal per-card availability differs from original category balance."
+      }
+    },
+    {
+      "key": "Sign_of_the_Times_Gold",
+      "id": "1998_99_SP_Authentic_Hockey_Sign_of_the_Times_Gold",
+      "name": "Sign of the Times Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 49,
+      "oddsPerPack": 220,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48972/1998-99-SP-Authentic---Sign-of-the-Times-Gold",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48972/1998-99-SP-Authentic---Sign-of-the-Times-Gold",
+        "evidence": "49 autograph subjects; veteran jersey-number print runs and 15 Canada prospects /100, total 2590 copies.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box",
+        "estimateMethod": "Illustrative 570000 hobby packs: known 770 redemption copies plus assumed 50 for the unquantified Yzerman two-card prize, times catalog rate 697, rounded to nearest 10000. Divide by 2590 copies; not verified production; alternate retailer redemption odds 1:864."
+      }
+    },
+    {
+      "key": "Snapshots",
+      "id": "1998_99_SP_Authentic_Hockey_Snapshots",
+      "name": "Snapshots",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 11,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1998-99-sp-authentic/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1998-99-sp-authentic/",
+        "evidence": "Both hobby listings, Hobby Insider and Checklistcenter agree 1:11.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box"
+      }
+    },
+    {
+      "key": "Stat_Masters",
+      "id": "1998_99_SP_Authentic_Hockey_Stat_Masters",
+      "name": "Stat Masters",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 28,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48974/1998-99-SP-Authentic---Stat-Masters",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48974/1998-99-SP-Authentic---Stat-Masters",
+        "evidence": "30 individually numbered cards, total 20720 copies; SO25 /600 per TCDB and Hobby Insider versus /500 Checklistcenter.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box",
+        "estimateMethod": "Illustrative 570000 hobby packs: known 770 redemption copies plus assumed 50 for the unquantified Yzerman two-card prize, times catalog rate 697, rounded to nearest 10000. Divide by 20720 copies; not verified production; alternate retailer redemption odds 1:864."
+      }
+    },
+    {
+      "key": "Authentics_Redemptions",
+      "id": "1998_99_SP_Authentic_Hockey_Authentics_Redemptions",
+      "name": "Authentics Redemptions",
+      "kind": "INSERT",
+      "expectedCards": 17,
+      "oddsPerPack": 697,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48969/1998-99-SP-Authentic---Authentics",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48969/1998-99-SP-Authentic---Authentics",
+        "evidence": "TCDB attributes 1:697 to Upper Deck; Hobby Insider agrees. Both retailer listings report 1:864; conflict retained. These are pack-issued redemption cards, not the actual prizes.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box"
+      }
+    },
+    {
+      "key": "Year_of_the_Great_One_Autograph_Jersey",
+      "id": "1998_99_SP_Authentic_Hockey_Year_of_the_Great_One_Autograph_Jersey",
+      "name": "Year of the Great One Autograph/Jersey",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 14250,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/314084/1998-99-SP-Authentic---Year-of-the-Great-One-Autograph/Jersey",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/314084/1998-99-SP-Authentic---Year-of-the-Great-One-Autograph/Jersey",
+        "evidence": "TCDB confirms SP Authentic-branded Gretzky /40. Retailers list 1:287, which would imply only 11480 packs if specific to 40 cards; conflicts with 90000 Future Watch cards alone requiring at least 18000 five-card packs. Not used as verified card-specific odds.",
+        "packFormat": "Single-series hobby; 5 cards per pack, 24 packs per box",
+        "estimateMethod": "Illustrative 570000 hobby packs: known 770 redemption copies plus assumed 50 for the unquantified Yzerman two-card prize, times catalog rate 697, rounded to nearest 10000. Divide by 40 copies; not verified production; alternate retailer redemption odds 1:864."
+      }
+    }
+  ]
+}
