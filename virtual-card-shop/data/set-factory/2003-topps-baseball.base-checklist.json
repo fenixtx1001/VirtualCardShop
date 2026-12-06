@@ -1,0 +1,5112 @@
+{
+  "status": "CHECKLIST_STAGE_NOT_PRODUCTION",
+  "product": {
+    "id": "2003_Topps_Baseball",
+    "year": 2003,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 10,
+    "packsPerBox": 36,
+    "released": false
+  },
+  "base": [
+    {
+      "number": "1",
+      "player": "Alex Rodriguez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "2",
+      "player": "Dan Wilson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "3",
+      "player": "Jimmy Rollins",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "4",
+      "player": "Jermaine Dye",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "5",
+      "player": "Steve Karsay",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "6",
+      "player": "Timo Perez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "8",
+      "player": "Jose Vidro",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "9",
+      "player": "Eddie Guardado",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "10",
+      "player": "Mark Prior",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "11",
+      "player": "Curt Schilling",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "12",
+      "player": "Dennis Cook",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "13",
+      "player": "Andruw Jones",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "14",
+      "player": "David Segui",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "15",
+      "player": "Trot Nixon",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "16",
+      "player": "Kerry Wood",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "17",
+      "player": "Magglio Ordonez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "18",
+      "player": "Jason LaRue",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "19",
+      "player": "Danys Baez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "20",
+      "player": "Todd Helton",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "21",
+      "player": "Denny Neagle",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "22",
+      "player": "Dave Mlicki",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "23",
+      "player": "Roberto Hernandez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "24",
+      "player": "Odalis Perez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "25",
+      "player": "Nick Neugebauer",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "26",
+      "player": "David Ortiz",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "27",
+      "player": "Andres Galarraga",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "28",
+      "player": "Edgardo Alfonzo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "29",
+      "player": "Chad Bradford",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "30",
+      "player": "Jason Giambi",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "31",
+      "player": "Brian Giles",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "32",
+      "player": "Deivi Cruz",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "33",
+      "player": "Robb Nen",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "34",
+      "player": "Jeff Nelson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "35",
+      "player": "Edgar Renteria",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "36",
+      "player": "Aubrey Huff",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "37",
+      "player": "Brandon Duckworth",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "38",
+      "player": "Juan Gonzalez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "39",
+      "player": "Sidney Ponson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "40",
+      "player": "Eric Hinske",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "41",
+      "player": "Kevin Appier",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "42",
+      "player": "Danny Bautista",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "43",
+      "player": "Javy Lopez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "44",
+      "player": "Jeff Conine",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "45",
+      "player": "Carlos Baerga",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "46",
+      "player": "Ugueth Urbina",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "47",
+      "player": "Mark Buehrle",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "48",
+      "player": "Aaron Boone",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "49",
+      "player": "Jason Simontacchi",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "50",
+      "player": "Sammy Sosa",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "51",
+      "player": "Jose Jimenez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "52",
+      "player": "Bobby Higginson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "53",
+      "player": "Luis Castillo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "54",
+      "player": "Orlando Merced",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "55",
+      "player": "Brian Jordan",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "56",
+      "player": "Eric Young",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "57",
+      "player": "Bobby Kielty",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "58",
+      "player": "Luis Rivas",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "59",
+      "player": "Brad Wilkerson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "60",
+      "player": "Roberto Alomar",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "61",
+      "player": "Roger Clemens",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "62",
+      "player": "Scott Hatteberg",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "63",
+      "player": "Andy Ashby",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "64",
+      "player": "Mike Williams",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "65",
+      "player": "Ron Gant",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "66",
+      "player": "Benito Santiago",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "67",
+      "player": "Bret Boone",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "68",
+      "player": "Matt Morris",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "69",
+      "player": "Troy Glaus",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "70",
+      "player": "Austin Kearns",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "71",
+      "player": "Jim Thome",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "72",
+      "player": "Rickey Henderson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "73",
+      "player": "Luis Gonzalez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "74",
+      "player": "Brad Fullmer",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "75",
+      "player": "Herbert Perry",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "76",
+      "player": "Randy Wolf",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "77",
+      "player": "Miguel Tejada",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "78",
+      "player": "Jimmy Anderson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "79",
+      "player": "Ramon Martinez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "80",
+      "player": "Ivan Rodriguez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "81",
+      "player": "John Flaherty",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "82",
+      "player": "Shannon Stewart",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "83",
+      "player": "Orlando Palmeiro",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "84",
+      "player": "Rafael Furcal",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "85",
+      "player": "Kenny Rogers",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "86",
+      "player": "Terry Adams",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "87",
+      "player": "Mo Vaughn",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "88",
+      "player": "Jose Cruz Jr.",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "89",
+      "player": "Mike Matheny",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "90",
+      "player": "Alfonso Soriano",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "91",
+      "player": "Orlando Cabrera",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "92",
+      "player": "Jeffrey Hammonds",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "93",
+      "player": "Hideo Nomo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "94",
+      "player": "Carlos Febles",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "95",
+      "player": "Billy Wagner",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "96",
+      "player": "Alex Gonzalez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "97",
+      "player": "Todd Zeile",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "98",
+      "player": "Omar Vizquel",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "99",
+      "player": "Jose Rijo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "100",
+      "player": "Ichiro Suzuki",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "101",
+      "player": "Steve Cox",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "102",
+      "player": "Hideki Irabu",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "103",
+      "player": "Roy Halladay",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "104",
+      "player": "David Eckstein",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "105",
+      "player": "Greg Maddux",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "106",
+      "player": "Jay Gibbons",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "107",
+      "player": "Travis Driskill",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "108",
+      "player": "Fred McGriff",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "109",
+      "player": "Frank Thomas",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "110",
+      "player": "Shawn Green",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "111",
+      "player": "Ruben Quevedo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "112",
+      "player": "Jacque Jones",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "113",
+      "player": "Tomo Ohka",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "114",
+      "player": "Joe McEwing",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "115",
+      "player": "Ramiro Mendoza",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "116",
+      "player": "Mark Mulder",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "117",
+      "player": "Mike Lieberthal",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "118",
+      "player": "Jack Wilson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "119",
+      "player": "Randall Simon",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "120",
+      "player": "Bernie Williams",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "121",
+      "player": "Marvin Benard",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "122",
+      "player": "Jamie Moyer",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "123",
+      "player": "Andy Benes",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "124",
+      "player": "Tino Martinez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "125",
+      "player": "Esteban Yan",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "126",
+      "player": "Juan Uribe",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "127",
+      "player": "Jason Isringhausen",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "128",
+      "player": "Chris Carpenter",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "129",
+      "player": "Mike Cameron",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "130",
+      "player": "Gary Sheffield",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "131",
+      "player": "Geronimo Gil",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "132",
+      "player": "Brian Daubach",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "133",
+      "player": "Corey Patterson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "134",
+      "player": "Aaron Rowand",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "135",
+      "player": "Chris Reitsma",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "136",
+      "player": "Bob Wickman",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "137",
+      "player": "Cesar Izturis",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "138",
+      "player": "Jason Jennings",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "139",
+      "player": "Brandon Inge",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "140",
+      "player": "Larry Walker",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "141",
+      "player": "Ramon Santiago",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "142",
+      "player": "Vladimir Nunez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "143",
+      "player": "Jose Vizcaino",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "144",
+      "player": "Mark Quinn",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "145",
+      "player": "Michael Tucker",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "146",
+      "player": "Darren Dreifort",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "147",
+      "player": "Ben Sheets",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "148",
+      "player": "Corey Koskie",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "149",
+      "player": "Tony Armas Jr.",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "150",
+      "player": "Kazuhisa Ishii",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "151",
+      "player": "Al Leiter",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "152",
+      "player": "Steve Trachsel",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "153",
+      "player": "Mike Stanton",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "154",
+      "player": "David Justice",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "155",
+      "player": "Marlon Anderson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "156",
+      "player": "Jason Kendall",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "157",
+      "player": "Brian Lawrence",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "158",
+      "player": "J.T. Snow",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "159",
+      "player": "Edgar Martinez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "160",
+      "player": "Pat Burrell",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "161",
+      "player": "Kerry Robinson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "162",
+      "player": "Greg Vaughn",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "163",
+      "player": "Carl Everett",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "164",
+      "player": "Vernon Wells",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "165",
+      "player": "Jose Mesa",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "166",
+      "player": "Troy Percival",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "167",
+      "player": "Erubiel Durazo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "168",
+      "player": "Jason Marquis",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "169",
+      "player": "Jerry Hairston Jr.",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "170",
+      "player": "Vladimir Guerrero",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "171",
+      "player": "Byung-Hyun Kim",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "172",
+      "player": "Marcus Giles",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "173",
+      "player": "Johnny Damon",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "174",
+      "player": "Jon Lieber",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "175",
+      "player": "Terrence Long",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "176",
+      "player": "Sean Casey",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "177",
+      "player": "Adam Dunn",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "178",
+      "player": "Juan Pierre",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "179",
+      "player": "Wendell Magee Jr.",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "180",
+      "player": "Barry Zito",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "181",
+      "player": "Aramis Ramirez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "182",
+      "player": "Pokey Reese",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "183",
+      "player": "Jeff Kent",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "184",
+      "player": "Russ Ortiz",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "185",
+      "player": "Ruben Sierra",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "186",
+      "player": "Brent Abernathy",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "187",
+      "player": "Ismael Valdes",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "188",
+      "player": "Tom Wilson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "189",
+      "player": "Craig Counsell",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "190",
+      "player": "Mike Mussina",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "191",
+      "player": "Ramon Hernandez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "192",
+      "player": "Adam Kennedy",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "193",
+      "player": "Tony Womack",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "194",
+      "player": "Wes Helms",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "195",
+      "player": "Tony Batista",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "196",
+      "player": "Rolando Arrojo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "197",
+      "player": "Kyle Farnsworth",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "198",
+      "player": "Gary Bennett",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "199",
+      "player": "Scott Sullivan",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "200",
+      "player": "Albert Pujols",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "201",
+      "player": "Kirk Rueter",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "202",
+      "player": "Phil Nevin",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "203",
+      "player": "Kip Wells",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "204",
+      "player": "Ron Coomer",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "205",
+      "player": "Jeromy Burnitz",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "206",
+      "player": "Kyle Lohse",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "207",
+      "player": "Mike DeJean",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "208",
+      "player": "Paul Lo Duca",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "209",
+      "player": "Carlos Beltran",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "210",
+      "player": "Roy Oswalt",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "211",
+      "player": "Mike Lowell",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "212",
+      "player": "Robert Fick",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "213",
+      "player": "Todd Jones",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "214",
+      "player": "C.C. Sabathia",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "215",
+      "player": "Danny Graves",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "216",
+      "player": "Todd Hundley",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "217",
+      "player": "Tim Wakefield",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "218",
+      "player": "Derek Lowe",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "219",
+      "player": "Kevin Millwood",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "220",
+      "player": "Jorge Posada",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "221",
+      "player": "Bobby J. Jones",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "222",
+      "player": "Carlos Guillen",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "223",
+      "player": "Fernando Vina",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "224",
+      "player": "Ryan Rupe",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "225",
+      "player": "Kelvim Escobar",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "226",
+      "player": "Ramon Ortiz",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "227",
+      "player": "Junior Spivey",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "228",
+      "player": "Juan Cruz",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "229",
+      "player": "Melvin Mora",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "230",
+      "player": "Lance Berkman",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "231",
+      "player": "Brent Butler",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "232",
+      "player": "Shane Halter",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "233",
+      "player": "Derrek Lee",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "234",
+      "player": "Matt Lawton",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "235",
+      "player": "Chuck Knoblauch",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "236",
+      "player": "Eric Gagne",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "237",
+      "player": "Alex Sanchez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "238",
+      "player": "Denny Hocking",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "239",
+      "player": "Eric Milton",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "240",
+      "player": "Rey Ordonez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "241",
+      "player": "Orlando Hernandez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "242",
+      "player": "Robert Person",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "243",
+      "player": "Sean Burroughs",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "244",
+      "player": "Jeff Cirillo",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "245",
+      "player": "Mike Lamb",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "246",
+      "player": "Jose Valentin",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "247",
+      "player": "Ellis Burks",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "248",
+      "player": "Shawn Chacon",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "249",
+      "player": "Josh Beckett",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "250",
+      "player": "Nomar Garciaparra",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "251",
+      "player": "Craig Biggio",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "252",
+      "player": "Joe Randa",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "253",
+      "player": "Mark Grudzielanek",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "254",
+      "player": "Glendon Rusch",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "255",
+      "player": "Michael Barrett",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "256",
+      "player": "Omar Daal",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "257",
+      "player": "Elmer Dessens",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "258",
+      "player": "Wade Miller",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "259",
+      "player": "Adrian Beltre",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "260",
+      "player": "Vicente Padilla",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "261",
+      "player": "Kazuhiro Sasaki",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "262",
+      "player": "Mike Scioscia",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "263",
+      "player": "Bobby Cox",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "264",
+      "player": "Mike Hargrove",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "265",
+      "player": "Grady Little",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "266",
+      "player": "Alex Gonzalez",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "267",
+      "player": "Jerry Manuel",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "268",
+      "player": "Bob Boone",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "269",
+      "player": "Joel Skinner",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "270",
+      "player": "Clint Hurdle",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "271",
+      "player": "Miguel Batista",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "272",
+      "player": "Bob Brenly",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "273",
+      "player": "Jeff Torborg",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "274",
+      "player": "Jimy Williams",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "275",
+      "player": "Tony Pena",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "276",
+      "player": "Jim Tracy",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "277",
+      "player": "Jerry Royster",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "278",
+      "player": "Ron Gardenhire",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "279",
+      "player": "Frank Robinson",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "280",
+      "player": "John Halama",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "281",
+      "player": "Joe Torre",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "282",
+      "player": "Art Howe",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "283",
+      "player": "Larry Bowa",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "284",
+      "player": "Lloyd McClendon",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "285",
+      "player": "Bruce Bochy",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "286",
+      "player": "Dusty Baker",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "287",
+      "player": "Lou Piniella",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "288",
+      "player": "Tony LaRussa",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "289",
+      "player": "Todd Walker",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "290",
+      "player": "Jerry Narron",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "291",
+      "player": "Carlos Tosca",
+      "rc": false,
+      "series": 1,
+      "subset": null
+    },
+    {
+      "number": "292",
+      "player": "Chris Duncan",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "293",
+      "player": "Franklin Gutierrez",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "294",
+      "player": "Adam LaRoche",
+      "rc": false,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "295",
+      "player": "Manuel Ramirez",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "296",
+      "player": "Il Kim",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "297",
+      "player": "Wayne Lydon",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "298",
+      "player": "Daryl Clark",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "299",
+      "player": "Sean Pierce",
+      "rc": false,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "300",
+      "player": "Andy Marte",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "301",
+      "player": "Matthew Peterson",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "302",
+      "player": "Gonzalo Lopez",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "303",
+      "player": "Bernie Castro",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "304",
+      "player": "Cliff Lee",
+      "rc": false,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "305",
+      "player": "Jason Perry",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "306",
+      "player": "Jaime Bubela",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "307",
+      "player": "Alexis Rios",
+      "rc": false,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "308",
+      "player": "Brendan Harris",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "309",
+      "player": "Ramon Nivar",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "310",
+      "player": "Terry Tiffee",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "311",
+      "player": "Kevin Youkilis",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "312",
+      "player": "Ruddy Lugo",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "313",
+      "player": "C.J. Wilson",
+      "rc": false,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "314",
+      "player": "Mike McNutt",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "315",
+      "player": "Jeff Clark",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "316",
+      "player": "Mark Malaska",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "317",
+      "player": "Doug Waechter",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "318",
+      "player": "Derell McCall",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "319",
+      "player": "Scott Tyler",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "320",
+      "player": "Craig Brazell",
+      "rc": true,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "321",
+      "player": "Walter Young",
+      "rc": false,
+      "series": 1,
+      "subset": "First Year"
+    },
+    {
+      "number": "322",
+      "player": "Marlon Byrd / Jorge Padilla",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "323",
+      "player": "Chris Snelling / Shin-Soo Choo",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "324",
+      "player": "Hank Blalock / Mark Teixeira",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "325",
+      "player": "Josh Hamilton / Carl Crawford",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "326",
+      "player": "Orlando Hudson / Josh Phelps",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "327",
+      "player": "Jack Cust / R. Reyes",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "328",
+      "player": "Angel Berroa / A. Gomez",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "329",
+      "player": "Michael Cuddyer / Michael Restovich",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "330",
+      "player": "Juan Rivera / Marcus Thames",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "331",
+      "player": "Brandon Puffer / Jung Bong",
+      "rc": false,
+      "series": 1,
+      "subset": "Future Stars"
+    },
+    {
+      "number": "332",
+      "player": "Mike Cameron",
+      "rc": false,
+      "series": 1,
+      "subset": "Season Highlights"
+    },
+    {
+      "number": "333",
+      "player": "Shawn Green",
+      "rc": false,
+      "series": 1,
+      "subset": "Season Highlights"
+    },
+    {
+      "number": "334",
+      "player": "Oakland Athletics",
+      "rc": false,
+      "series": 1,
+      "subset": "Season Highlights"
+    },
+    {
+      "number": "335",
+      "player": "Jason Giambi",
+      "rc": false,
+      "series": 1,
+      "subset": "Season Highlights"
+    },
+    {
+      "number": "336",
+      "player": "Derek Lowe",
+      "rc": false,
+      "series": 1,
+      "subset": "Season Highlights"
+    },
+    {
+      "number": "337",
+      "player": "AL Batting Average",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "338",
+      "player": "AL Runs Scored",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "339",
+      "player": "AL Home Runs",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "340",
+      "player": "AL RBIs",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "341",
+      "player": "AL ERA",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "342",
+      "player": "AL Strikeouts",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "343",
+      "player": "Larry Walker / Vladimir Guerrero / Todd Helton",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "344",
+      "player": "NL Runs Scored",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "345",
+      "player": "NL Home Runs",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "346",
+      "player": "NL RBIs",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "347",
+      "player": "NL ERA",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "348",
+      "player": "NL Strikeouts",
+      "rc": false,
+      "series": 1,
+      "subset": "League Leaders"
+    },
+    {
+      "number": "349",
+      "player": "Anaheim Angels",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "350",
+      "player": "Minnesota Twins / St. Louis Cardinals",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "351",
+      "player": "Anaheim Angels / San Francisco Giants",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "352",
+      "player": "St. Louis Cardinals",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "353",
+      "player": "Adam Kennedy",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "354",
+      "player": "J.T. Snow",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "355",
+      "player": "David Bell",
+      "rc": false,
+      "series": 1,
+      "subset": "Postseason Highlights"
+    },
+    {
+      "number": "356",
+      "player": "Jason Giambi",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "357",
+      "player": "Alfonso Soriano",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "358",
+      "player": "Alex Rodriguez",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "359",
+      "player": "Eric Chavez",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "360",
+      "player": "Torii Hunter",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "361",
+      "player": "Bernie Williams",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "362",
+      "player": "Garret Anderson",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "363",
+      "player": "Jorge Posada",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "364",
+      "player": "Derek Lowe",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "365",
+      "player": "Barry Zito",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "366",
+      "player": "Manny Ramirez",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "367",
+      "player": "Mike Scioscia",
+      "rc": false,
+      "series": 1,
+      "subset": "AL All-Stars"
+    },
+    {
+      "number": "368",
+      "player": "Francisco Rodriguez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "369",
+      "player": "Chris Hammond",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "370",
+      "player": "Chipper Jones",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "371",
+      "player": "Chris Singleton",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "372",
+      "player": "Cliff Floyd",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "373",
+      "player": "Bobby Hill",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "374",
+      "player": "Antonio Osuna",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "375",
+      "player": "Barry Larkin",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "376",
+      "player": "Charles Nagy",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "377",
+      "player": "Denny Stark",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "378",
+      "player": "Dean Palmer",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "379",
+      "player": "Eric Owens",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "380",
+      "player": "Randy Johnson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "381",
+      "player": "Jeff Suppan",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "382",
+      "player": "Eric Karros",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "383",
+      "player": "Luis Vizcaino",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "384",
+      "player": "Johan Santana",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "385",
+      "player": "Javier Vazquez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "386",
+      "player": "John Thomson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "387",
+      "player": "Nick Johnson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "388",
+      "player": "Mark Ellis",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "389",
+      "player": "Doug Glanville",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "390",
+      "player": "Ken Griffey Jr.",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "391",
+      "player": "Bubba Trammell",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "392",
+      "player": "Livan Hernandez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "393",
+      "player": "Desi Relaford",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "394",
+      "player": "Eli Marrero",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "395",
+      "player": "Jared Sandberg",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "396",
+      "player": "Barry Bonds",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "397",
+      "player": "Esteban Loaiza",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "398",
+      "player": "Aaron Sele",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "399",
+      "player": "Geoff Blum",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "400",
+      "player": "Derek Jeter",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "401",
+      "player": "Eric Byrnes",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "402",
+      "player": "Mike Timlin",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "403",
+      "player": "Mark Kotsay",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "404",
+      "player": "Rich Aurilia",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "405",
+      "player": "Joel Pineiro",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "406",
+      "player": "Chuck Finley",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "407",
+      "player": "Bengie Molina",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "408",
+      "player": "Steve Finley",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "409",
+      "player": "Julio Franco",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "410",
+      "player": "Marty Cordova",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "411",
+      "player": "Shea Hillenbrand",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "412",
+      "player": "Mark Bellhorn",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "413",
+      "player": "Jon Garland",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "414",
+      "player": "Reggie Taylor",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "415",
+      "player": "Milton Bradley",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "416",
+      "player": "Carlos Pena",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "417",
+      "player": "Andy Fox",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "418",
+      "player": "Brad Ausmus",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "419",
+      "player": "Brent Mayne",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "420",
+      "player": "Paul Quantrill",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "421",
+      "player": "Carlos Delgado",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "422",
+      "player": "Kevin Mench",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "423",
+      "player": "Joe Kennedy",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "424",
+      "player": "Mike Crudale",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "425",
+      "player": "Mark McLemore",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "426",
+      "player": "Bill Mueller",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "427",
+      "player": "Rob Mackowiak",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "428",
+      "player": "Ricky Ledee",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "429",
+      "player": "Ted Lilly",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "430",
+      "player": "Sterling Hitchcock",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "431",
+      "player": "Scott Strickland",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "432",
+      "player": "Damion Easley",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "433",
+      "player": "Torii Hunter",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "434",
+      "player": "Brad Radke",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "435",
+      "player": "Geoff Jenkins",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "436",
+      "player": "Paul Byrd",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "437",
+      "player": "Morgan Ensberg",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "438",
+      "player": "Mike Maroth",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "439",
+      "player": "Mike Hampton",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "440",
+      "player": "Adam Hyzdu",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "441",
+      "player": "Vance Wilson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "442",
+      "player": "Todd Ritchie",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "443",
+      "player": "Tom Gordon",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "444",
+      "player": "John Burkett",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "445",
+      "player": "Rodrigo Lopez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "446",
+      "player": "Tim Spooneybarger",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "447",
+      "player": "Quinton McCracken",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "448",
+      "player": "Tim Salmon",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "449",
+      "player": "Jarrod Washburn",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "450",
+      "player": "Pedro Martinez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "451",
+      "player": "Dustan Mohr",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "452",
+      "player": "Julio Lugo",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "453",
+      "player": "Scott Stewart",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "454",
+      "player": "Armando Benitez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "455",
+      "player": "Raul Mondesi",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "456",
+      "player": "Robin Ventura",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "457",
+      "player": "Bobby Abreu",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "458",
+      "player": "Josh Fogg",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "459",
+      "player": "Ryan Klesko",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "460",
+      "player": "Tsuyoshi Shinjo",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "461",
+      "player": "Jim Edmonds",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "462",
+      "player": "Cliff Politte",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "463",
+      "player": "Chan Ho Park",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "464",
+      "player": "John Mabry",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "465",
+      "player": "Woody Williams",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "466",
+      "player": "Jason Michaels",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "467",
+      "player": "Scott Schoeneweis",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "468",
+      "player": "Brian Anderson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "469",
+      "player": "Brett Tomko",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "470",
+      "player": "Scott Erickson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "471",
+      "player": "Kevin Millar",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "472",
+      "player": "Danny Wright",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "473",
+      "player": "Jason Schmidt",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "474",
+      "player": "Scott Williamson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "475",
+      "player": "Einar Diaz",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "476",
+      "player": "Jay Payton",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "477",
+      "player": "Juan Acevedo",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "478",
+      "player": "Ben Grieve",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "479",
+      "player": "Raul Ibanez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "480",
+      "player": "Richie Sexson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "481",
+      "player": "Rick Reed",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "482",
+      "player": "Pedro Astacio",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "483",
+      "player": "Adam Piatt",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "484",
+      "player": "Bud Smith",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "485",
+      "player": "Tomas Perez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "486",
+      "player": "Adam Eaton",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "487",
+      "player": "Rafael Palmeiro",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "488",
+      "player": "Jason Tyner",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "489",
+      "player": "Scott Rolen",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "490",
+      "player": "Randy Winn",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "491",
+      "player": "Ryan Jensen",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "492",
+      "player": "Trevor Hoffman",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "493",
+      "player": "Craig Wilson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "494",
+      "player": "Jeremy Giambi",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "495",
+      "player": "Daryle Ward",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "496",
+      "player": "Shane Spencer",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "497",
+      "player": "Andy Pettitte",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "498",
+      "player": "John Franco",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "499",
+      "player": "Felipe Lopez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "500",
+      "player": "Mike Piazza",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "501",
+      "player": "Cristian Guzman",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "502",
+      "player": "Jose Hernandez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "503",
+      "player": "Octavio Dotel",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "504",
+      "player": "Brad Penny",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "505",
+      "player": "Dave Veres",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "506",
+      "player": "Ryan Dempster",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "507",
+      "player": "Joe Crede",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "508",
+      "player": "Chad Hermansen",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "509",
+      "player": "Gary Matthews Jr.",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "510",
+      "player": "Matt Franco",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "511",
+      "player": "Ben Weber",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "512",
+      "player": "Dave Berg",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "513",
+      "player": "Michael Young",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "514",
+      "player": "Frank Catalanotto",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "515",
+      "player": "Darin Erstad",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "516",
+      "player": "Matt Williams",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "517",
+      "player": "B.J. Surhoff",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "518",
+      "player": "Kerry Ligtenberg",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "519",
+      "player": "Mike Bordick",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "520",
+      "player": "Arthur Rhodes",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "521",
+      "player": "Joe Girardi",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "522",
+      "player": "D'Angelo Jimenez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "523",
+      "player": "Paul Konerko",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "524",
+      "player": "Jose Macias",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "525",
+      "player": "Joe Mays",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "526",
+      "player": "Marquis Grissom",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "527",
+      "player": "Neifi Perez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "528",
+      "player": "Preston Wilson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "529",
+      "player": "Jeff Weaver",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "530",
+      "player": "Eric Chavez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "531",
+      "player": "Placido Polanco",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "532",
+      "player": "Matt Mantei",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "533",
+      "player": "James Baldwin",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "534",
+      "player": "Toby Hall",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "535",
+      "player": "Brendan Donnelly",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "536",
+      "player": "Benji Gil",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "537",
+      "player": "Damian Moss",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "538",
+      "player": "Jorge Julio",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "539",
+      "player": "Matt Clement",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "540",
+      "player": "Brian Moehler",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "541",
+      "player": "Lee Stevens",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "542",
+      "player": "Jimmy Haynes",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "543",
+      "player": "Terry Mulholland",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "544",
+      "player": "Dave Roberts",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "545",
+      "player": "J.C. Romero",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "546",
+      "player": "Bartolo Colon",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "547",
+      "player": "Roger Cedeno",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "548",
+      "player": "Mariano Rivera",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "549",
+      "player": "Billy Koch",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "550",
+      "player": "Manny Ramirez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "551",
+      "player": "Travis Lee",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "552",
+      "player": "Oliver Perez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "553",
+      "player": "Tim Worrell",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "554",
+      "player": "Rafael Soriano",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "555",
+      "player": "Damian Miller",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "556",
+      "player": "John Smoltz",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "557",
+      "player": "Willis Roberts",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "558",
+      "player": "Tim Hudson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "559",
+      "player": "Moises Alou",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "560",
+      "player": "Gary Glover",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "561",
+      "player": "Corky Miller",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "562",
+      "player": "Ben Broussard",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "563",
+      "player": "Gabe Kapler",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "564",
+      "player": "Chris Woodward",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "565",
+      "player": "Paul Wilson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "566",
+      "player": "Todd Hollandsworth",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "567",
+      "player": "So Taguchi",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "568",
+      "player": "John Olerud",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "569",
+      "player": "Reggie Sanders",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "570",
+      "player": "Jake Peavy",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "571",
+      "player": "Kris Benson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "572",
+      "player": "Todd Pratt",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "573",
+      "player": "Ray Durham",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "574",
+      "player": "David Wells",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "575",
+      "player": "Chris Widger",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "576",
+      "player": "Shawn Wooten",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "577",
+      "player": "Tom Glavine",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "578",
+      "player": "Antonio Alfonseca",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "579",
+      "player": "Keith Foulke",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "580",
+      "player": "Shawn Estes",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "581",
+      "player": "Mark Grace",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "582",
+      "player": "Dmitri Young",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "583",
+      "player": "A.J. Burnett",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "584",
+      "player": "Richard Hidalgo",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "585",
+      "player": "Mike Sweeney",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "586",
+      "player": "Alex Cora",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "587",
+      "player": "Matt Stairs",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "588",
+      "player": "Doug Mientkiewicz",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "589",
+      "player": "Fernando Tatis",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "590",
+      "player": "David Weathers",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "591",
+      "player": "Cory Lidle",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "592",
+      "player": "Dan Plesac",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "593",
+      "player": "Jeff Bagwell",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "594",
+      "player": "Steve Sparks",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "595",
+      "player": "Sandy Alomar Jr.",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "596",
+      "player": "John Lackey",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "597",
+      "player": "Rick Helling",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "598",
+      "player": "Mark DeRosa",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "599",
+      "player": "Carlos Lee",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "600",
+      "player": "Garret Anderson",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "601",
+      "player": "Vinny Castilla",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "602",
+      "player": "Ryan Drese",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "603",
+      "player": "LaTroy Hawkins",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "604",
+      "player": "David Bell",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "605",
+      "player": "Freddy Garcia",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "606",
+      "player": "Miguel Cairo",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "607",
+      "player": "Scott Spiezio",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "608",
+      "player": "Mike Remlinger",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "609",
+      "player": "Tony Graffanino",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "610",
+      "player": "Russell Branyan",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "611",
+      "player": "Chris Magruder",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "612",
+      "player": "Jose Contreras",
+      "rc": true,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "613",
+      "player": "Carl Pavano",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "614",
+      "player": "Kevin Brown",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "615",
+      "player": "Tyler Houston",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "616",
+      "player": "A.J. Pierzynski",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "617",
+      "player": "Tony Fiore",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "618",
+      "player": "Peter Bergeron",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "619",
+      "player": "Rondell White",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "620",
+      "player": "Brett Myers",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "621",
+      "player": "Kevin Young",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "622",
+      "player": "Kenny Lofton",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "623",
+      "player": "Ben Davis",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "624",
+      "player": "J.D. Drew",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "625",
+      "player": "Chris Gomez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "626",
+      "player": "Karim Garcia",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "627",
+      "player": "Ricky Gutierrez",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "628",
+      "player": "Mark Redman",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "629",
+      "player": "Juan Encarnacion",
+      "rc": false,
+      "series": 2,
+      "subset": null
+    },
+    {
+      "number": "630",
+      "player": "Anaheim Angels",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "631",
+      "player": "Arizona Diamondbacks",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "632",
+      "player": "Atlanta Braves",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "633",
+      "player": "Baltimore Orioles",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "634",
+      "player": "Boston Red Sox",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "635",
+      "player": "Chicago Cubs",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "636",
+      "player": "Chicago White Sox",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "637",
+      "player": "Cincinnati Reds",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "638",
+      "player": "Cleveland Indians",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "639",
+      "player": "Colorado Rockies",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "640",
+      "player": "Detroit Tigers",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "641",
+      "player": "Florida Marlins",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "642",
+      "player": "Houston Astros",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "643",
+      "player": "Kansas City Royals",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "644",
+      "player": "Los Angeles Dodgers",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "645",
+      "player": "Milwaukee Brewers",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "646",
+      "player": "Minnesota Twins",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "647",
+      "player": "Montreal Expos",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "648",
+      "player": "New York Mets",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "649",
+      "player": "New York Yankees",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "650",
+      "player": "Oakland Athletics",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "651",
+      "player": "Philadelphia Phillies",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "652",
+      "player": "Pittsburgh Pirates",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "653",
+      "player": "San Diego Padres",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "654",
+      "player": "San Francisco Giants",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "655",
+      "player": "Seattle Mariners",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "656",
+      "player": "St. Louis Cardinals",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "657",
+      "player": "Tampa Bay Devil Rays",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "658",
+      "player": "Texas Rangers",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "659",
+      "player": "Toronto Blue Jays",
+      "rc": false,
+      "series": 2,
+      "subset": "Team Cards"
+    },
+    {
+      "number": "660",
+      "player": "Bryan Bullington",
+      "rc": true,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "661",
+      "player": "Jeremy Guthrie",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "662",
+      "player": "Joey Gomes",
+      "rc": true,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "663",
+      "player": "Evel Bastida-Martinez",
+      "rc": true,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "664",
+      "player": "Brian Wright",
+      "rc": true,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "665",
+      "player": "B.J. Upton",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "666",
+      "player": "Jeff Francis",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "667",
+      "player": "Drew Meyer",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "668",
+      "player": "Jeremy Hermida",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "669",
+      "player": "Khalil Greene",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "670",
+      "player": "Darrell Rasner",
+      "rc": true,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "671",
+      "player": "Cole Hamels",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "672",
+      "player": "James Loney",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "673",
+      "player": "Sergio Santos",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "674",
+      "player": "Jason Pridie",
+      "rc": false,
+      "series": 2,
+      "subset": "Draft Picks"
+    },
+    {
+      "number": "675",
+      "player": "Brandon Phillips / Victor Martinez",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "676",
+      "player": "Hee Seop Choi / Nic Jackson",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "677",
+      "player": "Dontrelle Willis / Jason Stokes",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "678",
+      "player": "Chad Tracy / Lyle Overbay",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "679",
+      "player": "Joe Borchard / Corwin Malone",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "680",
+      "player": "Joe Mauer / Justin Morneau",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "681",
+      "player": "Drew Henson / Brandon Claussen",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "682",
+      "player": "Chase Utley / Gavin Floyd",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "683",
+      "player": "Taggert Bozied / Xavier Nady",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "684",
+      "player": "Aaron Heilman / Jose Reyes",
+      "rc": false,
+      "series": 2,
+      "subset": "Prospects"
+    },
+    {
+      "number": "685",
+      "player": "Kenny Rogers",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "686",
+      "player": "Bengie Molina",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "687",
+      "player": "John Olerud",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "688",
+      "player": "Bret Boone",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "689",
+      "player": "Eric Chavez",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "690",
+      "player": "Alex Rodriguez",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "691",
+      "player": "Darin Erstad",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "692",
+      "player": "Ichiro Suzuki",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "693",
+      "player": "Torii Hunter",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "694",
+      "player": "Greg Maddux",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "695",
+      "player": "Brad Ausmus",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "696",
+      "player": "Todd Helton",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "697",
+      "player": "Fernando Vina",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "698",
+      "player": "Scott Rolen",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "699",
+      "player": "Edgar Renteria",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "700",
+      "player": "Andruw Jones",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "701",
+      "player": "Larry Walker",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "702",
+      "player": "Jim Edmonds",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "703",
+      "player": "Barry Zito",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "704",
+      "player": "Randy Johnson",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "705",
+      "player": "Miguel Tejada",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "706",
+      "player": "Barry Bonds",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "707",
+      "player": "Eric Hinske",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "708",
+      "player": "Jason Jennings",
+      "rc": false,
+      "series": 2,
+      "subset": "Award Winners"
+    },
+    {
+      "number": "709",
+      "player": "Todd Helton",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "710",
+      "player": "Jeff Kent",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "711",
+      "player": "Edgar Renteria",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "712",
+      "player": "Scott Rolen",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "713",
+      "player": "Barry Bonds",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "714",
+      "player": "Sammy Sosa",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "715",
+      "player": "Vladimir Guerrero",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "716",
+      "player": "Mike Piazza",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "717",
+      "player": "Curt Schilling",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "718",
+      "player": "Randy Johnson",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "719",
+      "player": "Bobby Cox",
+      "rc": false,
+      "series": 2,
+      "subset": "NL All-Stars"
+    },
+    {
+      "number": "720",
+      "player": "Anaheim Angels",
+      "rc": false,
+      "series": 2,
+      "subset": "World Series"
+    },
+    {
+      "number": "721",
+      "player": "Anaheim Angels",
+      "rc": false,
+      "series": 2,
+      "subset": "World Series"
+    }
+  ],
+  "trademarkNumbers": [
+    "1",
+    "10",
+    "11",
+    "20",
+    "30",
+    "50",
+    "61",
+    "73",
+    "77",
+    "80",
+    "90",
+    "100",
+    "130",
+    "150",
+    "160",
+    "170",
+    "177",
+    "180",
+    "200",
+    "230",
+    "250",
+    "300",
+    "321",
+    "322",
+    "324",
+    "368",
+    "370",
+    "380",
+    "387",
+    "390",
+    "396",
+    "400",
+    "421",
+    "433",
+    "450",
+    "461",
+    "489",
+    "500",
+    "515",
+    "530",
+    "550",
+    "558",
+    "585",
+    "593",
+    "600"
+  ],
+  "parallelEligibility": "All except 332–367; #7 absent",
+  "notes": [
+    "BaseballCardPedia numbered checklist transcribed, TCDB confirms 720 and #7 omitted; TCDB errors page lists none. Some abbreviated multi-subject names and league-leader subjects require further scan confirmation. Team metadata pending.",
+    "Gold and Black 684 each. Trademark 45. HTA factory set is not original pack parallel. No production writes at checklist stage."
+  ],
+  "sources": [
+    "https://baseballcardpedia.com/index.php/2003_Topps",
+    "https://www.tcdb.com/ViewSet.cfm/sid/1642/2003-Topps",
+    "https://www.tcdb.com/Errors.cfm/sid/1642/2003-Topps",
+    "https://www.cardboardconnection.com/2003-topps-baseball-cards"
+  ]
+}
