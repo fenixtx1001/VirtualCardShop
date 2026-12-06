@@ -16,7 +16,7 @@
   "decisions": {
     "identity": "American blue-logo edition only, one series; Canadian red-logo bilingual product remains separate.",
     "checklist": "440 distinct printed base numbers; four TCDB-listed alternate versions at 38, 259, 327, 330 retained as a/b collector variants in same base ProductSet (444 records). Three printed promo numbers, four versions; five B-number factory-set bonuses. Other unconfirmed print errors not modeled. Patrick Roy #10 and #364 repaired from truncated secondary names; Murray Baron #399 uses TCDB Philadelphia Flyers instead of secondary Calgary. 127 logical rookie numbers (128 rows with #330 variants).",
-    "verification": "Complete 440 numbered base rows transcribed from American MyCardBatch checklist; count corroborated by TCDB, Beckett and BBCE. TCDB variations and promo rows independently checked, rookie index page 1 cross-checked; full independent numbered base and rookie page 2 audit pending because TCDB checklist pages inaccessible. Bonus scope corroborated by TCDB; full bonus rows from MyCardBatch. Subset labels for base special cards are provisional. No Canadian records included.",
+    "verification": "Complete 440 numbered base rows transcribed from American MyCardBatch checklist; count corroborated by TCDB, Beckett and BBCE. TCDB variations and promo rows independently checked, all 128 rookie records (127 distinct printed numbers) cross-checked against both TCDB rookie index pages; full independent numbered base audit pending because TCDB full checklist pages inaccessible. Bonus scope corroborated by TCDB; full bonus rows from MyCardBatch. Subset labels for base special cards are provisional. No Canadian records included.",
     "odds": "No physical pack inserts documented. Owner-approved virtual non-pack distribution: five Lindros bonus cards 1:36 per modeled pack, promos 1:180. Independent rolls replace base slots, expected 0.033333 inserts per pack, 14.966667 base. No physical pack-odds claims. Equal availability within base incl. variants.",
     "pricing": "Seed six missing tier defaults using verified-history model; individual card pricing and rookie overrides require review; leave unreleased."
   },
@@ -34,7 +34,7 @@
   "review": {
     "teamData": "COMPLETE",
     "checklists": "STRUCTURE_VERIFIED_FULL_INDEPENDENT_BASE_ROW_AUDIT_PENDING",
-    "rookieData": "FIRST_PAGE_CROSSCHECKED_SECOND_PAGE_PENDING",
+    "rookieData": "VERIFIED_BOTH_TCDB_PAGES",
     "cardImages": "PENDING",
     "packImage": "PENDING",
     "pricing": "PENDING",
