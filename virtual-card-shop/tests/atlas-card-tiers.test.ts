@@ -310,3 +310,17 @@ test("AT-004 resolves the 80 approved 1964 Topps Baseball base card tiers only",
     assert.equal(approvedCardTier("Baseball", player, { ...card, player: player + " changed" }), null);
   }
 });
+
+test("AT-006 draft constraints support exact scoped 1958–66 baseball tiers", async () => {
+  const { approvedCardTier } = await import("../src/lib/card-tier-assignments");
+  const sample = [[230794,"1966_Topps_Baseball_Rub_Offs","110","Kansas City Athletics","COMMON"],[231405,"1965_Topps_Baseball_Base","597","Joe Nossek / Dick Reese RC / John Sevcik RC","COMMON"],[233736,"1962_Topps_Baseball_Stamps","NNO-199","Danny O'Connell","COMMON"],[234577,"1961_Topps_Baseball_Magic_Rub_Offs","NNO-35","Walt Moryn","COMMON"],[235157,"1960_Topps_Baseball_Base","572","Johnny Antonelli","COMMON"],[235723,"1959_Topps_Baseball_Base","551","Fred Haney","COMMON"],[236248,"1958_Topps_Baseball_Base","489","Jackie Jensen","COMMON"],[230340,"1966_Topps_Baseball_Base","254","Fergie Jenkins RC / Bill Sorrell RC","STAR_2"],[230374,"1966_Topps_Baseball_Base","288","Bill Singer / Don Sutton RC","STAR_2"],[230824,"1965_Topps_Baseball_Base","16","Joe Morgan RC / Sonny Jackson RC","STAR_3"],[231285,"1965_Topps_Baseball_Base","477","Fritz Ackley / Steve Carlton RC","STAR_3"],[231334,"1965_Topps_Baseball_Base","526","Jim Hunter RC / Rene Lachemann RC / Johnny Odom RC / Skip Lockwood RC","STAR_2"],[231389,"1965_Topps_Baseball_Base","581","Tony Perez RC / Kevin Collins RC / Dave Ricketts RC","STAR_2"]] as const;
+  for (const [id, productSetId, cardNumber, player, tier] of sample) {
+    const card = { id, productSetId, cardNumber, player };
+    assert.equal(approvedCardTier("Baseball", player, card), tier);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, productSetId: productSetId + "_Variant" }), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, cardNumber: cardNumber + "a" }), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, id: -1 }), null);
+    assert.equal(approvedCardTier("Baseball", player, { ...card, player: player + " changed" }), null);
+    assert.equal(approvedCardTier("Basketball", player, card), null);
+  }
+});
