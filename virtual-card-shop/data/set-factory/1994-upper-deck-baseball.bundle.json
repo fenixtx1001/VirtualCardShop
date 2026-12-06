@@ -18,7 +18,7 @@
   },
   "decisions": {
     "identity": "Flagship only, 550 printed base numbers S1 1–280 S2 281–550; no Collector's Choice, SP main set or Upper Deck Minors. Regional SP Previews are genuine flagship inserts. Separate associated Griffey 5x7 topper product.",
-    "checklists": "595 each base and Electric Diamond, including same 45 silver-back variants S1. Subjects transcribed from MyCardBatch, names compared with BCP; TCDB and BCP verify all 45 variant numbers. 34 unique TCDB RC numbers, 35 base RC records including Curtis Pride silver. #525 Giambi is not a true RC: 1991 Topps Traded #45T independently confirmed; contrary BCP designation rejected. #298 Rodriguez is not a true RC. #16 Brian L. Hunter distinguished by name. ED #60b individual TCDB page says Toronto; checklist and corresponding base silver card say Oakland; used Oakland from checklist, scan confirmation pending. C2 Kevin Appier unreleased and replaced by Michael Jordan, excluded. Long Shots MM4 Canseco Oakland per TCDB, not Texas base subject. Heroes 64–72 and header, not separately sold Mantle phone cards. All three NNO autograph versions confirmed; no unsigned version (Beckett explicitly states none, CGC/TCDB agree), do not invent unsigned. Autograph catalog IDs distinguish variants without falsely claiming printed codes or serial numbering. No later UDA direct/buybacks. Full independent second-source team and scan-level row audit pending.",
+    "checklists": "595 each base and Electric Diamond, including same 45 silver-back variants S1. Subjects transcribed from MyCardBatch, names compared with BCP; TCDB and BCP verify all 45 variant numbers. 34 unique TCDB RC numbers, 35 base RC records including Curtis Pride silver. #525 Giambi is not a true RC: 1991 Topps Traded #45T independently confirmed; contrary BCP designation rejected. #298 Rodriguez is not a true RC. #16 Brian L. Hunter distinguished by name. ED #60b individual TCDB page says Toronto; checklist and corresponding base silver card say Oakland; used Oakland from checklist, scan confirmation pending. C2 Kevin Appier unreleased and replaced by Michael Jordan, excluded. Long Shots MM4 Canseco Oakland per TCDB, not Texas base subject. Heroes 64–72 and header, not separately sold Mantle phone cards. All three NNO autograph versions confirmed; no unsigned version (Beckett explicitly states none, CGC/TCDB agree), do not invent unsigned. Autograph catalog IDs distinguish variants without falsely claiming printed codes or serial numbering. No later UDA direct/buybacks. Full independent second-source team and scan-level row audit pending. Owner authorized best judgment: include Joe Carter #91b per TCDB filtered checklist and Sports Card Investor; 596 Electric Diamond records, 595 base. Scan pending.",
     "odds": "Standard 12-card 36-pack model mixes four series/channel groups equally; regional shares equal; no mini-jumbos modeled. Physical ED 1 per standard pack, 2 per S1 mini-jumbo. Other physical rates and eligibility in each set. Retail autograph historical rates unavailable; VCS estimates flagged low confidence. S1 trade odds also reported for mini-jumbo; retail Long Shots mini-jumbo rate unknown. Nonpack redeemed parallels and promo VCS-only per standing policy. Oversized toppers entirely separate product. Current engine independently rolls inserts, mixes series/regions and flattens silver-back and redemption-color availability; no validated relative silver-back odds, so no invented production frequency. Equal selection inside complete collector-facing checklist per Set Factory protocol; rarity approximation explicitly pending owner review.",
     "pricing": "Initial six-tier defaults by verified history, individual values and owner verification pending."
   },
@@ -36,7 +36,7 @@
   "review": {
     "teamData": "COMPLETE_CATALOG_CONFLICT_ED60B_SCAN_PENDING",
     "rookieData": "TCDB_34_UNIQUE_35_ROWS",
-    "checklists": "BASE_AND_INSERT_SCOPE_CROSSCHECKED_TEAM_SCAN_REVIEW_PENDING",
+    "checklists": "OWNER_AUTHORIZED_CATALOG_DISCREPANCY_RESOLUTION_SCAN_PENDING",
     "pricing": "PENDING",
     "cardImages": "PENDING",
     "packImage": "PENDING",
@@ -58,14 +58,14 @@
       "id": "1994_Upper_Deck_Baseball_Electric_Diamond",
       "name": "Electric Diamond",
       "kind": "PARALLEL",
-      "expectedCards": 595,
+      "expectedCards": 596,
       "oddsPerPack": 1,
       "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10286/1994-Upper-Deck---Electric-Diamond",
       "oddsResearch": {
         "status": "PUBLISHED",
         "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10286/1994-Upper-Deck---Electric-Diamond",
         "packFormat": "12-card standard packs, 36 packs per box; virtual mix 25% each S1 hobby, S1 retail, S2 hobby, S2 retail; hobby regions equally mixed; no mini-jumbo/topper in ordinary pack model",
-        "evidence": "One card per standard hobby or retail pack in both series; S1 mini-jumbo two per ten-card pack. 550 numbers plus all 45 silver-back variants."
+        "evidence": "One card per standard hobby or retail pack in both series; S1 mini-jumbo two per ten-card pack. 550 numbers plus all 45 silver-back variants. Additional catalog-listed Joe Carter #91b accepted by owner-authorized judgment; scan pending."
       }
     },
     {
