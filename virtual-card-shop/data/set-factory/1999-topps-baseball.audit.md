@@ -1,3 +1,9 @@
+# Status update — superseded by complete draft
+
+The original audit below is retained as historical research. PR #176 implemented weighted base selection and matching per-slot EV and Vercel reports its production deployment READY. The complete candidate bundle and CSV now replace the earlier partial CSV as import source. Record Numbers Gold has an explicit 1:5514 illustrative hobby-equivalent estimate; conflicting non-modeled HTA odds remain documented, not fabricated. Master checklist completion requires all 596 versions. Individual row/scan and owner pricing review remain outstanding. Use the new `.bundle.json` and `.cards.csv`, not the historical partial CSV.
+
+---
+
 # 1999 Topps Baseball — blocked Set Factory research audit
 
 **NOT IMPORTABLE. Do not merge or import as a finalized product.** Paper flagship only. Chrome and Traded excluded. Existing older draft branch preserved. Production import withheld on explicit owner instruction to stop on unresolved discrepancies.
