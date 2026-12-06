@@ -1,0 +1,4533 @@
+{
+  "product": {
+    "id": "1990_Topps_Football",
+    "year": 1990,
+    "brand": "Topps",
+    "sport": "Football",
+    "cardsPerPack": 15,
+    "packsPerBox": 36,
+    "released": false
+  },
+  "base": [
+    {
+      "number": "1",
+      "player": "Joe Montana",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": "Record Breakers",
+      "variant": null
+    },
+    {
+      "number": "2",
+      "player": "Flipper Anderson",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": "Record Breakers",
+      "variant": null
+    },
+    {
+      "number": "3",
+      "player": "Troy Aikman",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": "Record Breakers",
+      "variant": null
+    },
+    {
+      "number": "4",
+      "player": "Kevin Butler",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": "Record Breakers",
+      "variant": null
+    },
+    {
+      "number": "5",
+      "player": "Super Bowl XXIV",
+      "team": "San Francisco 49ers / Denver Broncos",
+      "rc": false,
+      "subset": "Super Bowl XXIV",
+      "variant": null
+    },
+    {
+      "number": "6",
+      "player": "Dexter Carter",
+      "team": "San Francisco 49ers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "7",
+      "player": "Matt Millen",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "8",
+      "player": "Jerry Rice",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "9",
+      "player": "Ronnie Lott",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "10",
+      "player": "John Taylor",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "11",
+      "player": "Guy McIntyre",
+      "team": "San Francisco 49ers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "12",
+      "player": "Roger Craig",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "13",
+      "player": "Joe Montana",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "14",
+      "player": "Brent Jones",
+      "team": "San Francisco 49ers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "15",
+      "player": "Tom Rathman",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "16",
+      "player": "Harris Barton",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "17",
+      "player": "Charles Haley",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "18",
+      "player": "Pierce Holt",
+      "team": "San Francisco 49ers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "19",
+      "player": "Michael Carter",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "20",
+      "player": "Chet Brooks",
+      "team": "San Francisco 49ers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "21",
+      "player": "Eric Wright",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "22",
+      "player": "Mike Cofer",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "23",
+      "player": "Jim Fahnhorst",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "24",
+      "player": "Keena Turner",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "25",
+      "player": "Don Griffin",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "26",
+      "player": "Kevin Fagan",
+      "team": "San Francisco 49ers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "27",
+      "player": "Bubba Paris",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "28",
+      "player": "Barry Sanders / Christian Okoye",
+      "team": "Detroit Lions / Kansas City Chiefs",
+      "rc": false,
+      "subset": "League Leaders",
+      "variant": null
+    },
+    {
+      "number": "29",
+      "player": "Steve Atwater",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "30",
+      "player": "Tyrone Braxton",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "31",
+      "player": "Ron Holmes",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "32",
+      "player": "Bobby Humphrey",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "33",
+      "player": "Greg Kragen",
+      "team": "Denver Broncos",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "34",
+      "player": "David Treadwell",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "35",
+      "player": "Karl Mecklenburg",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "36",
+      "player": "Dennis Smith",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "37",
+      "player": "John Elway",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "38",
+      "player": "Vance Johnson",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "39",
+      "player": "Simon Fletcher",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": "UER: OLB front, DE back"
+    },
+    {
+      "number": "40",
+      "player": "Jim Juriga",
+      "team": "Denver Broncos",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "41",
+      "player": "Mark Jackson",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "42",
+      "player": "Melvin Bratton",
+      "team": "Denver Broncos",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "43",
+      "player": "Wymon Henderson",
+      "team": "Denver Broncos",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "44",
+      "player": "Ken Bell",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "45",
+      "player": "Sammy Winder",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "46",
+      "player": "Alphonso Carreker",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "47",
+      "player": "Orson Mobley",
+      "team": "Denver Broncos",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "48",
+      "player": "Rodney Hampton",
+      "team": "New York Giants",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "49",
+      "player": "Dave Meggett",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "50",
+      "player": "Myron Guyton",
+      "team": "New York Giants",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "51",
+      "player": "Phil Simms",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "52",
+      "player": "Lawrence Taylor",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "53",
+      "player": "Carl Banks",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "54",
+      "player": "Pepper Johnson",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "55",
+      "player": "Leonard Marshall",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "56",
+      "player": "Mark Collins",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "57",
+      "player": "Erik Howard",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "58",
+      "player": "Eric Dorsey",
+      "team": "New York Giants",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "59",
+      "player": "Ottis Anderson",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "60",
+      "player": "Mark Bavaro",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "61",
+      "player": "Odessa Turner",
+      "team": "New York Giants",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "62",
+      "player": "Gary Reasons",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "63",
+      "player": "Maurice Carthon",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "64",
+      "player": "Lionel Manuel",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "65",
+      "player": "Sean Landeta",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "66",
+      "player": "Perry Williams",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "67",
+      "player": "Pat Terrell",
+      "team": "Los Angeles Rams",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "68",
+      "player": "Flipper Anderson",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "69",
+      "player": "Jackie Slater",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "70",
+      "player": "Tom Newberry",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "71",
+      "player": "Jerry Gray",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "72",
+      "player": "Henry Ellard",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "73",
+      "player": "Doug Smith",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "74",
+      "player": "Kevin Greene",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "75",
+      "player": "Jim Everett",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "76",
+      "player": "Mike Lansford",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "77",
+      "player": "Greg Bell",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "78",
+      "player": "Pete Holohan",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "79",
+      "player": "Robert Delpino",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "80",
+      "player": "Mike Wilcher",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "81",
+      "player": "Mike Piel",
+      "team": "Los Angeles Rams",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "82",
+      "player": "Mel Owens",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "83",
+      "player": "Michael Stewart",
+      "team": "Los Angeles Rams",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "84",
+      "player": "Ben Smith",
+      "team": "Philadelphia Eagles",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "85",
+      "player": "Keith Jackson",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "86",
+      "player": "Reggie White",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "87",
+      "player": "Eric Allen",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "88",
+      "player": "Jerome Brown",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "89",
+      "player": "Robert Drummond",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "90",
+      "player": "Anthony Toney",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "91",
+      "player": "Keith Byars",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "92",
+      "player": "Cris Carter",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "93",
+      "player": "Randall Cunningham",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "94",
+      "player": "Ron Johnson",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "95",
+      "player": "Mike Quick",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "96",
+      "player": "Clyde Simmons",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "97",
+      "player": "Mike Pitts",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "98",
+      "player": "Izel Jenkins",
+      "team": "Philadelphia Eagles",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "99",
+      "player": "Seth Joyner",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "100",
+      "player": "Mike Schad",
+      "team": "Philadelphia Eagles",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "101",
+      "player": "Wes Hopkins",
+      "team": "Philadelphia Eagles",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "102",
+      "player": "Kirk Lowdermilk",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "103",
+      "player": "Rick Fenney",
+      "team": "Minnesota Vikings",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "104",
+      "player": "Randall McDaniel",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "105",
+      "player": "Herschel Walker",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "106",
+      "player": "Al Noga",
+      "team": "Minnesota Vikings",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "107",
+      "player": "Gary Zimmerman",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "108",
+      "player": "Chris Doleman",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "109",
+      "player": "Keith Millard",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "110",
+      "player": "Carl Lee",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "111",
+      "player": "Joey Browner",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "112",
+      "player": "Steve Jordan",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "113",
+      "player": "Reggie Rutland",
+      "team": "Minnesota Vikings",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "114",
+      "player": "Wade Wilson",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "115",
+      "player": "Anthony Carter",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "116",
+      "player": "Rich Karlis",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "117",
+      "player": "Hassan Jones",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "118",
+      "player": "Henry Thomas",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "119",
+      "player": "Scott Studwell",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "120",
+      "player": "Ralf Mojsiejenko",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "121",
+      "player": "Earnest Byner",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "122",
+      "player": "Gerald Riggs",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "123",
+      "player": "Tracy Rocker",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "124",
+      "player": "A.J. Johnson",
+      "team": "Washington Redskins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "125",
+      "player": "Charles Mann",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "126",
+      "player": "Art Monk",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "127",
+      "player": "Ricky Sanders",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "128",
+      "player": "Gary Clark",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "129",
+      "player": "Jim Lachey",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "130",
+      "player": "Martin Mayhew",
+      "team": "Washington Redskins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "131",
+      "player": "Ravin Caldwell",
+      "team": "Washington Redskins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "132",
+      "player": "Don Warren",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "133",
+      "player": "Mark Rypien",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "134",
+      "player": "Ed Simmons",
+      "team": "Washington Redskins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "135",
+      "player": "Darryl Grant",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "136",
+      "player": "Darrell Green",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "137",
+      "player": "Chip Lohmiller",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "138",
+      "player": "Tony Bennett",
+      "team": "Green Bay Packers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "139",
+      "player": "Tony Mandarich",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "140",
+      "player": "Sterling Sharpe",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "141",
+      "player": "Tim Harris",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "142",
+      "player": "Don Majkowski",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "143",
+      "player": "Rich Moran",
+      "team": "Green Bay Packers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "144",
+      "player": "Jeff Query",
+      "team": "Green Bay Packers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "145",
+      "player": "Brent Fullwood",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "146",
+      "player": "Chris Jacke",
+      "team": "Green Bay Packers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "147",
+      "player": "Keith Woodside",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "148",
+      "player": "Perry Kemp",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "149",
+      "player": "Herman Fontenot",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "150",
+      "player": "Dave Brown",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "151",
+      "player": "Brian Noble",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "152",
+      "player": "Johnny Holland",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "153",
+      "player": "Mark Murphy",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "154",
+      "player": "Bob Nelson",
+      "team": "Green Bay Packers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "155",
+      "player": "Darrell Thompson",
+      "team": "Green Bay Packers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "156",
+      "player": "Lawyer Tillman",
+      "team": "Cleveland Browns",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "157",
+      "player": "Eric Metcalf",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "158",
+      "player": "Webster Slaughter",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "159",
+      "player": "Frank Minnifield",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "160",
+      "player": "Brian Brennan",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "161",
+      "player": "Thane Gash",
+      "team": "Cleveland Browns",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "162",
+      "player": "Robert Banks",
+      "team": "Cleveland Browns",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "163",
+      "player": "Bernie Kosar",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "164",
+      "player": "David Grayson",
+      "team": "Cleveland Browns",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "165",
+      "player": "Kevin Mack",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "166",
+      "player": "Mike Johnson",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "167",
+      "player": "Tim Manoa",
+      "team": "Cleveland Browns",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "168",
+      "player": "Ozzie Newsome",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "169",
+      "player": "Felix Wright",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "170",
+      "player": "Al Baker",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "171",
+      "player": "Reggie Langhorne",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "172",
+      "player": "Clay Matthews",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "173",
+      "player": "Andrew Stewart",
+      "team": "Cleveland Browns",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "174",
+      "player": "Barry Foster",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "175",
+      "player": "Tim Worley",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "176",
+      "player": "Tim Johnson",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "177",
+      "player": "Carnell Lake",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "178",
+      "player": "Greg Lloyd",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "179",
+      "player": "Rod Woodson",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "180",
+      "player": "Tunch Ilkin",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "181",
+      "player": "Dermontti Dawson",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "182",
+      "player": "Gary Anderson",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "183",
+      "player": "Bubby Brister",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "184",
+      "player": "Louis Lipps",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "185",
+      "player": "Merril Hoge",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "186",
+      "player": "Mike Mularkey",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "187",
+      "player": "Derek Hill",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "188",
+      "player": "Rodney Carter",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "189",
+      "player": "Dwayne Woodruff",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "190",
+      "player": "Keith Willis",
+      "team": "Pittsburgh Steelers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "191",
+      "player": "Jerry Olsavsky",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "192",
+      "player": "Mark Stock",
+      "team": "Pittsburgh Steelers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "193",
+      "player": "Chris Doleman / Lee Williams",
+      "team": "Minnesota Vikings / San Diego Chargers",
+      "rc": false,
+      "subset": "League Leaders",
+      "variant": null
+    },
+    {
+      "number": "194",
+      "player": "Leonard Smith",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "195",
+      "player": "Darryl Talley",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "196",
+      "player": "Mark Kelso",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "197",
+      "player": "Kent Hull",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "198",
+      "player": "Nate Odomes",
+      "team": "Buffalo Bills",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "199",
+      "player": "Pete Metzelaars",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "200",
+      "player": "Don Beebe",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "201",
+      "player": "Ray Bentley",
+      "team": "Buffalo Bills",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "202",
+      "player": "Steve Tasker",
+      "team": "Buffalo Bills",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "203",
+      "player": "Scott Norwood",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "204",
+      "player": "Andre Reed",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "205",
+      "player": "Bruce Smith",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "206",
+      "player": "Thurman Thomas",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "207",
+      "player": "Jim Kelly",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "208",
+      "player": "Cornelius Bennett",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "209",
+      "player": "Shane Conlan",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "210",
+      "player": "Larry Kinnebrew",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "211",
+      "player": "Jeff Alm",
+      "team": "Houston Oilers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "212",
+      "player": "Robert Lyles",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "213",
+      "player": "Bubba McDowell",
+      "team": "Houston Oilers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "214",
+      "player": "Mike Munchak",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "215",
+      "player": "Bruce Matthews",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "216",
+      "player": "Warren Moon",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "217",
+      "player": "Drew Hill",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "218",
+      "player": "Ray Childress",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "219",
+      "player": "Steve Brown",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "220",
+      "player": "Alonzo Highsmith",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "221",
+      "player": "Allen Pinkett",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "222",
+      "player": "Sean Jones",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "223",
+      "player": "Johnny Meads",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "224",
+      "player": "John Grimsley",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "225",
+      "player": "Haywood Jeffires",
+      "team": "Houston Oilers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "226",
+      "player": "Curtis Duncan",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "227",
+      "player": "Greg Montgomery",
+      "team": "Houston Oilers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "228",
+      "player": "Ernest Givins",
+      "team": "Houston Oilers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "229",
+      "player": "Joe Montana / Boomer Esiason",
+      "team": "San Francisco 49ers / Cincinnati Bengals",
+      "rc": false,
+      "subset": "League Leaders",
+      "variant": null
+    },
+    {
+      "number": "230",
+      "player": "Robert Massey",
+      "team": "New Orleans Saints",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "231",
+      "player": "John Fourcade",
+      "team": "New Orleans Saints",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "232",
+      "player": "Dalton Hilliard",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "233",
+      "player": "Vaughan Johnson",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "234",
+      "player": "Hoby Brenner",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "235",
+      "player": "Pat Swilling",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "236",
+      "player": "Kevin Haverdink",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "237",
+      "player": "Bobby Hebert",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "238",
+      "player": "Sam Mills",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "239",
+      "player": "Eric Martin",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "240",
+      "player": "Lonzell Hill",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "241",
+      "player": "Steve Trapilo",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "242",
+      "player": "Rickey Jackson",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "243",
+      "player": "Craig Heyward",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "244",
+      "player": "Rueben Mayes",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "245",
+      "player": "Morten Andersen",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "246",
+      "player": "Percy Snow",
+      "team": "Kansas City Chiefs",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "247",
+      "player": "Pete Mandley",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "248",
+      "player": "Derrick Thomas",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "249",
+      "player": "Dan Saleaumua",
+      "team": "Kansas City Chiefs",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "250",
+      "player": "Todd McNair",
+      "team": "Kansas City Chiefs",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "251",
+      "player": "Leonard Griffin",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "252",
+      "player": "Jonathan Hayes",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "253",
+      "player": "Christian Okoye",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "254",
+      "player": "Albert Lewis",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "255",
+      "player": "Nick Lowery",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "256",
+      "player": "Kevin Ross",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "257",
+      "player": "Steve DeBerg",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "258",
+      "player": "Stephone Paige",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "259",
+      "player": "James Saxon",
+      "team": "Kansas City Chiefs",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "260",
+      "player": "Herman Heard",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "261",
+      "player": "Deron Cherry",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "262",
+      "player": "Dino Hackett",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "263",
+      "player": "Neil Smith",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "264",
+      "player": "Steve Pelluer",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "265",
+      "player": "Eric Thomas",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "266",
+      "player": "Eric Ball",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "267",
+      "player": "Leon White",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "268",
+      "player": "Tim Krumrie",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "269",
+      "player": "Jason Buck",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "270",
+      "player": "Boomer Esiason",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "271",
+      "player": "Carl Zander",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "272",
+      "player": "Eddie Brown",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "273",
+      "player": "David Fulcher",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "274",
+      "player": "Tim McGee",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "275",
+      "player": "James Brooks",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "276",
+      "player": "Rickey Dixon",
+      "team": "Cincinnati Bengals",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "277",
+      "player": "Ickey Woods",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "278",
+      "player": "Anthony Munoz",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "279",
+      "player": "Rodney Holman",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "280",
+      "player": "Mike Alexander",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "281",
+      "player": "Mervyn Fernandez",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "282",
+      "player": "Steve Wisniewski",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "283",
+      "player": "Steve Smith",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "284",
+      "player": "Howie Long",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "285",
+      "player": "Bo Jackson",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "286",
+      "player": "Mike Dyal",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "287",
+      "player": "Thomas Benson",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "288",
+      "player": "Willie Gault",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "289",
+      "player": "Marcus Allen",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "290",
+      "player": "Greg Townsend",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "291",
+      "player": "Steve Beuerlein",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "292",
+      "player": "Scott Davis",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "293",
+      "player": "Eddie Anderson",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "294",
+      "player": "Terry McDaniel",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "295",
+      "player": "Tim Brown",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "296",
+      "player": "Bob Golic",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "297",
+      "player": "Jeff Jaeger",
+      "team": "Los Angeles Raiders",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "298",
+      "player": "Jeff George",
+      "team": "Indianapolis Colts",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "299",
+      "player": "Chip Banks",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "300",
+      "player": "Andre Rison",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": "UER: photograph of Clarence Weathers"
+    },
+    {
+      "number": "301",
+      "player": "Rohn Stark",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "302",
+      "player": "Keith Taylor",
+      "team": "Indianapolis Colts",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "303",
+      "player": "Jack Trudeau",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "304",
+      "player": "Chris Hinton",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "305",
+      "player": "Ray Donaldson",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "306",
+      "player": "Jeff Herrod",
+      "team": "Indianapolis Colts",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "307",
+      "player": "Clarence Verdin",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "308",
+      "player": "Jon Hand",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "309",
+      "player": "Bill Brooks",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "310",
+      "player": "Albert Bentley",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "311",
+      "player": "Mike Prior",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "312",
+      "player": "Pat Beach",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "313",
+      "player": "Eugene Daniel",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "314",
+      "player": "Duane Bickett",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "315",
+      "player": "Dean Biasucci",
+      "team": "Indianapolis Colts",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "316",
+      "player": "Richmond Webb",
+      "team": "Miami Dolphins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "317",
+      "player": "Jeff Cross",
+      "team": "Miami Dolphins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "318",
+      "player": "Louis Oliver",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "319",
+      "player": "Sammie Smith",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "320",
+      "player": "Pete Stoyanovich",
+      "team": "Miami Dolphins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "321",
+      "player": "John Offerdahl",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "322",
+      "player": "Ferrell Edmunds",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "323",
+      "player": "Dan Marino",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "324",
+      "player": "Andre Brown",
+      "team": "Miami Dolphins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "325",
+      "player": "Reggie Roby",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "326",
+      "player": "Jarvis Williams",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "327",
+      "player": "Roy Foster",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "328",
+      "player": "Mark Clayton",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "329",
+      "player": "Brian Sochia",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "330",
+      "player": "Mark Duper",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "331",
+      "player": "T.J. Turner",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "332",
+      "player": "Jeff Uhlenhake",
+      "team": "Miami Dolphins",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "333",
+      "player": "Jim Jensen",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "334",
+      "player": "Cortez Kennedy",
+      "team": "Seattle Seahawks",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "335",
+      "player": "Andy Heck",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "336",
+      "player": "Rufus Porter",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "337",
+      "player": "Brian Blades",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "338",
+      "player": "Dave Krieg",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "339",
+      "player": "John L. Williams",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "340",
+      "player": "David Wyman",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "341",
+      "player": "Paul Skansi",
+      "team": "Seattle Seahawks",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "342",
+      "player": "Eugene Robinson",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "343",
+      "player": "Joe Nash",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "344",
+      "player": "Jacob Green",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "345",
+      "player": "Jeff Bryant",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "346",
+      "player": "Ruben Rodriguez",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "347",
+      "player": "Norm Johnson",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "348",
+      "player": "Darren Comeaux",
+      "team": "Seattle Seahawks",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "349",
+      "player": "Andre Ware",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "350",
+      "player": "Richard Johnson",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "351",
+      "player": "Rodney Peete",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "352",
+      "player": "Barry Sanders",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "353",
+      "player": "Chris Spielman",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "354",
+      "player": "Eddie Murray",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "355",
+      "player": "Jerry Ball",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "356",
+      "player": "Mel Gray",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "357",
+      "player": "Eric Williams",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "358",
+      "player": "Robert Clark",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "359",
+      "player": "Jason Phillips",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "360",
+      "player": "Terry Taylor",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "361",
+      "player": "Bennie Blades",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "362",
+      "player": "Michael Cofer",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "363",
+      "player": "Jim Arnold",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "364",
+      "player": "Marc Spindler",
+      "team": "Detroit Lions",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "365",
+      "player": "Jim Covert",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "366",
+      "player": "Jim Harbaugh",
+      "team": "Chicago Bears",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "367",
+      "player": "Neal Anderson",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "368",
+      "player": "Mike Singletary",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "369",
+      "player": "John Roper",
+      "team": "Chicago Bears",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "370",
+      "player": "Steve McMichael",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "371",
+      "player": "Dennis Gentry",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "372",
+      "player": "Brad Muster",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "373",
+      "player": "Ron Morris",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "374",
+      "player": "James Thornton",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "375",
+      "player": "Kevin Butler",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "376",
+      "player": "Richard Dent",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "377",
+      "player": "Dan Hampton",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "378",
+      "player": "Jay Hilgenberg",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "379",
+      "player": "Donnell Woolford",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "380",
+      "player": "Trace Armstrong",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "381",
+      "player": "Junior Seau",
+      "team": "San Diego Chargers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "382",
+      "player": "Rod Bernstine",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "383",
+      "player": "Marion Butts",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "384",
+      "player": "Burt Grossman",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "385",
+      "player": "Darrin Nelson",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "386",
+      "player": "Leslie O'Neal",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "387",
+      "player": "Billy Joe Tolliver",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "388",
+      "player": "Courtney Hall",
+      "team": "San Diego Chargers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "389",
+      "player": "Lee Williams",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "390",
+      "player": "Anthony Miller",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "391",
+      "player": "Gill Byrd",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "392",
+      "player": "Wayne Walker",
+      "team": "San Diego Chargers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "393",
+      "player": "Billy Ray Smith",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "394",
+      "player": "Vencie Glenn",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "395",
+      "player": "Tim Spencer",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "396",
+      "player": "Gary Plummer",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "397",
+      "player": "Arthur Cox",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "398",
+      "player": "Jamie Holland",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "399",
+      "player": "Keith McCants",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "400",
+      "player": "Kevin Murphy",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "401",
+      "player": "Danny Peebles",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "402",
+      "player": "Mark Robinson",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "403",
+      "player": "Broderick Thomas",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "404",
+      "player": "Ron Hall",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "405",
+      "player": "Mark Carrier",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "406",
+      "player": "Paul Gruber",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "407",
+      "player": "Vinny Testaverde",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "408",
+      "player": "Bruce Hill",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "409",
+      "player": "Lars Tate",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "410",
+      "player": "Harry Hamilton",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "411",
+      "player": "Ricky Reynolds",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "412",
+      "player": "Donald Igwebuike",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "413",
+      "player": "Reuben Davis",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "414",
+      "player": "William Howard",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "415",
+      "player": "Winston Moss",
+      "team": "Tampa Bay Buccaneers",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "416",
+      "player": "Chris Singleton",
+      "team": "New England Patriots",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "417",
+      "player": "Hart Lee Dykes",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "418",
+      "player": "Steve Grogan",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "419",
+      "player": "Bruce Armstrong",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "420",
+      "player": "Robert Perryman",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "421",
+      "player": "Andre Tippett",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "422",
+      "player": "Sammy Martin",
+      "team": "New England Patriots",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "423",
+      "player": "Stanley Morgan",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "424",
+      "player": "Cedric Jones",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "425",
+      "player": "Sean Farrell",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "426",
+      "player": "Marc Wilson",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "427",
+      "player": "John Stephens",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "428",
+      "player": "Eric Sievers",
+      "team": "New England Patriots",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "429",
+      "player": "Maurice Hurst",
+      "team": "New England Patriots",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "430",
+      "player": "Johnny Rembert",
+      "team": "New England Patriots",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "431",
+      "player": "Jerry Rice / Andre Reed",
+      "team": "San Francisco 49ers / Buffalo Bills",
+      "rc": false,
+      "subset": "League Leaders",
+      "variant": null
+    },
+    {
+      "number": "432",
+      "player": "Eric Hill",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "433",
+      "player": "Gary Hogeboom",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "434",
+      "player": "Timm Rosenbach",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "435",
+      "player": "Tim McDonald",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "436",
+      "player": "Rich Camarillo",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "437",
+      "player": "Luis Sharpe",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "438",
+      "player": "J.T. Smith",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "439",
+      "player": "Roy Green",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "440",
+      "player": "Ernie Jones",
+      "team": "Phoenix Cardinals",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "441",
+      "player": "Robert Awalt",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "442",
+      "player": "Vai Sikahema",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "443",
+      "player": "Joe Wolf",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "444",
+      "player": "Stump Mitchell",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "445",
+      "player": "David Galloway",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "446",
+      "player": "Ron Wolfley",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "447",
+      "player": "Freddie Joe Nunn",
+      "team": "Phoenix Cardinals",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "448",
+      "player": "Blair Thomas",
+      "team": "New York Jets",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "449",
+      "player": "Jeff Lageman",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "450",
+      "player": "Tony Eason",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "451",
+      "player": "Erik McMillan",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "452",
+      "player": "Jim Sweeney",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "453",
+      "player": "Ken O'Brien",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "454",
+      "player": "Johnny Hector",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "455",
+      "player": "JoJo Townsell",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "456",
+      "player": "Roger Vick",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "457",
+      "player": "James Hasty",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "458",
+      "player": "Dennis Byrd",
+      "team": "New York Jets",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "459",
+      "player": "Ron Stallworth",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "460",
+      "player": "Mickey Shuler",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "461",
+      "player": "Bobby Humphery",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "462",
+      "player": "Kyle Clifton",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "463",
+      "player": "Al Toon",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "464",
+      "player": "Freeman McNeil",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "465",
+      "player": "Pat Leahy",
+      "team": "New York Jets",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "466",
+      "player": "Scott Case",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "467",
+      "player": "Shawn Collins",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "468",
+      "player": "Floyd Dixon",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "469",
+      "player": "Deion Sanders",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "470",
+      "player": "Tony Casillas",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "471",
+      "player": "Michael Haynes",
+      "team": "Atlanta Falcons",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "472",
+      "player": "Chris Miller",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "473",
+      "player": "John Settle",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "474",
+      "player": "Aundray Bruce",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "475",
+      "player": "Gene Lang",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "476",
+      "player": "Tim Gordon",
+      "team": "Atlanta Falcons",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "477",
+      "player": "Scott Fulhage",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "478",
+      "player": "Bill Fralic",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "479",
+      "player": "Jessie Tuggle",
+      "team": "Atlanta Falcons",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "480",
+      "player": "Marcus Cotton",
+      "team": "Atlanta Falcons",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "481",
+      "player": "Steve Walsh",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "482",
+      "player": "Troy Aikman",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "483",
+      "player": "Ray Horton",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "484",
+      "player": "Tony Tolbert",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "485",
+      "player": "Steve Folsom",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "486",
+      "player": "Ken Norton",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "487",
+      "player": "Kelvin Martin",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "488",
+      "player": "Jack Del Rio",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "489",
+      "player": "Daryl Johnston",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "490",
+      "player": "Bill Bates",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "491",
+      "player": "Jim Jeffcoat",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "492",
+      "player": "Vince Albritton",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "493",
+      "player": "Eugene Lockhart",
+      "team": "Dallas Cowboys",
+      "rc": false,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "494",
+      "player": "Mike Saxon",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "495",
+      "player": "James Dixon",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "496",
+      "player": "Willie Broughton",
+      "team": "Dallas Cowboys",
+      "rc": true,
+      "subset": null,
+      "variant": null
+    },
+    {
+      "number": "497",
+      "player": "Checklist 1-132",
+      "team": null,
+      "rc": false,
+      "subset": "Checklist",
+      "variant": null
+    },
+    {
+      "number": "498",
+      "player": "Checklist 133-264",
+      "team": null,
+      "rc": false,
+      "subset": "Checklist",
+      "variant": null
+    },
+    {
+      "number": "499",
+      "player": "Checklist 265-396",
+      "team": null,
+      "rc": false,
+      "subset": "Checklist",
+      "variant": null
+    },
+    {
+      "number": "500",
+      "player": "Checklist 397-528",
+      "team": null,
+      "rc": false,
+      "subset": "Checklist",
+      "variant": null
+    },
+    {
+      "number": "501",
+      "player": "Harbaugh Eludes the Pursuit",
+      "team": "Chicago Bears",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "502",
+      "player": "Boomer Studies the Defense",
+      "team": "Cincinnati Bengals",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "503",
+      "player": "Conlan Calls Defensive Scheme",
+      "team": "Buffalo Bills",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "504",
+      "player": "Bratton Breaks Away",
+      "team": "Denver Broncos",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "505",
+      "player": "Kosar Calls the Play",
+      "team": "Cleveland Browns",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "506",
+      "player": "Moss Assists In Squeeze Play",
+      "team": "Tampa Bay Buccaneers",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "507",
+      "player": "Zordich Saves the Day",
+      "team": "Phoenix Cardinals",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "508",
+      "player": "Williams Plugs the Hole",
+      "team": "San Diego Chargers",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "509",
+      "player": "Cherry Applies the D",
+      "team": "Kansas City Chiefs",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "510",
+      "player": "Trudeau Begins A Reverse",
+      "team": "Indianapolis Colts",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "511",
+      "player": "Aikman Directs Ground Attack",
+      "team": "Dallas Cowboys",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "512",
+      "player": "Double-Decker By Oliver And Williams",
+      "team": "Miami Dolphins",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "513",
+      "player": "Toney Bangs Into The Line",
+      "team": "Philadelphia Eagles",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "514",
+      "player": "Tuggle Falls On Fumble",
+      "team": "Atlanta Falcons",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "515",
+      "player": "Montana To Craig - A Winning Duo",
+      "team": "San Francisco 49ers",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "516",
+      "player": "Simms Likes His O.J.",
+      "team": "New York Giants",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "517",
+      "player": "A Hasty Return",
+      "team": "New York Jets",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "518",
+      "player": "Gagliano Orchestrates The Offense",
+      "team": "Detroit Lions",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "519",
+      "player": "Moon Scrambles To Daylight",
+      "team": "Houston Oilers",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "520",
+      "player": "A Bit Of Packer Majik",
+      "team": "Green Bay Packers",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "521",
+      "player": "Stephens Steams Ahead",
+      "team": "New England Patriots",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "522",
+      "player": "Bo Knows Yardage",
+      "team": "Los Angeles Raiders",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "523",
+      "player": "Everett Rolls Right",
+      "team": "Los Angeles Rams",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "524",
+      "player": "Riggs Rumbles Downfield",
+      "team": "Washington Redskins",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "525",
+      "player": "Mills Makes A Stand",
+      "team": "New Orleans Saints",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "526",
+      "player": "Feasel Sets To Snap",
+      "team": "Seattle Seahawks",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "527",
+      "player": "Brister Has A Clear Lane",
+      "team": "Pittsburgh Steelers",
+      "subset": "Team Action",
+      "rc": false
+    },
+    {
+      "number": "528",
+      "player": "Fenney Spots Opening",
+      "team": "Minnesota Vikings",
+      "subset": "Team Action",
+      "rc": false
+    }
+  ],
+  "yardClub": [
+    {
+      "number": "1",
+      "player": "Jerry Rice",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "2",
+      "player": "Christian Okoye",
+      "team": "Kansas City Chiefs",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "3",
+      "player": "Barry Sanders",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "4",
+      "player": "Sterling Sharpe",
+      "team": "Green Bay Packers",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "5",
+      "player": "Mark Carrier",
+      "team": "Tampa Bay Buccaneers",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "6",
+      "player": "Henry Ellard",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "7",
+      "player": "Andre Reed",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "8",
+      "player": "Neal Anderson",
+      "team": "Chicago Bears",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "9",
+      "player": "Dalton Hilliard",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "10",
+      "player": "Anthony Miller",
+      "team": "San Diego Chargers",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "11",
+      "player": "Thurman Thomas",
+      "team": "Buffalo Bills",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "12",
+      "player": "James Brooks",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "13",
+      "player": "Webster Slaughter",
+      "team": "Cleveland Browns",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "14",
+      "player": "Gary Clark",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "15",
+      "player": "Tim McGee",
+      "team": "Cincinnati Bengals",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "16",
+      "player": "Art Monk",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "17",
+      "player": "Bobby Humphrey",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "18",
+      "player": "Flipper Anderson",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "19",
+      "player": "Ricky Sanders",
+      "team": "Washington Redskins",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "20",
+      "player": "Greg Bell",
+      "team": "Los Angeles Rams",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "21",
+      "player": "Vance Johnson",
+      "team": "Denver Broncos",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "22",
+      "player": "Richard Johnson",
+      "team": "Detroit Lions",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "23",
+      "player": "Eric Martin",
+      "team": "New Orleans Saints",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "24",
+      "player": "John Taylor",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "25",
+      "player": "Mervyn Fernandez",
+      "team": "Los Angeles Raiders",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "26",
+      "player": "Anthony Carter",
+      "team": "Minnesota Vikings",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "27",
+      "player": "Brian Blades",
+      "team": "Seattle Seahawks",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "28",
+      "player": "Roger Craig",
+      "team": "San Francisco 49ers",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "29",
+      "player": "Ottis Anderson",
+      "team": "New York Giants",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    },
+    {
+      "number": "30",
+      "player": "Mark Clayton",
+      "team": "Miami Dolphins",
+      "rc": false,
+      "subset": "1000 Yard Club",
+      "variant": null
+    }
+  ],
+  "boxBottoms": [
+    {
+      "number": "A",
+      "player": "Jim Kelly / David Grayson"
+    },
+    {
+      "number": "B",
+      "player": "Henry Ellard / Derrick Thomas"
+    },
+    {
+      "number": "C",
+      "player": "Joe Montana / Vince Newsome"
+    },
+    {
+      "number": "D",
+      "player": "Bubby Brister / Tim Harris"
+    },
+    {
+      "number": "E",
+      "player": "Christian Okoye / Keith Millard"
+    },
+    {
+      "number": "F",
+      "player": "Warren Moon / Jerome Brown"
+    },
+    {
+      "number": "G",
+      "player": "John Elway / Mike Merriweather"
+    },
+    {
+      "number": "H",
+      "player": "Webster Slaughter / Pat Swilling"
+    },
+    {
+      "number": "I",
+      "player": "Rich Karlis / Lawrence Taylor"
+    },
+    {
+      "number": "J",
+      "player": "Dan Marino / Greg Kragen"
+    },
+    {
+      "number": "K",
+      "player": "Boomer Esiason / Brent Williams"
+    },
+    {
+      "number": "L",
+      "player": "Flipper Anderson / Pierce Holt"
+    },
+    {
+      "number": "M",
+      "player": "Richard Johnson / David Fulcher"
+    },
+    {
+      "number": "N",
+      "player": "John Taylor / Mike Prior"
+    },
+    {
+      "number": "O",
+      "player": "Mark Rypien / Brett Faryniarz"
+    },
+    {
+      "number": "P",
+      "player": "Greg Bell / Chris Doleman"
+    }
+  ],
+  "notes": [
+    "One series, 528 designs. No Emmitt Smith. TCDB 234 rookie records = 117 designs; both variants. Base and insert list from MyCardBatch, TCDB verifies numbering and insert families; additional small print marks are not automatically expanded.",
+    "Both regular back printings pack issued and factory sets; disclaimer earlier. No published ratio. Wax 15 cards total (14 base plus one insert assumed), 36 packs. Cello, rack and jumbo documented but exact insertion rate/size unverified; no fabricated odds.",
+    "Non-pack Tiffany (528+30), box bottoms A–P (both backs), four panels both backs documented separately; not eligible for wax. Sporting News ad documented but pack odds and distribution unconfirmed; keep separate."
+  ],
+  "sources": [
+    "https://mycardbatch.com/checklists/topps-1990-football",
+    "https://www.tcdb.com/ReleaseNotes.cfm/sid/3256",
+    "https://www.tcdb.com/Checklist.cfm/sid/3256/1990-Topps",
+    "https://www.tcdb.com/Rookies.cfm/sid/3256/1990-Topps",
+    "https://www.tcdb.com/Checklist.cfm/sid/8764/1990-Topps-1000-Yard-Club",
+    "https://www.tcdb.com/Checklist.cfm/sid/9803/1990-Topps-WaxBoxCards",
+    "https://junkwaxgems.wordpress.com/2010/06/21/1990-topps-football-checklist-498-new-variation/",
+    "https://www.beckett.com/football/1990/topps/",
+    "https://bbcexchange.com/products/1990-topps-football-unopened-wax-box"
+  ]
+}
