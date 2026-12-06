@@ -1,0 +1,1473 @@
+{
+  "schemaVersion": 1,
+  "product": {
+    "id": "2023_Topps_Chrome_Disney_100",
+    "year": 2023,
+    "brand": "Topps Chrome Disney 100",
+    "sport": "Non-Sport",
+    "cardsPerPack": 4,
+    "packsPerBox": 18,
+    "released": false
+  },
+  "families": [
+    {
+      "key": "Base",
+      "name": "Base",
+      "prefix": "",
+      "designs": [
+        {
+          "number": "1",
+          "player": "Mickey Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "2",
+          "player": "Moana",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "3",
+          "player": "Aurora",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "4",
+          "player": "Princess Tiana",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "5",
+          "player": "Frozone",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "6",
+          "player": "101 Dalmatians",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "7",
+          "player": "Meg",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "8",
+          "player": "Tinker Bell",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "9",
+          "player": "Anna",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "10",
+          "player": "Oswald The Rabbit",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "11",
+          "player": "Captain Hook",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "12",
+          "player": "Jasmine",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "13",
+          "player": "Nemo",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "14",
+          "player": "Mirabel",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "15",
+          "player": "Gaston",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "16",
+          "player": "Sid",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "17",
+          "player": "Judy Hopps",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "18",
+          "player": "Stitch",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "19",
+          "player": "Ariel",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "20",
+          "player": "Wreck-It Ralph",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "21",
+          "player": "Princess Vanellope",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "22",
+          "player": "Hades",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "23",
+          "player": "Minnie Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "24",
+          "player": "Barley Lightfoot",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "25",
+          "player": "The Incredibles",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "26",
+          "player": "Maui",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "27",
+          "player": "Baymax",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "28",
+          "player": "Zurg",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "29",
+          "player": "Eeyore",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "30",
+          "player": "Pluto",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "31",
+          "player": "Ian Lightfoot",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "32",
+          "player": "Fox and Hound",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "33",
+          "player": "Winnie the Pooh",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "34",
+          "player": "Genie",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "35",
+          "player": "Lilo",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "36",
+          "player": "Wall-E",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "37",
+          "player": "Merida",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "38",
+          "player": "Merlin",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "39",
+          "player": "Dopey",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "40",
+          "player": "Belle",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "41",
+          "player": "Mushu",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "42",
+          "player": "Tigger",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "43",
+          "player": "Mike Wazowski",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "44",
+          "player": "Alice",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "45",
+          "player": "Cinderella",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "46",
+          "player": "Roz",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "47",
+          "player": "Lotso",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "48",
+          "player": "Goofy",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "49",
+          "player": "Baloo",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "50",
+          "player": "Bruno Madrigal",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "51",
+          "player": "Ercole Visconti",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "52",
+          "player": "The Beast",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "53",
+          "player": "Dory",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "54",
+          "player": "Ursula",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "55",
+          "player": "Pocahontas",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "56",
+          "player": "Jafar",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "57",
+          "player": "Anton Ego",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "58",
+          "player": "Yzma",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "59",
+          "player": "Kenai",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "60",
+          "player": "Mater",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "61",
+          "player": "Buzz Lightyear",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "62",
+          "player": "Scar",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "63",
+          "player": "Ernesto De La Cruz",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "64",
+          "player": "Joe Gardner",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "65",
+          "player": "Simba",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "66",
+          "player": "Snow White",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "67",
+          "player": "Rapunzel",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "68",
+          "player": "Mowgli",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "69",
+          "player": "Flik",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "70",
+          "player": "Dr. Facilier",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "71",
+          "player": "Peter Pan",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "72",
+          "player": "Remy",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "73",
+          "player": "Heimlich",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "74",
+          "player": "Olaf",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "75",
+          "player": "Carl Fredricksen",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "76",
+          "player": "The Evil Queen",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "77",
+          "player": "The Tramp",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "78",
+          "player": "Mulan",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "79",
+          "player": "Cheshire Cat",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "80",
+          "player": "Edna Mode",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "81",
+          "player": "Sebastian",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "82",
+          "player": "Jiminy Cricket",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "83",
+          "player": "Woody",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "84",
+          "player": "Sulley",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "85",
+          "player": "Doc Hudson",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "86",
+          "player": "Donald Duck",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "87",
+          "player": "Scrooge McDuck",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "88",
+          "player": "Russell",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "89",
+          "player": "Maleficent",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "90",
+          "player": "Cruella de Vil",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "91",
+          "player": "Miguel",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "92",
+          "player": "Elsa",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "93",
+          "player": "Wade Ripple",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "94",
+          "player": "Bambi",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "95",
+          "player": "Lightning McQueen",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "96",
+          "player": "Luca Paguro",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "97",
+          "player": "Ember Lumen",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "98",
+          "player": "Dumbo",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "99",
+          "player": "Mufasa",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "100",
+          "player": "Asha",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        }
+      ],
+      "odds": null,
+      "ladder": [
+        [
+          "Refractor",
+          null,
+          3
+        ],
+        [
+          "Pink Refractor",
+          399,
+          11
+        ],
+        [
+          "Purple Refractor",
+          299,
+          15
+        ],
+        [
+          "100-Year Diamond Refractor",
+          100,
+          45
+        ],
+        [
+          "Green Refractor",
+          99,
+          46
+        ],
+        [
+          "Dark Blue & Light Blue Refractor",
+          75,
+          61
+        ],
+        [
+          "Gold Wave Refractor",
+          50,
+          91
+        ],
+        [
+          "Red & Black Wave Refractor",
+          28,
+          163
+        ],
+        [
+          "Orange Wave Refractor",
+          25,
+          182
+        ],
+        [
+          "Blue Wave Refractor",
+          23,
+          198
+        ],
+        [
+          "Black Kaleidoscope",
+          10,
+          456
+        ],
+        [
+          "Red Kaleidoscope",
+          5,
+          912
+        ],
+        [
+          "SuperFractor",
+          1,
+          4581
+        ]
+      ]
+    },
+    {
+      "key": "Iconic_Moments",
+      "name": "Iconic Moments",
+      "prefix": "IM-",
+      "designs": [
+        {
+          "number": "IM-1",
+          "player": "The Circle of Life",
+          "team": "Lion King",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-2",
+          "player": "Ariel Gives Up Her Voice",
+          "team": "The Little Mermaid",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-3",
+          "player": "The Glass Slipper",
+          "team": "Cinderella",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-4",
+          "player": "Off to Never Land",
+          "team": "Peter Pan",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-5",
+          "player": "The Sorcerer’s Apprentice",
+          "team": "Fantasia",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-6",
+          "player": "I’m a Real Boy",
+          "team": "Pinocchio",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "IM-7",
+          "player": "Mulan readys for War",
+          "team": "Mulan",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "IM-8",
+          "player": "Anna Saves Elsa",
+          "team": "Frozen",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-9",
+          "player": "Falling With Style",
+          "team": "Toy Story",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-10",
+          "player": "The Poisoned Apple",
+          "team": "Snow White",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-11",
+          "player": "Kitty Has To Go",
+          "team": "Monsters Inc.",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-12",
+          "player": "Bambi on Ice",
+          "team": "Bambi",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "IM-13",
+          "player": "Turn Left, To Turn Right",
+          "team": "Cars",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-14",
+          "player": "Ohana Means Family",
+          "team": "Lilo and Stitch",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-15",
+          "player": "Escape from a Plane",
+          "team": "Toy Story 2",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-16",
+          "player": "Triathlon Triumph",
+          "team": "Luca",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "IM-17",
+          "player": "Aladdin’s Wish",
+          "team": "Aladdin",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-18",
+          "player": "Mirabel Gets Her Door",
+          "team": "Encanto",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "IM-19",
+          "player": "P. Sherman, 42 Wallaby Way, Sydney",
+          "team": "Finding Nemo",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "IM-20",
+          "player": "The Dance",
+          "team": "Beauty and the Beast",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-21",
+          "player": "Critic’s Choice",
+          "team": "Ratatouille",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "IM-22",
+          "player": "Love Story",
+          "team": "Up",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "IM-23",
+          "player": "Walking In The Air",
+          "team": "Onward",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "IM-24",
+          "player": "Where’s My Super Suit?",
+          "team": "The Incredibles",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "IM-25",
+          "player": "Daylight",
+          "team": "Toy Story 3",
+          "tier": "STAR_2"
+        }
+      ],
+      "odds": 6,
+      "parallelOdds": [
+        365,
+        651,
+        728,
+        793,
+        1821,
+        3657,
+        18135
+      ]
+    },
+    {
+      "key": "Stitch_in_Costume",
+      "name": "Stitch in Costume",
+      "prefix": "SC-",
+      "designs": [
+        {
+          "number": "SC-1",
+          "player": "The Bare Necessities",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "SC-2",
+          "player": "Be Our Guest",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "SC-3",
+          "player": "Welcome to Wonderland",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "SC-4",
+          "player": "101 Days of Fun!",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "SC-5",
+          "player": "High-Flyin’ Fun!",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "SC-6",
+          "player": "The Clock Strikes Snack Time",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "SC-7",
+          "player": "A Whole New World",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "SC-8",
+          "player": "Under the Sea",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "SC-9",
+          "player": "All Hail The King!",
+          "team": "Disney",
+          "tier": "STAR_3"
+        }
+      ],
+      "odds": 9,
+      "parallelOdds": [
+        1012,
+        1805,
+        2024,
+        2198,
+        5060,
+        9892,
+        48360
+      ]
+    },
+    {
+      "key": "Off_the_Page",
+      "name": "Off the Page",
+      "prefix": "OTP-",
+      "designs": [
+        {
+          "number": "OTP-1",
+          "player": "Big Bad Wolf",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "OTP-2",
+          "player": "Pete",
+          "team": "Disney",
+          "tier": "SEMI_STAR"
+        },
+        {
+          "number": "OTP-3",
+          "player": "Oswald The Rabbit",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "OTP-4",
+          "player": "Clarabelle Cow",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "OTP-5",
+          "player": "Ortensia",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "OTP-6",
+          "player": "Mickey Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "OTP-7",
+          "player": "Minnie Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "OTP-8",
+          "player": "Horace Horsecollar",
+          "team": "Disney",
+          "tier": "COMMON"
+        },
+        {
+          "number": "OTP-9",
+          "player": "Pluto",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "OTP-10",
+          "player": "Goofy",
+          "team": "Disney",
+          "tier": "STAR_2"
+        }
+      ],
+      "odds": 18,
+      "parallelOdds": [
+        912,
+        1624,
+        1821,
+        1978,
+        4581,
+        9068,
+        43524
+      ]
+    },
+    {
+      "key": "Once_Upon_a_Time",
+      "name": "Once Upon a Time",
+      "prefix": "OU-",
+      "designs": [
+        {
+          "number": "OU-1",
+          "player": "Pinocchio",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "OU-2",
+          "player": "Sleeping Beauty",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "OU-3",
+          "player": "Cinderella",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "OU-4",
+          "player": "Alice In Wonderland",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "OU-5",
+          "player": "Beauty and the Beast",
+          "team": "Disney",
+          "tier": "STAR_1"
+        }
+      ],
+      "odds": 216,
+      "parallelOdds": [
+        1821,
+        3248,
+        3657,
+        3957,
+        9068,
+        18135,
+        87048
+      ]
+    },
+    {
+      "key": "Mickey_and_Friends",
+      "name": "Mickey & Friends",
+      "prefix": "MF-",
+      "designs": [
+        {
+          "number": "MF-1",
+          "player": "Mickey Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "MF-2",
+          "player": "Minnie Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "MF-3",
+          "player": "Donald Duck",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "MF-4",
+          "player": "Daisy Duck",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "MF-5",
+          "player": "Pluto",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "MF-6",
+          "player": "Goofy",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "MF-7",
+          "player": "Chip ‘n Dale",
+          "team": "Disney",
+          "tier": "STAR_1"
+        }
+      ],
+      "odds": 2845,
+      "only": "Blue Prism Refractor",
+      "serial": 23
+    },
+    {
+      "key": "Platinum_Characters",
+      "name": "Platinum Characters",
+      "prefix": "PC-",
+      "designs": [
+        {
+          "number": "PC-1",
+          "player": "Mickey Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-2",
+          "player": "Minnie Mouse",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-3",
+          "player": "Donald Duck",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-4",
+          "player": "Simba",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-5",
+          "player": "Tinker Bell",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-6",
+          "player": "Stitch",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-7",
+          "player": "Princess Tiana",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-8",
+          "player": "Elsa",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-9",
+          "player": "Moana",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-10",
+          "player": "Woody",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-11",
+          "player": "Alice",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-12",
+          "player": "Nemo",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-13",
+          "player": "Snow White",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-14",
+          "player": "Winnie the Pooh",
+          "team": "Disney",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "PC-15",
+          "player": "Dumbo",
+          "team": "Disney",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "PC-16",
+          "player": "Miguel",
+          "team": "Disney",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "PC-17",
+          "player": "Mulan",
+          "team": "Disney",
+          "tier": "STAR_2"
+        }
+      ],
+      "odds": 27203,
+      "only": "Platinum 1/1",
+      "serial": 1
+    },
+    {
+      "key": "Dual_Facsimile",
+      "name": "Dual Facsimile Autographs",
+      "prefix": "DL-",
+      "designs": [
+        {
+          "number": "DL-1",
+          "player": "Buzz Lightyear / Woody",
+          "team": "Toy Story",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "DL-2",
+          "player": "Mickey Mouse / Minnie Mouse",
+          "team": "Mickey & Friends",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "DL-3",
+          "player": "Donald Duck / Daisy Duck",
+          "team": "Mickey & Friends",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "DL-4",
+          "player": "Mirabel Madrigal / Bruno Madrigal",
+          "team": "Encanto",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "DL-5",
+          "player": "Joy / Sadness",
+          "team": "Inside Out",
+          "tier": "STAR_1"
+        },
+        {
+          "number": "DL-6",
+          "player": "Mike / Sulley",
+          "team": "Monsters Inc.",
+          "tier": "STAR_2"
+        },
+        {
+          "number": "DL-7",
+          "player": "Nemo / Marlin",
+          "team": "Finding Nemo",
+          "tier": "STAR_1"
+        }
+      ],
+      "noBase": true,
+      "facsimile": true,
+      "ladder": [
+        [
+          "Green Refractor",
+          99,
+          573
+        ],
+        [
+          "Dark Blue & Light Blue Refractor",
+          75,
+          754
+        ],
+        [
+          "Gold Wave Refractor",
+          50,
+          1135
+        ],
+        [
+          "Red & Black Wave Refractor",
+          28,
+          2015
+        ],
+        [
+          "Orange Wave Refractor",
+          25,
+          2262
+        ],
+        [
+          "Blue Wave Refractor",
+          23,
+          2449
+        ],
+        [
+          "Black Kaleidoscope",
+          10,
+          5607
+        ],
+        [
+          "Red Kaleidoscope",
+          5,
+          11379
+        ],
+        [
+          "SuperFractor",
+          1,
+          55269
+        ]
+      ]
+    },
+    {
+      "key": "Quad_Facsimile",
+      "name": "Quad Facsimile Autographs",
+      "prefix": "QD-",
+      "designs": [
+        {
+          "number": "QD-1",
+          "player": "Mickey Mouse / Goofy / Pluto / Donald Duck",
+          "team": "Mickey & Friends",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "QD-2",
+          "player": "Snow White / Cinderella / Princess Aurora / Rapunzel",
+          "team": "Disney Princess",
+          "tier": "STAR_3"
+        },
+        {
+          "number": "QD-3",
+          "player": "Belle / Ariel / Moana / Mulan",
+          "team": "Disney Princess",
+          "tier": "STAR_3"
+        }
+      ],
+      "noBase": true,
+      "facsimile": true,
+      "ladder": [
+        [
+          "Black Kaleidoscope",
+          10,
+          13341
+        ],
+        [
+          "Red Kaleidoscope",
+          5,
+          25792
+        ],
+        [
+          "SuperFractor",
+          1,
+          128960
+        ]
+      ]
+    }
+  ],
+  "commonInsertParallelLadder": [
+    [
+      "Gold Wave Refractor",
+      50
+    ],
+    [
+      "Red & Black Wave Refractor",
+      28
+    ],
+    [
+      "Orange Wave Refractor",
+      25
+    ],
+    [
+      "Blue Wave Refractor",
+      23
+    ],
+    [
+      "Black Kaleidoscope",
+      10
+    ],
+    [
+      "Red Kaleidoscope",
+      5
+    ],
+    [
+      "SuperFractor",
+      1
+    ]
+  ],
+  "pricing": {
+    "verifiedReferenceVectors": {
+      "base": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        3
+      ],
+      "insert": [
+        2,
+        3,
+        6,
+        8,
+        12,
+        4
+      ],
+      "rare": [
+        3,
+        4,
+        8,
+        12,
+        15,
+        6
+      ]
+    },
+    "multipliers": {
+      "1": 200,
+      "5": 80,
+      "10": 45,
+      "23": 25,
+      "25": 22,
+      "28": 19,
+      "50": 12,
+      "75": 9,
+      "99": 7,
+      "100": 7,
+      "299": 4,
+      "399": 3,
+      "refractor": 2
+    },
+    "familyMultipliers": {
+      "Base": 1,
+      "Iconic_Moments": 1,
+      "Stitch_in_Costume": 1.2,
+      "Off_the_Page": 1.1,
+      "Once_Upon_a_Time": 2,
+      "Mickey_and_Friends": 2.5,
+      "Platinum_Characters": 4,
+      "Dual_Facsimile": 3,
+      "Quad_Facsimile": 5
+    },
+    "explicitOverrides": {
+      "Base|18|Gold Wave Refractor": 145,
+      "Stitch_in_Costume|SC-1|Gold Wave Refractor": 130,
+      "Stitch_in_Costume|SC-2|Gold Wave Refractor": 120,
+      "Base|92|Gold Wave Refractor": 900,
+      "Base|1|Gold Wave Refractor": 450,
+      "Base|67|Gold Wave Refractor": 500,
+      "Base|95|Gold Wave Refractor": 300,
+      "Dual_Facsimile|DL-3|Gold Wave Refractor": 900,
+      "Base|1|SuperFractor": 5000,
+      "Base|18|SuperFractor": 3500,
+      "Base|92|SuperFractor": 5000,
+      "Base|95|SuperFractor": 3000,
+      "Quad_Facsimile|QD-1|SuperFractor": 12000,
+      "Dual_Facsimile|DL-2|SuperFractor": 10000
+    },
+    "notes": "Seed exact owner-verified vectors for set defaults. Initial card values use tier, serial scarcity, family and selected subject overrides. Overrides are provisional VCS estimates; Stitch Gold and DL-3 anchored to raw sales/guide, Elsa Gold guide exceptionally volatile discounted; 1/1 estimates not verified sales."
+  },
+  "decisions": [
+    "Official checklist text reviewed; PDF screenshots unavailable. TCDB corroborates base and selected insert entries; official DL-4 placeholder resolved with TCDB/PSA.",
+    "Expected 60 product sets, 1888 distinct records, 199 designs. Base/insert parallels separate; no invented unnumbered versions of numbered-only families. Topps general caveat parallels may vary by subject, use published full family checklists as best judgment; no specific missing subjects substantiated.",
+    "All family odds published via Cardboard Connection; TCDB corroborates selected odds; Topps official checklist confirms refractor 1:3 and product specifications but full official odds sheet unavailable. Specific-card modeled probability = 1/(family odds × checklist count) under uniform selection. Independent pack rolls do not guarantee four serial-numbered parallels per box or actual serial exclusivity; serial counts are physical metadata. No live pack test; images pending."
+  ],
+  "sources": [
+    "https://www.topps.com/media/amasty/amfile/attach/7sS5OdHB6JpDy00BZ1A1rzw1RytBCjcv.pdf",
+    "https://www.tcdb.com/Checklist.cfm/sid/401766/2023-Topps-Chrome-Disney-100",
+    "https://www.cardboardconnection.com/2023-topps-chrome-disney-100-cards",
+    "https://de.topps.com/products/disney-100-chrome-topps-de",
+    "https://www.tcdb.com/Checklist.cfm/sid/401767/2023-Topps-Chrome-Disney-100---Dual-Autographs",
+    "https://www.pricecharting.com/console/2023-topps-chrome-disney-100",
+    "https://www.pricecharting.com/console/2023-topps-chrome-disney-100-stitch-in-costume",
+    "https://www.pricecharting.com/console/2023-topps-chrome-disney-100-dual-facsimile-autograph"
+  ]
+}
