@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
+import { hasWeightedBase, weightedBaseMean } from "./base-collation";
 type PricingDb = Pick<Prisma.TransactionClient,"product"|"card">;
 
 export const PACK_EV_TARGET_RATIO = 2;
@@ -120,8 +121,9 @@ export async function calculateProductPackPricing(
     baseValueTotal += stat.avg * stat.count;
   }
 
-  const avgBaseValue =
-    baseCount > 0 ? baseValueTotal / baseCount : 0;
+  const avgBaseValue = hasWeightedBase(productId)
+    ? weightedBaseMean(productId, await db.card.findMany({where: {productSetId: {in: baseSets.map(s => s.id)}}, select: {cardNumber: true, bookValue: true}}))
+    : baseCount > 0 ? baseValueTotal / baseCount : 0;
 
   let evPerPack = cardsPerPack * avgBaseValue;
   let expectedInsertsPerPack = 0;
