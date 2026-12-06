@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklist": "https://www.tcdb.com/Checklist.cfm/sid/4875/1990-91-Score-American",
+    "secondary": "https://mycardbatch.com/checklists/score-american-1990-hockey",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/4875/1990-91-Score-American",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/4875/1990-91-Score-American",
+    "variations": "https://www.tcdb.com/Errors.cfm/sid/4875/1990-91-Score-American",
+    "bonus": "https://www.tcdb.com/Checklist.cfm/sid/232106/1990-91-Score-American---Eric-Lindros-Bonus",
+    "promo": "https://www.tcdb.com/Checklist.cfm/sid/496345/1990-91-",
+    "pack": "https://bbcexchange.com/products/1990-91-score-hockey-box-u-s",
+    "packSecondary": "https://www.steelcitycollectibles.com/i/1990-91-score-us-premier-edition-hockey-box",
+    "additional": "https://m.oocities.org/denny-mellott/cards/hockey-1990s-right.html"
+  },
+  "decisions": {
+    "identity": "American blue-logo edition only, one series; Canadian red-logo bilingual product remains separate.",
+    "checklist": "440 distinct printed base numbers; four TCDB-listed alternate versions at 38, 259, 327, 330 retained as a/b collector variants in same base ProductSet (444 records). Three printed promo numbers, four versions; five B-number factory-set bonuses. Other unconfirmed print errors not modeled. Patrick Roy #10 and #364 repaired from truncated secondary names; Murray Baron #399 uses TCDB Philadelphia Flyers instead of secondary Calgary. 127 logical rookie numbers (128 rows with #330 variants).",
+    "verification": "Complete 440 numbered base rows transcribed from American MyCardBatch checklist; count corroborated by TCDB, Beckett and BBCE. TCDB variations and promo rows independently checked, rookie index page 1 cross-checked; full independent numbered base and rookie page 2 audit pending because TCDB checklist pages inaccessible. Bonus scope corroborated by TCDB; full bonus rows from MyCardBatch. Subset labels for base special cards are provisional. No Canadian records included.",
+    "odds": "No physical pack inserts documented. Owner-approved virtual non-pack distribution: five Lindros bonus cards 1:36 per modeled pack, promos 1:180. Independent rolls replace base slots, expected 0.033333 inserts per pack, 14.966667 base. No physical pack-odds claims. Equal availability within base incl. variants.",
+    "pricing": "Seed six missing tier defaults using verified-history model; individual card pricing and rookie overrides require review; leave unreleased."
+  },
+  "product": {
+    "id": "1990_91_Score_American_Hockey",
+    "year": 1990,
+    "brand": "Score American",
+    "sport": "Hockey",
+    "cardsPerPack": 15,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "checklists": "STRUCTURE_VERIFIED_FULL_INDEPENDENT_BASE_ROW_AUDIT_PENDING",
+    "rookieData": "FIRST_PAGE_CROSSCHECKED_SECOND_PAGE_PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1990-91-score-american-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "base",
+      "id": "1990_91_Score_American_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 444,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/4875/1990-91-Score-American"
+    },
+    {
+      "key": "lindros_bonus",
+      "id": "1990_91_Score_American_Hockey_Lindros_Bonus",
+      "name": "Eric Lindros Bonus",
+      "kind": "INSERT",
+      "expectedCards": 5,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/232106/1990-91-Score-American---Eric-Lindros-Bonus",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/4875/1990-91-Score-American",
+        "evidence": "TCDB identifies B1–B5 as factory-set-only bonuses.",
+        "packFormat": "American wax, 15 cards per pack, 36 packs per box",
+        "originalDistribution": "Factory sets only; not inserted in wax packs.",
+        "estimateMethod": "Virtual rate one bonus card per modeled 36-pack box; owner-approved non-pack distribution."
+      }
+    },
+    {
+      "key": "promos",
+      "id": "1990_91_Score_American_Hockey_Promos",
+      "name": "Promos",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 180,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/496345/1990-91-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/496345/1990-91-",
+        "evidence": "TCDB catalogs three distinct promo numbers, four versions including Gretzky error/correction.",
+        "packFormat": "American wax, 15 cards per pack, 36 packs per box",
+        "originalDistribution": "Promotional issues outside ordinary wax packs.",
+        "estimateMethod": "Virtual rate one promo per five modeled hobby boxes; no published physical rate."
+      }
+    }
+  ]
+}
