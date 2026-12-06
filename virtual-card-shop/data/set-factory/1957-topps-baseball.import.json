@@ -1,0 +1,7203 @@
+{
+  "product": {
+    "id": "1957_Topps_Baseball",
+    "year": 1957,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 6,
+    "packsPerBox": 24,
+    "released": false
+  },
+  "sets": [
+    {
+      "key": "Base",
+      "name": "1957 Topps",
+      "odds": null,
+      "defaults": [
+        1.5,
+        4,
+        20,
+        40,
+        60,
+        8
+      ],
+      "count": 408
+    },
+    {
+      "key": "Checklists",
+      "name": "Checklists (Advertising Backs)",
+      "odds": 48,
+      "defaults": [
+        2,
+        4,
+        12,
+        15,
+        20,
+        6
+      ],
+      "count": 8
+    },
+    {
+      "key": "Contest",
+      "name": "Bazooka Baseball Contest",
+      "odds": 48,
+      "defaults": [
+        2,
+        4,
+        12,
+        15,
+        20,
+        6
+      ],
+      "count": 4
+    },
+    {
+      "key": "Lucky_Penny",
+      "name": "Lucky Penny Charm Offer",
+      "odds": 120,
+      "defaults": [
+        2,
+        4,
+        12,
+        15,
+        20,
+        6
+      ],
+      "count": 1
+    }
+  ],
+  "cards": [
+    {
+      "key": "Base",
+      "number": "1",
+      "player": "Ted Williams",
+      "team": "Boston Red Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 145,
+      "tierSubject": "ted williams"
+    },
+    {
+      "key": "Base",
+      "number": "2",
+      "player": "Yogi Berra",
+      "team": "New York Yankees",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 37,
+      "tierSubject": "yogi berra"
+    },
+    {
+      "key": "Base",
+      "number": "3",
+      "player": "Dale Long",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "dale long"
+    },
+    {
+      "key": "Base",
+      "number": "4",
+      "player": "Johnny Logan",
+      "team": "Milwaukee Braves",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "johnny logan"
+    },
+    {
+      "key": "Base",
+      "number": "5",
+      "player": "Sal Maglie",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "sal maglie"
+    },
+    {
+      "key": "Base",
+      "number": "6",
+      "player": "Hector Lopez",
+      "team": "Kansas City Athletics",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "hector lopez"
+    },
+    {
+      "key": "Base",
+      "number": "7",
+      "player": "Luis Aparicio",
+      "team": "Chicago White Sox",
+      "subset": "Series 1",
+      "variant": "Uncorrected 1956 stolen-base statistic",
+      "bookValue": 12,
+      "tierSubject": "luis aparicio"
+    },
+    {
+      "key": "Base",
+      "number": "8",
+      "player": "Don Mossi",
+      "team": "Cleveland Indians",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "don mossi"
+    },
+    {
+      "key": "Base",
+      "number": "9",
+      "player": "Johnny Temple",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "johnny temple"
+    },
+    {
+      "key": "Base",
+      "number": "10",
+      "player": "Willie Mays",
+      "team": "New York Giants",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 125,
+      "tierSubject": "willie mays"
+    },
+    {
+      "key": "Base",
+      "number": "11",
+      "player": "George Zuverink",
+      "team": "Baltimore Orioles",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "george zuverink"
+    },
+    {
+      "key": "Base",
+      "number": "12",
+      "player": "Dick Groat",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "dick groat"
+    },
+    {
+      "key": "Base",
+      "number": "13",
+      "player": "Wally Burnette RC",
+      "team": "Kansas City Athletics",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "wally burnette"
+    },
+    {
+      "key": "Base",
+      "number": "14",
+      "player": "Bob Nieman",
+      "team": "Baltimore Orioles",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob nieman"
+    },
+    {
+      "key": "Base",
+      "number": "15",
+      "player": "Robin Roberts",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 8,
+      "tierSubject": "robin roberts"
+    },
+    {
+      "key": "Base",
+      "number": "16",
+      "player": "Walt Moryn",
+      "team": "Chicago Cubs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "walt moryn"
+    },
+    {
+      "key": "Base",
+      "number": "17",
+      "player": "Billy Gardner",
+      "team": "Baltimore Orioles",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "billy gardner"
+    },
+    {
+      "key": "Base",
+      "number": "18",
+      "player": "Don Drysdale RC",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 80,
+      "tierSubject": "don drysdale"
+    },
+    {
+      "key": "Base",
+      "number": "19",
+      "player": "Red Wilson",
+      "team": "Detroit Tigers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "red wilson"
+    },
+    {
+      "key": "Base",
+      "number": "20",
+      "player": "Hank Aaron",
+      "team": "Milwaukee Braves",
+      "subset": "Series 1",
+      "variant": "Uncorrected reversed photograph",
+      "bookValue": 250,
+      "tierSubject": "hank aaron"
+    },
+    {
+      "key": "Base",
+      "number": "21",
+      "player": "Frank Sullivan",
+      "team": "Boston Red Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "frank sullivan"
+    },
+    {
+      "key": "Base",
+      "number": "22",
+      "player": "Jerry Snyder",
+      "team": "Washington Senators",
+      "subset": "Series 1",
+      "variant": "Uncorrected photo of Ed Fitzgerald",
+      "bookValue": 1.5,
+      "tierSubject": "jerry snyder"
+    },
+    {
+      "key": "Base",
+      "number": "23",
+      "player": "Sherm Lollar",
+      "team": "Chicago White Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "sherm lollar"
+    },
+    {
+      "key": "Base",
+      "number": "24",
+      "player": "Bill Mazeroski RC",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 65,
+      "tierSubject": "bill mazeroski"
+    },
+    {
+      "key": "Base",
+      "number": "25",
+      "player": "Whitey Ford",
+      "team": "New York Yankees",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 23,
+      "tierSubject": "whitey ford"
+    },
+    {
+      "key": "Base",
+      "number": "26",
+      "player": "Bob Boyd",
+      "team": "Baltimore Orioles",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "bob boyd"
+    },
+    {
+      "key": "Base",
+      "number": "27",
+      "player": "Ted Kazanski",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ted kazanski"
+    },
+    {
+      "key": "Base",
+      "number": "28",
+      "player": "Gene Conley",
+      "team": "Milwaukee Braves",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "gene conley"
+    },
+    {
+      "key": "Base",
+      "number": "29",
+      "player": "Whitey Herzog RC",
+      "team": "Washington Senators",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 11,
+      "tierSubject": "whitey herzog"
+    },
+    {
+      "key": "Base",
+      "number": "30",
+      "player": "Pee Wee Reese",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 37,
+      "tierSubject": "pee wee reese"
+    },
+    {
+      "key": "Base",
+      "number": "31",
+      "player": "Ron Northey",
+      "team": "Chicago White Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ron northey"
+    },
+    {
+      "key": "Base",
+      "number": "32",
+      "player": "Hershell Freeman",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hershell freeman"
+    },
+    {
+      "key": "Base",
+      "number": "33",
+      "player": "Jim Small",
+      "team": "Detroit Tigers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim small"
+    },
+    {
+      "key": "Base",
+      "number": "34",
+      "player": "Tom Sturdivant RC",
+      "team": "New York Yankees",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "tom sturdivant"
+    },
+    {
+      "key": "Base",
+      "number": "35",
+      "player": "Frank Robinson RC",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 135,
+      "tierSubject": "frank robinson"
+    },
+    {
+      "key": "Base",
+      "number": "36",
+      "player": "Bob Grim",
+      "team": "New York Yankees",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob grim"
+    },
+    {
+      "key": "Base",
+      "number": "37",
+      "player": "Frank Torre",
+      "team": "Milwaukee Braves",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "frank torre"
+    },
+    {
+      "key": "Base",
+      "number": "38",
+      "player": "Nellie Fox",
+      "team": "Chicago White Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 9,
+      "tierSubject": "nellie fox"
+    },
+    {
+      "key": "Base",
+      "number": "39",
+      "player": "Al Worthington RC",
+      "team": "New York Giants",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "al worthington"
+    },
+    {
+      "key": "Base",
+      "number": "40",
+      "player": "Early Wynn",
+      "team": "Cleveland Indians",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 8,
+      "tierSubject": "early wynn"
+    },
+    {
+      "key": "Base",
+      "number": "41",
+      "player": "Hal W. Smith",
+      "team": "Kansas City Athletics",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hal w smith"
+    },
+    {
+      "key": "Base",
+      "number": "42",
+      "player": "Dee Fondy",
+      "team": "Chicago Cubs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dee fondy"
+    },
+    {
+      "key": "Base",
+      "number": "43",
+      "player": "Connie Johnson",
+      "team": "Baltimore Orioles",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "connie johnson"
+    },
+    {
+      "key": "Base",
+      "number": "44",
+      "player": "Joe DeMaestri",
+      "team": "Kansas City Athletics",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "joe demaestri"
+    },
+    {
+      "key": "Base",
+      "number": "45",
+      "player": "Carl Furillo",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "carl furillo"
+    },
+    {
+      "key": "Base",
+      "number": "46",
+      "player": "Bob Miller (Robert J.)",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob miller robert j"
+    },
+    {
+      "key": "Base",
+      "number": "47",
+      "player": "Don Blasingame",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "don blasingame"
+    },
+    {
+      "key": "Base",
+      "number": "48",
+      "player": "Bill Bruton",
+      "team": "Milwaukee Braves",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bill bruton"
+    },
+    {
+      "key": "Base",
+      "number": "49",
+      "player": "Daryl Spencer",
+      "team": "New York Giants",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "daryl spencer"
+    },
+    {
+      "key": "Base",
+      "number": "50",
+      "player": "Herb Score",
+      "team": "Cleveland Indians",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "herb score"
+    },
+    {
+      "key": "Base",
+      "number": "51",
+      "player": "Clint Courtney",
+      "team": "Washington Senators",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "clint courtney"
+    },
+    {
+      "key": "Base",
+      "number": "52",
+      "player": "Lee Walls",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "lee walls"
+    },
+    {
+      "key": "Base",
+      "number": "53",
+      "player": "Clem Labine",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "clem labine"
+    },
+    {
+      "key": "Base",
+      "number": "54",
+      "player": "Elmer Valo",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "elmer valo"
+    },
+    {
+      "key": "Base",
+      "number": "55",
+      "player": "Ernie Banks",
+      "team": "Chicago Cubs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 60,
+      "tierSubject": "ernie banks"
+    },
+    {
+      "key": "Base",
+      "number": "56",
+      "player": "Dave Sisler RC",
+      "team": "Boston Red Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "dave sisler"
+    },
+    {
+      "key": "Base",
+      "number": "57",
+      "player": "Jim Lemon",
+      "team": "Washington Senators",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "jim lemon"
+    },
+    {
+      "key": "Base",
+      "number": "58",
+      "player": "Ruben Gomez",
+      "team": "New York Giants",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ruben gomez"
+    },
+    {
+      "key": "Base",
+      "number": "59",
+      "player": "Dick Williams",
+      "team": "Baltimore Orioles",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dick williams"
+    },
+    {
+      "key": "Base",
+      "number": "60",
+      "player": "Billy Hoeft",
+      "team": "Detroit Tigers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "billy hoeft"
+    },
+    {
+      "key": "Base",
+      "number": "61",
+      "player": "Dusty Rhodes",
+      "team": "New York Giants",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "dusty rhodes"
+    },
+    {
+      "key": "Base",
+      "number": "62",
+      "player": "Billy Martin",
+      "team": "New York Yankees",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "billy martin"
+    },
+    {
+      "key": "Base",
+      "number": "63",
+      "player": "Ike Delock",
+      "team": "Boston Red Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ike delock"
+    },
+    {
+      "key": "Base",
+      "number": "64",
+      "player": "Pete Runnels",
+      "team": "Washington Senators",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "pete runnels"
+    },
+    {
+      "key": "Base",
+      "number": "65",
+      "player": "Wally Moon",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "wally moon"
+    },
+    {
+      "key": "Base",
+      "number": "66",
+      "player": "Brooks Lawrence",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "brooks lawrence"
+    },
+    {
+      "key": "Base",
+      "number": "67",
+      "player": "Chico Carrasquel",
+      "team": "Cleveland Indians",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "chico carrasquel"
+    },
+    {
+      "key": "Base",
+      "number": "68",
+      "player": "Ray Crone",
+      "team": "Milwaukee Braves",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ray crone"
+    },
+    {
+      "key": "Base",
+      "number": "69",
+      "player": "Roy McMillan",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "roy mcmillan"
+    },
+    {
+      "key": "Base",
+      "number": "70",
+      "player": "Richie Ashburn",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 15,
+      "tierSubject": "richie ashburn"
+    },
+    {
+      "key": "Base",
+      "number": "71",
+      "player": "Murry Dickson",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "murry dickson"
+    },
+    {
+      "key": "Base",
+      "number": "72",
+      "player": "Bill Tuttle",
+      "team": "Detroit Tigers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bill tuttle"
+    },
+    {
+      "key": "Base",
+      "number": "73",
+      "player": "George Crowe",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "george crowe"
+    },
+    {
+      "key": "Base",
+      "number": "74",
+      "player": "Vito Valentinetti RC",
+      "team": "Chicago Cubs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "vito valentinetti"
+    },
+    {
+      "key": "Base",
+      "number": "75",
+      "player": "Jim Piersall",
+      "team": "Boston Red Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "jim piersall"
+    },
+    {
+      "key": "Base",
+      "number": "76",
+      "player": "Roberto Clemente",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 130,
+      "tierSubject": "roberto clemente"
+    },
+    {
+      "key": "Base",
+      "number": "77",
+      "player": "Paul Foytack RC",
+      "team": "Detroit Tigers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "paul foytack"
+    },
+    {
+      "key": "Base",
+      "number": "78",
+      "player": "Vic Wertz",
+      "team": "Cleveland Indians",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "vic wertz"
+    },
+    {
+      "key": "Base",
+      "number": "79",
+      "player": "Lindy McDaniel RC",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "lindy mcdaniel"
+    },
+    {
+      "key": "Base",
+      "number": "80",
+      "player": "Gil Hodges",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 23,
+      "tierSubject": "gil hodges"
+    },
+    {
+      "key": "Base",
+      "number": "81",
+      "player": "Herm Wehmeier",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "herm wehmeier"
+    },
+    {
+      "key": "Base",
+      "number": "82",
+      "player": "Elston Howard",
+      "team": "New York Yankees",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "elston howard"
+    },
+    {
+      "key": "Base",
+      "number": "83",
+      "player": "Lou Skizas RC",
+      "team": "Kansas City Athletics",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "lou skizas"
+    },
+    {
+      "key": "Base",
+      "number": "84",
+      "player": "Moe Drabowsky RC",
+      "team": "Chicago Cubs",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "moe drabowsky"
+    },
+    {
+      "key": "Base",
+      "number": "85",
+      "player": "Larry Doby",
+      "team": "Chicago White Sox",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 13,
+      "tierSubject": "larry doby"
+    },
+    {
+      "key": "Base",
+      "number": "86",
+      "player": "Bill Sarni",
+      "team": "New York Giants",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bill sarni"
+    },
+    {
+      "key": "Base",
+      "number": "87",
+      "player": "Tom Gorman",
+      "team": "Kansas City Athletics",
+      "subset": "Series 1",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "tom gorman"
+    },
+    {
+      "key": "Base",
+      "number": "88",
+      "player": "Harvey Kuenn",
+      "team": "Detroit Tigers",
+      "subset": "Series 1",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "harvey kuenn"
+    },
+    {
+      "key": "Base",
+      "number": "89",
+      "player": "Roy Sievers",
+      "team": "Washington Senators",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "roy sievers"
+    },
+    {
+      "key": "Base",
+      "number": "90",
+      "player": "Warren Spahn",
+      "team": "Milwaukee Braves",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 29,
+      "tierSubject": "warren spahn"
+    },
+    {
+      "key": "Base",
+      "number": "91",
+      "player": "Mack Burk RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "mack burk"
+    },
+    {
+      "key": "Base",
+      "number": "92",
+      "player": "Mickey Vernon",
+      "team": "Boston Red Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "mickey vernon"
+    },
+    {
+      "key": "Base",
+      "number": "93",
+      "player": "Hal Jeffcoat",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hal jeffcoat"
+    },
+    {
+      "key": "Base",
+      "number": "94",
+      "player": "Bobby Del Greco",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bobby del greco"
+    },
+    {
+      "key": "Base",
+      "number": "95",
+      "player": "Mickey Mantle",
+      "team": "New York Yankees",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 375,
+      "tierSubject": "mickey mantle"
+    },
+    {
+      "key": "Base",
+      "number": "96",
+      "player": "Hank Aguirre RC",
+      "team": "Cleveland Indians",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "hank aguirre"
+    },
+    {
+      "key": "Base",
+      "number": "97",
+      "player": "New York Yankees",
+      "team": "New York Yankees",
+      "subset": "Series 2 — Team",
+      "variant": null,
+      "bookValue": 14,
+      "tierSubject": "new york yankees"
+    },
+    {
+      "key": "Base",
+      "number": "98",
+      "player": "Alvin Dark",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "alvin dark"
+    },
+    {
+      "key": "Base",
+      "number": "99",
+      "player": "Bob Keegan",
+      "team": "Chicago White Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob keegan"
+    },
+    {
+      "key": "Base",
+      "number": "100",
+      "player": "William Harridge / Warren Giles",
+      "team": "MLB",
+      "subset": "Series 2 — Combination",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "william harridge warren giles"
+    },
+    {
+      "key": "Base",
+      "number": "101",
+      "player": "Chuck Stobbs",
+      "team": "Washington Senators",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "chuck stobbs"
+    },
+    {
+      "key": "Base",
+      "number": "102",
+      "player": "Ray Boone",
+      "team": "Detroit Tigers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ray boone"
+    },
+    {
+      "key": "Base",
+      "number": "103",
+      "player": "Joe Nuxhall",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "joe nuxhall"
+    },
+    {
+      "key": "Base",
+      "number": "104",
+      "player": "Hank Foiles",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hank foiles"
+    },
+    {
+      "key": "Base",
+      "number": "105",
+      "player": "Johnny Antonelli",
+      "team": "New York Giants",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 20,
+      "tierSubject": "johnny antonelli"
+    },
+    {
+      "key": "Base",
+      "number": "106",
+      "player": "Ray Moore",
+      "team": "Baltimore Orioles",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ray moore"
+    },
+    {
+      "key": "Base",
+      "number": "107",
+      "player": "Jim Rivera",
+      "team": "Chicago White Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim rivera"
+    },
+    {
+      "key": "Base",
+      "number": "108",
+      "player": "Tommy Byrne",
+      "team": "New York Yankees",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "tommy byrne"
+    },
+    {
+      "key": "Base",
+      "number": "109",
+      "player": "Hank Thompson",
+      "team": "New York Giants",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "hank thompson"
+    },
+    {
+      "key": "Base",
+      "number": "110",
+      "player": "Bill Virdon",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "bill virdon"
+    },
+    {
+      "key": "Base",
+      "number": "111",
+      "player": "Hal R. Smith",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hal r smith"
+    },
+    {
+      "key": "Base",
+      "number": "112",
+      "player": "Tom Brewer",
+      "team": "Boston Red Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "tom brewer"
+    },
+    {
+      "key": "Base",
+      "number": "113",
+      "player": "Wilmer Mizell",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "wilmer mizell"
+    },
+    {
+      "key": "Base",
+      "number": "114",
+      "player": "Milwaukee Braves",
+      "team": "Milwaukee Braves",
+      "subset": "Series 2 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "milwaukee braves"
+    },
+    {
+      "key": "Base",
+      "number": "115",
+      "player": "Jim Gilliam",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "jim gilliam"
+    },
+    {
+      "key": "Base",
+      "number": "116",
+      "player": "Mike Fornieles",
+      "team": "Baltimore Orioles",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "mike fornieles"
+    },
+    {
+      "key": "Base",
+      "number": "117",
+      "player": "Joe Adcock",
+      "team": "Milwaukee Braves",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "joe adcock"
+    },
+    {
+      "key": "Base",
+      "number": "118",
+      "player": "Bob Porterfield",
+      "team": "Boston Red Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob porterfield"
+    },
+    {
+      "key": "Base",
+      "number": "119",
+      "player": "Stan Lopata",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "stan lopata"
+    },
+    {
+      "key": "Base",
+      "number": "120",
+      "player": "Bob Lemon",
+      "team": "Cleveland Indians",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob lemon"
+    },
+    {
+      "key": "Base",
+      "number": "121",
+      "player": "Clete Boyer RC",
+      "team": "Kansas City Athletics",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "clete boyer"
+    },
+    {
+      "key": "Base",
+      "number": "122",
+      "player": "Ken Boyer",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ken boyer"
+    },
+    {
+      "key": "Base",
+      "number": "123",
+      "player": "Steve Ridzik",
+      "team": "New York Giants",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "steve ridzik"
+    },
+    {
+      "key": "Base",
+      "number": "124",
+      "player": "Dave Philley",
+      "team": "Chicago White Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "dave philley"
+    },
+    {
+      "key": "Base",
+      "number": "125",
+      "player": "Al Kaline",
+      "team": "Detroit Tigers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 38,
+      "tierSubject": "al kaline"
+    },
+    {
+      "key": "Base",
+      "number": "126",
+      "player": "Bob Wiesler",
+      "team": "Washington Senators",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob wiesler"
+    },
+    {
+      "key": "Base",
+      "number": "127",
+      "player": "Bob Buhl",
+      "team": "Milwaukee Braves",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob buhl"
+    },
+    {
+      "key": "Base",
+      "number": "128",
+      "player": "Ed Bailey",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ed bailey"
+    },
+    {
+      "key": "Base",
+      "number": "129",
+      "player": "Saul Rogovin",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "saul rogovin"
+    },
+    {
+      "key": "Base",
+      "number": "130",
+      "player": "Don Newcombe",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 13,
+      "tierSubject": "don newcombe"
+    },
+    {
+      "key": "Base",
+      "number": "131",
+      "player": "Milt Bolling",
+      "team": "Boston Red Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "milt bolling"
+    },
+    {
+      "key": "Base",
+      "number": "132",
+      "player": "Art Ditmar",
+      "team": "New York Yankees",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "art ditmar"
+    },
+    {
+      "key": "Base",
+      "number": "133",
+      "player": "Del Crandall",
+      "team": "Milwaukee Braves",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "del crandall"
+    },
+    {
+      "key": "Base",
+      "number": "134",
+      "player": "Don Kaiser",
+      "team": "Chicago Cubs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "don kaiser"
+    },
+    {
+      "key": "Base",
+      "number": "135",
+      "player": "Bill Skowron",
+      "team": "New York Yankees",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bill skowron"
+    },
+    {
+      "key": "Base",
+      "number": "136",
+      "player": "Jim Hegan",
+      "team": "Cleveland Indians",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim hegan"
+    },
+    {
+      "key": "Base",
+      "number": "137",
+      "player": "Bob Rush",
+      "team": "Chicago Cubs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob rush"
+    },
+    {
+      "key": "Base",
+      "number": "138",
+      "player": "Minnie Minoso",
+      "team": "Chicago White Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 13,
+      "tierSubject": "minnie minoso"
+    },
+    {
+      "key": "Base",
+      "number": "139",
+      "player": "Lou Kretlow",
+      "team": "Kansas City Athletics",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "lou kretlow"
+    },
+    {
+      "key": "Base",
+      "number": "140",
+      "player": "Frank Thomas (1950s)",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "frank thomas 1950s"
+    },
+    {
+      "key": "Base",
+      "number": "141",
+      "player": "Al Aber",
+      "team": "Detroit Tigers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "al aber"
+    },
+    {
+      "key": "Base",
+      "number": "142",
+      "player": "Tim Thompson",
+      "team": "Kansas City Athletics",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "tim thompson"
+    },
+    {
+      "key": "Base",
+      "number": "143",
+      "player": "Andy Pafko",
+      "team": "Milwaukee Braves",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "andy pafko"
+    },
+    {
+      "key": "Base",
+      "number": "144",
+      "player": "Ray Narleski",
+      "team": "Cleveland Indians",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ray narleski"
+    },
+    {
+      "key": "Base",
+      "number": "145",
+      "player": "Al Smith",
+      "team": "Cleveland Indians",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "al smith"
+    },
+    {
+      "key": "Base",
+      "number": "146",
+      "player": "Don Ferrarese",
+      "team": "Baltimore Orioles",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "don ferrarese"
+    },
+    {
+      "key": "Base",
+      "number": "147",
+      "player": "Rube Walker",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "rube walker"
+    },
+    {
+      "key": "Base",
+      "number": "148",
+      "player": "Don Mueller",
+      "team": "New York Giants",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "don mueller"
+    },
+    {
+      "key": "Base",
+      "number": "149",
+      "player": "Bob Kennedy",
+      "team": "Detroit Tigers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob kennedy"
+    },
+    {
+      "key": "Base",
+      "number": "150",
+      "player": "Bob Friend",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "bob friend"
+    },
+    {
+      "key": "Base",
+      "number": "151",
+      "player": "Willie Miranda",
+      "team": "Baltimore Orioles",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "willie miranda"
+    },
+    {
+      "key": "Base",
+      "number": "152",
+      "player": "Jack Harshman",
+      "team": "Chicago White Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jack harshman"
+    },
+    {
+      "key": "Base",
+      "number": "153",
+      "player": "Karl Olson",
+      "team": "Washington Senators",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "karl olson"
+    },
+    {
+      "key": "Base",
+      "number": "154",
+      "player": "Red Schoendienst",
+      "team": "New York Giants",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "red schoendienst"
+    },
+    {
+      "key": "Base",
+      "number": "155",
+      "player": "Jim Brosnan",
+      "team": "Chicago Cubs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim brosnan"
+    },
+    {
+      "key": "Base",
+      "number": "156",
+      "player": "Gus Triandos",
+      "team": "Baltimore Orioles",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "gus triandos"
+    },
+    {
+      "key": "Base",
+      "number": "157",
+      "player": "Wally Post",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "wally post"
+    },
+    {
+      "key": "Base",
+      "number": "158",
+      "player": "Curt Simmons",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "curt simmons"
+    },
+    {
+      "key": "Base",
+      "number": "159",
+      "player": "Solly Drake RC",
+      "team": "Chicago Cubs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "solly drake"
+    },
+    {
+      "key": "Base",
+      "number": "160",
+      "player": "Billy Pierce",
+      "team": "Chicago White Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "billy pierce"
+    },
+    {
+      "key": "Base",
+      "number": "161",
+      "player": "Pittsburgh Pirates",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 2 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "pittsburgh pirates"
+    },
+    {
+      "key": "Base",
+      "number": "162",
+      "player": "Jack Meyer",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jack meyer"
+    },
+    {
+      "key": "Base",
+      "number": "163",
+      "player": "Sammy White",
+      "team": "Boston Red Sox",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "sammy white"
+    },
+    {
+      "key": "Base",
+      "number": "164",
+      "player": "Tommy Carroll",
+      "team": "New York Yankees",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "tommy carroll"
+    },
+    {
+      "key": "Base",
+      "number": "165",
+      "player": "Ted Kluszewski",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 25,
+      "tierSubject": "ted kluszewski"
+    },
+    {
+      "key": "Base",
+      "number": "166",
+      "player": "Roy Face",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "roy face"
+    },
+    {
+      "key": "Base",
+      "number": "167",
+      "player": "Vic Power",
+      "team": "Kansas City Athletics",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "vic power"
+    },
+    {
+      "key": "Base",
+      "number": "168",
+      "player": "Frank Lary",
+      "team": "Detroit Tigers",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "frank lary"
+    },
+    {
+      "key": "Base",
+      "number": "169",
+      "player": "Herb Plews RC",
+      "team": "Washington Senators",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.88,
+      "tierSubject": "herb plews"
+    },
+    {
+      "key": "Base",
+      "number": "170",
+      "player": "Duke Snider",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 42,
+      "tierSubject": "duke snider"
+    },
+    {
+      "key": "Base",
+      "number": "171",
+      "player": "Boston Red Sox",
+      "team": "Boston Red Sox",
+      "subset": "Series 2 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "boston red sox"
+    },
+    {
+      "key": "Base",
+      "number": "172",
+      "player": "Gene Woodling",
+      "team": "Cleveland Indians",
+      "subset": "Series 2",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "gene woodling"
+    },
+    {
+      "key": "Base",
+      "number": "173",
+      "player": "Roger Craig",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "roger craig"
+    },
+    {
+      "key": "Base",
+      "number": "174",
+      "player": "Willie Jones",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "willie jones"
+    },
+    {
+      "key": "Base",
+      "number": "175",
+      "player": "Don Larsen",
+      "team": "New York Yankees",
+      "subset": "Series 2",
+      "variant": null,
+      "bookValue": 8,
+      "tierSubject": "don larsen"
+    },
+    {
+      "key": "Base",
+      "number": "176a",
+      "player": "Gene Baker",
+      "team": "Chicago Cubs",
+      "subset": "Series 2",
+      "variant": "Error: EUGENF W. BAKEP on back",
+      "bookValue": 90,
+      "tierSubject": "gene baker"
+    },
+    {
+      "key": "Base",
+      "number": "176b",
+      "player": "Gene Baker",
+      "team": "Chicago Cubs",
+      "subset": "Series 2",
+      "variant": "Corrected: EUGENE W. BAKER on back",
+      "bookValue": 4,
+      "tierSubject": "gene baker"
+    },
+    {
+      "key": "Base",
+      "number": "177",
+      "player": "Eddie Yost",
+      "team": "Washington Senators",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "eddie yost"
+    },
+    {
+      "key": "Base",
+      "number": "178",
+      "player": "Don Bessent",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "don bessent"
+    },
+    {
+      "key": "Base",
+      "number": "179",
+      "player": "Ernie Oravetz",
+      "team": "Washington Senators",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ernie oravetz"
+    },
+    {
+      "key": "Base",
+      "number": "180",
+      "player": "Gus Bell",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "gus bell"
+    },
+    {
+      "key": "Base",
+      "number": "181",
+      "player": "Dick Donovan",
+      "team": "Chicago White Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "dick donovan"
+    },
+    {
+      "key": "Base",
+      "number": "182",
+      "player": "Hobie Landrith",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hobie landrith"
+    },
+    {
+      "key": "Base",
+      "number": "183",
+      "player": "Chicago Cubs",
+      "team": "Chicago Cubs",
+      "subset": "Series 3 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "chicago cubs"
+    },
+    {
+      "key": "Base",
+      "number": "184",
+      "player": "Tito Francona RC",
+      "team": "Baltimore Orioles",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "tito francona"
+    },
+    {
+      "key": "Base",
+      "number": "185",
+      "player": "Johnny Kucks",
+      "team": "New York Yankees",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "johnny kucks"
+    },
+    {
+      "key": "Base",
+      "number": "186",
+      "player": "Jim King",
+      "team": "Chicago Cubs",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim king"
+    },
+    {
+      "key": "Base",
+      "number": "187",
+      "player": "Virgil Trucks",
+      "team": "Kansas City Athletics",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "virgil trucks"
+    },
+    {
+      "key": "Base",
+      "number": "188",
+      "player": "Felix Mantilla RC",
+      "team": "Milwaukee Braves",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "felix mantilla"
+    },
+    {
+      "key": "Base",
+      "number": "189",
+      "player": "Willard Nixon",
+      "team": "Boston Red Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "willard nixon"
+    },
+    {
+      "key": "Base",
+      "number": "190",
+      "player": "Randy Jackson",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "randy jackson"
+    },
+    {
+      "key": "Base",
+      "number": "191",
+      "player": "Joe Margoneri RC",
+      "team": "New York Giants",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "joe margoneri"
+    },
+    {
+      "key": "Base",
+      "number": "192",
+      "player": "Jerry Coleman",
+      "team": "New York Yankees",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "jerry coleman"
+    },
+    {
+      "key": "Base",
+      "number": "193",
+      "player": "Del Rice",
+      "team": "Milwaukee Braves",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "del rice"
+    },
+    {
+      "key": "Base",
+      "number": "194",
+      "player": "Hal Brown",
+      "team": "Baltimore Orioles",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hal brown"
+    },
+    {
+      "key": "Base",
+      "number": "195",
+      "player": "Bobby Avila",
+      "team": "Cleveland Indians",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "bobby avila"
+    },
+    {
+      "key": "Base",
+      "number": "196",
+      "player": "Larry Jackson",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "larry jackson"
+    },
+    {
+      "key": "Base",
+      "number": "197",
+      "player": "Hank Sauer",
+      "team": "New York Giants",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "hank sauer"
+    },
+    {
+      "key": "Base",
+      "number": "198",
+      "player": "Detroit Tigers",
+      "team": "Detroit Tigers",
+      "subset": "Series 3 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "detroit tigers"
+    },
+    {
+      "key": "Base",
+      "number": "199",
+      "player": "Vern Law",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "vern law"
+    },
+    {
+      "key": "Base",
+      "number": "200",
+      "player": "Gil McDougald",
+      "team": "New York Yankees",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "gil mcdougald"
+    },
+    {
+      "key": "Base",
+      "number": "201",
+      "player": "Sandy Amoros",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "sandy amoros"
+    },
+    {
+      "key": "Base",
+      "number": "202",
+      "player": "Dick Gernert",
+      "team": "Boston Red Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dick gernert"
+    },
+    {
+      "key": "Base",
+      "number": "203",
+      "player": "Hoyt Wilhelm",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 9,
+      "tierSubject": "hoyt wilhelm"
+    },
+    {
+      "key": "Base",
+      "number": "204",
+      "player": "Kansas City Athletics",
+      "team": "Kansas City Athletics",
+      "subset": "Series 3 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "kansas city athletics"
+    },
+    {
+      "key": "Base",
+      "number": "205",
+      "player": "Charlie Maxwell",
+      "team": "Detroit Tigers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "charlie maxwell"
+    },
+    {
+      "key": "Base",
+      "number": "206",
+      "player": "Willard Schmidt",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "willard schmidt"
+    },
+    {
+      "key": "Base",
+      "number": "207",
+      "player": "Billy Hunter",
+      "team": "Kansas City Athletics",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "billy hunter"
+    },
+    {
+      "key": "Base",
+      "number": "208",
+      "player": "Lew Burdette",
+      "team": "Milwaukee Braves",
+      "subset": "Series 3",
+      "variant": "Uncorrected first name printed Lou",
+      "bookValue": 4,
+      "tierSubject": "lew burdette"
+    },
+    {
+      "key": "Base",
+      "number": "209",
+      "player": "Bob Skinner",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob skinner"
+    },
+    {
+      "key": "Base",
+      "number": "210",
+      "player": "Roy Campanella",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 45,
+      "tierSubject": "roy campanella"
+    },
+    {
+      "key": "Base",
+      "number": "211",
+      "player": "Camilo Pascual",
+      "team": "Washington Senators",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "camilo pascual"
+    },
+    {
+      "key": "Base",
+      "number": "212",
+      "player": "Rocky Colavito RC",
+      "team": "Cleveland Indians",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 26,
+      "tierSubject": "rocky colavito"
+    },
+    {
+      "key": "Base",
+      "number": "213",
+      "player": "Les Moss",
+      "team": "Chicago White Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "les moss"
+    },
+    {
+      "key": "Base",
+      "number": "214",
+      "player": "Philadelphia Phillies",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 3 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "philadelphia phillies"
+    },
+    {
+      "key": "Base",
+      "number": "215",
+      "player": "Enos Slaughter",
+      "team": "New York Yankees",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 11,
+      "tierSubject": "enos slaughter"
+    },
+    {
+      "key": "Base",
+      "number": "216",
+      "player": "Marv Grissom",
+      "team": "New York Giants",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "marv grissom"
+    },
+    {
+      "key": "Base",
+      "number": "217",
+      "player": "Gene Stephens",
+      "team": "Boston Red Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "gene stephens"
+    },
+    {
+      "key": "Base",
+      "number": "218",
+      "player": "Ray Jablonski",
+      "team": "Chicago Cubs",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ray jablonski"
+    },
+    {
+      "key": "Base",
+      "number": "219",
+      "player": "Tom Acker RC",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "tom acker"
+    },
+    {
+      "key": "Base",
+      "number": "220",
+      "player": "Jackie Jensen",
+      "team": "Boston Red Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 20,
+      "tierSubject": "jackie jensen"
+    },
+    {
+      "key": "Base",
+      "number": "221",
+      "player": "Dixie Howell",
+      "team": "Chicago White Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dixie howell"
+    },
+    {
+      "key": "Base",
+      "number": "222",
+      "player": "Alex Grammas",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "alex grammas"
+    },
+    {
+      "key": "Base",
+      "number": "223",
+      "player": "Frank House",
+      "team": "Detroit Tigers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "frank house"
+    },
+    {
+      "key": "Base",
+      "number": "224",
+      "player": "Marv Blaylock",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "marv blaylock"
+    },
+    {
+      "key": "Base",
+      "number": "225",
+      "player": "Harry Simpson",
+      "team": "Kansas City Athletics",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "harry simpson"
+    },
+    {
+      "key": "Base",
+      "number": "226",
+      "player": "Preston Ward",
+      "team": "Cleveland Indians",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "preston ward"
+    },
+    {
+      "key": "Base",
+      "number": "227",
+      "player": "Jerry Staley",
+      "team": "Chicago White Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jerry staley"
+    },
+    {
+      "key": "Base",
+      "number": "228",
+      "player": "Smoky Burgess",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "smoky burgess"
+    },
+    {
+      "key": "Base",
+      "number": "229",
+      "player": "George Susce",
+      "team": "Boston Red Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "george susce"
+    },
+    {
+      "key": "Base",
+      "number": "230",
+      "player": "George Kell",
+      "team": "Baltimore Orioles",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "george kell"
+    },
+    {
+      "key": "Base",
+      "number": "231",
+      "player": "Solly Hemus",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "solly hemus"
+    },
+    {
+      "key": "Base",
+      "number": "232",
+      "player": "Whitey Lockman",
+      "team": "New York Giants",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "whitey lockman"
+    },
+    {
+      "key": "Base",
+      "number": "233",
+      "player": "Art Fowler",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "art fowler"
+    },
+    {
+      "key": "Base",
+      "number": "234",
+      "player": "Dick Cole",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dick cole"
+    },
+    {
+      "key": "Base",
+      "number": "235",
+      "player": "Tom Poholsky",
+      "team": "Chicago Cubs",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "tom poholsky"
+    },
+    {
+      "key": "Base",
+      "number": "236",
+      "player": "Joe Ginsberg",
+      "team": "Baltimore Orioles",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "joe ginsberg"
+    },
+    {
+      "key": "Base",
+      "number": "237",
+      "player": "Foster Castleman",
+      "team": "New York Giants",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "foster castleman"
+    },
+    {
+      "key": "Base",
+      "number": "238",
+      "player": "Eddie Robinson",
+      "team": "Detroit Tigers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "eddie robinson"
+    },
+    {
+      "key": "Base",
+      "number": "239",
+      "player": "Tom Morgan",
+      "team": "Kansas City Athletics",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "tom morgan"
+    },
+    {
+      "key": "Base",
+      "number": "240",
+      "player": "Hank Bauer",
+      "team": "New York Yankees",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "hank bauer"
+    },
+    {
+      "key": "Base",
+      "number": "241",
+      "player": "Joe Lonnett RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "joe lonnett"
+    },
+    {
+      "key": "Base",
+      "number": "242",
+      "player": "Charlie Neal",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 4,
+      "tierSubject": "charlie neal"
+    },
+    {
+      "key": "Base",
+      "number": "243",
+      "player": "St. Louis Cardinals",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 3 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "st louis cardinals"
+    },
+    {
+      "key": "Base",
+      "number": "244",
+      "player": "Billy Loes",
+      "team": "Baltimore Orioles",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "billy loes"
+    },
+    {
+      "key": "Base",
+      "number": "245",
+      "player": "Rip Repulski",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "rip repulski"
+    },
+    {
+      "key": "Base",
+      "number": "246",
+      "player": "Jose Valdivielso",
+      "team": "Washington Senators",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jose valdivielso"
+    },
+    {
+      "key": "Base",
+      "number": "247",
+      "player": "Turk Lown",
+      "team": "Chicago Cubs",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "turk lown"
+    },
+    {
+      "key": "Base",
+      "number": "248",
+      "player": "Jim Finigan",
+      "team": "Detroit Tigers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim finigan"
+    },
+    {
+      "key": "Base",
+      "number": "249",
+      "player": "Dave Pope",
+      "team": "Cleveland Indians",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dave pope"
+    },
+    {
+      "key": "Base",
+      "number": "250",
+      "player": "Eddie Mathews",
+      "team": "Milwaukee Braves",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 25,
+      "tierSubject": "eddie mathews"
+    },
+    {
+      "key": "Base",
+      "number": "251",
+      "player": "Baltimore Orioles",
+      "team": "Baltimore Orioles",
+      "subset": "Series 3 — Team",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "baltimore orioles"
+    },
+    {
+      "key": "Base",
+      "number": "252",
+      "player": "Carl Erskine",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "carl erskine"
+    },
+    {
+      "key": "Base",
+      "number": "253",
+      "player": "Gus Zernial",
+      "team": "Kansas City Athletics",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "gus zernial"
+    },
+    {
+      "key": "Base",
+      "number": "254",
+      "player": "Ron Negray",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ron negray"
+    },
+    {
+      "key": "Base",
+      "number": "255",
+      "player": "Charlie Silvera",
+      "team": "Chicago Cubs",
+      "subset": "Series 3",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.5,
+      "tierSubject": "charlie silvera"
+    },
+    {
+      "key": "Base",
+      "number": "256",
+      "player": "Ron Kline",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ron kline"
+    },
+    {
+      "key": "Base",
+      "number": "257",
+      "player": "Walt Dropo",
+      "team": "Chicago White Sox",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "walt dropo"
+    },
+    {
+      "key": "Base",
+      "number": "258",
+      "player": "Steve Gromek",
+      "team": "Detroit Tigers",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "steve gromek"
+    },
+    {
+      "key": "Base",
+      "number": "259",
+      "player": "Eddie O'Brien",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "eddie obrien"
+    },
+    {
+      "key": "Base",
+      "number": "260",
+      "player": "Del Ennis",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "del ennis"
+    },
+    {
+      "key": "Base",
+      "number": "261",
+      "player": "Bob Chakales",
+      "team": "Washington Senators",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob chakales"
+    },
+    {
+      "key": "Base",
+      "number": "262",
+      "player": "Bobby Thomson",
+      "team": "Milwaukee Braves",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bobby thomson"
+    },
+    {
+      "key": "Base",
+      "number": "263",
+      "player": "George Strickland",
+      "team": "Cleveland Indians",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "george strickland"
+    },
+    {
+      "key": "Base",
+      "number": "264",
+      "player": "Bob Turley",
+      "team": "New York Yankees",
+      "subset": "Series 3",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "bob turley"
+    },
+    {
+      "key": "Base",
+      "number": "265",
+      "player": "Harvey Haddix",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 4.6,
+      "tierSubject": "harvey haddix"
+    },
+    {
+      "key": "Base",
+      "number": "266",
+      "player": "Ken Kuhn RC",
+      "team": "Cleveland Indians",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 2.16,
+      "tierSubject": "ken kuhn"
+    },
+    {
+      "key": "Base",
+      "number": "267",
+      "player": "Danny Kravitz RC",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "danny kravitz"
+    },
+    {
+      "key": "Base",
+      "number": "268",
+      "player": "Jack Collum",
+      "team": "Chicago Cubs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "jack collum"
+    },
+    {
+      "key": "Base",
+      "number": "269",
+      "player": "Bob Cerv",
+      "team": "Kansas City Athletics",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 6,
+      "tierSubject": "bob cerv"
+    },
+    {
+      "key": "Base",
+      "number": "270",
+      "player": "Washington Senators",
+      "team": "Washington Senators",
+      "subset": "Series 4 (scarce) — Team",
+      "variant": null,
+      "bookValue": 12,
+      "tierSubject": "washington senators"
+    },
+    {
+      "key": "Base",
+      "number": "271",
+      "player": "Danny O'Connell",
+      "team": "Milwaukee Braves",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "danny oconnell"
+    },
+    {
+      "key": "Base",
+      "number": "272",
+      "player": "Bobby Shantz",
+      "team": "New York Yankees",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 24,
+      "tierSubject": "bobby shantz"
+    },
+    {
+      "key": "Base",
+      "number": "273",
+      "player": "Jim Davis",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "jim davis"
+    },
+    {
+      "key": "Base",
+      "number": "274",
+      "player": "Don Hoak",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 6,
+      "tierSubject": "don hoak"
+    },
+    {
+      "key": "Base",
+      "number": "275",
+      "player": "Cleveland Indians",
+      "team": "Cleveland Indians",
+      "subset": "Series 4 (scarce) — Team",
+      "variant": "Uncorrected team-card text error",
+      "bookValue": 13,
+      "tierSubject": "cleveland indians"
+    },
+    {
+      "key": "Base",
+      "number": "276",
+      "player": "Jim Pyburn RC",
+      "team": "Baltimore Orioles",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "jim pyburn"
+    },
+    {
+      "key": "Base",
+      "number": "277",
+      "player": "Johnny Podres",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 4.6,
+      "tierSubject": "johnny podres"
+    },
+    {
+      "key": "Base",
+      "number": "278",
+      "player": "Fred Hatfield",
+      "team": "Chicago White Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "fred hatfield"
+    },
+    {
+      "key": "Base",
+      "number": "279",
+      "player": "Bob Thurman RC",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 4 (scarce)",
+      "variant": "Documented uncorrected error",
+      "bookValue": 2.81,
+      "tierSubject": "bob thurman"
+    },
+    {
+      "key": "Base",
+      "number": "280",
+      "player": "Alex Kellner",
+      "team": "Kansas City Athletics",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "alex kellner"
+    },
+    {
+      "key": "Base",
+      "number": "281",
+      "player": "Gail Harris",
+      "team": "New York Giants",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "gail harris"
+    },
+    {
+      "key": "Base",
+      "number": "282",
+      "player": "Jack Dittmer",
+      "team": "Detroit Tigers",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "jack dittmer"
+    },
+    {
+      "key": "Base",
+      "number": "283",
+      "player": "Wes Covington RC",
+      "team": "Milwaukee Braves",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 2.16,
+      "tierSubject": "wes covington"
+    },
+    {
+      "key": "Base",
+      "number": "284",
+      "player": "Don Zimmer",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 19,
+      "tierSubject": "don zimmer"
+    },
+    {
+      "key": "Base",
+      "number": "285",
+      "player": "Ned Garver",
+      "team": "Kansas City Athletics",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "ned garver"
+    },
+    {
+      "key": "Base",
+      "number": "286",
+      "player": "Bobby Richardson RC",
+      "team": "New York Yankees",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 64,
+      "tierSubject": "bobby richardson"
+    },
+    {
+      "key": "Base",
+      "number": "287",
+      "player": "Sam Jones",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 6,
+      "tierSubject": "sam jones"
+    },
+    {
+      "key": "Base",
+      "number": "288",
+      "player": "Ted Lepcio",
+      "team": "Boston Red Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "ted lepcio"
+    },
+    {
+      "key": "Base",
+      "number": "289",
+      "player": "Jim Bolger",
+      "team": "Chicago Cubs",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "jim bolger"
+    },
+    {
+      "key": "Base",
+      "number": "290",
+      "player": "Andy Carey",
+      "team": "New York Yankees",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "andy carey"
+    },
+    {
+      "key": "Base",
+      "number": "291",
+      "player": "Windy McCall",
+      "team": "New York Giants",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "windy mccall"
+    },
+    {
+      "key": "Base",
+      "number": "292",
+      "player": "Billy Klaus",
+      "team": "Boston Red Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "billy klaus"
+    },
+    {
+      "key": "Base",
+      "number": "293",
+      "player": "Ted Abernathy RC",
+      "team": "Washington Senators",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "ted abernathy"
+    },
+    {
+      "key": "Base",
+      "number": "294",
+      "player": "Rocky Bridges",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "rocky bridges"
+    },
+    {
+      "key": "Base",
+      "number": "295",
+      "player": "Joe Collins",
+      "team": "New York Yankees",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "joe collins"
+    },
+    {
+      "key": "Base",
+      "number": "296",
+      "player": "Johnny Klippstein",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "johnny klippstein"
+    },
+    {
+      "key": "Base",
+      "number": "297",
+      "player": "Jack Crimian",
+      "team": "Detroit Tigers",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "jack crimian"
+    },
+    {
+      "key": "Base",
+      "number": "298",
+      "player": "Irv Noren",
+      "team": "Kansas City Athletics",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "irv noren"
+    },
+    {
+      "key": "Base",
+      "number": "299",
+      "player": "Chuck Harmon",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "chuck harmon"
+    },
+    {
+      "key": "Base",
+      "number": "300",
+      "player": "Mike Garcia",
+      "team": "Cleveland Indians",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 8,
+      "tierSubject": "mike garcia"
+    },
+    {
+      "key": "Base",
+      "number": "301",
+      "player": "Sammy Esposito RC",
+      "team": "Chicago White Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 2.16,
+      "tierSubject": "sammy esposito"
+    },
+    {
+      "key": "Base",
+      "number": "302",
+      "player": "Sandy Koufax",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 395,
+      "tierSubject": "sandy koufax"
+    },
+    {
+      "key": "Base",
+      "number": "303",
+      "player": "Billy Goodman",
+      "team": "Boston Red Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "billy goodman"
+    },
+    {
+      "key": "Base",
+      "number": "304",
+      "player": "Joe Cunningham",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "joe cunningham"
+    },
+    {
+      "key": "Base",
+      "number": "305",
+      "player": "Chico Fernandez",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "chico fernandez"
+    },
+    {
+      "key": "Base",
+      "number": "306",
+      "player": "Darrell Johnson RC",
+      "team": "New York Yankees",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 2.16,
+      "tierSubject": "darrell johnson"
+    },
+    {
+      "key": "Base",
+      "number": "307",
+      "player": "Jack D. Phillips",
+      "team": "Detroit Tigers",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "jack d phillips"
+    },
+    {
+      "key": "Base",
+      "number": "308",
+      "player": "Dick Hall",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "dick hall"
+    },
+    {
+      "key": "Base",
+      "number": "309",
+      "player": "Jim Busby",
+      "team": "Cleveland Indians",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "jim busby"
+    },
+    {
+      "key": "Base",
+      "number": "310",
+      "player": "Max Surkont",
+      "team": "New York Giants",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "max surkont"
+    },
+    {
+      "key": "Base",
+      "number": "311",
+      "player": "Al Pilarcik RC",
+      "team": "Baltimore Orioles",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 2.16,
+      "tierSubject": "al pilarcik"
+    },
+    {
+      "key": "Base",
+      "number": "312",
+      "player": "Tony Kubek RC",
+      "team": "New York Yankees",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 42,
+      "tierSubject": "tony kubek"
+    },
+    {
+      "key": "Base",
+      "number": "313",
+      "player": "Mel Parnell",
+      "team": "Boston Red Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 6,
+      "tierSubject": "mel parnell"
+    },
+    {
+      "key": "Base",
+      "number": "314",
+      "player": "Ed Bouchee RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4; Documented uncorrected error",
+      "bookValue": 2.16,
+      "tierSubject": "ed bouchee"
+    },
+    {
+      "key": "Base",
+      "number": "315",
+      "player": "Lou Berberet",
+      "team": "Washington Senators",
+      "subset": "Series 4 (scarce)",
+      "variant": "Double print within Series 4",
+      "bookValue": 1.73,
+      "tierSubject": "lou berberet"
+    },
+    {
+      "key": "Base",
+      "number": "316",
+      "player": "Billy O'Dell",
+      "team": "Baltimore Orioles",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "billy odell"
+    },
+    {
+      "key": "Base",
+      "number": "317",
+      "player": "New York Giants",
+      "team": "New York Giants",
+      "subset": "Series 4 (scarce) — Team",
+      "variant": null,
+      "bookValue": 14,
+      "tierSubject": "new york giants"
+    },
+    {
+      "key": "Base",
+      "number": "318",
+      "player": "Mickey McDermott",
+      "team": "Kansas City Athletics",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "mickey mcdermott"
+    },
+    {
+      "key": "Base",
+      "number": "319",
+      "player": "Gino Cimoli RC",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 14,
+      "tierSubject": "gino cimoli"
+    },
+    {
+      "key": "Base",
+      "number": "320",
+      "player": "Neil Chrisley RC",
+      "team": "Washington Senators",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "neil chrisley"
+    },
+    {
+      "key": "Base",
+      "number": "321",
+      "player": "Red Murff RC",
+      "team": "Milwaukee Braves",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "red murff"
+    },
+    {
+      "key": "Base",
+      "number": "322",
+      "player": "Cincinnati Redlegs",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 4 (scarce) — Team",
+      "variant": null,
+      "bookValue": 18,
+      "tierSubject": "cincinnati redlegs"
+    },
+    {
+      "key": "Base",
+      "number": "323",
+      "player": "Wes Westrum",
+      "team": "New York Giants",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "wes westrum"
+    },
+    {
+      "key": "Base",
+      "number": "324",
+      "player": "Brooklyn Dodgers",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 4 (scarce) — Team",
+      "variant": null,
+      "bookValue": 44,
+      "tierSubject": "brooklyn dodgers"
+    },
+    {
+      "key": "Base",
+      "number": "325",
+      "player": "Frank Bolling",
+      "team": "Detroit Tigers",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "frank bolling"
+    },
+    {
+      "key": "Base",
+      "number": "326",
+      "player": "Pedro Ramos",
+      "team": "Washington Senators",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "pedro ramos"
+    },
+    {
+      "key": "Base",
+      "number": "327",
+      "player": "Jim Pendleton",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 4 (scarce)",
+      "variant": "Documented uncorrected error",
+      "bookValue": 2.25,
+      "tierSubject": "jim pendleton"
+    },
+    {
+      "key": "Base",
+      "number": "328",
+      "player": "Brooks Robinson RC",
+      "team": "Baltimore Orioles",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 475,
+      "tierSubject": "brooks robinson"
+    },
+    {
+      "key": "Base",
+      "number": "329",
+      "player": "Chicago White Sox",
+      "team": "Chicago White Sox",
+      "subset": "Series 4 (scarce) — Team",
+      "variant": null,
+      "bookValue": 16,
+      "tierSubject": "chicago white sox"
+    },
+    {
+      "key": "Base",
+      "number": "330",
+      "player": "Jim Wilson",
+      "team": "Chicago White Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "jim wilson"
+    },
+    {
+      "key": "Base",
+      "number": "331",
+      "player": "Ray Katt",
+      "team": "New York Giants",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "ray katt"
+    },
+    {
+      "key": "Base",
+      "number": "332",
+      "player": "Bob Bowman RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "bob bowman"
+    },
+    {
+      "key": "Base",
+      "number": "333",
+      "player": "Ernie Johnson",
+      "team": "Milwaukee Braves",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "ernie johnson"
+    },
+    {
+      "key": "Base",
+      "number": "334",
+      "player": "Jerry Schoonmaker",
+      "team": "Washington Senators",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "jerry schoonmaker"
+    },
+    {
+      "key": "Base",
+      "number": "335",
+      "player": "Granny Hamner",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "granny hamner"
+    },
+    {
+      "key": "Base",
+      "number": "336",
+      "player": "Haywood Sullivan RC",
+      "team": "Boston Red Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "haywood sullivan"
+    },
+    {
+      "key": "Base",
+      "number": "337",
+      "player": "Rene Valdes RC",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "rene valdes"
+    },
+    {
+      "key": "Base",
+      "number": "338",
+      "player": "Jim Bunning RC",
+      "team": "Detroit Tigers",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 85,
+      "tierSubject": "jim bunning"
+    },
+    {
+      "key": "Base",
+      "number": "339",
+      "player": "Bob Speake",
+      "team": "Chicago Cubs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "bob speake"
+    },
+    {
+      "key": "Base",
+      "number": "340",
+      "player": "Bill Wight",
+      "team": "Baltimore Orioles",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "bill wight"
+    },
+    {
+      "key": "Base",
+      "number": "341",
+      "player": "Don Gross RC",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "don gross"
+    },
+    {
+      "key": "Base",
+      "number": "342",
+      "player": "Gene Mauch",
+      "team": "Boston Red Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "gene mauch"
+    },
+    {
+      "key": "Base",
+      "number": "343",
+      "player": "Taylor Phillips RC",
+      "team": "Milwaukee Braves",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "taylor phillips"
+    },
+    {
+      "key": "Base",
+      "number": "344",
+      "player": "Paul LaPalme",
+      "team": "Chicago White Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "paul lapalme"
+    },
+    {
+      "key": "Base",
+      "number": "345",
+      "player": "Paul Smith",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "paul smith"
+    },
+    {
+      "key": "Base",
+      "number": "346",
+      "player": "Dick Littlefield",
+      "team": "Chicago Cubs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "dick littlefield"
+    },
+    {
+      "key": "Base",
+      "number": "347",
+      "player": "Hal Naragon",
+      "team": "Cleveland Indians",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "hal naragon"
+    },
+    {
+      "key": "Base",
+      "number": "348",
+      "player": "Jim Hearn",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "jim hearn"
+    },
+    {
+      "key": "Base",
+      "number": "349",
+      "player": "Nelson King",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "nelson king"
+    },
+    {
+      "key": "Base",
+      "number": "350",
+      "player": "Eddie Miksis",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.25,
+      "tierSubject": "eddie miksis"
+    },
+    {
+      "key": "Base",
+      "number": "351",
+      "player": "Dave Hillman RC",
+      "team": "Chicago Cubs",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 2.81,
+      "tierSubject": "dave hillman"
+    },
+    {
+      "key": "Base",
+      "number": "352",
+      "player": "Ellis Kinder",
+      "team": "Chicago White Sox",
+      "subset": "Series 4 (scarce)",
+      "variant": null,
+      "bookValue": 6,
+      "tierSubject": "ellis kinder"
+    },
+    {
+      "key": "Base",
+      "number": "353",
+      "player": "Cal Neeman RC",
+      "team": "Chicago Cubs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "cal neeman"
+    },
+    {
+      "key": "Base",
+      "number": "354",
+      "player": "Rip Coleman RC",
+      "team": "Kansas City Athletics",
+      "subset": "Series 5",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.88,
+      "tierSubject": "rip coleman"
+    },
+    {
+      "key": "Base",
+      "number": "355",
+      "player": "Frank Malzone",
+      "team": "Boston Red Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "frank malzone"
+    },
+    {
+      "key": "Base",
+      "number": "356",
+      "player": "Faye Throneberry",
+      "team": "Washington Senators",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "faye throneberry"
+    },
+    {
+      "key": "Base",
+      "number": "357",
+      "player": "Earl Torgeson",
+      "team": "Detroit Tigers",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 1.88,
+      "tierSubject": "earl torgeson"
+    },
+    {
+      "key": "Base",
+      "number": "358",
+      "player": "Jerry Lynch",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jerry lynch"
+    },
+    {
+      "key": "Base",
+      "number": "359",
+      "player": "Tom Cheney RC",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "tom cheney"
+    },
+    {
+      "key": "Base",
+      "number": "360",
+      "player": "Johnny Groth",
+      "team": "Kansas City Athletics",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "johnny groth"
+    },
+    {
+      "key": "Base",
+      "number": "361",
+      "player": "Curt Barclay RC",
+      "team": "New York Giants",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "curt barclay"
+    },
+    {
+      "key": "Base",
+      "number": "362",
+      "player": "Roman Mejias RC",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 5",
+      "variant": "Series 5 short print; Documented uncorrected error",
+      "bookValue": 2.34,
+      "tierSubject": "roman mejias"
+    },
+    {
+      "key": "Base",
+      "number": "363",
+      "player": "Eddie Kasko RC",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "eddie kasko"
+    },
+    {
+      "key": "Base",
+      "number": "364",
+      "player": "Cal McLish RC",
+      "team": "Cleveland Indians",
+      "subset": "Series 5",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.88,
+      "tierSubject": "cal mclish"
+    },
+    {
+      "key": "Base",
+      "number": "365",
+      "player": "Ozzie Virgil Sr. RC",
+      "team": "New York Giants",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 2.34,
+      "tierSubject": "ozzie virgil sr"
+    },
+    {
+      "key": "Base",
+      "number": "366",
+      "player": "Ken Lehman",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ken lehman"
+    },
+    {
+      "key": "Base",
+      "number": "367",
+      "player": "Ed Fitz Gerald",
+      "team": "Washington Senators",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "ed fitz gerald"
+    },
+    {
+      "key": "Base",
+      "number": "368",
+      "player": "Bob Purkey",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob purkey"
+    },
+    {
+      "key": "Base",
+      "number": "369",
+      "player": "Milt Graff RC",
+      "team": "Kansas City Athletics",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "milt graff"
+    },
+    {
+      "key": "Base",
+      "number": "370",
+      "player": "Warren Hacker",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "warren hacker"
+    },
+    {
+      "key": "Base",
+      "number": "371",
+      "player": "Bob Lennon",
+      "team": "Chicago Cubs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bob lennon"
+    },
+    {
+      "key": "Base",
+      "number": "372",
+      "player": "Norm Zauchin",
+      "team": "Boston Red Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "norm zauchin"
+    },
+    {
+      "key": "Base",
+      "number": "373",
+      "player": "Pete Whisenant RC",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "pete whisenant"
+    },
+    {
+      "key": "Base",
+      "number": "374",
+      "player": "Don Cardwell RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "don cardwell"
+    },
+    {
+      "key": "Base",
+      "number": "375",
+      "player": "Jim Landis RC",
+      "team": "Chicago White Sox",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 2.34,
+      "tierSubject": "jim landis"
+    },
+    {
+      "key": "Base",
+      "number": "376",
+      "player": "Don Elston RC",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "don elston"
+    },
+    {
+      "key": "Base",
+      "number": "377",
+      "player": "Andre Rodgers RC",
+      "team": "New York Giants",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "andre rodgers"
+    },
+    {
+      "key": "Base",
+      "number": "378",
+      "player": "Elmer Singleton",
+      "team": "Chicago Cubs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "elmer singleton"
+    },
+    {
+      "key": "Base",
+      "number": "379",
+      "player": "Don Lee RC",
+      "team": "Detroit Tigers",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "don lee"
+    },
+    {
+      "key": "Base",
+      "number": "380",
+      "player": "Walker Cooper",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "walker cooper"
+    },
+    {
+      "key": "Base",
+      "number": "381",
+      "player": "Dean Stone",
+      "team": "Boston Red Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dean stone"
+    },
+    {
+      "key": "Base",
+      "number": "382",
+      "player": "Jim Brideweser",
+      "team": "Baltimore Orioles",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "jim brideweser"
+    },
+    {
+      "key": "Base",
+      "number": "383",
+      "player": "Juan Pizarro RC",
+      "team": "Milwaukee Braves",
+      "subset": "Series 5",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.88,
+      "tierSubject": "juan pizarro"
+    },
+    {
+      "key": "Base",
+      "number": "384",
+      "player": "Bobby Gene Smith RC",
+      "team": "St. Louis Cardinals",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "bobby gene smith"
+    },
+    {
+      "key": "Base",
+      "number": "385",
+      "player": "Art Houtteman",
+      "team": "Cleveland Indians",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 4,
+      "tierSubject": "art houtteman"
+    },
+    {
+      "key": "Base",
+      "number": "386",
+      "player": "Lyle Luttrell RC",
+      "team": "Washington Senators",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "lyle luttrell"
+    },
+    {
+      "key": "Base",
+      "number": "387",
+      "player": "Jack Sanford RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 5",
+      "variant": "Documented uncorrected error",
+      "bookValue": 1.88,
+      "tierSubject": "jack sanford"
+    },
+    {
+      "key": "Base",
+      "number": "388",
+      "player": "Pete Daley",
+      "team": "Boston Red Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "pete daley"
+    },
+    {
+      "key": "Base",
+      "number": "389",
+      "player": "Dave Jolly",
+      "team": "Milwaukee Braves",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "dave jolly"
+    },
+    {
+      "key": "Base",
+      "number": "390",
+      "player": "Reno Bertoia",
+      "team": "Detroit Tigers",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 1.88,
+      "tierSubject": "reno bertoia"
+    },
+    {
+      "key": "Base",
+      "number": "391",
+      "player": "Ralph Terry RC",
+      "team": "New York Yankees",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 9,
+      "tierSubject": "ralph terry"
+    },
+    {
+      "key": "Base",
+      "number": "392",
+      "player": "Chuck Tanner",
+      "team": "Milwaukee Braves",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "chuck tanner"
+    },
+    {
+      "key": "Base",
+      "number": "393",
+      "player": "Raul Sanchez RC",
+      "team": "Cincinnati Redlegs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "raul sanchez"
+    },
+    {
+      "key": "Base",
+      "number": "394",
+      "player": "Luis Arroyo",
+      "team": "Pittsburgh Pirates",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "luis arroyo"
+    },
+    {
+      "key": "Base",
+      "number": "395",
+      "player": "Bubba Phillips",
+      "team": "Chicago White Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "bubba phillips"
+    },
+    {
+      "key": "Base",
+      "number": "396",
+      "player": "Casey Wise RC",
+      "team": "Chicago Cubs",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "casey wise"
+    },
+    {
+      "key": "Base",
+      "number": "397",
+      "player": "Roy Smalley",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "roy smalley"
+    },
+    {
+      "key": "Base",
+      "number": "398",
+      "player": "Al Cicotte RC",
+      "team": "New York Yankees",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 2.34,
+      "tierSubject": "al cicotte"
+    },
+    {
+      "key": "Base",
+      "number": "399",
+      "player": "Billy Consolo",
+      "team": "Boston Red Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.5,
+      "tierSubject": "billy consolo"
+    },
+    {
+      "key": "Base",
+      "number": "400",
+      "player": "Carl Furillo / Gil Hodges / Roy Campanella / Duke Snider",
+      "team": "Brooklyn Dodgers",
+      "subset": "Series 5 — Combination",
+      "variant": null,
+      "bookValue": 46,
+      "tierSubject": "carl furillo gil hodges roy campanella duke snider"
+    },
+    {
+      "key": "Base",
+      "number": "401",
+      "player": "Earl Battey RC",
+      "team": "Chicago White Sox",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 5,
+      "tierSubject": "earl battey"
+    },
+    {
+      "key": "Base",
+      "number": "402",
+      "player": "Jim Pisoni RC",
+      "team": "Kansas City Athletics",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "jim pisoni"
+    },
+    {
+      "key": "Base",
+      "number": "403",
+      "player": "Dick Hyde RC",
+      "team": "Washington Senators",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 2.34,
+      "tierSubject": "dick hyde"
+    },
+    {
+      "key": "Base",
+      "number": "404",
+      "player": "Harry Anderson RC",
+      "team": "Philadelphia Phillies",
+      "subset": "Series 5",
+      "variant": null,
+      "bookValue": 1.88,
+      "tierSubject": "harry anderson"
+    },
+    {
+      "key": "Base",
+      "number": "405",
+      "player": "Duke Maas",
+      "team": "Detroit Tigers",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 1.88,
+      "tierSubject": "duke maas"
+    },
+    {
+      "key": "Base",
+      "number": "406",
+      "player": "Bob Hale",
+      "team": "Baltimore Orioles",
+      "subset": "Series 5",
+      "variant": "Series 5 short print",
+      "bookValue": 1.88,
+      "tierSubject": "bob hale"
+    },
+    {
+      "key": "Base",
+      "number": "407",
+      "player": "Yogi Berra / Mickey Mantle",
+      "team": "New York Yankees",
+      "subset": "Series 5 — Combination",
+      "variant": "Series 5 short print",
+      "bookValue": 245,
+      "tierSubject": "yogi berra mickey mantle"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL1a",
+      "player": "Checklist 1-176",
+      "team": null,
+      "subset": null,
+      "variant": "Big Blony ad back; unnumbered original insert",
+      "bookValue": 40,
+      "tierSubject": "checklist 1 176"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL1b",
+      "player": "Checklist 1-176",
+      "team": null,
+      "subset": null,
+      "variant": "Bazooka ad back; unnumbered original insert",
+      "bookValue": 150,
+      "tierSubject": "checklist 1 176"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL2a",
+      "player": "Checklist 89-264",
+      "team": null,
+      "subset": null,
+      "variant": "Big Blony ad back; unnumbered original insert",
+      "bookValue": 32,
+      "tierSubject": "checklist 89 264"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL2b",
+      "player": "Checklist 89-264",
+      "team": null,
+      "subset": null,
+      "variant": "Bazooka ad back; unnumbered original insert",
+      "bookValue": 50,
+      "tierSubject": "checklist 89 264"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL3a",
+      "player": "Checklist 177-352",
+      "team": null,
+      "subset": null,
+      "variant": "Big Blony ad back; unnumbered original insert",
+      "bookValue": 50,
+      "tierSubject": "checklist 177 352"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL3b",
+      "player": "Checklist 177-352",
+      "team": null,
+      "subset": null,
+      "variant": "Bazooka ad back; unnumbered original insert",
+      "bookValue": 275,
+      "tierSubject": "checklist 177 352"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL4a",
+      "player": "Checklist 265-407",
+      "team": null,
+      "subset": null,
+      "variant": "Big Blony ad back; unnumbered original insert",
+      "bookValue": 165,
+      "tierSubject": "checklist 265 407"
+    },
+    {
+      "key": "Checklists",
+      "number": "CL4b",
+      "player": "Checklist 265-407",
+      "team": null,
+      "subset": null,
+      "variant": "Bazooka ad back; unnumbered original insert",
+      "bookValue": 600,
+      "tierSubject": "checklist 265 407"
+    },
+    {
+      "key": "Contest",
+      "number": "CC1",
+      "player": "Bazooka Contest May 4",
+      "team": null,
+      "subset": null,
+      "variant": "Original Series 1 contest card; unnumbered",
+      "bookValue": 14,
+      "tierSubject": "bazooka contest may 4"
+    },
+    {
+      "key": "Contest",
+      "number": "CC2",
+      "player": "Bazooka Contest May 25",
+      "team": null,
+      "subset": null,
+      "variant": "Original Series 2 contest card; unnumbered",
+      "bookValue": 22,
+      "tierSubject": "bazooka contest may 25"
+    },
+    {
+      "key": "Contest",
+      "number": "CC3",
+      "player": "Bazooka Contest June 22",
+      "team": null,
+      "subset": null,
+      "variant": "Original Series 3 contest card; unnumbered",
+      "bookValue": 24,
+      "tierSubject": "bazooka contest june 22"
+    },
+    {
+      "key": "Contest",
+      "number": "CC4",
+      "player": "Bazooka Contest July 19",
+      "team": null,
+      "subset": null,
+      "variant": "Original Series 4 contest card; unnumbered",
+      "bookValue": 120,
+      "tierSubject": "bazooka contest july 19"
+    },
+    {
+      "key": "Lucky_Penny",
+      "number": "NNO",
+      "player": "Lucky Penny Charm and Key Chain Offer",
+      "team": null,
+      "subset": null,
+      "variant": "Original pack-issued paper offer; not the redeemed charm",
+      "bookValue": 90,
+      "tierSubject": "lucky penny charm and key chain offer"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Ted Williams",
+      "n": "ted williams",
+      "tier": "STAR_2",
+      "existingId": 172660,
+      "existingTier": "STAR_2"
+    },
+    {
+      "name": "Yogi Berra",
+      "n": "yogi berra",
+      "tier": "UNLISTED_STAR",
+      "existingId": 263135,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Dale Long",
+      "n": "dale long",
+      "tier": "SEMI_STAR",
+      "existingId": 312313,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Johnny Logan",
+      "n": "johnny logan",
+      "tier": "SEMI_STAR",
+      "existingId": 312310,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Sal Maglie",
+      "n": "sal maglie",
+      "tier": "COMMON",
+      "existingId": 313277,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hector Lopez",
+      "n": "hector lopez",
+      "tier": "COMMON",
+      "existingId": 311989,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Luis Aparicio",
+      "n": "luis aparicio",
+      "tier": "UNLISTED_STAR",
+      "existingId": 201318,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Don Mossi",
+      "n": "don mossi",
+      "tier": "COMMON",
+      "existingId": 311941,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Johnny Temple",
+      "n": "johnny temple",
+      "tier": "SEMI_STAR",
+      "existingId": 312314,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Willie Mays",
+      "n": "willie mays",
+      "tier": "STAR_3",
+      "existingId": 5219,
+      "existingTier": "STAR_3"
+    },
+    {
+      "name": "George Zuverink",
+      "n": "george zuverink",
+      "tier": "COMMON",
+      "existingId": 313291,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dick Groat",
+      "n": "dick groat",
+      "tier": "SEMI_STAR",
+      "existingId": 311447,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Wally Burnette",
+      "n": "wally burnette",
+      "tier": "COMMON",
+      "existingId": 313271,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Nieman",
+      "n": "bob nieman",
+      "tier": "COMMON",
+      "existingId": 313239,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Robin Roberts",
+      "n": "robin roberts",
+      "tier": "UNLISTED_STAR",
+      "existingId": 310559,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Walt Moryn",
+      "n": "walt moryn",
+      "tier": "COMMON",
+      "existingId": 313259,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy Gardner",
+      "n": "billy gardner",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Don Drysdale",
+      "n": "don drysdale",
+      "tier": "SEMI_STAR",
+      "existingId": 167383,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Red Wilson",
+      "n": "red wilson",
+      "tier": "COMMON",
+      "existingId": 313409,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hank Aaron",
+      "n": "hank aaron",
+      "tier": "STAR_3",
+      "existingId": 88825,
+      "existingTier": "STAR_3"
+    },
+    {
+      "name": "Frank Sullivan",
+      "n": "frank sullivan",
+      "tier": "COMMON",
+      "existingId": 312273,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jerry Snyder",
+      "n": "jerry snyder",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Sherm Lollar",
+      "n": "sherm lollar",
+      "tier": "SEMI_STAR",
+      "existingId": 312309,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Bill Mazeroski",
+      "n": "bill mazeroski",
+      "tier": "SEMI_STAR",
+      "existingId": 236142,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Whitey Ford",
+      "n": "whitey ford",
+      "tier": "UNLISTED_STAR",
+      "existingId": 194791,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Bob Boyd",
+      "n": "bob boyd",
+      "tier": "COMMON",
+      "existingId": 313375,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ted Kazanski",
+      "n": "ted kazanski",
+      "tier": "COMMON",
+      "existingId": 313293,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gene Conley",
+      "n": "gene conley",
+      "tier": "SEMI_STAR",
+      "existingId": 312215,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Whitey Herzog",
+      "n": "whitey herzog",
+      "tier": "COMMON",
+      "existingId": 152091,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Pee Wee Reese",
+      "n": "pee wee reese",
+      "tier": "UNLISTED_STAR",
+      "existingId": 311585,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Ron Northey",
+      "n": "ron northey",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Hershell Freeman",
+      "n": "hershell freeman",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jim Small",
+      "n": "jim small",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Tom Sturdivant",
+      "n": "tom sturdivant",
+      "tier": "COMMON",
+      "existingId": 312179,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Frank Robinson",
+      "n": "frank robinson",
+      "tier": "UNLISTED_STAR",
+      "existingId": 30103,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Bob Grim",
+      "n": "bob grim",
+      "tier": "COMMON",
+      "existingId": 313404,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Frank Torre",
+      "n": "frank torre",
+      "tier": "COMMON",
+      "existingId": 312243,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Nellie Fox",
+      "n": "nellie fox",
+      "tier": "UNLISTED_STAR",
+      "existingId": 311656,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Al Worthington",
+      "n": "al worthington",
+      "tier": "COMMON",
+      "existingId": 311595,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Early Wynn",
+      "n": "early wynn",
+      "tier": "UNLISTED_STAR",
+      "existingId": 194826,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Hal W. Smith",
+      "n": "hal w smith",
+      "tier": "COMMON",
+      "existingId": 312154,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dee Fondy",
+      "n": "dee fondy",
+      "tier": "COMMON",
+      "existingId": 313242,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Connie Johnson",
+      "n": "connie johnson",
+      "tier": "COMMON",
+      "existingId": 313384,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Joe DeMaestri",
+      "n": "joe demaestri",
+      "tier": "COMMON",
+      "existingId": 313273,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Carl Furillo",
+      "n": "carl furillo",
+      "tier": "SEMI_STAR",
+      "existingId": 311608,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Bob Miller (Robert J.)",
+      "n": "bob miller robert j",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Don Blasingame",
+      "n": "don blasingame",
+      "tier": "COMMON",
+      "existingId": 311931,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bill Bruton",
+      "n": "bill bruton",
+      "tier": "COMMON",
+      "existingId": 312143,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Daryl Spencer",
+      "n": "daryl spencer",
+      "tier": "COMMON",
+      "existingId": 312289,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Herb Score",
+      "n": "herb score",
+      "tier": "COMMON",
+      "existingId": 311456,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Clint Courtney",
+      "n": "clint courtney",
+      "tier": "COMMON",
+      "existingId": 313415,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Lee Walls",
+      "n": "lee walls",
+      "tier": "COMMON",
+      "existingId": 312182,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Clem Labine",
+      "n": "clem labine",
+      "tier": "COMMON",
+      "existingId": 313362,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Elmer Valo",
+      "n": "elmer valo",
+      "tier": "COMMON",
+      "existingId": 313354,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ernie Banks",
+      "n": "ernie banks",
+      "tier": "STAR_1",
+      "existingId": 91678,
+      "existingTier": "STAR_1"
+    },
+    {
+      "name": "Dave Sisler",
+      "n": "dave sisler",
+      "tier": "COMMON",
+      "existingId": 312259,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Lemon",
+      "n": "jim lemon",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Ruben Gomez",
+      "n": "ruben gomez",
+      "tier": "COMMON",
+      "existingId": 312089,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dick Williams",
+      "n": "dick williams",
+      "tier": "COMMON",
+      "existingId": 235594,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy Hoeft",
+      "n": "billy hoeft",
+      "tier": "COMMON",
+      "existingId": 311872,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dusty Rhodes",
+      "n": "dusty rhodes",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Billy Martin",
+      "n": "billy martin",
+      "tier": "SEMI_STAR",
+      "existingId": 235501,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Ike Delock",
+      "n": "ike delock",
+      "tier": "COMMON",
+      "existingId": 312239,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Pete Runnels",
+      "n": "pete runnels",
+      "tier": "SEMI_STAR",
+      "existingId": 312204,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Wally Moon",
+      "n": "wally moon",
+      "tier": "SEMI_STAR",
+      "existingId": 312132,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Brooks Lawrence",
+      "n": "brooks lawrence",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Chico Carrasquel",
+      "n": "chico carrasquel",
+      "tier": "COMMON",
+      "existingId": 313274,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ray Crone",
+      "n": "ray crone",
+      "tier": "COMMON",
+      "existingId": 313381,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Roy McMillan",
+      "n": "roy mcmillan",
+      "tier": "COMMON",
+      "existingId": 312088,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Richie Ashburn",
+      "n": "richie ashburn",
+      "tier": "UNLISTED_STAR",
+      "existingId": 310972,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Murry Dickson",
+      "n": "murry dickson",
+      "tier": "COMMON",
+      "existingId": 313347,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bill Tuttle",
+      "n": "bill tuttle",
+      "tier": "COMMON",
+      "existingId": 312237,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "George Crowe",
+      "n": "george crowe",
+      "tier": "COMMON",
+      "existingId": 313288,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Vito Valentinetti",
+      "n": "vito valentinetti",
+      "tier": "COMMON",
+      "existingId": 313302,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Piersall",
+      "n": "jim piersall",
+      "tier": "SEMI_STAR",
+      "existingId": 312124,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Roberto Clemente",
+      "n": "roberto clemente",
+      "tier": "STAR_2",
+      "existingId": 2679,
+      "existingTier": "STAR_2"
+    },
+    {
+      "name": "Paul Foytack",
+      "n": "paul foytack",
+      "tier": "COMMON",
+      "existingId": 312147,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Vic Wertz",
+      "n": "vic wertz",
+      "tier": "SEMI_STAR",
+      "existingId": 312312,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Lindy McDaniel",
+      "n": "lindy mcdaniel",
+      "tier": "COMMON",
+      "existingId": 186752,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gil Hodges",
+      "n": "gil hodges",
+      "tier": "COMMON",
+      "existingId": 152100,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Herm Wehmeier",
+      "n": "herm wehmeier",
+      "tier": "COMMON",
+      "existingId": 313391,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Elston Howard",
+      "n": "elston howard",
+      "tier": "SEMI_STAR",
+      "existingId": 311451,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Lou Skizas",
+      "n": "lou skizas",
+      "tier": "COMMON",
+      "existingId": 313356,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Moe Drabowsky",
+      "n": "moe drabowsky",
+      "tier": "COMMON",
+      "existingId": 236023,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Larry Doby",
+      "n": "larry doby",
+      "tier": "SEMI_STAR",
+      "existingId": 194788,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Bill Sarni",
+      "n": "bill sarni",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Tom Gorman",
+      "n": "tom gorman",
+      "tier": "COMMON",
+      "existingId": 8604,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Harvey Kuenn",
+      "n": "harvey kuenn",
+      "tier": "COMMON",
+      "existingId": 263322,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Roy Sievers",
+      "n": "roy sievers",
+      "tier": "SEMI_STAR",
+      "existingId": 312128,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Warren Spahn",
+      "n": "warren spahn",
+      "tier": "STAR_2",
+      "existingId": 194820,
+      "existingTier": "STAR_2"
+    },
+    {
+      "name": "Mack Burk",
+      "n": "mack burk",
+      "tier": "COMMON",
+      "existingId": 313376,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Mickey Vernon",
+      "n": "mickey vernon",
+      "tier": "SEMI_STAR",
+      "existingId": 311580,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Hal Jeffcoat",
+      "n": "hal jeffcoat",
+      "tier": "COMMON",
+      "existingId": 313371,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bobby Del Greco",
+      "n": "bobby del greco",
+      "tier": "COMMON",
+      "existingId": 312258,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Mickey Mantle",
+      "n": "mickey mantle",
+      "tier": "STAR_3",
+      "existingId": 5235,
+      "existingTier": "STAR_3"
+    },
+    {
+      "name": "Hank Aguirre",
+      "n": "hank aguirre",
+      "tier": "COMMON",
+      "existingId": 252504,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "New York Yankees",
+      "n": "new york yankees",
+      "tier": "COMMON",
+      "existingId": 40060,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Alvin Dark",
+      "n": "alvin dark",
+      "tier": "COMMON",
+      "existingId": 242603,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Keegan",
+      "n": "bob keegan",
+      "tier": "COMMON",
+      "existingId": 157261,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "William Harridge / Warren Giles",
+      "n": "william harridge warren giles",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Chuck Stobbs",
+      "n": "chuck stobbs",
+      "tier": "COMMON",
+      "existingId": 313395,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ray Boone",
+      "n": "ray boone",
+      "tier": "COMMON",
+      "existingId": 314098,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Joe Nuxhall",
+      "n": "joe nuxhall",
+      "tier": "COMMON",
+      "existingId": 311568,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hank Foiles",
+      "n": "hank foiles",
+      "tier": "COMMON",
+      "existingId": 312197,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Johnny Antonelli",
+      "n": "johnny antonelli",
+      "tier": "STAR_1",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Ray Moore",
+      "n": "ray moore",
+      "tier": "COMMON",
+      "existingId": 312226,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Rivera",
+      "n": "jim rivera",
+      "tier": "COMMON",
+      "existingId": 313289,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tommy Byrne",
+      "n": "tommy byrne",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Hank Thompson",
+      "n": "hank thompson",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bill Virdon",
+      "n": "bill virdon",
+      "tier": "SEMI_STAR",
+      "existingId": 236056,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Hal R. Smith",
+      "n": "hal r smith",
+      "tier": "COMMON",
+      "existingId": 313380,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tom Brewer",
+      "n": "tom brewer",
+      "tier": "COMMON",
+      "existingId": 313405,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Wilmer Mizell",
+      "n": "wilmer mizell",
+      "tier": "COMMON",
+      "existingId": 313335,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Milwaukee Braves",
+      "n": "milwaukee braves",
+      "tier": "COMMON",
+      "existingId": 91401,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Gilliam",
+      "n": "jim gilliam",
+      "tier": "SEMI_STAR",
+      "existingId": 312208,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Mike Fornieles",
+      "n": "mike fornieles",
+      "tier": "COMMON",
+      "existingId": 312227,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Joe Adcock",
+      "n": "joe adcock",
+      "tier": "SEMI_STAR",
+      "existingId": 285317,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Bob Porterfield",
+      "n": "bob porterfield",
+      "tier": "COMMON",
+      "existingId": 313349,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Stan Lopata",
+      "n": "stan lopata",
+      "tier": "COMMON",
+      "existingId": 313346,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Lemon",
+      "n": "bob lemon",
+      "tier": "COMMON",
+      "existingId": 235867,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Clete Boyer",
+      "n": "clete boyer",
+      "tier": "COMMON",
+      "existingId": 242580,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ken Boyer",
+      "n": "ken boyer",
+      "tier": "COMMON",
+      "existingId": 275354,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Steve Ridzik",
+      "n": "steve ridzik",
+      "tier": "COMMON",
+      "existingId": 312094,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dave Philley",
+      "n": "dave philley",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Al Kaline",
+      "n": "al kaline",
+      "tier": "STAR_1",
+      "existingId": 48061,
+      "existingTier": "STAR_1"
+    },
+    {
+      "name": "Bob Wiesler",
+      "n": "bob wiesler",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bob Buhl",
+      "n": "bob buhl",
+      "tier": "COMMON",
+      "existingId": 311879,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ed Bailey",
+      "n": "ed bailey",
+      "tier": "COMMON",
+      "existingId": 311948,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Saul Rogovin",
+      "n": "saul rogovin",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Don Newcombe",
+      "n": "don newcombe",
+      "tier": "UNLISTED_STAR",
+      "existingId": 311449,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Milt Bolling",
+      "n": "milt bolling",
+      "tier": "COMMON",
+      "existingId": 313229,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Art Ditmar",
+      "n": "art ditmar",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Del Crandall",
+      "n": "del crandall",
+      "tier": "SEMI_STAR",
+      "existingId": 312115,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Don Kaiser",
+      "n": "don kaiser",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bill Skowron",
+      "n": "bill skowron",
+      "tier": "COMMON",
+      "existingId": 310770,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Hegan",
+      "n": "jim hegan",
+      "tier": "COMMON",
+      "existingId": 314284,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Rush",
+      "n": "bob rush",
+      "tier": "COMMON",
+      "existingId": 313358,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Minnie Minoso",
+      "n": "minnie minoso",
+      "tier": "COMMON",
+      "existingId": 157059,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Lou Kretlow",
+      "n": "lou kretlow",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Frank Thomas (1950s)",
+      "n": "frank thomas 1950s",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Al Aber",
+      "n": "al aber",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Tim Thompson",
+      "n": "tim thompson",
+      "tier": "COMMON",
+      "existingId": 313420,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Andy Pafko",
+      "n": "andy pafko",
+      "tier": "COMMON",
+      "existingId": 310577,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ray Narleski",
+      "n": "ray narleski",
+      "tier": "COMMON",
+      "existingId": 313318,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Al Smith",
+      "n": "al smith",
+      "tier": "COMMON",
+      "existingId": 312171,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Ferrarese",
+      "n": "don ferrarese",
+      "tier": "COMMON",
+      "existingId": 313299,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Rube Walker",
+      "n": "rube walker",
+      "tier": "COMMON",
+      "existingId": 314402,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Mueller",
+      "n": "don mueller",
+      "tier": "COMMON",
+      "existingId": 313388,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Kennedy",
+      "n": "bob kennedy",
+      "tier": "COMMON",
+      "existingId": 311883,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Friend",
+      "n": "bob friend",
+      "tier": "SEMI_STAR",
+      "existingId": 312112,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Willie Miranda",
+      "n": "willie miranda",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jack Harshman",
+      "n": "jack harshman",
+      "tier": "COMMON",
+      "existingId": 313407,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Karl Olson",
+      "n": "karl olson",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Red Schoendienst",
+      "n": "red schoendienst",
+      "tier": "SEMI_STAR",
+      "existingId": 235524,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Jim Brosnan",
+      "n": "jim brosnan",
+      "tier": "COMMON",
+      "existingId": 312235,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gus Triandos",
+      "n": "gus triandos",
+      "tier": "SEMI_STAR",
+      "existingId": 312121,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Wally Post",
+      "n": "wally post",
+      "tier": "COMMON",
+      "existingId": 312155,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Curt Simmons",
+      "n": "curt simmons",
+      "tier": "COMMON",
+      "existingId": 311444,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Solly Drake",
+      "n": "solly drake",
+      "tier": "COMMON",
+      "existingId": 313511,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy Pierce",
+      "n": "billy pierce",
+      "tier": "SEMI_STAR",
+      "existingId": 312206,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Pittsburgh Pirates",
+      "n": "pittsburgh pirates",
+      "tier": "COMMON",
+      "existingId": 40066,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jack Meyer",
+      "n": "jack meyer",
+      "tier": "COMMON",
+      "existingId": 313230,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Sammy White",
+      "n": "sammy white",
+      "tier": "COMMON",
+      "existingId": 313326,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tommy Carroll",
+      "n": "tommy carroll",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Ted Kluszewski",
+      "n": "ted kluszewski",
+      "tier": "STAR_1",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Roy Face",
+      "n": "roy face",
+      "tier": "COMMON",
+      "existingId": 275182,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Vic Power",
+      "n": "vic power",
+      "tier": "SEMI_STAR",
+      "existingId": 312131,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Frank Lary",
+      "n": "frank lary",
+      "tier": "SEMI_STAR",
+      "existingId": 312119,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Herb Plews",
+      "n": "herb plews",
+      "tier": "COMMON",
+      "existingId": 313262,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Duke Snider",
+      "n": "duke snider",
+      "tier": "STAR_1",
+      "existingId": 194819,
+      "existingTier": "STAR_1"
+    },
+    {
+      "name": "Boston Red Sox",
+      "n": "boston red sox",
+      "tier": "COMMON",
+      "existingId": 40032,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gene Woodling",
+      "n": "gene woodling",
+      "tier": "COMMON",
+      "existingId": 311454,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Roger Craig",
+      "n": "roger craig",
+      "tier": "COMMON",
+      "existingId": 152176,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Willie Jones",
+      "n": "willie jones",
+      "tier": "COMMON",
+      "existingId": 313234,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Larsen",
+      "n": "don larsen",
+      "tier": "UNLISTED_STAR",
+      "existingId": 285190,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Gene Baker",
+      "n": "gene baker",
+      "tier": "COMMON",
+      "existingId": 313343,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Eddie Yost",
+      "n": "eddie yost",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Don Bessent",
+      "n": "don bessent",
+      "tier": "COMMON",
+      "existingId": 313330,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ernie Oravetz",
+      "n": "ernie oravetz",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Gus Bell",
+      "n": "gus bell",
+      "tier": "SEMI_STAR",
+      "existingId": 312213,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Dick Donovan",
+      "n": "dick donovan",
+      "tier": "SEMI_STAR",
+      "existingId": 312308,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Hobie Landrith",
+      "n": "hobie landrith",
+      "tier": "COMMON",
+      "existingId": 312248,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Chicago Cubs",
+      "n": "chicago cubs",
+      "tier": "COMMON",
+      "existingId": 40036,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tito Francona",
+      "n": "tito francona",
+      "tier": "COMMON",
+      "existingId": 252468,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Johnny Kucks",
+      "n": "johnny kucks",
+      "tier": "COMMON",
+      "existingId": 313266,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim King",
+      "n": "jim king",
+      "tier": "COMMON",
+      "existingId": 312015,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Virgil Trucks",
+      "n": "virgil trucks",
+      "tier": "COMMON",
+      "existingId": 313377,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Felix Mantilla",
+      "n": "felix mantilla",
+      "tier": "COMMON",
+      "existingId": 311958,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Willard Nixon",
+      "n": "willard nixon",
+      "tier": "COMMON",
+      "existingId": 313333,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Randy Jackson",
+      "n": "randy jackson",
+      "tier": "COMMON",
+      "existingId": 313365,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Joe Margoneri",
+      "n": "joe margoneri",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jerry Coleman",
+      "n": "jerry coleman",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Del Rice",
+      "n": "del rice",
+      "tier": "COMMON",
+      "existingId": 236101,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hal Brown",
+      "n": "hal brown",
+      "tier": "COMMON",
+      "existingId": 312137,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bobby Avila",
+      "n": "bobby avila",
+      "tier": "COMMON",
+      "existingId": 313378,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Larry Jackson",
+      "n": "larry jackson",
+      "tier": "COMMON",
+      "existingId": 311648,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hank Sauer",
+      "n": "hank sauer",
+      "tier": "COMMON",
+      "existingId": 311455,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Detroit Tigers",
+      "n": "detroit tigers",
+      "tier": "COMMON",
+      "existingId": 40044,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Vern Law",
+      "n": "vern law",
+      "tier": "SEMI_STAR",
+      "existingId": 312130,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Gil McDougald",
+      "n": "gil mcdougald",
+      "tier": "SEMI_STAR",
+      "existingId": 310551,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Sandy Amoros",
+      "n": "sandy amoros",
+      "tier": "COMMON",
+      "existingId": 285191,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dick Gernert",
+      "n": "dick gernert",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Hoyt Wilhelm",
+      "n": "hoyt wilhelm",
+      "tier": "SEMI_STAR",
+      "existingId": 236159,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Kansas City Athletics",
+      "n": "kansas city athletics",
+      "tier": "COMMON",
+      "existingId": 312455,
+      "existingTier": null
+    },
+    {
+      "name": "Charlie Maxwell",
+      "n": "charlie maxwell",
+      "tier": "SEMI_STAR",
+      "existingId": 312210,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Willard Schmidt",
+      "n": "willard schmidt",
+      "tier": "COMMON",
+      "existingId": 313408,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy Hunter",
+      "n": "billy hunter",
+      "tier": "COMMON",
+      "existingId": 314407,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Lew Burdette",
+      "n": "lew burdette",
+      "tier": "SEMI_STAR",
+      "existingId": 285320,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Bob Skinner",
+      "n": "bob skinner",
+      "tier": "COMMON",
+      "existingId": 311890,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Roy Campanella",
+      "n": "roy campanella",
+      "tier": "UNLISTED_STAR",
+      "existingId": 194782,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Camilo Pascual",
+      "n": "camilo pascual",
+      "tier": "COMMON",
+      "existingId": 252059,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Rocky Colavito",
+      "n": "rocky colavito",
+      "tier": "UNLISTED_STAR",
+      "existingId": 285322,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Les Moss",
+      "n": "les moss",
+      "tier": "COMMON",
+      "existingId": 313245,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Philadelphia Phillies",
+      "n": "philadelphia phillies",
+      "tier": "COMMON",
+      "existingId": 40064,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Enos Slaughter",
+      "n": "enos slaughter",
+      "tier": "UNLISTED_STAR",
+      "existingId": 285198,
+      "existingTier": "UNLISTED_STAR"
+    },
+    {
+      "name": "Marv Grissom",
+      "n": "marv grissom",
+      "tier": "COMMON",
+      "existingId": 313331,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gene Stephens",
+      "n": "gene stephens",
+      "tier": "COMMON",
+      "existingId": 311970,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ray Jablonski",
+      "n": "ray jablonski",
+      "tier": "COMMON",
+      "existingId": 313341,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tom Acker",
+      "n": "tom acker",
+      "tier": "COMMON",
+      "existingId": 313247,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jackie Jensen",
+      "n": "jackie jensen",
+      "tier": "STAR_1",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Dixie Howell",
+      "n": "dixie howell",
+      "tier": "COMMON",
+      "existingId": 313323,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Alex Grammas",
+      "n": "alex grammas",
+      "tier": "COMMON",
+      "existingId": 312276,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Frank House",
+      "n": "frank house",
+      "tier": "COMMON",
+      "existingId": 313357,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Marv Blaylock",
+      "n": "marv blaylock",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Harry Simpson",
+      "n": "harry simpson",
+      "tier": "COMMON",
+      "existingId": 313368,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Preston Ward",
+      "n": "preston ward",
+      "tier": "COMMON",
+      "existingId": 313310,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jerry Staley",
+      "n": "jerry staley",
+      "tier": "COMMON",
+      "existingId": 313327,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Smoky Burgess",
+      "n": "smoky burgess",
+      "tier": "SEMI_STAR",
+      "existingId": 312129,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "George Susce",
+      "n": "george susce",
+      "tier": "COMMON",
+      "existingId": 313228,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "George Kell",
+      "n": "george kell",
+      "tier": "COMMON",
+      "existingId": 285312,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Solly Hemus",
+      "n": "solly hemus",
+      "tier": "COMMON",
+      "existingId": 313410,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Whitey Lockman",
+      "n": "whitey lockman",
+      "tier": "COMMON",
+      "existingId": 314355,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Art Fowler",
+      "n": "art fowler",
+      "tier": "COMMON",
+      "existingId": 312173,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dick Cole",
+      "n": "dick cole",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Tom Poholsky",
+      "n": "tom poholsky",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Joe Ginsberg",
+      "n": "joe ginsberg",
+      "tier": "COMMON",
+      "existingId": 313272,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Foster Castleman",
+      "n": "foster castleman",
+      "tier": "COMMON",
+      "existingId": 313324,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Eddie Robinson",
+      "n": "eddie robinson",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Tom Morgan",
+      "n": "tom morgan",
+      "tier": "COMMON",
+      "existingId": 312277,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hank Bauer",
+      "n": "hank bauer",
+      "tier": "SEMI_STAR",
+      "existingId": 312122,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Joe Lonnett",
+      "n": "joe lonnett",
+      "tier": "COMMON",
+      "existingId": 314399,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Charlie Neal",
+      "n": "charlie neal",
+      "tier": "SEMI_STAR",
+      "existingId": 312211,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "St. Louis Cardinals",
+      "n": "st louis cardinals",
+      "tier": "COMMON",
+      "existingId": 40068,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy Loes",
+      "n": "billy loes",
+      "tier": "COMMON",
+      "existingId": 313342,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Rip Repulski",
+      "n": "rip repulski",
+      "tier": "COMMON",
+      "existingId": 313287,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jose Valdivielso",
+      "n": "jose valdivielso",
+      "tier": "COMMON",
+      "existingId": 313193,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Turk Lown",
+      "n": "turk lown",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jim Finigan",
+      "n": "jim finigan",
+      "tier": "COMMON",
+      "existingId": 313254,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dave Pope",
+      "n": "dave pope",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Eddie Mathews",
+      "n": "eddie mathews",
+      "tier": "STAR_2",
+      "existingId": 91689,
+      "existingTier": "STAR_2"
+    },
+    {
+      "name": "Baltimore Orioles",
+      "n": "baltimore orioles",
+      "tier": "COMMON",
+      "existingId": 40030,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Carl Erskine",
+      "n": "carl erskine",
+      "tier": "COMMON",
+      "existingId": 311042,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gus Zernial",
+      "n": "gus zernial",
+      "tier": "COMMON",
+      "existingId": 313261,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ron Negray",
+      "n": "ron negray",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Charlie Silvera",
+      "n": "charlie silvera",
+      "tier": "COMMON",
+      "existingId": 314404,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ron Kline",
+      "n": "ron kline",
+      "tier": "COMMON",
+      "existingId": 275218,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Walt Dropo",
+      "n": "walt dropo",
+      "tier": "SEMI_STAR",
+      "existingId": 285315,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Steve Gromek",
+      "n": "steve gromek",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Eddie O'Brien",
+      "n": "eddie obrien",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Del Ennis",
+      "n": "del ennis",
+      "tier": "COMMON",
+      "existingId": 313418,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Chakales",
+      "n": "bob chakales",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bobby Thomson",
+      "n": "bobby thomson",
+      "tier": "COMMON",
+      "existingId": 285193,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "George Strickland",
+      "n": "george strickland",
+      "tier": "COMMON",
+      "existingId": 313425,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Turley",
+      "n": "bob turley",
+      "tier": "SEMI_STAR",
+      "existingId": 312311,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Harvey Haddix",
+      "n": "harvey haddix",
+      "tier": "SEMI_STAR",
+      "existingId": 263395,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Ken Kuhn",
+      "n": "ken kuhn",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Danny Kravitz",
+      "n": "danny kravitz",
+      "tier": "COMMON",
+      "existingId": 313314,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jack Collum",
+      "n": "jack collum",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bob Cerv",
+      "n": "bob cerv",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Washington Senators",
+      "n": "washington senators",
+      "tier": "COMMON",
+      "existingId": 242668,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Danny O'Connell",
+      "n": "danny oconnell",
+      "tier": "COMMON",
+      "existingId": 313238,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bobby Shantz",
+      "n": "bobby shantz",
+      "tier": "COMMON",
+      "existingId": 311433,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Davis",
+      "n": "jim davis",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Don Hoak",
+      "n": "don hoak",
+      "tier": "SEMI_STAR",
+      "existingId": 312207,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Cleveland Indians",
+      "n": "cleveland indians",
+      "tier": "COMMON",
+      "existingId": 40042,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Pyburn",
+      "n": "jim pyburn",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Johnny Podres",
+      "n": "johnny podres",
+      "tier": "SEMI_STAR",
+      "existingId": 263311,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Fred Hatfield",
+      "n": "fred hatfield",
+      "tier": "COMMON",
+      "existingId": 313350,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Thurman",
+      "n": "bob thurman",
+      "tier": "COMMON",
+      "existingId": 313280,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Alex Kellner",
+      "n": "alex kellner",
+      "tier": "COMMON",
+      "existingId": 313292,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gail Harris",
+      "n": "gail harris",
+      "tier": "COMMON",
+      "existingId": 313359,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jack Dittmer",
+      "n": "jack dittmer",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Wes Covington",
+      "n": "wes covington",
+      "tier": "COMMON",
+      "existingId": 312107,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Zimmer",
+      "n": "don zimmer",
+      "tier": "COMMON",
+      "existingId": 151598,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ned Garver",
+      "n": "ned garver",
+      "tier": "COMMON",
+      "existingId": 313372,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bobby Richardson",
+      "n": "bobby richardson",
+      "tier": "COMMON",
+      "existingId": 310773,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Sam Jones",
+      "n": "sam jones",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Ted Lepcio",
+      "n": "ted lepcio",
+      "tier": "COMMON",
+      "existingId": 313282,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Bolger",
+      "n": "jim bolger",
+      "tier": "COMMON",
+      "existingId": 313412,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Andy Carey",
+      "n": "andy carey",
+      "tier": "COMMON",
+      "existingId": 313352,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Windy McCall",
+      "n": "windy mccall",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Billy Klaus",
+      "n": "billy klaus",
+      "tier": "COMMON",
+      "existingId": 312299,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ted Abernathy",
+      "n": "ted abernathy",
+      "tier": "COMMON",
+      "existingId": 218048,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Rocky Bridges",
+      "n": "rocky bridges",
+      "tier": "COMMON",
+      "existingId": 313379,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Joe Collins",
+      "n": "joe collins",
+      "tier": "COMMON",
+      "existingId": 311567,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Johnny Klippstein",
+      "n": "johnny klippstein",
+      "tier": "COMMON",
+      "existingId": 312040,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jack Crimian",
+      "n": "jack crimian",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Irv Noren",
+      "n": "irv noren",
+      "tier": "COMMON",
+      "existingId": 314372,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Chuck Harmon",
+      "n": "chuck harmon",
+      "tier": "COMMON",
+      "existingId": 313275,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Mike Garcia",
+      "n": "mike garcia",
+      "tier": "COMMON",
+      "existingId": 313413,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Sammy Esposito",
+      "n": "sammy esposito",
+      "tier": "COMMON",
+      "existingId": 312245,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Sandy Koufax",
+      "n": "sandy koufax",
+      "tier": "STAR_2",
+      "existingId": 165678,
+      "existingTier": "STAR_2"
+    },
+    {
+      "name": "Billy Goodman",
+      "n": "billy goodman",
+      "tier": "COMMON",
+      "existingId": 313403,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Joe Cunningham",
+      "n": "joe cunningham",
+      "tier": "COMMON",
+      "existingId": 312025,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Chico Fernandez",
+      "n": "chico fernandez",
+      "tier": "COMMON",
+      "existingId": 312257,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Darrell Johnson",
+      "n": "darrell johnson",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jack D. Phillips",
+      "n": "jack d phillips",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Dick Hall",
+      "n": "dick hall",
+      "tier": "COMMON",
+      "existingId": 242623,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Busby",
+      "n": "jim busby",
+      "tier": "COMMON",
+      "existingId": 314242,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Max Surkont",
+      "n": "max surkont",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Al Pilarcik",
+      "n": "al pilarcik",
+      "tier": "COMMON",
+      "existingId": 313387,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tony Kubek",
+      "n": "tony kubek",
+      "tier": "SEMI_STAR",
+      "existingId": 311674,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Mel Parnell",
+      "n": "mel parnell",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Ed Bouchee",
+      "n": "ed bouchee",
+      "tier": "COMMON",
+      "existingId": 313547,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Lou Berberet",
+      "n": "lou berberet",
+      "tier": "COMMON",
+      "existingId": 313336,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy O'Dell",
+      "n": "billy odell",
+      "tier": "COMMON",
+      "existingId": 311874,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "New York Giants",
+      "n": "new york giants",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Mickey McDermott",
+      "n": "mickey mcdermott",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Gino Cimoli",
+      "n": "gino cimoli",
+      "tier": "COMMON",
+      "existingId": 311977,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Neil Chrisley",
+      "n": "neil chrisley",
+      "tier": "COMMON",
+      "existingId": 313363,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Red Murff",
+      "n": "red murff",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Cincinnati Redlegs",
+      "n": "cincinnati redlegs",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Wes Westrum",
+      "n": "wes westrum",
+      "tier": "COMMON",
+      "existingId": 312109,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Brooklyn Dodgers",
+      "n": "brooklyn dodgers",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Frank Bolling",
+      "n": "frank bolling",
+      "tier": "COMMON",
+      "existingId": 311960,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Pedro Ramos",
+      "n": "pedro ramos",
+      "tier": "COMMON",
+      "existingId": 312072,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Pendleton",
+      "n": "jim pendleton",
+      "tier": "COMMON",
+      "existingId": 313263,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Brooks Robinson",
+      "n": "brooks robinson",
+      "tier": "STAR_1",
+      "existingId": 48058,
+      "existingTier": "STAR_1"
+    },
+    {
+      "name": "Chicago White Sox",
+      "n": "chicago white sox",
+      "tier": "COMMON",
+      "existingId": 40038,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Wilson",
+      "n": "jim wilson",
+      "tier": "COMMON",
+      "existingId": 313240,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ray Katt",
+      "n": "ray katt",
+      "tier": "COMMON",
+      "existingId": 313373,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Bowman",
+      "n": "bob bowman",
+      "tier": "COMMON",
+      "existingId": 313325,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ernie Johnson",
+      "n": "ernie johnson",
+      "tier": "COMMON",
+      "existingId": 313416,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jerry Schoonmaker",
+      "n": "jerry schoonmaker",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Granny Hamner",
+      "n": "granny hamner",
+      "tier": "COMMON",
+      "existingId": 313383,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Haywood Sullivan",
+      "n": "haywood sullivan",
+      "tier": "COMMON",
+      "existingId": 312270,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Rene Valdes",
+      "n": "rene valdes",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jim Bunning",
+      "n": "jim bunning",
+      "tier": "COMMON",
+      "existingId": 242780,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Speake",
+      "n": "bob speake",
+      "tier": "COMMON",
+      "existingId": 313319,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bill Wight",
+      "n": "bill wight",
+      "tier": "COMMON",
+      "existingId": 313396,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Gross",
+      "n": "don gross",
+      "tier": "COMMON",
+      "existingId": 313236,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Gene Mauch",
+      "n": "gene mauch",
+      "tier": "COMMON",
+      "existingId": 235722,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Taylor Phillips",
+      "n": "taylor phillips",
+      "tier": "COMMON",
+      "existingId": 313241,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Paul LaPalme",
+      "n": "paul lapalme",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Paul Smith",
+      "n": "paul smith",
+      "tier": "COMMON",
+      "existingId": 313382,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dick Littlefield",
+      "n": "dick littlefield",
+      "tier": "COMMON",
+      "existingId": 313394,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Hal Naragon",
+      "n": "hal naragon",
+      "tier": "COMMON",
+      "existingId": 313285,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Hearn",
+      "n": "jim hearn",
+      "tier": "COMMON",
+      "existingId": 313369,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Nelson King",
+      "n": "nelson king",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Eddie Miksis",
+      "n": "eddie miksis",
+      "tier": "COMMON",
+      "existingId": 313260,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dave Hillman",
+      "n": "dave hillman",
+      "tier": "COMMON",
+      "existingId": 313278,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ellis Kinder",
+      "n": "ellis kinder",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Cal Neeman",
+      "n": "cal neeman",
+      "tier": "COMMON",
+      "existingId": 313424,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Rip Coleman",
+      "n": "rip coleman",
+      "tier": "COMMON",
+      "existingId": 313546,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Frank Malzone",
+      "n": "frank malzone",
+      "tier": "SEMI_STAR",
+      "existingId": 312120,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Faye Throneberry",
+      "n": "faye throneberry",
+      "tier": "COMMON",
+      "existingId": 313224,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Earl Torgeson",
+      "n": "earl torgeson",
+      "tier": "COMMON",
+      "existingId": 313253,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jerry Lynch",
+      "n": "jerry lynch",
+      "tier": "COMMON",
+      "existingId": 312008,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Tom Cheney",
+      "n": "tom cheney",
+      "tier": "COMMON",
+      "existingId": 313180,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Johnny Groth",
+      "n": "johnny groth",
+      "tier": "COMMON",
+      "existingId": 313386,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Curt Barclay",
+      "n": "curt barclay",
+      "tier": "COMMON",
+      "existingId": 313286,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Roman Mejias",
+      "n": "roman mejias",
+      "tier": "COMMON",
+      "existingId": 312151,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Eddie Kasko",
+      "n": "eddie kasko",
+      "tier": "COMMON",
+      "existingId": 235664,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Cal McLish",
+      "n": "cal mclish",
+      "tier": "COMMON",
+      "existingId": 312175,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ozzie Virgil Sr",
+      "n": "ozzie virgil sr",
+      "tier": "COMMON",
+      "existingId": 312067,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ken Lehman",
+      "n": "ken lehman",
+      "tier": "COMMON",
+      "existingId": 313252,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ed Fitz Gerald",
+      "n": "ed fitz gerald",
+      "tier": "COMMON",
+      "existingId": 313397,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Purkey",
+      "n": "bob purkey",
+      "tier": "COMMON",
+      "existingId": 311885,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Milt Graff",
+      "n": "milt graff",
+      "tier": "COMMON",
+      "existingId": 313414,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Warren Hacker",
+      "n": "warren hacker",
+      "tier": "COMMON",
+      "existingId": 313390,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Lennon",
+      "n": "bob lennon",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Norm Zauchin",
+      "n": "norm zauchin",
+      "tier": "COMMON",
+      "existingId": 313322,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Pete Whisenant",
+      "n": "pete whisenant",
+      "tier": "COMMON",
+      "existingId": 313300,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Cardwell",
+      "n": "don cardwell",
+      "tier": "COMMON",
+      "existingId": 251888,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Landis",
+      "n": "jim landis",
+      "tier": "COMMON",
+      "existingId": 312016,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Elston",
+      "n": "don elston",
+      "tier": "COMMON",
+      "existingId": 311935,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Andre Rodgers",
+      "n": "andre rodgers",
+      "tier": "COMMON",
+      "existingId": 311845,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Elmer Singleton",
+      "n": "elmer singleton",
+      "tier": "COMMON",
+      "existingId": 313494,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Don Lee",
+      "n": "don lee",
+      "tier": "COMMON",
+      "existingId": 311939,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Walker Cooper",
+      "n": "walker cooper",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Dean Stone",
+      "n": "dean stone",
+      "tier": "COMMON",
+      "existingId": 312254,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Jim Brideweser",
+      "n": "jim brideweser",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Juan Pizarro",
+      "n": "juan pizarro",
+      "tier": "COMMON",
+      "existingId": 235487,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bobby Gene Smith",
+      "n": "bobby gene smith",
+      "tier": "COMMON",
+      "existingId": 313329,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Art Houtteman",
+      "n": "art houtteman",
+      "tier": "SEMI_STAR",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Lyle Luttrell",
+      "n": "lyle luttrell",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Jack Sanford",
+      "n": "jack sanford",
+      "tier": "COMMON",
+      "existingId": 311998,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Pete Daley",
+      "n": "pete daley",
+      "tier": "COMMON",
+      "existingId": 313269,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dave Jolly",
+      "n": "dave jolly",
+      "tier": "COMMON",
+      "existingId": 313232,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Reno Bertoia",
+      "n": "reno bertoia",
+      "tier": "COMMON",
+      "existingId": 313398,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Ralph Terry",
+      "n": "ralph terry",
+      "tier": "SEMI_STAR",
+      "existingId": 312127,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Chuck Tanner",
+      "n": "chuck tanner",
+      "tier": "COMMON",
+      "existingId": 235555,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Raul Sanchez",
+      "n": "raul sanchez",
+      "tier": "COMMON",
+      "existingId": 313202,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Luis Arroyo",
+      "n": "luis arroyo",
+      "tier": "COMMON",
+      "existingId": 312305,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bubba Phillips",
+      "n": "bubba phillips",
+      "tier": "COMMON",
+      "existingId": 311894,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Casey Wise",
+      "n": "casey wise",
+      "tier": "COMMON",
+      "existingId": 313392,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Roy Smalley",
+      "n": "roy smalley",
+      "tier": "COMMON",
+      "existingId": 2774,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Al Cicotte",
+      "n": "al cicotte",
+      "tier": "COMMON",
+      "existingId": 313337,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Billy Consolo",
+      "n": "billy consolo",
+      "tier": "COMMON",
+      "existingId": 313248,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Carl Furillo / Gil Hodges / Roy Campanella / Duke Snider",
+      "n": "carl furillo gil hodges roy campanella duke snider",
+      "tier": "STAR_2",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Earl Battey",
+      "n": "earl battey",
+      "tier": "SEMI_STAR",
+      "existingId": 312117,
+      "existingTier": "SEMI_STAR"
+    },
+    {
+      "name": "Jim Pisoni",
+      "n": "jim pisoni",
+      "tier": "COMMON",
+      "existingId": 313522,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Dick Hyde",
+      "n": "dick hyde",
+      "tier": "COMMON",
+      "existingId": 313243,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Harry Anderson",
+      "n": "harry anderson",
+      "tier": "COMMON",
+      "existingId": 313237,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Duke Maas",
+      "n": "duke maas",
+      "tier": "COMMON",
+      "existingId": 313401,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Bob Hale",
+      "n": "bob hale",
+      "tier": "COMMON",
+      "existingId": 313504,
+      "existingTier": "COMMON"
+    },
+    {
+      "name": "Yogi Berra / Mickey Mantle",
+      "n": "yogi berra mickey mantle",
+      "tier": "STAR_3",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Checklist 1-176",
+      "n": "checklist 1 176",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Checklist 89-264",
+      "n": "checklist 89 264",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Checklist 177-352",
+      "n": "checklist 177 352",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Checklist 265-407",
+      "n": "checklist 265 407",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bazooka Contest May 4",
+      "n": "bazooka contest may 4",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bazooka Contest May 25",
+      "n": "bazooka contest may 25",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bazooka Contest June 22",
+      "n": "bazooka contest june 22",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Bazooka Contest July 19",
+      "n": "bazooka contest july 19",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    },
+    {
+      "name": "Lucky Penny Charm and Key Chain Offer",
+      "n": "lucky penny charm and key chain offer",
+      "tier": "COMMON",
+      "existingId": null,
+      "existingTier": null
+    }
+  ],
+  "notes": [
+    "408 numbered records for 407 designs, with #176a error and #176b correction per TCDB; 8 checklist backs, 4 contest dates, 1 Lucky Penny = 421 PSA master scope. No speculative corrected versions of UER cards.",
+    "Series 4 scarcity reflected through 1.5x ordinary card pricing, 1.15x for documented DP in that series; S5 short prints 1.25x. Uniform base collation is VCS approximation, not historical published odds. Keep unified base.",
+    "Insert odds estimates only: checklists and contests 1:48 each, Lucky Penny 1:120, rough scarcity-informed VCS model not published rates. Penny packs 1 card/120 packs per box; nickel 6/24 modeled.",
+    "Salesman samples are non-pack retailer promos; verified existence but inconsistent panel checklist and back variations, omitted rather than create incomplete collectible family. Topps Vault file copies are later archival sales, excluded. Contest-back oddities not confidently distinguished from samples, omitted. No VCS-only extras in this draft.",
+    "Tier defaults are exact verified 1969 Topps and Deckle reference vectors, then vintage market exceptions; player tier profile matches preserve existing assignments. Images pending, no substitutes. Keyman numbered checklist cross-checked with Hero Habit team list and T206 data; TCDB errors verified, full TCDB rookie list unavailable so use independent catalog RC labels (74).",
+    "Name disambiguation: Frank Thomas (1950s) and Bob Miller (Robert J.) are separate from existing same-name modern/other player profiles. Known aliases matched to prior VCS canonical names. Existing non-null tiers protected; missing tiers estimated."
+  ]
+}
