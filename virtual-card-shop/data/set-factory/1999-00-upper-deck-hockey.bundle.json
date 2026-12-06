@@ -1,0 +1,840 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/5532/1999-00-Upper-Deck",
+    "secondary": "https://mycardbatch.com/checklists/upper-deck-1999-hockey",
+    "seriesOne": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+    "seriesTwo": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+    "rookiesUrl": "https://www.tcdb.com/Rookies.cfm/sid/5532/1999-00-Upper-Deck",
+    "insertsUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+    "box": "https://www.steelcitycollectibles.com/i/1999-00-upper-deck-series-1-hockey-hobby-box",
+    "seriesOneJerseys": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+    "bonus": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive"
+  },
+  "decisions": {
+    "identity": "Flagship only: 335 numbered base cards, S1 1–170 and S2 171–335. 10 cards/24 packs. Exclude MVP, Gold Reserve, SP Authentic, Century Legends, Retro and separate Gretzky Hockey product. Separate associated Gretzky Exclusive bonus-pack product with 4 cards/pack, one pack per box, no bonus cards in regular pack pool.",
+    "checklists": "Base 335 rows transcribed from MyCardBatch, count and subsets corroborated by TCDB/Beckett, named checklist crosscheck against accessible Checklistcenter S1/S2 sections, all 30 RCs independently verified TCDB. Complete Exclusives /100 and 1/1 mirror base. Ten numbered insert families and both Quantum parallels each. Regular insert checklist subjects corroborated by Checklistcenter and MyCardBatch, TCDB for Gretzky Profiles and PowerDeck. New Ice Age N12 team differs on secondary catalog regular (Calgary) vs Quantum (Anaheim); retained as catalogued, scan pending. Jersey S1 all 28 TCDB rows partitioned 23 regular/variant + 4 verified signed /25 + WG2 /99; PRS and WGS2 MEM-only entries lack confirmed autograph or rarity, not falsely tagged. S2 all 21 (17 regular incl SY-C, four signed /25) crosschecked Checklistcenter; hyphens from MyCardBatch. S1 patch source conflict (21 vs 17; 1:7500 TCDB and Steel City vs 1:2500 Checklistcenter); preserve broader TCDB/MyCardBatch 21. 10 S1 1/1 and 9 S2 1/1. Howe stick and signed /25 confirmed in TCDB notes and Beckett, same card number in distinct sets. PowerDeck uses actual 9 TCDB cards, not 20 in Checklistcenter. Arena giveaway 56 included; separate cross-brand arena header excluded from playable pool as non-team shared promotion. /40 Gretzky Game Jersey Autographs excluded: TCDB explicitly assigns Century Legends, MVP and Retro only, even though retailer advertises YOTGO /40. Complete independent second-source row comparison and full channel evidence still pending; no claim of exhaustive verification.",
+    "odds": "Hobby-based VCS, 50/50 series share. All regular series-specific rates doubled; Game Jerseys 1:287 hobby vs retail 1:2500 recorded separately; jersey S1 and S2 distinct checklists. Series/channel rates with no confirmed separate channel left unspecified, not inferred hobby/retail distinction. Numbered sets use illustrative 1,000,000 total hobby packs; true production unknown. Sixth Sense Quantum retail-only (TCDB) retained as VCS-only rate using hypothetical 500,000 S2 retail packs and 50% series normalization, not physical hobby odds. PowerDeck range probabilities combined, flat availability within set; base SP frequency not enforced. Nonpack giveaway virtual. No bonus contents in this regular product. Independent draw engine does not enforce serial limits. Expected insert hits per regular pack 0.59849.",
+    "pricing": "Seed six initial tier defaults using owner-verified history. Individual book values, player tiers and rookie exceptions pending owner pricing review."
+  },
+  "product": {
+    "id": "1999_00_Upper_Deck_Hockey",
+    "year": 1999,
+    "brand": "Upper Deck",
+    "sport": "Hockey",
+    "cardsPerPack": 10,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE_SOURCE_CONFLICTS_PENDING_SCAN",
+    "rookieData": "VERIFIED_TCDB_30",
+    "checklists": "FULL_BASE_TRANSCRIBED_CORE_SCOPE_VERIFIED_SECOND_SOURCE_ROW_AUDIT_PARTIAL",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1999-00-upper-deck-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1999_00_Upper_Deck_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 335,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5532/1999-00-Upper-Deck"
+    },
+    {
+      "key": "UD_Exclusives",
+      "id": "1999_00_Upper_Deck_Hockey_UD_Exclusives",
+      "name": "UD Exclusives",
+      "kind": "PARALLEL",
+      "expectedCards": 335,
+      "oddsPerPack": 30,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49382/1999-00-Upper-Deck---UD-Exclusives",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49382/1999-00-Upper-Deck---UD-Exclusives",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Complete 335-card parallel /100; no exact insertion rate verified.",
+        "estimateMethod": "Illustrative combined 1,000,000 regular hobby packs (500,000 each series) / 33500 copies; channel eligibility not fully confirmed."
+      }
+    },
+    {
+      "key": "UD_Exclusives_1_of_1",
+      "id": "1999_00_Upper_Deck_Hockey_UD_Exclusives_1_of_1",
+      "name": "UD Exclusives 1/1",
+      "kind": "PARALLEL",
+      "expectedCards": 335,
+      "oddsPerPack": 2985,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49383/1999-00-Upper-Deck---UD-Exclusives-SN1",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49383/1999-00-Upper-Deck---UD-Exclusives-SN1",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Complete 335-card parallel /1; no exact insertion rate verified.",
+        "estimateMethod": "Illustrative combined 1,000,000 regular hobby packs (500,000 each series) / 335 copies; channel eligibility not fully confirmed."
+      }
+    },
+    {
+      "key": "Crunch_Time",
+      "id": "1999_00_Upper_Deck_Hockey_Crunch_Time",
+      "name": "Crunch Time",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 1 1:4; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:8."
+      }
+    },
+    {
+      "key": "Crunch_Time_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Crunch_Time_Quantum_Silver",
+      "name": "Crunch Time Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 333,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "30 subjects /100; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 3000 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Crunch_Time_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Crunch_Time_Quantum_Gold",
+      "name": "Crunch Time Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33333,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "30 subjects /1; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 30 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers",
+      "id": "1999_00_Upper_Deck_Hockey_Fantastic_Finishers",
+      "name": "Fantastic Finishers",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 22,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 1 1:11; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:22."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Fantastic_Finishers_Quantum_Silver",
+      "name": "Fantastic Finishers Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /100; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1500 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Fantastic_Finishers_Quantum_Gold",
+      "name": "Fantastic Finishers Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 66667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /1; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 15 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Marquee_Attractions",
+      "id": "1999_00_Upper_Deck_Hockey_Marquee_Attractions",
+      "name": "Marquee Attractions",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 22,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 1 1:11; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:22."
+      }
+    },
+    {
+      "key": "Marquee_Attractions_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Marquee_Attractions_Quantum_Silver",
+      "name": "Marquee Attractions Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /100; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1500 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Marquee_Attractions_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Marquee_Attractions_Quantum_Gold",
+      "name": "Marquee Attractions Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 66667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /1; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 15 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Gretzky_Profiles",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Profiles",
+      "name": "Gretzky Profiles",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 46,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 1 1:23; hobby only.",
+        "estimateMethod": "50/50 series weighting -> 1:46."
+      }
+    },
+    {
+      "key": "Gretzky_Profiles_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Profiles_Quantum_Silver",
+      "name": "Gretzky Profiles Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 1000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 subjects /100; Series 1 hobby-only per TCDB.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1000 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Gretzky_Profiles_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Profiles_Quantum_Gold",
+      "name": "Gretzky Profiles Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 100000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 subjects /1; Series 1 hobby-only per TCDB.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 10 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "New_Ice_Age",
+      "id": "1999_00_Upper_Deck_Hockey_New_Ice_Age",
+      "name": "New Ice Age",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 46,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-1/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 1 1:23; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:46."
+      }
+    },
+    {
+      "key": "New_Ice_Age_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_New_Ice_Age_Quantum_Silver",
+      "name": "New Ice Age Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 500,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "20 subjects /100; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 2000 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "New_Ice_Age_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_New_Ice_Age_Quantum_Gold",
+      "name": "New Ice Age Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 50000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "20 subjects /1; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 20 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "All_Star_Class",
+      "id": "1999_00_Upper_Deck_Hockey_All_Star_Class",
+      "name": "All-Star Class",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 46,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 2 1:23; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:46."
+      }
+    },
+    {
+      "key": "All_Star_Class_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_All_Star_Class_Quantum_Silver",
+      "name": "All-Star Class Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 500,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "20 subjects /100; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 2000 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "All_Star_Class_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_All_Star_Class_Quantum_Gold",
+      "name": "All-Star Class Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 50000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "20 subjects /1; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 20 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Headed_for_the_Hall",
+      "id": "1999_00_Upper_Deck_Hockey_Headed_for_the_Hall",
+      "name": "Headed for the Hall",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 46,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 2 1:23; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:46."
+      }
+    },
+    {
+      "key": "Headed_for_the_Hall_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Headed_for_the_Hall_Quantum_Silver",
+      "name": "Headed for the Hall Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /100; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1500 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Headed_for_the_Hall_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Headed_for_the_Hall_Quantum_Gold",
+      "name": "Headed for the Hall Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 66667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /1; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 15 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Ice_Gallery",
+      "id": "1999_00_Upper_Deck_Hockey_Ice_Gallery",
+      "name": "Ice Gallery",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 144,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 2 1:72; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:144."
+      }
+    },
+    {
+      "key": "Ice_Gallery_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Ice_Gallery_Quantum_Silver",
+      "name": "Ice Gallery Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 1000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 subjects /100; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1000 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Ice_Gallery_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Ice_Gallery_Quantum_Gold",
+      "name": "Ice Gallery Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 100000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 subjects /1; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 10 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "NHL_Scrapbook",
+      "id": "1999_00_Upper_Deck_Hockey_NHL_Scrapbook",
+      "name": "NHL Scrapbook",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 22,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 2 1:11; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:22."
+      }
+    },
+    {
+      "key": "NHL_Scrapbook_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_NHL_Scrapbook_Quantum_Silver",
+      "name": "NHL Scrapbook Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /100; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1500 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "NHL_Scrapbook_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_NHL_Scrapbook_Quantum_Gold",
+      "name": "NHL Scrapbook Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 15,
+      "oddsPerPack": 66667,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "15 subjects /1; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 15 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Sixth_Sense",
+      "id": "1999_00_Upper_Deck_Hockey_Sixth_Sense",
+      "name": "Sixth Sense",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 10,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 2 1:5; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:10."
+      }
+    },
+    {
+      "key": "Sixth_Sense_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Sixth_Sense_Quantum_Silver",
+      "name": "Sixth Sense Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 500,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "20 subjects /100; Series 2 retail-only per TCDB.",
+        "estimateMethod": "For virtual access in a hobby-based product only: assume 500,000 Series Two retail packs, normalize to 50% series share, yielding 1:500. Not a physical hobby rate.",
+        "originalDistribution": "Retail-only regular pack parallel, not hobby-issued. Included as virtual chase in VCS."
+      }
+    },
+    {
+      "key": "Sixth_Sense_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Sixth_Sense_Quantum_Gold",
+      "name": "Sixth Sense Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 50000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "20 subjects /1; Series 2 retail-only per TCDB.",
+        "estimateMethod": "For virtual access in a hobby-based product only: assume 500,000 Series Two retail packs, normalize to 50% series share, yielding 1:50000. Not a physical hobby rate.",
+        "originalDistribution": "Retail-only regular pack parallel, not hobby-issued. Included as virtual chase in VCS."
+      }
+    },
+    {
+      "key": "Ultimate_Defense",
+      "id": "1999_00_Upper_Deck_Hockey_Ultimate_Defense",
+      "name": "Ultimate Defense",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 18,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Published Series 2 1:9; separate channel rate not confirmed.",
+        "estimateMethod": "50/50 series weighting -> 1:18."
+      }
+    },
+    {
+      "key": "Ultimate_Defense_Quantum_Silver",
+      "id": "1999_00_Upper_Deck_Hockey_Ultimate_Defense_Quantum_Silver",
+      "name": "Ultimate Defense Quantum Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 1000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 subjects /100; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 1000 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Ultimate_Defense_Quantum_Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Ultimate_Defense_Quantum_Gold",
+      "name": "Ultimate Defense Quantum Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 100000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 subjects /1; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 combined hobby packs / 10 copies; not a confirmed print volume."
+      }
+    },
+    {
+      "key": "Game_Jerseys_S1",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jerseys_S1",
+      "name": "Game Jerseys (Series One)",
+      "kind": "INSERT",
+      "expectedCards": 23,
+      "oddsPerPack": 574,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "1:287 Series One packs (hobby box listing); 1:2500 retail rate also listed. TCDB lists 28 including four confirmed autographs and /99 combo.",
+        "estimateMethod": "50% Series One hobby -> 1:574. Remaining PRS and WGS2 listed as MEM without confirmed autograph/print run, preserved and flagged."
+      }
+    },
+    {
+      "key": "Game_Jerseys_S1_Combo",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jerseys_S1_Combo",
+      "name": "Game Jerseys (Series One) Dual Swatch",
+      "kind": "PARALLEL",
+      "expectedCards": 1,
+      "oddsPerPack": 10101,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "WG2 numbered /99; TCDB confirms dual swatch.",
+        "estimateMethod": "1,000,000 modeled regular packs / 99 copies."
+      }
+    },
+    {
+      "key": "Game_Jerseys_S1_Autographed",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jerseys_S1_Autographed",
+      "name": "Game Jerseys (Series One) Autographed",
+      "kind": "PARALLEL",
+      "expectedCards": 4,
+      "oddsPerPack": 10000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10448/1999-00-Upper-Deck---Game-Jerseys-(Series-One)",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "BHS, RBS, SY-S, WGS1 confirmed /25 by TCDB and Checklistcenter.",
+        "estimateMethod": "1,000,000 modeled regular packs / 100 copies."
+      }
+    },
+    {
+      "key": "Game_Jerseys_S2",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jerseys_S2",
+      "name": "Game Jerseys (Series Two)",
+      "kind": "INSERT",
+      "expectedCards": 17,
+      "oddsPerPack": 574,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49390/1999-00-Upper-Deck---Game-Jerseys-(Series-Two)",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49390/1999-00-Upper-Deck---Game-Jerseys-(Series-Two)",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "1:287 Series Two hobby; 1:2500 Series Two retail per TCDB. Checklistcenter confirms 17 regular subjects.",
+        "estimateMethod": "50% Series Two hobby -> 1:574."
+      }
+    },
+    {
+      "key": "Game_Jerseys_S2_Autographed",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jerseys_S2_Autographed",
+      "name": "Game Jerseys (Series Two) Autographed",
+      "kind": "PARALLEL",
+      "expectedCards": 4,
+      "oddsPerPack": 10000,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "Four signed jersey cards /25, Checklistcenter Series Two; identifiers per MyCardBatch.",
+        "estimateMethod": "1,000,000 modeled regular packs / 100 copies."
+      }
+    },
+    {
+      "key": "Game_Jersey_Patches_S1",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jersey_Patches_S1",
+      "name": "Game Jersey Patches (Series One)",
+      "kind": "INSERT",
+      "expectedCards": 21,
+      "oddsPerPack": 15000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49386/1999-00-Upper-Deck-Game-Jersey-Patches-Series-One",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49386/1999-00-Upper-Deck-Game-Jersey-Patches-Series-One",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "TCDB 1:7500 Series 1 packs; Steel City agrees, Checklistcenter conflicts at 1:2500 and lists 17 rather than 21.",
+        "estimateMethod": "50% series mix -> 1:15000; channel not independently specified for all issues."
+      }
+    },
+    {
+      "key": "Game_Jersey_Patches_S2",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jersey_Patches_S2",
+      "name": "Game Jersey Patches (Series Two)",
+      "kind": "INSERT",
+      "expectedCards": 14,
+      "oddsPerPack": 15000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49388/1999-00-Upper-Deck---Game-Jersey-Patches-(Series-Two)",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49388/1999-00-Upper-Deck---Game-Jersey-Patches-(Series-Two)",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "TCDB 1:7500 Series 2 packs; Checklistcenter agrees.",
+        "estimateMethod": "50% series mix -> 1:15000; channel not independently specified for all issues."
+      }
+    },
+    {
+      "key": "Game_Jersey_Patches_1_of_1_S1",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jersey_Patches_1_of_1_S1",
+      "name": "Game Jersey Patches 1/1 (Series One)",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 100000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "10 catalogued patch cards 1/1; Series 1.",
+        "estimateMethod": "Illustrative 1,000,000 regular packs divided by number of 1/1s."
+      }
+    },
+    {
+      "key": "Game_Jersey_Patches_1_of_1_S2",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Jersey_Patches_1_of_1_S2",
+      "name": "Game Jersey Patches 1/1 (Series Two)",
+      "kind": "PARALLEL",
+      "expectedCards": 9,
+      "oddsPerPack": 111111,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "9 catalogued patch cards 1/1; Series 2.",
+        "estimateMethod": "Illustrative 1,000,000 regular packs divided by number of 1/1s."
+      }
+    },
+    {
+      "key": "Game_Pads",
+      "id": "1999_00_Upper_Deck_Hockey_Game_Pads",
+      "name": "Game Pads",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 10000,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-ud-series-2/",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "1:5000 Series Two packs, TCDB and Checklistcenter.",
+        "estimateMethod": "50% Series Two mix -> 1:10000."
+      }
+    },
+    {
+      "key": "Howe_500_Goal_Club",
+      "id": "1999_00_Upper_Deck_Hockey_Howe_500_Goal_Club",
+      "name": "A Piece of History 500 Goal Club: Gordie Howe",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 5978,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/49376",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/49376",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "TCDB and Beckett document Gordie Howe stick 1:2989 Series Two packs.",
+        "estimateMethod": "50% Series Two mix -> 1:5978."
+      }
+    },
+    {
+      "key": "Howe_500_Goal_Club_Autographed",
+      "id": "1999_00_Upper_Deck_Hockey_Howe_500_Goal_Club_Autographed",
+      "name": "A Piece of History 500 Goal Club: Gordie Howe Autographed",
+      "kind": "PARALLEL",
+      "expectedCards": 1,
+      "oddsPerPack": 40000,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/49376",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/49376",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "TCDB and Beckett confirm signed /25 (Checklistcenter states 1/1, conflicting).",
+        "estimateMethod": "Illustrative 1,000,000 packs / 25."
+      }
+    },
+    {
+      "key": "PowerDeck",
+      "id": "1999_00_Upper_Deck_Hockey_PowerDeck",
+      "name": "PowerDeck",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 43,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10449/1999-00-Upper-Deck---PowerDeck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10449/1999-00-Upper-Deck---PowerDeck",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "PD1–7 1:23 and PD8–9 1:288 Series One hobby; TCDB and Steel City agree.",
+        "estimateMethod": "0.5*(1/23+1/288) -> 1:42.60 rounded 43. Complete checklist retained; individual rare Gretzky disc frequencies flattened."
+      }
+    },
+    {
+      "key": "Arena_Giveaways",
+      "id": "1999_00_Upper_Deck_Hockey_Arena_Giveaways",
+      "name": "Arena Giveaways: Upper Deck Tomorrow's Stars",
+      "kind": "INSERT",
+      "expectedCards": 56,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5532/1999-00-UpperDeck-HeadedfortheHall",
+        "packFormat": "10 cards per regular hobby pack; 24 packs/box; equal series mix; Gretzky bonus excluded",
+        "evidence": "TCDB identifies two UD cards per team's 6-card stadium giveaway; 56 numbered subjects transcribed from MyCardBatch.",
+        "estimateMethod": "Arbitrary 1:120 (one per five modeled boxes); not a pack issue.",
+        "originalDistribution": "Arena giveaway at NHL games, not pack-inserted."
+      }
+    }
+  ]
+}
