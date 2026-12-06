@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+    "distribution": "https://www.steelcitycollectibles.com/i/1999-00-upper-deck-series-1-hockey-hobby-box"
+  },
+  "decisions": {
+    "identity": "Associated but standalone VCS product for 1999-00 Upper Deck flagship's Gretzky Exclusive 4-card bonus pack. One physical bonus pack per qualifying hobby box documented; S1 box listing explicit, S2 independent packaging confirmation pending. Shared promotion across qualifying Upper Deck products; no regular pack pool inclusion. VCS models as standalone manually opened 4-card pack, 1 pack/box; no automatic box bonus linkage.",
+    "checklists": "99 numbered subjects transcribed from TCDB; all 99 Gold and Platinum subjects mirror base, parallel counts verified. Four actual signed Gretzky variants with printed numbers or unique NNO identifiers. TCDB Brantford source label retained for #1–2 as location rather than invented club. Subset codes preserved as catalogued. Complete independent second-source row audit pending.",
+    "odds": "No reliable published per-bonus-pack parallel/autograph odds located. 100000 shared bonus packs is purely illustrative; FLAGSHIP regular hobby production scenario is separate. Rates apply only to four-card bonus product. Flat autograph selection does not replicate unequal print runs or enforce 1/1 supply caps.",
+    "pricing": "Seed initial defaults only, owner approval and individual values pending."
+  },
+  "product": {
+    "id": "1999_00_Upper_Deck_Hockey_Gretzky_Exclusive_Bonus",
+    "year": 1999,
+    "brand": "Upper Deck Gretzky Exclusive Bonus Pack",
+    "sport": "Hockey",
+    "cardsPerPack": 4,
+    "packsPerBox": 1,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE_SOURCE_LABEL_BRANTFORD",
+    "checklists": "TCDB_TRANSCRIBED_SECOND_SOURCE_ROW_AUDIT_PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1999-00-upper-deck-hockey-gretzky-exclusive-bonus.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Exclusive_Bonus_Base",
+      "name": "Gretzky Exclusive",
+      "kind": "BASE",
+      "expectedCards": 99,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive"
+    },
+    {
+      "key": "Gold",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Exclusive_Bonus_Gold",
+      "name": "Gretzky Exclusive Gold /99",
+      "kind": "PARALLEL",
+      "expectedCards": 99,
+      "oddsPerPack": 10,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+        "evidence": "99-card parallel numbered /99.",
+        "packFormat": "Separate four-card Gretzky Exclusive hobby bonus pack; not a regular flagship pack",
+        "estimateMethod": "Illustrative shared production of 100000 four-card bonus packs / 9801 numbered cards, rounded to 1:10; no published odds confirmed."
+      }
+    },
+    {
+      "key": "Platinum",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Exclusive_Bonus_Platinum",
+      "name": "Gretzky Exclusive Platinum 1/1",
+      "kind": "PARALLEL",
+      "expectedCards": 99,
+      "oddsPerPack": 1010,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+        "evidence": "99-card parallel numbered 1/1.",
+        "packFormat": "Separate four-card Gretzky Exclusive hobby bonus pack; not a regular flagship pack",
+        "estimateMethod": "Illustrative 100000 separate bonus packs / 99 cards, rounded."
+      }
+    },
+    {
+      "key": "Autographs",
+      "id": "1999_00_Upper_Deck_Hockey_Gretzky_Exclusive_Bonus_Autographs",
+      "name": "Gretzky Exclusive Autographs",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 366,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49392/1999-00-Upper-Deck-Gretzky-Exclusive",
+        "evidence": "Four catalogued signed cards with print runs 50, 99, 25 and 99; 273 total.",
+        "packFormat": "Separate four-card Gretzky Exclusive hobby bonus pack; not a regular flagship pack",
+        "estimateMethod": "Illustrative 100000 separate bonus packs / 273 signed cards, rounded."
+      }
+    }
+  ]
+}
