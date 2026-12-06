@@ -1,0 +1,659 @@
+{
+  "status": "RESEARCH_HOLD_NOT_IMPORTABLE",
+  "product": {
+    "id": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1",
+    "year": 1999,
+    "sport": "Non-Sport",
+    "released": false
+  },
+  "baseDesigns": [
+    {
+      "number": "1",
+      "player": "Bulbasaur",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "2",
+      "player": "Ivysaur",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "3",
+      "player": "Venusaur",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "4",
+      "player": "Charmander",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "5",
+      "player": "Charmeleon",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "6",
+      "player": "Charizard",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_3"
+    },
+    {
+      "number": "7",
+      "player": "Squirtle",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "8",
+      "player": "Wartortle",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "9",
+      "player": "Blastoise",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "10",
+      "player": "Caterpie",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "11",
+      "player": "Metapod",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "12",
+      "player": "Butterfree",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "13",
+      "player": "Weedle",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "14",
+      "player": "Kakuna",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "15",
+      "player": "Beedrill",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "16",
+      "player": "Pidgey",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "17",
+      "player": "Pidgeotto",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "18",
+      "player": "Pidgeot",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "19",
+      "player": "Rattata",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "20",
+      "player": "Raticate",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "21",
+      "player": "Spearow",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "22",
+      "player": "Fearow",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "23",
+      "player": "Ekans",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "24",
+      "player": "Arbok",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "25",
+      "player": "Pikachu",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_3"
+    },
+    {
+      "number": "26",
+      "player": "Raichu",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "27",
+      "player": "Sandshrew",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "28",
+      "player": "Sandslash",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "29",
+      "player": "Nidoran♀",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "30",
+      "player": "Nidorina",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "31",
+      "player": "Nidoqueen",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "32",
+      "player": "Nidoran♂",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "33",
+      "player": "Nidorino",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "34",
+      "player": "Nidoking",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "35",
+      "player": "Clefairy",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "36",
+      "player": "Clefable",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "37",
+      "player": "Vulpix",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "38",
+      "player": "Ninetales",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "39",
+      "player": "Jigglypuff",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "40",
+      "player": "Wigglytuff",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "41",
+      "player": "Zubat",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "42",
+      "player": "Golbat",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "43",
+      "player": "Oddish",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "44",
+      "player": "Gloom",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "45",
+      "player": "Vileplume",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "46",
+      "player": "Paras",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "47",
+      "player": "Parasect",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "48",
+      "player": "Venonat",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "49",
+      "player": "Venomoth",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "50",
+      "player": "Diglett",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "51",
+      "player": "Dugtrio",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "52",
+      "player": "Meowth",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "53",
+      "player": "Persian",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "54",
+      "player": "Psyduck",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "55",
+      "player": "Golduck",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "56",
+      "player": "Mankey",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "57",
+      "player": "Primeape",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "58",
+      "player": "Growlithe",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "59",
+      "player": "Arcanine",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "60",
+      "player": "Poliwag",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "61",
+      "player": "Poliwhirl",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "62",
+      "player": "Poliwrath",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "63",
+      "player": "Abra",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "64",
+      "player": "Kadabra",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "65",
+      "player": "Alakazam",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "66",
+      "player": "Machop",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "67",
+      "player": "Machoke",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "68",
+      "player": "Machamp",
+      "subset": "Pokémon",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "69",
+      "player": "Bellsprout",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "70",
+      "player": "Weepinbell",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "71",
+      "player": "Victreebel",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "72",
+      "player": "Tentacool",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "73",
+      "player": "Tentacruel",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "74",
+      "player": "Geodude",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "75",
+      "player": "Graveler",
+      "subset": "Pokémon",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "76",
+      "player": "Golem",
+      "subset": "Pokémon",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "TV1",
+      "player": "Ash Ketchum",
+      "subset": "TV Character",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "TV2",
+      "player": "Pikachu",
+      "subset": "TV Character",
+      "provisionalTier": "STAR_3"
+    },
+    {
+      "number": "TV3",
+      "player": "Misty",
+      "subset": "TV Character",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "TV4",
+      "player": "Brock",
+      "subset": "TV Character",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "TV5",
+      "player": "Staryu",
+      "subset": "TV Puzzle",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "TV6",
+      "player": "Geodude",
+      "subset": "TV Puzzle",
+      "provisionalTier": "COMMON"
+    },
+    {
+      "number": "TV7",
+      "player": "Professor Oak",
+      "subset": "TV Puzzle",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "TV8",
+      "player": "Gary Oak",
+      "subset": "TV Puzzle",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "TV9",
+      "player": "Jesse",
+      "subset": "TV Puzzle",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "TV10",
+      "player": "James",
+      "subset": "TV Puzzle",
+      "provisionalTier": "STAR_1"
+    },
+    {
+      "number": "TV11",
+      "player": "Meowth",
+      "subset": "TV Puzzle",
+      "provisionalTier": "STAR_2"
+    },
+    {
+      "number": "TV12",
+      "player": "Ekans / Arbok",
+      "subset": "TV Puzzle",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "TV13",
+      "player": "Koffing / Weezing",
+      "subset": "TV Puzzle",
+      "provisionalTier": "SEMI_STAR"
+    },
+    {
+      "number": "NNO",
+      "player": "Checklist",
+      "subset": "Checklist",
+      "provisionalTier": "COMMON"
+    }
+  ],
+  "printingEvidence": [
+    {
+      "printing": "US 1",
+      "baseLogo": "Blue",
+      "foilLogo": "Blue",
+      "foilPatternPokemon": "Smooth",
+      "foilPatternTV": "Smooth",
+      "finishes": [
+        "Silver",
+        "Rainbow"
+      ]
+    },
+    {
+      "printing": "US 2",
+      "baseLogo": "Black",
+      "foilLogo": "Black",
+      "foilPatternPokemon": "Sunrays/starbursts",
+      "foilPatternTV": "Sandpaper",
+      "finishes": [
+        "Silver",
+        "Rainbow"
+      ]
+    },
+    {
+      "printing": "US 3",
+      "baseLogo": "Green",
+      "foilLogo": "Black",
+      "foilPatternPokemon": "Flames/teardrops",
+      "foilPatternTV": "Dots/rectangles",
+      "finishes": [
+        "Silver",
+        "Rainbow"
+      ]
+    },
+    {
+      "printing": "US 4",
+      "baseLogo": "Red",
+      "foilLogo": "Black",
+      "foilPatternPokemon": "Poké Balls/targets",
+      "foilPatternTV": "Dents",
+      "finishes": [
+        "Silver",
+        "Rainbow"
+      ]
+    },
+    {
+      "printing": "UK English",
+      "baseLogo": "Blue; round Nintendo seal; black names",
+      "foilLogo": "Blue; round seal",
+      "foilPatternPokemon": "Smooth",
+      "foilPatternTV": "Smooth",
+      "finishes": [
+        "Silver"
+      ]
+    },
+    {
+      "printing": "Unplanned smooth black logo",
+      "baseLogo": null,
+      "foilLogo": "Black",
+      "foilPatternPokemon": "Smooth",
+      "foilPatternTV": "Unconfirmed",
+      "finishes": [
+        "Silver"
+      ],
+      "extent": "Uncertain; do not expand to 90"
+    }
+  ],
+  "blockers": [
+    "TV5–TV13 have puzzle backs without Topps logos: no automatic duplication by logo or region; distinct stock/text/other identifiers require evidence.",
+    "Collector guide and Bulbapedia document eight US patterned foil families; TraderCracks says rainbow has one version. PkmnList specifically lists all eight US Charizard foils plus UK silver and smooth black silver, but catalog-wide row verification incomplete.",
+    "TCDB full checklists inaccessible during verification. PkmnList reports 1309 printings, not a uniform 90 × 15 matrix; must reconcile per-card exceptions.",
+    "Historical pack formats: TraderCracks 8 cards across hobby/retail/tin, 36/11/7 packs; Bulbapedia mentions 5/8 packs and summary uses 7; actual wrappers by printing not verified.",
+    "One foil per pack corroborated. Silver/rainbow split and relative print-run distribution unknown. Must implement mutually exclusive foil selection, not independent insert rolls. No engine verification yet."
+  ],
+  "excludedNonpack": {
+    "tinToppers": [
+      "TT1 Pikachu",
+      "TT2 Squirtle",
+      "TT3 Bulbasaur",
+      "TT4 Charmander",
+      "TT5 Meowth"
+    ],
+    "distribution": "One oversized Chrome card per seven-pack tin; not pack odds",
+    "other": "UK jumbo promos, album premium, 2013 buybacks, regular Chrome and TCG excluded"
+  },
+  "provisionalPricing": {
+    "status": "Unverified; no production changes",
+    "charizard": {
+      "base": 15,
+      "silver": 65,
+      "rainbow": 150,
+      "note": "Broad provisional raw estimates across printings, not independently validated by print. Smooth-black and other scarce runs need separate comps."
+    },
+    "other": "Character tiers assigned provisionally; six-tier defaults must be seeded using repo owner-verified reference vectors before import."
+  },
+  "sources": [
+    "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Trading_Cards_series_1",
+    "https://www.tradercracks.com/199-topps-pokemon-tv-animated-edition-trading-cards-checklist",
+    "https://www.toppspokemontradingcards.com/EditionsAndParallelIdentificationGuide/EditionsAndParallelIdentificationGuide.htm",
+    "https://www.elitefourum.com/t/pokemon-topps-series-1-collecting-guide/48545",
+    "https://pkmnlist.com/topps/tv-animation-edition-series-1/",
+    "https://pkmnlist.com/topps/tv-animation-edition-series-1/charizard-006-1st-print/",
+    "https://www.tcdb.com/ViewSet.cfm/sid/86088/1999-Topps-Pokemon-TV-Animation-Edition-Series-1",
+    "https://www.pricecharting.com/game/pokemon-1999-topps-tv/charizard-6",
+    "https://www.pricecharting.com/game/pokemon-1999-topps-tv/charizard-foil-6",
+    "https://www.pricecharting.com/game/pokemon-1999-topps-tv/charizard-rainbow-foil-6"
+  ],
+  "notes": "Canonical Pokémon spellings Ninetales and Victreebel; verify printed name discrepancies when scans available. No production import authorized under stop-on-unresolved-discrepancies instruction."
+}
