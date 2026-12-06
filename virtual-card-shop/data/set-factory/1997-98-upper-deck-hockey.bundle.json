@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/5477/1997-98-Upper-Deck",
+    "secondary": "https://www.hobbyinsider.net/forum/threads/checklist-1997-98-upper-deck.436818/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/5477/1997-98-Upper-Deck",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/5477/1997-98-Upper-Deck",
+    "gameDated": "https://www.tcdb.com/Checklist.cfm/sid/5479/1997-98-Upper-Deck-Game-Dated",
+    "gameJerseys": "https://www.tcdb.com/Checklist.cfm/sid/48822/1997-98-Upper-Deck---Game-Jerseys",
+    "seriesOnePack": "https://bbcexchange.com/products/1997-98-upper-deck-hockey-series-1-box-h",
+    "seriesTwoPack": "https://www.midwestcards.com/products/1997-98-upper-deck-series-2-hockey-hobby-pack"
+  },
+  "decisions": {
+    "identity": "Flagship Upper Deck, not Ice, McDonald's Ice, Collector's Choice or SP. One combined base set. Series One and Two each 210 physical cards. Series One hobby box 24 packs of 12 documented; general Beckett/TCDB 12 cards per pack; Midwest Series Two retailer says 10, contradictory. VCS uses Series One documented configuration, 12/24; Series Two actual format remains unresolved.",
+    "checklist": "420 physical base cards. #229 not printed: Vaclav Varada printed #239 (internal 239a), Sami Kapanen printed #239 (internal 239b). 54 TCDB recognized rookie numbers; 20 POE cards #399–418. Game Dated is a 60-card partial foil parallel, not a full base parallel. 13 actual identifiable regular jerseys (GJ10 missing; TCDB header 14 differs from rows); do not invent missing GJ10. Autographed jersey two cards. Separate oversized 3x5 and 5x7. Full second-source row audit remains incomplete, especially 5x7 and numbered inserts.",
+    "odds": "Retain published 1:1500 Game Dated and 1:2500 Game Jerseys both series. Series-specific 1:4 converts to 1:8 combined; 50/50 mix assumed. Numbered sets estimate based on scenario 990000 packs each series, not observed production. Nonpack and box toppers virtual only. Signed Roy and Gretzky combined checklist has unequal historical scarcity not reflected in flat within-set selection.",
+    "pricing": "Initial tier defaults from owner verified comparable history; card values, pricing verification and images pending."
+  },
+  "product": {
+    "id": "1997_98_Upper_Deck_Hockey",
+    "year": 1997,
+    "brand": "Upper Deck",
+    "sport": "Hockey",
+    "cardsPerPack": 12,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "TCDB_54",
+    "checklists": "STRUCTURE_VERIFIED_FULL_INDEPENDENT_AUDIT_PENDING_GJ10_UNRESOLVED",
+    "packImage": "PENDING",
+    "cardImages": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1997-98-upper-deck-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1997_98_Upper_Deck_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 420,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5477/1997-98-Upper-Deck"
+    },
+    {
+      "key": "Game_Dated",
+      "id": "1997_98_Upper_Deck_Hockey_Game_Dated",
+      "name": "Game Dated",
+      "kind": "PARALLEL",
+      "expectedCards": 60,
+      "oddsPerPack": 1500,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5479/1997-98-Upper-Deck-Game-Dated",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5479/1997-98-Upper-Deck-Game-Dated",
+        "evidence": "1:1500 packs in both series, 30 selected base subjects per series. TCDB and Hobby Insider agree.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box"
+      }
+    },
+    {
+      "key": "Game_Jerseys",
+      "id": "1997_98_Upper_Deck_Hockey_Game_Jerseys",
+      "name": "Game Jerseys",
+      "kind": "INSERT",
+      "expectedCards": 13,
+      "oddsPerPack": 2500,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48822/1997-98-Upper-Deck---Game-Jerseys",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48822/1997-98-Upper-Deck---Game-Jerseys",
+        "evidence": "1:2500 packs in both series. TCDB actual listed rows and Hobby Insider agree on GJ1–9, GJ11–14. GJ10 not listed; header count 14 conflicts with 13 identified rows.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box"
+      }
+    },
+    {
+      "key": "Game_Jerseys_Autographed",
+      "id": "1997_98_Upper_Deck_Hockey_Game_Jerseys_Autographed",
+      "name": "Game Jerseys Autographed",
+      "kind": "PARALLEL",
+      "expectedCards": 2,
+      "oddsPerPack": 15000,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/269377/1997-98-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/269377/1997-98-",
+        "evidence": "GJ1S Roy /33 in Series One; GJ8S Gretzky /99 in Series Two. No documented autograph pack rate.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Illustrative 990000 packs per series; 1980000 / 132 = 15000 aggregate. Equal VCS card probability does not preserve 33:99 individual rarity."
+      }
+    },
+    {
+      "key": "Sixth_Masters",
+      "id": "1997_98_Upper_Deck_Hockey_Sixth_Masters",
+      "name": "Sixth Sense Masters",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 33,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5484/1997-98-Upper-Deck---Sixth-Sense-Masters",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5484/1997-98-Upper-Deck---Sixth-Sense-Masters",
+        "evidence": "30 subjects, 2000 copies each, Series 2 only. No published pack odds located.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Assumed 990000 packs per series; 1980000 / (30 x 2000) = 33 combined, rounded. This is a production scenario, not confirmed print quantity."
+      }
+    },
+    {
+      "key": "Sixth_Wizards",
+      "id": "1997_98_Upper_Deck_Hockey_Sixth_Wizards",
+      "name": "Sixth Sense Wizards",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 660,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5485/1997-98-Upper-Deck-Sixth-Sense-Wizards",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5485/1997-98-Upper-Deck-Sixth-Sense-Wizards",
+        "evidence": "30 subjects, 100 copies each, Series 2 only. No published pack odds located.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Assumed 990000 packs per series; 1980000 / (30 x 100) = 660 combined, rounded. This is a production scenario, not confirmed print quantity."
+      }
+    },
+    {
+      "key": "Specialists",
+      "id": "1997_98_Upper_Deck_Hockey_Specialists",
+      "name": "The Specialists",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 17,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5487/1997-98-Upper-Deck---The-Specialists",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5487/1997-98-Upper-Deck---The-Specialists",
+        "evidence": "30 subjects, 4000 copies each, Series 1 only. No published pack odds located.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Assumed 990000 packs per series; 1980000 / (30 x 4000) = 17 combined, rounded. This is a production scenario, not confirmed print quantity."
+      }
+    },
+    {
+      "key": "Specialists_Gold",
+      "id": "1997_98_Upper_Deck_Hockey_Specialists_Gold",
+      "name": "The Specialists Gold Level 2",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 660,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5477/1997-98-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5477/1997-98-Upper-Deck",
+        "evidence": "30 subjects, 100 copies each, Series 1 only. No published pack odds located.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Assumed 990000 packs per series; 1980000 / (30 x 100) = 660 combined, rounded. This is a production scenario, not confirmed print quantity."
+      }
+    },
+    {
+      "key": "Smooth_Grooves",
+      "id": "1997_98_Upper_Deck_Hockey_Smooth_Grooves",
+      "name": "Smooth Grooves",
+      "kind": "INSERT",
+      "expectedCards": 60,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1997-98-upper-deck.436818/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1997-98-upper-deck.436818/",
+        "evidence": "Documented 1:4 in Series 2 packs only; collector checklist and packaging corroboration for Smooth Grooves.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "50/50 series mix makes 1:4 physical rate equivalent to 1:8 combined."
+      }
+    },
+    {
+      "key": "Three_Star_Selects",
+      "id": "1997_98_Upper_Deck_Hockey_Three_Star_Selects",
+      "name": "Three Star Selects",
+      "kind": "INSERT",
+      "expectedCards": 60,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1997-98-upper-deck.436818/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1997-98-upper-deck.436818/",
+        "evidence": "Documented 1:4 in Series 1 packs only; collector checklist and packaging corroboration for Smooth Grooves.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "50/50 series mix makes 1:4 physical rate equivalent to 1:8 combined."
+      }
+    },
+    {
+      "key": "Game_Dated_3x5_S1",
+      "id": "1997_98_Upper_Deck_Hockey_Game_Dated_3x5_S1",
+      "name": "Game Dated 3x5 (Series One)",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/230343/1997-98-Upper-Deck-Game-Dated-3x5-Series-One",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/230343/1997-98-Upper-Deck-Game-Dated-3x5-Series-One",
+        "evidence": "Ten numbered oversized cards in Series 1 boxes and special retail packs.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Assume one per 24-pack box equivalent and 50% series share: 1:48 combined. Actual distribution rate not confirmed.",
+        "originalDistribution": "Box and special retail pack distribution; modeled in ordinary virtual packs."
+      }
+    },
+    {
+      "key": "Game_Dated_3x5_S2",
+      "id": "1997_98_Upper_Deck_Hockey_Game_Dated_3x5_S2",
+      "name": "Game Dated 3x5 (Series Two)",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/230344/1997-98-Upper-Deck-Game-Dated-3x5-Series-Two",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/230344/1997-98-Upper-Deck-Game-Dated-3x5-Series-Two",
+        "evidence": "Ten numbered oversized cards in Series 2 boxes and special retail packs.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Assume one per 24-pack box equivalent and 50% series share: 1:48 combined. Actual distribution rate not confirmed.",
+        "originalDistribution": "Box and special retail pack distribution; modeled in ordinary virtual packs."
+      }
+    },
+    {
+      "key": "Oversized_5x7",
+      "id": "1997_98_Upper_Deck_Hockey_Oversized_5x7",
+      "name": "Oversized 5x7",
+      "kind": "INSERT",
+      "expectedCards": 14,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.beckett.com/hockey/1997-98/upper-deck-jumbos-5x7/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.beckett.com/hockey/1997-98/upper-deck-jumbos-5x7/",
+        "evidence": "Box toppers, one per box per TCDB related-set listing; 14 catalogued subjects in Hobby Insider.",
+        "packFormat": "Combined 50/50 series hobby model; 12 cards and 24 packs per modeled box",
+        "estimateMethod": "Translate one per modeled 24-pack box into 1:24; shared numbered cards use unique player suffix.",
+        "originalDistribution": "Box topper, not regular pack insert."
+      }
+    }
+  ]
+}
