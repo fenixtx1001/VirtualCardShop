@@ -1,0 +1,266 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "base": "https://www.tcdb.com/ViewSet.cfm/sid/5498/1998-99-Pacific-Crown-Royale",
+    "forum": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+    "secondary": "https://www.checklistcenter.com/ninja-update-1998-99-pacific-crown-royale/",
+    "third": "https://mycardbatch.com/checklists/pacific-crown-royale-1998-hockey",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/5498/1998-99-Pacific-Crown-Royale",
+    "limited": "https://www.tcdb.com/Checklist.cfm/sid/48925/1998-99-Pacific-Crown-Royale---Limited-Series",
+    "living": "https://www.tcdb.com/ViewCard.cfm/sid/5499/cid/1633750/ViewCard",
+    "master": "https://www.tcdb.com/Checklist.cfm/sid/48926/1998-99-Pacific-Crown-Royale---Master-Performers",
+    "jumbo": "https://www.tcdb.com/Gallery.cfm/sid/48918/1998-99-Pacific-Crown-Royale-Cramers-Choice-Jumbos",
+    "pack": "https://www.pristineauction.com/a4503820-199899-Pacific-Crown-Royale-Hockey-Hobby-Box-with-24-Packs",
+    "beckett": "https://www.beckett.com/hockey/1998-99/crown-royale"
+  },
+  "decisions": {
+    "identity": "One series; 144 die-cut base; 6 cards per pack, 24 packs per box; one separate random-color oversized topper.",
+    "checklist": "All base numbers and teams crosschecked Hobby Insider, Checklistcenter and MyCardBatch (normalize Theo/Theoren and Ziggy/Zigmund; restore truncated Patrick Roy). Seven base RCs verified TCDB. Limited mirrors 144 base; Hobby Insider and TCDB corroborate. Five regular inserts and seven jumbo versions from Hobby Insider and Checklistcenter; MyCardBatch corroborates ordinary inserts and jumbo color scope, TCDB selected parallels. No memorabilia or autographs documented.",
+    "odds": "Living Legends 1:73, Pillars and Pivotal 1:1, Rookie Class 1:25 documented. Master Performers 2:25 rounded 1:13. Limited inferred 1:19 from 273750 implied packs. Jumbo colors virtual only: estimate total boxes and use print-run weighting. Expected jumbo hits per 24-pack box 0.9950, total insert hits per pack 2.2247. Independent rolls do not guarantee exclusive jumbo hit; virtual jumbo cards replace base slots; no global 1/1 limit enforced.",
+    "pricing": "Seed six defaults per set from owner-verified history; prices and authentic images pending owner review."
+  },
+  "product": {
+    "id": "1998_99_Pacific_Crown_Royale_Hockey",
+    "year": 1998,
+    "brand": "Pacific Crown Royale",
+    "sport": "Hockey",
+    "cardsPerPack": 6,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "VERIFIED_TCDB_7",
+    "checklists": "CROSSCHECKED_HOBBY_INSIDER_CHECKLISTCENTER_MYCARDBATCH_TCDB_SCOPE",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1998-99-pacific-crown-royale-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 144,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/ViewSet.cfm/sid/5498/1998-99-Pacific-Crown-Royale"
+    },
+    {
+      "key": "Limited_Series",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Limited_Series",
+      "name": "Limited Series",
+      "kind": "PARALLEL",
+      "expectedCards": 144,
+      "oddsPerPack": 19,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48925/1998-99-Pacific-Crown-Royale---Limited-Series",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48925/1998-99-Pacific-Crown-Royale---Limited-Series",
+        "evidence": "144 x 99 numbered cards; Living Legends 10 x 375, 1:73.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs / 14256 copies = 19.20; round to 19. Assumes full distribution; no direct published Limited Series rate located."
+      }
+    },
+    {
+      "key": "Living_Legends",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Living_Legends",
+      "name": "Living Legends",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 73,
+      "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/5499/cid/1633750/ViewCard",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/5499/cid/1633750/ViewCard",
+        "evidence": "1:73 packs documented by TCDB and Hobby Insider; each /375.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper"
+      }
+    },
+    {
+      "key": "Master_Performers",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Master_Performers",
+      "name": "Master Performers",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 13,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48926/1998-99-Pacific-Crown-Royale---Master-Performers",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48926/1998-99-Pacific-Crown-Royale---Master-Performers",
+        "evidence": "Documented 2:25 packs.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "Integer VCS odds round 12.5 to 13; slightly less frequent than original."
+      }
+    },
+    {
+      "key": "Pillars_of_the_Game",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Pillars_of_the_Game",
+      "name": "Pillars of the Game",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "Hobby Insider and Checklistcenter document one per pack.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper"
+      }
+    },
+    {
+      "key": "Pivotal_Players",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Pivotal_Players",
+      "name": "Pivotal Players",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "Hobby Insider and Checklistcenter document one per pack.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper"
+      }
+    },
+    {
+      "key": "Rookie_Class",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Rookie_Class",
+      "name": "Rookie Class",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 25,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "Hobby Insider and Checklistcenter document one per 25 packs.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper"
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos",
+      "name": "Cramer's Choice Jumbos",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 27,
+      "sourceUrl": "https://www.tcdb.com/Gallery.cfm/sid/48918/1998-99-Pacific-Crown-Royale-Cramers-Choice-Jumbos",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Gallery.cfm/sid/48918/1998-99-Pacific-Crown-Royale-Cramers-Choice-Jumbos",
+        "evidence": "One random-color jumbo per box; colors replace ordinary topper.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs / 24 = 11406.25 boxes; subtract 1210 numbered color copies. Regular rate 1:26.85 rounded 27. Independent rolls approximate one jumbo per box.",
+        "originalDistribution": "Oversized box topper, not ordinary pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Dark_Blue",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Dark_Blue",
+      "name": "Cramer's Choice Jumbos Dark Blue",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 782,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "10 subjects, each /35; one random-color jumbo per box.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs divided by 350 copies; integer-rounded virtual rate preserves relative print-run scarcity.",
+        "originalDistribution": "Colored oversized box topper replaces standard jumbo, not ordinary pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Green",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Green",
+      "name": "Cramer's Choice Jumbos Green",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 913,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "10 subjects, each /30; one random-color jumbo per box.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs divided by 300 copies; integer-rounded virtual rate preserves relative print-run scarcity.",
+        "originalDistribution": "Colored oversized box topper replaces standard jumbo, not ordinary pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Red",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Red",
+      "name": "Cramer's Choice Jumbos Red",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 1095,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48924/1998-99-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48924/1998-99-",
+        "evidence": "10 subjects, each /25; one random-color jumbo per box.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs divided by 250 copies; integer-rounded virtual rate preserves relative print-run scarcity.",
+        "originalDistribution": "Colored oversized box topper replaces standard jumbo, not ordinary pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Light_Blue",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Light_Blue",
+      "name": "Cramer's Choice Jumbos Light Blue",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 1369,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48922/1998-99-Pacific-Crown-Royale---Cramer%27s-Choice-Jumbos-Light-Blue",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48922/1998-99-Pacific-Crown-Royale---Cramer%27s-Choice-Jumbos-Light-Blue",
+        "evidence": "10 subjects, each /20; one random-color jumbo per box.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs divided by 200 copies; integer-rounded virtual rate preserves relative print-run scarcity.",
+        "originalDistribution": "Colored oversized box topper replaces standard jumbo, not ordinary pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Gold",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Gold",
+      "name": "Cramer's Choice Jumbos Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 2738,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "10 subjects, each /10; one random-color jumbo per box.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs divided by 100 copies; integer-rounded virtual rate preserves relative print-run scarcity.",
+        "originalDistribution": "Colored oversized box topper replaces standard jumbo, not ordinary pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Purple",
+      "id": "1998_99_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Purple",
+      "name": "Cramer's Choice Jumbos Purple",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 27375,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-pacific-crown-royale.436632/",
+        "evidence": "10 subjects, each /1; one random-color jumbo per box.",
+        "packFormat": "Hobby: 6 cards per pack; 24 packs per box; one random-color jumbo box topper",
+        "estimateMethod": "273750 implied packs divided by 10 copies; integer-rounded virtual rate preserves relative print-run scarcity.",
+        "originalDistribution": "Colored oversized box topper replaces standard jumbo, not ordinary pack insert."
+      }
+    }
+  ]
+}
