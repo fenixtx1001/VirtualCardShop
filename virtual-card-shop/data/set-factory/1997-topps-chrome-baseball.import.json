@@ -1,0 +1,4699 @@
+{
+  "product": {
+    "id": "1997_Topps_Chrome_Baseball",
+    "year": 1997,
+    "brand": "Topps Chrome",
+    "sport": "Baseball",
+    "cardsPerPack": 4,
+    "packsPerBox": 24,
+    "released": false
+  },
+  "sets": [
+    {
+      "key": "Base",
+      "name": "Base",
+      "odds": null,
+      "defaults": [
+        0.25,
+        0.5,
+        2.5,
+        4,
+        5,
+        1
+      ],
+      "count": 165
+    },
+    {
+      "key": "Refractors",
+      "name": "Refractors",
+      "odds": 12,
+      "defaults": [
+        2.5,
+        4,
+        8,
+        12,
+        20,
+        6
+      ],
+      "count": 165
+    },
+    {
+      "key": "All_Stars_96",
+      "name": "All-Stars '96",
+      "odds": 24,
+      "defaults": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        6
+      ],
+      "count": 22
+    },
+    {
+      "key": "All_Stars_96_Refractors",
+      "name": "All-Stars '96 Refractors",
+      "odds": 72,
+      "defaults": [
+        6,
+        8,
+        15,
+        20,
+        30,
+        12
+      ],
+      "count": 22
+    },
+    {
+      "key": "Seasons_Best",
+      "name": "Season's Best",
+      "odds": 18,
+      "defaults": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        6
+      ],
+      "count": 25
+    },
+    {
+      "key": "Seasons_Best_Refractors",
+      "name": "Season's Best Refractors",
+      "odds": 54,
+      "defaults": [
+        6,
+        8,
+        15,
+        20,
+        30,
+        12
+      ],
+      "count": 25
+    },
+    {
+      "key": "Diamond_Duos",
+      "name": "Diamond Duos",
+      "odds": 36,
+      "defaults": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        6
+      ],
+      "count": 10
+    },
+    {
+      "key": "Diamond_Duos_Refractors",
+      "name": "Diamond Duos Refractors",
+      "odds": 108,
+      "defaults": [
+        6,
+        8,
+        15,
+        20,
+        30,
+        12
+      ],
+      "count": 10
+    },
+    {
+      "key": "Jumbos",
+      "name": "Oversized Jumbos (VCS-only)",
+      "odds": 120,
+      "defaults": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        3
+      ],
+      "count": 6
+    }
+  ],
+  "cards": [
+    {
+      "number": "1",
+      "player": "Barry Bonds",
+      "team": "San Francisco Giants",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 3.25,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "2",
+      "player": "Jose Valentin",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "3",
+      "player": "Brady Anderson",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "4",
+      "player": "Wade Boggs",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "5",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "6",
+      "player": "Rusty Greer",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "7",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "subset": "All-Star Rookie",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 5.5,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "8",
+      "player": "Ricky Bottalico",
+      "team": "Philadelphia Phillies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "9",
+      "player": "Mike Piazza",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "10",
+      "player": "Garret Anderson",
+      "team": "California Angels",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "11",
+      "player": "Jeff King",
+      "team": "Pittsburgh Pirates",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "12",
+      "player": "Kevin Appier",
+      "team": "Kansas City Royals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "13",
+      "player": "Mark Grace",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "14",
+      "player": "Jeff D'Amico",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "15",
+      "player": "Jay Buhner",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "16",
+      "player": "Hal Morris",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "17",
+      "player": "Harold Baines",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "18",
+      "player": "Jeff Cirillo",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "19",
+      "player": "Tom Glavine",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "20",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "21",
+      "player": "Mark McGwire",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "22",
+      "player": "Chuck Knoblauch",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "23",
+      "player": "Raul Mondesi",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "24",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "25",
+      "player": "Trevor Hoffman",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "26",
+      "player": "Eric Young",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "27",
+      "player": "Brian McRae",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "28",
+      "player": "Jim Edmonds",
+      "team": "California Angels",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "29",
+      "player": "Robb Nen",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "30",
+      "player": "Reggie Sanders",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "31",
+      "player": "Mike Lansing",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "32",
+      "player": "Craig Biggio",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "33",
+      "player": "Ray Lankford",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "34",
+      "player": "Charles Nagy",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "35",
+      "player": "Paul Wilson",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "36",
+      "player": "John Wetteland",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "37",
+      "player": "Derek Bell",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "38",
+      "player": "Edgar Martinez",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "39",
+      "player": "Rickey Henderson",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "40",
+      "player": "Jim Thome",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "41",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 4,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "42",
+      "player": "Jackie Robinson",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 5,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "43",
+      "player": "Terry Steinbach",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "44",
+      "player": "Kevin Brown",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "45",
+      "player": "Joey Hamilton",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "46",
+      "player": "Travis Fryman",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "47",
+      "player": "Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "48",
+      "player": "Ron Gant",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "49",
+      "player": "Greg Maddux",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 4,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "50",
+      "player": "Wally Joyner",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "51",
+      "player": "John Valentin",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "52",
+      "player": "Bret Boone",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "53",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "54",
+      "player": "Rafael Palmeiro",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "55",
+      "player": "Todd Hundley",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "56",
+      "player": "Ellis Burks",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "57",
+      "player": "Bernie Williams",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "58",
+      "player": "Roberto Alomar",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "59",
+      "player": "Jose Mesa",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "60",
+      "player": "Troy Percival",
+      "team": "California Angels",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "61",
+      "player": "John Smoltz",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "62",
+      "player": "Jeff Conine",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "63",
+      "player": "Bernard Gilkey",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "64",
+      "player": "Mickey Tettleton",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "65",
+      "player": "Justin Thompson",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "66",
+      "player": "Tony Phillips",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "67",
+      "player": "Ryne Sandberg",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "68",
+      "player": "Geronimo Berroa",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "69",
+      "player": "Todd Hollandsworth",
+      "team": "Los Angeles Dodgers",
+      "subset": "All-Star Rookie",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "70",
+      "player": "Rey Ordonez",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "71",
+      "player": "Marquis Grissom",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "72",
+      "player": "Tino Martinez",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "73",
+      "player": "Steve Finley",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "74",
+      "player": "Andy Benes",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "75",
+      "player": "Jason Kendall",
+      "team": "Pittsburgh Pirates",
+      "subset": "All-Star Rookie",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "76",
+      "player": "Johnny Damon",
+      "team": "Kansas City Royals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "77",
+      "player": "Jason Giambi",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "78",
+      "player": "Henry Rodriguez",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "79",
+      "player": "Edgar Renteria",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "80",
+      "player": "Ray Durham",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "81",
+      "player": "Gregg Jefferies",
+      "team": "Philadelphia Phillies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "82",
+      "player": "Roberto Hernandez",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "83",
+      "player": "Joe Carter",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "84",
+      "player": "Jermaine Dye",
+      "team": "Atlanta Braves",
+      "subset": "All-Star Rookie",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "85",
+      "player": "Julio Franco",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "86",
+      "player": "David Justice",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "87",
+      "player": "Jose Canseco",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "88",
+      "player": "Paul O'Neill",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "89",
+      "player": "Mariano Rivera",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "90",
+      "player": "Bobby Higginson",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "91",
+      "player": "Mark Grudzielanek",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "92",
+      "player": "Lance Johnson",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "93",
+      "player": "Ken Caminiti",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "94",
+      "player": "Gary Sheffield",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "95",
+      "player": "Luis Castillo",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "96",
+      "player": "Scott Rolen",
+      "team": "Philadelphia Phillies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "97",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 4,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "98",
+      "player": "Darryl Strawberry",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "99",
+      "player": "Nomar Garciaparra",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "100",
+      "player": "Jeff Bagwell",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "101",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 11,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "102",
+      "player": "Sammy Sosa",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "103",
+      "player": "Jack McDowell",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "104",
+      "player": "James Baldwin",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "105",
+      "player": "Rocky Coppinger",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "106",
+      "player": "Manny Ramirez",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "107",
+      "player": "Tim Salmon",
+      "team": "California Angels",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "108",
+      "player": "Eric Karros",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "109",
+      "player": "Brett Butler",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "110",
+      "player": "Randy Johnson",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "111",
+      "player": "Pat Hentgen",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "112",
+      "player": "Rondell White",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "113",
+      "player": "Eddie Murray",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "114",
+      "player": "Ivan Rodriguez",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "115",
+      "player": "Jermaine Allensworth",
+      "team": "Pittsburgh Pirates",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "116",
+      "player": "Ed Sprague",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "117",
+      "player": "Kenny Lofton",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "118",
+      "player": "Alan Benes",
+      "team": "St. Louis Cardinals",
+      "subset": "All-Star Rookie",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "119",
+      "player": "Fred McGriff",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "120",
+      "player": "Alex Fernandez",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "121",
+      "player": "Al Martin",
+      "team": "Pittsburgh Pirates",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "122",
+      "player": "Devon White",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "123",
+      "player": "David Cone",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "124",
+      "player": "Karim Garcia",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "125",
+      "player": "Chili Davis",
+      "team": "California Angels",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "126",
+      "player": "Roger Clemens",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "127",
+      "player": "Bobby Bonilla",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "128",
+      "player": "Mike Mussina",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "129",
+      "player": "Todd Walker",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "130",
+      "player": "Dante Bichette",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "131",
+      "player": "Carlos Baerga",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "132",
+      "player": "Matt Williams",
+      "team": "San Francisco Giants",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "133",
+      "player": "Will Clark",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "134",
+      "player": "Dennis Eckersley",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "135",
+      "player": "Ryan Klesko",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "136",
+      "player": "Dean Palmer",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "137",
+      "player": "Javy Lopez",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "138",
+      "player": "Greg Vaughn",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "139",
+      "player": "Vinny Castilla",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "140",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 4,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "141",
+      "player": "Ruben Rivera",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "142",
+      "player": "Mark Wohlers",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "143",
+      "player": "Tony Clark",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": "No All-Star Rookie logo (as issued)",
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "144",
+      "player": "Jose Rosado",
+      "team": "Kansas City Royals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "145",
+      "player": "Tony Gwynn",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 2.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "146",
+      "player": "Cecil Fielder",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "147",
+      "player": "Brian Jordan",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "148",
+      "player": "Bobby Abreu",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": "Printed Bob Abreu",
+      "key": "Base",
+      "bookValue": 2,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "149",
+      "player": "Barry Larkin",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "150",
+      "player": "Robin Ventura",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "151",
+      "player": "John Olerud",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "152",
+      "player": "Rod Beck",
+      "team": "San Francisco Giants",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "153",
+      "player": "Vladimir Guerrero",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 4.5,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "154",
+      "player": "Marty Cordova",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "155",
+      "player": "Todd Stottlemyre",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "156",
+      "player": "Hideo Nomo",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "157",
+      "player": "Denny Neagle",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "158",
+      "player": "John Jaha",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.25,
+      "tier": "COMMON"
+    },
+    {
+      "number": "159",
+      "player": "Mo Vaughn",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "160",
+      "player": "Andruw Jones",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 3.5,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "161",
+      "player": "Moises Alou",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "162",
+      "player": "Larry Walker",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "163",
+      "player": "Eddie Murray",
+      "team": "Baltimore Orioles",
+      "subset": "Season Highlights",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "164",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "subset": "Season Highlights",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 1,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "165",
+      "player": "Checklist",
+      "team": "MLB",
+      "subset": "Checklist",
+      "variant": null,
+      "key": "Base",
+      "bookValue": 0.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "1",
+      "player": "Barry Bonds",
+      "team": "San Francisco Giants",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 200,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "2",
+      "player": "Jose Valentin",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "3",
+      "player": "Brady Anderson",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "4",
+      "player": "Wade Boggs",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 24,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "5",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "6",
+      "player": "Rusty Greer",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "7",
+      "player": "Derek Jeter",
+      "team": "New York Yankees",
+      "subset": "All-Star Rookie",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 225,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "8",
+      "player": "Ricky Bottalico",
+      "team": "Philadelphia Phillies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "9",
+      "player": "Mike Piazza",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 30,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "10",
+      "player": "Garret Anderson",
+      "team": "California Angels",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "11",
+      "player": "Jeff King",
+      "team": "Pittsburgh Pirates",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "12",
+      "player": "Kevin Appier",
+      "team": "Kansas City Royals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "13",
+      "player": "Mark Grace",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "14",
+      "player": "Jeff D'Amico",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "15",
+      "player": "Jay Buhner",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "16",
+      "player": "Hal Morris",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "17",
+      "player": "Harold Baines",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "18",
+      "player": "Jeff Cirillo",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "19",
+      "player": "Tom Glavine",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 18,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "20",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 35,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "21",
+      "player": "Mark McGwire",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 72,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "22",
+      "player": "Chuck Knoblauch",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "23",
+      "player": "Raul Mondesi",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "24",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "25",
+      "player": "Trevor Hoffman",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "26",
+      "player": "Eric Young",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "27",
+      "player": "Brian McRae",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "28",
+      "player": "Jim Edmonds",
+      "team": "California Angels",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "29",
+      "player": "Robb Nen",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "30",
+      "player": "Reggie Sanders",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "31",
+      "player": "Mike Lansing",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "32",
+      "player": "Craig Biggio",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "33",
+      "player": "Ray Lankford",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "34",
+      "player": "Charles Nagy",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "35",
+      "player": "Paul Wilson",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "36",
+      "player": "John Wetteland",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "37",
+      "player": "Derek Bell",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "38",
+      "player": "Edgar Martinez",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "39",
+      "player": "Rickey Henderson",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "40",
+      "player": "Jim Thome",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "41",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 12,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "42",
+      "player": "Jackie Robinson",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 55,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "43",
+      "player": "Terry Steinbach",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "44",
+      "player": "Kevin Brown",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "45",
+      "player": "Joey Hamilton",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "46",
+      "player": "Travis Fryman",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "47",
+      "player": "Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "48",
+      "player": "Ron Gant",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "49",
+      "player": "Greg Maddux",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 60,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "50",
+      "player": "Wally Joyner",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "51",
+      "player": "John Valentin",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "52",
+      "player": "Bret Boone",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "53",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "54",
+      "player": "Rafael Palmeiro",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "55",
+      "player": "Todd Hundley",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "56",
+      "player": "Ellis Burks",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "57",
+      "player": "Bernie Williams",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "58",
+      "player": "Roberto Alomar",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "59",
+      "player": "Jose Mesa",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "60",
+      "player": "Troy Percival",
+      "team": "California Angels",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "61",
+      "player": "John Smoltz",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "62",
+      "player": "Jeff Conine",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "63",
+      "player": "Bernard Gilkey",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "64",
+      "player": "Mickey Tettleton",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "65",
+      "player": "Justin Thompson",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "66",
+      "player": "Tony Phillips",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "67",
+      "player": "Ryne Sandberg",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 35,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "68",
+      "player": "Geronimo Berroa",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "69",
+      "player": "Todd Hollandsworth",
+      "team": "Los Angeles Dodgers",
+      "subset": "All-Star Rookie",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "70",
+      "player": "Rey Ordonez",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "71",
+      "player": "Marquis Grissom",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "72",
+      "player": "Tino Martinez",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "73",
+      "player": "Steve Finley",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "74",
+      "player": "Andy Benes",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "75",
+      "player": "Jason Kendall",
+      "team": "Pittsburgh Pirates",
+      "subset": "All-Star Rookie",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "76",
+      "player": "Johnny Damon",
+      "team": "Kansas City Royals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "77",
+      "player": "Jason Giambi",
+      "team": "Oakland Athletics",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "78",
+      "player": "Henry Rodriguez",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "79",
+      "player": "Edgar Renteria",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "80",
+      "player": "Ray Durham",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "81",
+      "player": "Gregg Jefferies",
+      "team": "Philadelphia Phillies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "82",
+      "player": "Roberto Hernandez",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "83",
+      "player": "Joe Carter",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "84",
+      "player": "Jermaine Dye",
+      "team": "Atlanta Braves",
+      "subset": "All-Star Rookie",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "85",
+      "player": "Julio Franco",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "86",
+      "player": "David Justice",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "87",
+      "player": "Jose Canseco",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "88",
+      "player": "Paul O'Neill",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "89",
+      "player": "Mariano Rivera",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 50,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "90",
+      "player": "Bobby Higginson",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "91",
+      "player": "Mark Grudzielanek",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "92",
+      "player": "Lance Johnson",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "93",
+      "player": "Ken Caminiti",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "94",
+      "player": "Gary Sheffield",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "95",
+      "player": "Luis Castillo",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "96",
+      "player": "Scott Rolen",
+      "team": "Philadelphia Phillies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 30,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "97",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 45,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "98",
+      "player": "Darryl Strawberry",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 28,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "99",
+      "player": "Nomar Garciaparra",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 33,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "100",
+      "player": "Jeff Bagwell",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 33,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "101",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 1250,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "102",
+      "player": "Sammy Sosa",
+      "team": "Chicago Cubs",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 51,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "103",
+      "player": "Jack McDowell",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "104",
+      "player": "James Baldwin",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "105",
+      "player": "Rocky Coppinger",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "106",
+      "player": "Manny Ramirez",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "107",
+      "player": "Tim Salmon",
+      "team": "California Angels",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "108",
+      "player": "Eric Karros",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "109",
+      "player": "Brett Butler",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "110",
+      "player": "Randy Johnson",
+      "team": "Seattle Mariners",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 35,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "111",
+      "player": "Pat Hentgen",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "112",
+      "player": "Rondell White",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "113",
+      "player": "Eddie Murray",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "114",
+      "player": "Ivan Rodriguez",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "115",
+      "player": "Jermaine Allensworth",
+      "team": "Pittsburgh Pirates",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "116",
+      "player": "Ed Sprague",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "117",
+      "player": "Kenny Lofton",
+      "team": "Cleveland Indians",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "118",
+      "player": "Alan Benes",
+      "team": "St. Louis Cardinals",
+      "subset": "All-Star Rookie",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "119",
+      "player": "Fred McGriff",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "120",
+      "player": "Alex Fernandez",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "121",
+      "player": "Al Martin",
+      "team": "Pittsburgh Pirates",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "122",
+      "player": "Devon White",
+      "team": "Florida Marlins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "123",
+      "player": "David Cone",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "124",
+      "player": "Karim Garcia",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "125",
+      "player": "Chili Davis",
+      "team": "California Angels",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "126",
+      "player": "Roger Clemens",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "127",
+      "player": "Bobby Bonilla",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "128",
+      "player": "Mike Mussina",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "129",
+      "player": "Todd Walker",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "130",
+      "player": "Dante Bichette",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "131",
+      "player": "Carlos Baerga",
+      "team": "New York Mets",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "132",
+      "player": "Matt Williams",
+      "team": "San Francisco Giants",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "133",
+      "player": "Will Clark",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "134",
+      "player": "Dennis Eckersley",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "135",
+      "player": "Ryan Klesko",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "136",
+      "player": "Dean Palmer",
+      "team": "Texas Rangers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "137",
+      "player": "Javy Lopez",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "138",
+      "player": "Greg Vaughn",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "139",
+      "player": "Vinny Castilla",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "140",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 90,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "141",
+      "player": "Ruben Rivera",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "142",
+      "player": "Mark Wohlers",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "143",
+      "player": "Tony Clark",
+      "team": "Detroit Tigers",
+      "subset": null,
+      "variant": "No All-Star Rookie logo (as issued); Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "144",
+      "player": "Jose Rosado",
+      "team": "Kansas City Royals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "145",
+      "player": "Tony Gwynn",
+      "team": "San Diego Padres",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 45,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "146",
+      "player": "Cecil Fielder",
+      "team": "New York Yankees",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "147",
+      "player": "Brian Jordan",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "148",
+      "player": "Bobby Abreu",
+      "team": "Houston Astros",
+      "subset": null,
+      "variant": "Printed Bob Abreu; Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 20,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "149",
+      "player": "Barry Larkin",
+      "team": "Cincinnati Reds",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "150",
+      "player": "Robin Ventura",
+      "team": "Chicago White Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "151",
+      "player": "John Olerud",
+      "team": "Toronto Blue Jays",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "152",
+      "player": "Rod Beck",
+      "team": "San Francisco Giants",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "153",
+      "player": "Vladimir Guerrero",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 96,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "154",
+      "player": "Marty Cordova",
+      "team": "Minnesota Twins",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "155",
+      "player": "Todd Stottlemyre",
+      "team": "St. Louis Cardinals",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "156",
+      "player": "Hideo Nomo",
+      "team": "Los Angeles Dodgers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "157",
+      "player": "Denny Neagle",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "158",
+      "player": "John Jaha",
+      "team": "Milwaukee Brewers",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 2.5,
+      "tier": "COMMON"
+    },
+    {
+      "number": "159",
+      "player": "Mo Vaughn",
+      "team": "Boston Red Sox",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "160",
+      "player": "Andruw Jones",
+      "team": "Atlanta Braves",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 38,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "161",
+      "player": "Moises Alou",
+      "team": "Montreal Expos",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "162",
+      "player": "Larry Walker",
+      "team": "Colorado Rockies",
+      "subset": null,
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "163",
+      "player": "Eddie Murray",
+      "team": "Baltimore Orioles",
+      "subset": "Season Highlights",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "164",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "subset": "Season Highlights",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "165",
+      "player": "Checklist",
+      "team": "MLB",
+      "subset": "Checklist",
+      "variant": "Refractor text above number on back",
+      "key": "Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS1",
+      "player": "Ivan Rodriguez",
+      "team": "Texas Rangers",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS2",
+      "player": "Todd Hundley",
+      "team": "New York Mets",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS3",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 12,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "AS4",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS5",
+      "player": "Chuck Knoblauch",
+      "team": "Minnesota Twins",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "AS6",
+      "player": "Eric Young",
+      "team": "Colorado Rockies",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS7",
+      "player": "Jim Thome",
+      "team": "Cleveland Indians",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS8",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 12,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "AS9",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 12,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "AS10",
+      "player": "Barry Larkin",
+      "team": "Cincinnati Reds",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS11",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS12",
+      "player": "Barry Bonds",
+      "team": "San Francisco Giants",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 15,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "AS13",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 15,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "AS14",
+      "player": "Ellis Burks",
+      "team": "Colorado Rockies",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "AS15",
+      "player": "Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "AS16",
+      "player": "Gary Sheffield",
+      "team": "Florida Marlins",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS17",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS18",
+      "player": "Tom Glavine",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS19",
+      "player": "Pat Hentgen",
+      "team": "Toronto Blue Jays",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS20",
+      "player": "John Smoltz",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS21",
+      "player": "Roberto Hernandez",
+      "team": "Chicago White Sox",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS22",
+      "player": "Mark Wohlers",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": null,
+      "key": "All_Stars_96",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS1",
+      "player": "Ivan Rodriguez",
+      "team": "Texas Rangers",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS2",
+      "player": "Todd Hundley",
+      "team": "New York Mets",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS3",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 20,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "AS4",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS5",
+      "player": "Chuck Knoblauch",
+      "team": "Minnesota Twins",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "AS6",
+      "player": "Eric Young",
+      "team": "Colorado Rockies",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS7",
+      "player": "Jim Thome",
+      "team": "Cleveland Indians",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS8",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 60,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "AS9",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 95,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "AS10",
+      "player": "Barry Larkin",
+      "team": "Cincinnati Reds",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS11",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS12",
+      "player": "Barry Bonds",
+      "team": "San Francisco Giants",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 120,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "AS13",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 370,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "AS14",
+      "player": "Ellis Burks",
+      "team": "Colorado Rockies",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "AS15",
+      "player": "Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 15,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "AS16",
+      "player": "Gary Sheffield",
+      "team": "Florida Marlins",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS17",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS18",
+      "player": "Tom Glavine",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS19",
+      "player": "Pat Hentgen",
+      "team": "Toronto Blue Jays",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS20",
+      "player": "John Smoltz",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "AS21",
+      "player": "Roberto Hernandez",
+      "team": "Chicago White Sox",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "AS22",
+      "player": "Mark Wohlers",
+      "team": "Atlanta Braves",
+      "subset": "All-Stars '96",
+      "variant": "Refractor text under number on back",
+      "key": "All_Stars_96_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB1",
+      "player": "Tony Gwynn",
+      "team": "San Diego Padres",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "SB2",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 12,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "SB3",
+      "player": "Ellis Burks",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB4",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB5",
+      "player": "Chuck Knoblauch",
+      "team": "Minnesota Twins",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB6",
+      "player": "Mark McGwire",
+      "team": "Oakland Athletics",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 3,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "SB7",
+      "player": "Brady Anderson",
+      "team": "Baltimore Orioles",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB8",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 30,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "SB9",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB10",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB11",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB12",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB13",
+      "player": "Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "SB14",
+      "player": "Mo Vaughn",
+      "team": "Boston Red Sox",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB15",
+      "player": "Rafael Palmeiro",
+      "team": "Baltimore Orioles",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB16",
+      "player": "John Smoltz",
+      "team": "Atlanta Braves",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB17",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB18",
+      "player": "Pat Hentgen",
+      "team": "Toronto Blue Jays",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB19",
+      "player": "Mike Mussina",
+      "team": "Baltimore Orioles",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 6,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB20",
+      "player": "Andy Benes",
+      "team": "St. Louis Cardinals",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB21",
+      "player": "Kenny Lofton",
+      "team": "Cleveland Indians",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 4,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB22",
+      "player": "Tom Goodwin",
+      "team": "Kansas City Royals",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB23",
+      "player": "Otis Nixon",
+      "team": "Toronto Blue Jays",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB24",
+      "player": "Eric Young",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB25",
+      "player": "Lance Johnson",
+      "team": "New York Mets",
+      "subset": "Season's Best",
+      "variant": null,
+      "key": "Seasons_Best",
+      "bookValue": 2,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB1",
+      "player": "Tony Gwynn",
+      "team": "San Diego Padres",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 35,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "SB2",
+      "player": "Frank Thomas",
+      "team": "Chicago White Sox",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 35,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "SB3",
+      "player": "Ellis Burks",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB4",
+      "player": "Paul Molitor",
+      "team": "Minnesota Twins",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB5",
+      "player": "Chuck Knoblauch",
+      "team": "Minnesota Twins",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB6",
+      "player": "Mark McGwire",
+      "team": "Oakland Athletics",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 45,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "SB7",
+      "player": "Brady Anderson",
+      "team": "Baltimore Orioles",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB8",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 250,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "SB9",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB10",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB11",
+      "player": "Andres Galarraga",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 3,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB12",
+      "player": "Albert Belle",
+      "team": "Cleveland Indians",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB13",
+      "player": "Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 15,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "SB14",
+      "player": "Mo Vaughn",
+      "team": "Boston Red Sox",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB15",
+      "player": "Rafael Palmeiro",
+      "team": "Baltimore Orioles",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB16",
+      "player": "John Smoltz",
+      "team": "Atlanta Braves",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB17",
+      "player": "Andy Pettitte",
+      "team": "New York Yankees",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB18",
+      "player": "Pat Hentgen",
+      "team": "Toronto Blue Jays",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB19",
+      "player": "Mike Mussina",
+      "team": "Baltimore Orioles",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "SB20",
+      "player": "Andy Benes",
+      "team": "St. Louis Cardinals",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB21",
+      "player": "Kenny Lofton",
+      "team": "Cleveland Indians",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 8,
+      "tier": "SEMI_STAR"
+    },
+    {
+      "number": "SB22",
+      "player": "Tom Goodwin",
+      "team": "Kansas City Royals",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB23",
+      "player": "Otis Nixon",
+      "team": "Toronto Blue Jays",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB24",
+      "player": "Eric Young",
+      "team": "Colorado Rockies",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "SB25",
+      "player": "Lance Johnson",
+      "team": "New York Mets",
+      "subset": "Season's Best",
+      "variant": "R under number on back",
+      "key": "Seasons_Best_Refractors",
+      "bookValue": 6,
+      "tier": "COMMON"
+    },
+    {
+      "number": "DD1",
+      "player": "Chipper Jones / Andruw Jones",
+      "team": "Atlanta Braves",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 15,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD2",
+      "player": "Derek Jeter / Bernie Williams",
+      "team": "New York Yankees",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 20,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD3",
+      "player": "Ken Griffey Jr. / Jay Buhner",
+      "team": "Seattle Mariners",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 20,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD4",
+      "player": "Kenny Lofton / Manny Ramirez",
+      "team": "Cleveland Indians",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "DD5",
+      "player": "Jeff Bagwell / Craig Biggio",
+      "team": "Houston Astros",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 15,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD6",
+      "player": "Ivan Rodriguez / Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 15,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD7",
+      "player": "Cal Ripken Jr. / Brady Anderson",
+      "team": "Baltimore Orioles",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 10,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "DD8",
+      "player": "Mike Piazza / Hideo Nomo",
+      "team": "Los Angeles Dodgers",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 8.25,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "DD9",
+      "player": "Andres Galarraga / Dante Bichette",
+      "team": "Colorado Rockies",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 15,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD10",
+      "player": "Frank Thomas / Albert Belle",
+      "team": "Chicago White Sox",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome",
+      "key": "Diamond_Duos",
+      "bookValue": 8,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "DD1",
+      "player": "Chipper Jones / Andruw Jones",
+      "team": "Atlanta Braves",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 65,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD2",
+      "player": "Derek Jeter / Bernie Williams",
+      "team": "New York Yankees",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 150,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD3",
+      "player": "Ken Griffey Jr. / Jay Buhner",
+      "team": "Seattle Mariners",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 180,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD4",
+      "player": "Kenny Lofton / Manny Ramirez",
+      "team": "Cleveland Indians",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 15,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "DD5",
+      "player": "Jeff Bagwell / Craig Biggio",
+      "team": "Houston Astros",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 30,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD6",
+      "player": "Ivan Rodriguez / Juan Gonzalez",
+      "team": "Texas Rangers",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 30,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD7",
+      "player": "Cal Ripken Jr. / Brady Anderson",
+      "team": "Baltimore Orioles",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 75,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "DD8",
+      "player": "Mike Piazza / Hideo Nomo",
+      "team": "Los Angeles Dodgers",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 12,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "DD9",
+      "player": "Andres Galarraga / Dante Bichette",
+      "team": "Colorado Rockies",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 30,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "DD10",
+      "player": "Frank Thomas / Albert Belle",
+      "team": "Chicago White Sox",
+      "subset": "Diamond Duos",
+      "variant": "Double-sided Chrome; R in diamond on reverse",
+      "key": "Diamond_Duos_Refractors",
+      "bookValue": 15,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "9",
+      "player": "Mike Piazza",
+      "team": "Los Angeles Dodgers",
+      "subset": "Walmart five-pack box premium",
+      "variant": "Oversized; VCS-only pack distribution",
+      "key": "Jumbos",
+      "bookValue": 4,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "94",
+      "player": "Gary Sheffield",
+      "team": "Florida Marlins",
+      "subset": "Walmart five-pack box premium",
+      "variant": "Oversized; VCS-only pack distribution",
+      "key": "Jumbos",
+      "bookValue": 3,
+      "tier": "UNLISTED_STAR"
+    },
+    {
+      "number": "97",
+      "player": "Chipper Jones",
+      "team": "Atlanta Braves",
+      "subset": "Walmart five-pack box premium",
+      "variant": "Oversized; VCS-only pack distribution",
+      "key": "Jumbos",
+      "bookValue": 6,
+      "tier": "STAR_2"
+    },
+    {
+      "number": "101",
+      "player": "Ken Griffey Jr.",
+      "team": "Seattle Mariners",
+      "subset": "Walmart five-pack box premium",
+      "variant": "Oversized; VCS-only pack distribution",
+      "key": "Jumbos",
+      "bookValue": 9.5,
+      "tier": "STAR_3"
+    },
+    {
+      "number": "102",
+      "player": "Sammy Sosa",
+      "team": "Chicago Cubs",
+      "subset": "Walmart five-pack box premium",
+      "variant": "Oversized; VCS-only pack distribution",
+      "key": "Jumbos",
+      "bookValue": 4,
+      "tier": "STAR_1"
+    },
+    {
+      "number": "140",
+      "player": "Cal Ripken Jr.",
+      "team": "Baltimore Orioles",
+      "subset": "Walmart five-pack box premium",
+      "variant": "Oversized; VCS-only pack distribution",
+      "key": "Jumbos",
+      "bookValue": 6,
+      "tier": "STAR_2"
+    }
+  ],
+  "profiles": [
+    {
+      "name": "Chipper Jones / Andruw Jones",
+      "n": "chipper jones andruw jones",
+      "tier": "STAR_3"
+    },
+    {
+      "name": "Derek Jeter / Bernie Williams",
+      "n": "derek jeter bernie williams",
+      "tier": "STAR_3"
+    },
+    {
+      "name": "Ken Griffey Jr. / Jay Buhner",
+      "n": "ken griffey jr jay buhner",
+      "tier": "STAR_3"
+    },
+    {
+      "name": "Kenny Lofton / Manny Ramirez",
+      "n": "kenny lofton manny ramirez",
+      "tier": "STAR_1"
+    },
+    {
+      "name": "Jeff Bagwell / Craig Biggio",
+      "n": "jeff bagwell craig biggio",
+      "tier": "STAR_3"
+    },
+    {
+      "name": "Ivan Rodriguez / Juan Gonzalez",
+      "n": "ivan rodriguez juan gonzalez",
+      "tier": "STAR_3"
+    },
+    {
+      "name": "Cal Ripken Jr. / Brady Anderson",
+      "n": "cal ripken jr brady anderson",
+      "tier": "STAR_2"
+    },
+    {
+      "name": "Andres Galarraga / Dante Bichette",
+      "n": "andres galarraga dante bichette",
+      "tier": "STAR_3"
+    }
+  ],
+  "notes": [
+    "Full numbered checklist compared between BaseballCardPedia and TraderCracks; TCDB confirms counts and seven insert families plus base Refractors. No paper flagship numbering. Bob Abreu normalized to Bobby Abreu; ASR not RC. No distinct retail pack odds documented; Walmart five-pack premium kept separate, 1:120 VCS-only (one per modeled five hobby boxes), not 1:5 historical pack odds.",
+    "Refractor pool rates published; specific-card probability assumes uniform selection. No colored Refractors or greening as variants. Pricing defaults are exact owner-verified 1997 Bowman Chrome vectors, not carried over checklist data. Individual prices market-informed where data available, other estimates provisional; Griffey #101 raw guide volatile/mixed sales, conservative $1250 estimate. Authentic images pending. No live opening test.",
+    "Jumbo dimensions differ by catalog; no exact size asserted. All six numbered issues confirmed.",
+    "New multi-player subject profiles use highest component tier, existing non-null profiles preserved."
+  ],
+  "sources": [
+    "https://baseballcardpedia.com/index.php/1997_Topps_Chrome",
+    "https://www.tradercracks.com/1997-topps-chrome-baseball-cards",
+    "https://www.tcdb.com/Inserts.cfm/sid/1069/1997-Topps-Chrome",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome?sort=model-number",
+    "https://www.sportscardspro.com/game/baseball-cards-1997-topps-chrome/ken-griffey-jr-refractor-101",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome-all-star",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome-season%27s-best",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome-diamond-duos"
+  ]
+}
