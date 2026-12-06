@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/5356/1996-97-Upper-Deck",
+    "secondary": "https://mycardbatch.com/checklists/upper-deck-1996-hockey",
+    "forum": "https://www.hobbyinsider.net/forum/threads/checklist-1996-97-upper-deck.436963/",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/5356/1996-97-Upper-Deck",
+    "pack1": "https://www.steelcitycollectibles.com/i/1996-97-upper-deck-series-1-hockey-hobby-box",
+    "pack2": "https://www.steelcitycollectibles.com/i/1996-97-upper-deck-series-2-hockey-hobby-box",
+    "jumbo1": "https://www.tcdb.com/Checklist.cfm/sid/48621/1996-97-Upper-Deck---Jumbo-5x7-(Series-1)",
+    "jumbo2": "https://www.tcdb.com/Checklist.cfm/sid/261000/1996-97-Upper-Deck---Series-Two-Jumbo"
+  },
+  "decisions": {
+    "identity": "1996-97 Upper Deck flagship only. One product, one complete 390-card base checklist including both physical series. SP, SPx, Ice, Black Diamond and Collector's Choice excluded.",
+    "checklists": "Series 1 #1–210; series 2 #211–390; all 20 Program of Excellence #369–388 in base, Canada team. TCDB rookie index confirms 46 RCs, excludes #382 Chris Heron and #385 Serge Payer despite Hobby Insider RC tags. Hart Bronze 20 subjects plus HH5b sharp corners alternate version. Gold unnumbered separate. Jumbo S2 #3 is TBA in TCDB and not independently identified; omitted rather than fabricated. Four verified S2 jumbo cards only. Standard inserts transcribed from Hobby Insider numbered rows, crosschecked selected MyCardBatch rows and TCDB scope. Some source alias normalization and exhaustive second-source row comparison pending; not claimed fully independently verified.",
+    "odds": "Both hobby boxes 12 cards/24 packs. Series 1 and 2 flattened equal base availability, 50/50 mix for series-specific insert odds, no documented production share; retain original odds in each subset. Game Jersey 1:2500 across both; 5 and 8 subjects physically separate but pooled uniformly in VCS; per-card historical rarity not exact. Retail box toppers virtual only. Gold unnumbered virtual only. Independent draws modeled, no engine changes.",
+    "pricing": "Seed initial tier defaults from owner verified comparable history. Individual pricing, rookie overrides, images and owner verification pending."
+  },
+  "product": {
+    "id": "1996_97_Upper_Deck_Hockey",
+    "year": 1996,
+    "brand": "Upper Deck",
+    "sport": "Hockey",
+    "cardsPerPack": 12,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "VERIFIED_TCDB_46",
+    "checklists": "BASE_AND_POE_COMPLETE_JUMBO_S2_3_UNKNOWN_SECOND_SOURCE_ROW_AUDIT_PARTIAL",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1996-97-upper-deck-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1996_97_Upper_Deck_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 390,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5356/1996-97-Upper-Deck"
+    },
+    {
+      "key": "Game_Jersey",
+      "id": "1996_97_Upper_Deck_Hockey_Game_Jersey",
+      "name": "Game Jersey",
+      "kind": "INSERT",
+      "expectedCards": 13,
+      "oddsPerPack": 2500,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48622/1996-97-Upper-Deck---Game-Jerseys",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48622/1996-97-Upper-Deck---Game-Jerseys",
+        "evidence": "1:2500 hobby packs in each series, 1:5000 retail; both series combined retain the same aggregate hobby rate.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box"
+      }
+    },
+    {
+      "key": "GenerationNext",
+      "id": "1996_97_Upper_Deck_Hockey_GenerationNext",
+      "name": "GenerationNext",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:4 in Series 2 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 4, equivalent 1:8 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Hart_Bronze",
+      "id": "1996_97_Upper_Deck_Hockey_Hart_Bronze",
+      "name": "Hart Hopefuls Bronze",
+      "kind": "INSERT",
+      "expectedCards": 21,
+      "oddsPerPack": 60,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5360/1996-97-Upper-Deck---Hart-Hopefuls-Bronze",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5360/1996-97-Upper-Deck---Hart-Hopefuls-Bronze",
+        "evidence": "Published 1:30 in Series 2 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 30, equivalent 1:60 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Hart_Silver",
+      "id": "1996_97_Upper_Deck_Hockey_Hart_Silver",
+      "name": "Hart Hopefuls Silver",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 300,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:150 in Series 2 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 150, equivalent 1:300 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Hart_Gold",
+      "id": "1996_97_Upper_Deck_Hockey_Hart_Gold",
+      "name": "Hart Hopefuls Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 3000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:1500 in Series 2 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 1500, equivalent 1:3000 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Hart_Gold_Unnumbered",
+      "id": "1996_97_Upper_Deck_Hockey_Hart_Gold_Unnumbered",
+      "name": "Hart Hopefuls Gold Unnumbered",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 6000,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Catalogued unnumbered gold cards distributed by Upper Deck; no physical pack odds documented.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "Virtual chase one per 250 modeled 24-pack boxes, half as frequent as numbered Gold overall.",
+        "originalDistribution": "Non-pack distribution; serial number field unfilled."
+      }
+    },
+    {
+      "key": "Stanley_Quarterfinals",
+      "id": "1996_97_Upper_Deck_Hockey_Stanley_Quarterfinals",
+      "name": "Lord Stanley's Heroes Quarterfinals",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 74,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:37 in Series 1 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 37, equivalent 1:74 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Stanley_Semifinals",
+      "id": "1996_97_Upper_Deck_Hockey_Stanley_Semifinals",
+      "name": "Lord Stanley's Heroes Semifinals",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 370,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:185 in Series 1 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 185, equivalent 1:370 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Stanley_Finals",
+      "id": "1996_97_Upper_Deck_Hockey_Stanley_Finals",
+      "name": "Lord Stanley's Heroes Finals",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 3700,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:1850 in Series 1 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 1850, equivalent 1:3700 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Power_Performers",
+      "id": "1996_97_Upper_Deck_Hockey_Power_Performers",
+      "name": "Power Performers",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 26,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5356/1996-97-Upper-Deck",
+        "evidence": "Published 1:13 in Series 2 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 13, equivalent 1:26 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Superstar_Showdown",
+      "id": "1996_97_Upper_Deck_Hockey_Superstar_Showdown",
+      "name": "Superstar Showdown",
+      "kind": "INSERT",
+      "expectedCards": 60,
+      "oddsPerPack": 8,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5366/1996-97-Upper-Deck---Superstar-Showdown",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5366/1996-97-Upper-Deck---Superstar-Showdown",
+        "evidence": "Published 1:4 in Series 1 hobby packs only; TCDB related-set index and Hobby Insider checklist.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "50/50 modeled series mix: probability 0.5 / 4, equivalent 1:8 overall. Physical series production mix unknown."
+      }
+    },
+    {
+      "key": "Jumbo_S1",
+      "id": "1996_97_Upper_Deck_Hockey_Jumbo_S1",
+      "name": "Jumbo 5x7 (Series One)",
+      "kind": "INSERT",
+      "expectedCards": 5,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48621/1996-97-Upper-Deck---Jumbo-5x7-(Series-1)",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48621/1996-97-Upper-Deck---Jumbo-5x7-(Series-1)",
+        "evidence": "One per retail box of corresponding series; not a hobby pack insert.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "One per 24-pack box equivalent, weighted 50% for modeled series, 1:48. Retail box size not independently confirmed.",
+        "originalDistribution": "Retail box topper; not hobby packs."
+      }
+    },
+    {
+      "key": "Jumbo_S2",
+      "id": "1996_97_Upper_Deck_Hockey_Jumbo_S2",
+      "name": "Jumbo 5x7 (Series Two)",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/261000/1996-97-Upper-Deck---Series-Two-Jumbo",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/261000/1996-97-Upper-Deck---Series-Two-Jumbo",
+        "evidence": "One per retail box of corresponding series; not a hobby pack insert.",
+        "packFormat": "Combined Series One/Two hobby model: 12 cards per pack, 24 packs per box",
+        "estimateMethod": "One per 24-pack box equivalent, weighted 50% for modeled series, 1:48. Retail box size not independently confirmed.",
+        "originalDistribution": "Retail box topper; not hobby packs."
+      }
+    }
+  ]
+}
