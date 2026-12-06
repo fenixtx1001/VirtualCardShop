@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/5226/1995-96-Upper-Deck",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+    "secondary": "https://www.hobbyinsider.net/forum/threads/checklist-1995-96-upper-deck.436850/",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/5226/1995-96-Upper-Deck",
+    "series1Hobby": "https://www.steelcitycollectibles.com/i/1995-96-upper-deck-series-1-hockey-hobby-box",
+    "series2Hobby": "https://www.hokej-karty.cz/boxy-hokejovych-karet-nhl/1995-96-upper-deck-series-2-hockey-hobby-box/"
+  },
+  "decisions": {
+    "identity": "Flagship 570 numbered base #1–270 S1, #271–570 S2. Both Electric Ice full retail parallels and both Special Edition hobby parallels. Exclude cross-brand 20-card Cool Trade wrapper mail-in set spanning SP and Collector's Choice.",
+    "checklists": "Base transcribed full Hobby Insider checklist; TCDB count, 69 true RC index and selected rows crosschecked. Electric Ice mirrors base; #96 Kevin Stevens Boston confirmed both TCDB parallel checklists against conflicting Hobby Insider team. Associated insert rows mapped to base subjects and source checklists. Full independent row audit pending, including exchange variations.",
+    "odds": "12-card hobby packs; physical S1 36 packs, S2 28 packs. VCS 32-pack midpoint; assumed equal pack shares across standard hobby and standard retail, each series. No retail-only odds claimed as hobby. Gold replaces regular physically; independent VCS rolls approximate, do not enforce exclusivity. Retail value-added/jumbo pack rates excluded. Source conflicts for Freeze Frame, All Stars, Gretzky Record retained. Nonpack virtual distributions explicitly labeled. All regular inserts replace base slots; flat within-set availability.",
+    "pricing": "Initial six-tier defaults seeded from verified history. Individual values, artwork and owner pricing review pending."
+  },
+  "product": {
+    "id": "1995_96_Upper_Deck_Hockey",
+    "year": 1995,
+    "brand": "Upper Deck",
+    "sport": "Hockey",
+    "cardsPerPack": 12,
+    "packsPerBox": 32,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "NONPLAYER_SUBJECTS_BLANK",
+    "rookieData": "TCDB_69",
+    "checklists": "FULL_BASE_TRANSCRIBED_COUNTS_CROSSCHECKED_INDEPENDENT_ROW_AUDIT_PARTIAL",
+    "pricing": "PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1995-96-upper-deck-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1995_96_Upper_Deck_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 570,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5226/1995-96-Upper-Deck"
+    },
+    {
+      "key": "Electric_Ice",
+      "id": "1995_96_Upper_Deck_Hockey_Electric_Ice",
+      "name": "Electric Ice",
+      "kind": "PARALLEL",
+      "expectedCards": 570,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10418/1995-96-Upper-Deck---Electric-Ice",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10418/1995-96-Upper-Deck---Electric-Ice",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Retail only: one Electric Ice family card per standard pack, gold replaces regular. Not hobby.",
+        "estimateMethod": "0.5 minus gold rate; reciprocal 2.068 rounded 2. Independent hits not exclusive."
+      }
+    },
+    {
+      "key": "Electric_Ice_Gold",
+      "id": "1995_96_Upper_Deck_Hockey_Electric_Ice_Gold",
+      "name": "Electric Ice Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 570,
+      "oddsPerPack": 61,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10419/1995-96-Upper-Deck---Electric-Ice-Gold",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10419/1995-96-Upper-Deck---Electric-Ice-Gold",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Retail only: S1 1:35, S2 1:27, replaces regular Electric Ice.",
+        "estimateMethod": "0.25/35 + 0.25/27; reciprocal rounded 61."
+      }
+    },
+    {
+      "key": "Special_Edition",
+      "id": "1995_96_Upper_Deck_Hockey_Special_Edition",
+      "name": "Special Edition",
+      "kind": "PARALLEL",
+      "expectedCards": 180,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Hobby only: one Special Edition family card per pack; gold replaces regular.",
+        "estimateMethod": "0.5 minus gold probability, reciprocal rounded 2."
+      }
+    },
+    {
+      "key": "Special_Edition_Gold",
+      "id": "1995_96_Upper_Deck_Hockey_Special_Edition_Gold",
+      "name": "Special Edition Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 180,
+      "oddsPerPack": 61,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Hobby only S1 1:35, S2 1:27 (TCDB); Hobby Insider lists 1:35 both. Replaces regular.",
+        "estimateMethod": "0.25/35 + 0.25/27; reciprocal rounded 61."
+      }
+    },
+    {
+      "key": "All_Stars",
+      "id": "1995_96_Upper_Deck_Hockey_All_Stars",
+      "name": "All-Stars",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 52,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "TCDB S2 1:26, Hobby Insider/Beckett 1:34; channel unspecified.",
+        "estimateMethod": "Choose TCDB/S2 retailer 1:26; S2 half of modeled packs => 1:52. No hobby-only claim."
+      }
+    },
+    {
+      "key": "Freeze_Frame",
+      "id": "1995_96_Upper_Deck_Hockey_Freeze_Frame",
+      "name": "Freeze Frame",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 70,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "TCDB S1 1:35; Hobby Insider/Beckett 1:34. Channel unspecified.",
+        "estimateMethod": "Choose TCDB; S1 half => 1:70."
+      }
+    },
+    {
+      "key": "All_Stars_Jumbos",
+      "id": "1995_96_Upper_Deck_Hockey_All_Stars_Jumbos",
+      "name": "All-Stars Jumbos",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 128,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "One per S2 retail box.",
+        "estimateMethod": "Virtual rate 1:32 in eligible quarter of packs; retail box size not verified.",
+        "originalDistribution": "Retail box topper, not regular pack insert."
+      }
+    },
+    {
+      "key": "Freeze_Frame_Jumbos",
+      "id": "1995_96_Upper_Deck_Hockey_Freeze_Frame_Jumbos",
+      "name": "Freeze Frame Jumbos",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 128,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "One per S1 retail box.",
+        "estimateMethod": "Virtual rate 1:32 in eligible quarter of packs; retail box size not verified.",
+        "originalDistribution": "Retail box topper, not regular pack insert."
+      }
+    },
+    {
+      "key": "Predictors_Hobby",
+      "id": "1995_96_Upper_Deck_Hockey_Predictors_Hobby",
+      "name": "Predictors Hobby",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 52,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Standard hobby only: S1 1:30; S2 1:23.",
+        "estimateMethod": "0.25/30 + 0.25/23 => reciprocal 52.075 rounded 52."
+      }
+    },
+    {
+      "key": "Predictors_Retail",
+      "id": "1995_96_Upper_Deck_Hockey_Predictors_Retail",
+      "name": "Predictors Retail",
+      "kind": "INSERT",
+      "expectedCards": 60,
+      "oddsPerPack": 52,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Standard retail only: S1 1:30; S2 1:23. S1 value-added retail 1:17 excluded from ordinary mix.",
+        "estimateMethod": "0.25/30 + 0.25/23 => reciprocal 52.075 rounded 52."
+      }
+    },
+    {
+      "key": "Predictors_Hobby_Exchange",
+      "id": "1995_96_Upper_Deck_Hockey_Predictors_Hobby_Exchange",
+      "name": "Predictors Hobby Exchange",
+      "kind": "INSERT",
+      "expectedCards": 40,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Mail-in exchange cards.",
+        "estimateMethod": "Arbitrary virtual rate 1:360, separate from physical predictor rate.",
+        "originalDistribution": "Mail-in redemption, no physical pack rate."
+      }
+    },
+    {
+      "key": "Predictors_Retail_Exchange",
+      "id": "1995_96_Upper_Deck_Hockey_Predictors_Retail_Exchange",
+      "name": "Predictors Retail Exchange",
+      "kind": "INSERT",
+      "expectedCards": 60,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48554/1995-96-Upper-Deck---Predictors-Retail-Exchange",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48554/1995-96-Upper-Deck---Predictors-Retail-Exchange",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Mail-in exchange cards.",
+        "estimateMethod": "Arbitrary virtual rate 1:360.",
+        "originalDistribution": "Mail-in redemption, no physical pack rate."
+      }
+    },
+    {
+      "key": "Gretzky_Record",
+      "id": "1995_96_Upper_Deck_Hockey_Gretzky_Record",
+      "name": "Gretzky Record Collection",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "TCDB both series 1:24; Beckett/Hobby Insider 1:29. Channel unspecified.",
+        "estimateMethod": "Use TCDB rate, no channel assumption. Source disagreement retained."
+      }
+    },
+    {
+      "key": "Cool_Trade_Redemption",
+      "id": "1995_96_Upper_Deck_Hockey_Cool_Trade_Redemption",
+      "name": "Cool Trade Redemption",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 164,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "S2 1:82 per TCDB.",
+        "estimateMethod": "S2 half of virtual packs; 1:164."
+      }
+    },
+    {
+      "key": "Cool_Trade_Limited",
+      "id": "1995_96_Upper_Deck_Hockey_Cool_Trade_Limited",
+      "name": "Cool Trade Limited Edition",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 164,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Four cards received via mail-in redemption.",
+        "estimateMethod": "Virtual one card per modeled redemption event; 1:164.",
+        "originalDistribution": "Mail-in redemption; not a pack insert."
+      }
+    },
+    {
+      "key": "Electric_Ice_3x5",
+      "id": "1995_96_Upper_Deck_Hockey_Electric_Ice_3x5",
+      "name": "Electric Ice 3x5",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 128,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/462559/1995-96-Upper-Deck---Electric-Ice-3x5",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/462559/1995-96-Upper-Deck---Electric-Ice-3x5",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "One per special retail blister pack.",
+        "estimateMethod": "Arbitrary 1:128 in mixed virtual pack model; no ordinary pack rate.",
+        "originalDistribution": "Special retail blister bonus."
+      }
+    },
+    {
+      "key": "All_Star_MVP",
+      "id": "1995_96_Upper_Deck_Hockey_All_Star_MVP",
+      "name": "All-Star MVP Predictor",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48548/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48548/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "FanFest one per attendee.",
+        "estimateMethod": "Arbitrary 1:360 virtual rate.",
+        "originalDistribution": "FanFest promo, not pack-issued."
+      }
+    },
+    {
+      "key": "All_Star_MVP_Exchange",
+      "id": "1995_96_Upper_Deck_Hockey_All_Star_MVP_Exchange",
+      "name": "All-Star MVP Predictor Exchange",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 720,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48549/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/48549/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Mail-in exchange of FanFest predictors.",
+        "estimateMethod": "Arbitrary 1:720 virtual rate.",
+        "originalDistribution": "Mail-in exchange, not pack-issued."
+      }
+    },
+    {
+      "key": "Cool_Trade_Promo",
+      "id": "1995_96_Upper_Deck_Hockey_Cool_Trade_Promo",
+      "name": "Cool Trade Promo",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 360,
+      "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/5226/1995-96-Upper-Deck",
+        "packFormat": "Virtual 12-card packs, 32 packs per box; 25% each S1 hobby, S1 standard retail, S2 hobby, S2 standard retail",
+        "evidence": "Standalone promotional card.",
+        "estimateMethod": "Arbitrary 1:360.",
+        "originalDistribution": "Promo, not regular pack insert."
+      }
+    }
+  ]
+}
