@@ -1,0 +1,3520 @@
+{
+  "product": {
+    "id": "1957_Topps_Baseball",
+    "year": 1957,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 6,
+    "packsPerBox": 24,
+    "released": false
+  },
+  "sets": [
+    {
+      "key": "Base",
+      "name": "1957 Topps",
+      "odds": null,
+      "defaults": [
+        1.5,
+        4,
+        20,
+        40,
+        60,
+        8
+      ],
+      "rows": [
+        {
+          "number": "1",
+          "player": "Ted Williams",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "2",
+          "player": "Yogi Berra",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "3",
+          "player": "Dale Long",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "4",
+          "player": "Johnny Logan",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "5",
+          "player": "Sal Maglie",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "6",
+          "player": "Hector Lopez",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "7",
+          "player": "Luis Aparicio",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Uncorrected 1956 stolen-base statistic"
+        },
+        {
+          "number": "8",
+          "player": "Don Mossi",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "9",
+          "player": "Johnny Temple",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "10",
+          "player": "Willie Mays",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "11",
+          "player": "George Zuverink",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "12",
+          "player": "Dick Groat",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "13",
+          "player": "Wally Burnette",
+          "team": "Kansas City Athletics",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "14",
+          "player": "Bob Nieman",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "15",
+          "player": "Robin Roberts",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "16",
+          "player": "Walt Moryn",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "17",
+          "player": "Billy Gardner",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "18",
+          "player": "Don Drysdale",
+          "team": "Brooklyn Dodgers",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "19",
+          "player": "Red Wilson",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "20",
+          "player": "Hank Aaron",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Uncorrected reversed photograph"
+        },
+        {
+          "number": "21",
+          "player": "Frank Sullivan",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "22",
+          "player": "Jerry Snyder",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Uncorrected photo of Ed Fitzgerald"
+        },
+        {
+          "number": "23",
+          "player": "Sherm Lollar",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "24",
+          "player": "Bill Mazeroski",
+          "team": "Pittsburgh Pirates",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "25",
+          "player": "Whitey Ford",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "26",
+          "player": "Bob Boyd",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "27",
+          "player": "Ted Kazanski",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "28",
+          "player": "Gene Conley",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "29",
+          "player": "Whitey Herzog",
+          "team": "Washington Senators",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "30",
+          "player": "Pee Wee Reese",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "31",
+          "player": "Ron Northey",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "32",
+          "player": "Hershell Freeman",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "33",
+          "player": "Jim Small",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "34",
+          "player": "Tom Sturdivant",
+          "team": "New York Yankees",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "35",
+          "player": "Frank Robinson",
+          "team": "Cincinnati Redlegs",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "36",
+          "player": "Bob Grim",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "37",
+          "player": "Frank Torre",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "38",
+          "player": "Nellie Fox",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "39",
+          "player": "Al Worthington",
+          "team": "New York Giants",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "40",
+          "player": "Early Wynn",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "41",
+          "player": "Hal W. Smith",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "42",
+          "player": "Dee Fondy",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "43",
+          "player": "Connie Johnson",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "44",
+          "player": "Joe DeMaestri",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "45",
+          "player": "Carl Furillo",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "46",
+          "player": "Bob Miller",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "47",
+          "player": "Don Blasingame",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "48",
+          "player": "Bill Bruton",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "49",
+          "player": "Daryl Spencer",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "50",
+          "player": "Herb Score",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "51",
+          "player": "Clint Courtney",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "52",
+          "player": "Lee Walls",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "53",
+          "player": "Clem Labine",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "54",
+          "player": "Elmer Valo",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "55",
+          "player": "Ernie Banks",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "56",
+          "player": "Dave Sisler",
+          "team": "Boston Red Sox",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "57",
+          "player": "Jim Lemon",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "58",
+          "player": "Ruben Gomez",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "59",
+          "player": "Dick Williams",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "60",
+          "player": "Billy Hoeft",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "61",
+          "player": "Dusty Rhodes",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "62",
+          "player": "Billy Martin",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "63",
+          "player": "Ike Delock",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "64",
+          "player": "Pete Runnels",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "65",
+          "player": "Wally Moon",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "66",
+          "player": "Brooks Lawrence",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "67",
+          "player": "Chico Carrasquel",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "68",
+          "player": "Ray Crone",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "69",
+          "player": "Roy McMillan",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "70",
+          "player": "Richie Ashburn",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "71",
+          "player": "Murry Dickson",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "72",
+          "player": "Bill Tuttle",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "73",
+          "player": "George Crowe",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "74",
+          "player": "Vito Valentinetti",
+          "team": "Chicago Cubs",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "75",
+          "player": "Jim Piersall",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "76",
+          "player": "Roberto Clemente",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "77",
+          "player": "Paul Foytack",
+          "team": "Detroit Tigers",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "78",
+          "player": "Vic Wertz",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "79",
+          "player": "Lindy McDaniel",
+          "team": "St. Louis Cardinals",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "80",
+          "player": "Gil Hodges",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "81",
+          "player": "Herm Wehmeier",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "82",
+          "player": "Elston Howard",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "83",
+          "player": "Lou Skizas",
+          "team": "Kansas City Athletics",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "84",
+          "player": "Moe Drabowsky",
+          "team": "Chicago Cubs",
+          "rc": true,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "85",
+          "player": "Larry Doby",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "86",
+          "player": "Bill Sarni",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "87",
+          "player": "Tom Gorman",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "88",
+          "player": "Harvey Kuenn",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 1",
+          "variant": null
+        },
+        {
+          "number": "89",
+          "player": "Roy Sievers",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "90",
+          "player": "Warren Spahn",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "91",
+          "player": "Mack Burk",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "92",
+          "player": "Mickey Vernon",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "93",
+          "player": "Hal Jeffcoat",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "94",
+          "player": "Bobby Del Greco",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "95",
+          "player": "Mickey Mantle",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "96",
+          "player": "Hank Aguirre",
+          "team": "Cleveland Indians",
+          "rc": true,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "97",
+          "player": "New York Yankees",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2 — Team",
+          "variant": null
+        },
+        {
+          "number": "98",
+          "player": "Alvin Dark",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "99",
+          "player": "Bob Keegan",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "100",
+          "player": "William Harridge / Warren Giles",
+          "team": "MLB",
+          "rc": false,
+          "subset": "Series 2 — Combination",
+          "variant": null
+        },
+        {
+          "number": "101",
+          "player": "Chuck Stobbs",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "102",
+          "player": "Ray Boone",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "103",
+          "player": "Joe Nuxhall",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "104",
+          "player": "Hank Foiles",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "105",
+          "player": "Johnny Antonelli",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "106",
+          "player": "Ray Moore",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "107",
+          "player": "Jim Rivera",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "108",
+          "player": "Tommy Byrne",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "109",
+          "player": "Hank Thompson",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "110",
+          "player": "Bill Virdon",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "111",
+          "player": "Hal R. Smith",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "112",
+          "player": "Tom Brewer",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "113",
+          "player": "Wilmer Mizell",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "114",
+          "player": "Milwaukee Braves",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 2 — Team",
+          "variant": null
+        },
+        {
+          "number": "115",
+          "player": "Jim Gilliam",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "116",
+          "player": "Mike Fornieles",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "117",
+          "player": "Joe Adcock",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "118",
+          "player": "Bob Porterfield",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "119",
+          "player": "Stan Lopata",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "120",
+          "player": "Bob Lemon",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "121",
+          "player": "Clete Boyer",
+          "team": "Kansas City Athletics",
+          "rc": true,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "122",
+          "player": "Ken Boyer",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "123",
+          "player": "Steve Ridzik",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "124",
+          "player": "Dave Philley",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "125",
+          "player": "Al Kaline",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "126",
+          "player": "Bob Wiesler",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "127",
+          "player": "Bob Buhl",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "128",
+          "player": "Ed Bailey",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "129",
+          "player": "Saul Rogovin",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "130",
+          "player": "Don Newcombe",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "131",
+          "player": "Milt Bolling",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "132",
+          "player": "Art Ditmar",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "133",
+          "player": "Del Crandall",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "134",
+          "player": "Don Kaiser",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "135",
+          "player": "Bill Skowron",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "136",
+          "player": "Jim Hegan",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "137",
+          "player": "Bob Rush",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "138",
+          "player": "Minnie Minoso",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "139",
+          "player": "Lou Kretlow",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "140",
+          "player": "Frank Thomas",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "141",
+          "player": "Al Aber",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "142",
+          "player": "Tim Thompson",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "143",
+          "player": "Andy Pafko",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "144",
+          "player": "Ray Narleski",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "145",
+          "player": "Al Smith",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "146",
+          "player": "Don Ferrarese",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "147",
+          "player": "Rube Walker",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "148",
+          "player": "Don Mueller",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "149",
+          "player": "Bob Kennedy",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "150",
+          "player": "Bob Friend",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "151",
+          "player": "Willie Miranda",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "152",
+          "player": "Jack Harshman",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "153",
+          "player": "Karl Olson",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "154",
+          "player": "Red Schoendienst",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "155",
+          "player": "Jim Brosnan",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "156",
+          "player": "Gus Triandos",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "157",
+          "player": "Wally Post",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "158",
+          "player": "Curt Simmons",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "159",
+          "player": "Solly Drake",
+          "team": "Chicago Cubs",
+          "rc": true,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "160",
+          "player": "Billy Pierce",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "161",
+          "player": "Pittsburgh Pirates",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 2 — Team",
+          "variant": null
+        },
+        {
+          "number": "162",
+          "player": "Jack Meyer",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "163",
+          "player": "Sammy White",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "164",
+          "player": "Tommy Carroll",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "165",
+          "player": "Ted Kluszewski",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "166",
+          "player": "Roy Face",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "167",
+          "player": "Vic Power",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "168",
+          "player": "Frank Lary",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "169",
+          "player": "Herb Plews",
+          "team": "Washington Senators",
+          "rc": true,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "170",
+          "player": "Duke Snider",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "171",
+          "player": "Boston Red Sox",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 2 — Team",
+          "variant": null
+        },
+        {
+          "number": "172",
+          "player": "Gene Woodling",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "173",
+          "player": "Roger Craig",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "174",
+          "player": "Willie Jones",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "175",
+          "player": "Don Larsen",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": null
+        },
+        {
+          "number": "176a",
+          "player": "Gene Baker",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Error: EUGENF W. BAKEP on back"
+        },
+        {
+          "number": "176b",
+          "player": "Gene Baker",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 2",
+          "variant": "Corrected: EUGENE W. BAKER on back"
+        },
+        {
+          "number": "177",
+          "player": "Eddie Yost",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "178",
+          "player": "Don Bessent",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "179",
+          "player": "Ernie Oravetz",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "180",
+          "player": "Gus Bell",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "181",
+          "player": "Dick Donovan",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "182",
+          "player": "Hobie Landrith",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "183",
+          "player": "Chicago Cubs",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 3 — Team",
+          "variant": null
+        },
+        {
+          "number": "184",
+          "player": "Tito Francona",
+          "team": "Baltimore Orioles",
+          "rc": true,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "185",
+          "player": "Johnny Kucks",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "186",
+          "player": "Jim King",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "187",
+          "player": "Virgil Trucks",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "188",
+          "player": "Felix Mantilla",
+          "team": "Milwaukee Braves",
+          "rc": true,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "189",
+          "player": "Willard Nixon",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "190",
+          "player": "Randy Jackson",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "191",
+          "player": "Joe Margoneri",
+          "team": "New York Giants",
+          "rc": true,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "192",
+          "player": "Jerry Coleman",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "193",
+          "player": "Del Rice",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "194",
+          "player": "Hal Brown",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "195",
+          "player": "Bobby Avila",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "196",
+          "player": "Larry Jackson",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "197",
+          "player": "Hank Sauer",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "198",
+          "player": "Detroit Tigers",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 3 — Team",
+          "variant": null
+        },
+        {
+          "number": "199",
+          "player": "Vern Law",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "200",
+          "player": "Gil McDougald",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "201",
+          "player": "Sandy Amoros",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "202",
+          "player": "Dick Gernert",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "203",
+          "player": "Hoyt Wilhelm",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "204",
+          "player": "Kansas City Athletics",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 3 — Team",
+          "variant": null
+        },
+        {
+          "number": "205",
+          "player": "Charlie Maxwell",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "206",
+          "player": "Willard Schmidt",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "207",
+          "player": "Billy Hunter",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "208",
+          "player": "Lew Burdette",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Uncorrected first name printed Lou"
+        },
+        {
+          "number": "209",
+          "player": "Bob Skinner",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "210",
+          "player": "Roy Campanella",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "211",
+          "player": "Camilo Pascual",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "212",
+          "player": "Rocky Colavito",
+          "team": "Cleveland Indians",
+          "rc": true,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "213",
+          "player": "Les Moss",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "214",
+          "player": "Philadelphia Phillies",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 3 — Team",
+          "variant": null
+        },
+        {
+          "number": "215",
+          "player": "Enos Slaughter",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "216",
+          "player": "Marv Grissom",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "217",
+          "player": "Gene Stephens",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "218",
+          "player": "Ray Jablonski",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "219",
+          "player": "Tom Acker",
+          "team": "Cincinnati Redlegs",
+          "rc": true,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "220",
+          "player": "Jackie Jensen",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "221",
+          "player": "Dixie Howell",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "222",
+          "player": "Alex Grammas",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "223",
+          "player": "Frank House",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "224",
+          "player": "Marv Blaylock",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "225",
+          "player": "Harry Simpson",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "226",
+          "player": "Preston Ward",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "227",
+          "player": "Gerry Staley",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "228",
+          "player": "Smoky Burgess",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "229",
+          "player": "George Susce",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "230",
+          "player": "George Kell",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "231",
+          "player": "Solly Hemus",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "232",
+          "player": "Whitey Lockman",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "233",
+          "player": "Art Fowler",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "234",
+          "player": "Dick Cole",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "235",
+          "player": "Tom Poholsky",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "236",
+          "player": "Joe Ginsberg",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "237",
+          "player": "Foster Castleman",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "238",
+          "player": "Eddie Robinson",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "239",
+          "player": "Tom Morgan",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "240",
+          "player": "Hank Bauer",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "241",
+          "player": "Joe Lonnett",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "242",
+          "player": "Charlie Neal",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "243",
+          "player": "St. Louis Cardinals",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 3 — Team",
+          "variant": null
+        },
+        {
+          "number": "244",
+          "player": "Billy Loes",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "245",
+          "player": "Rip Repulski",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "246",
+          "player": "Jose Valdivielso",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "247",
+          "player": "Turk Lown",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "248",
+          "player": "Jim Finigan",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "249",
+          "player": "Dave Pope",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "250",
+          "player": "Eddie Mathews",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "251",
+          "player": "Baltimore Orioles",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 3 — Team",
+          "variant": null
+        },
+        {
+          "number": "252",
+          "player": "Carl Erskine",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "253",
+          "player": "Gus Zernial",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "254",
+          "player": "Ron Negray",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "255",
+          "player": "Charlie Silvera",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "256",
+          "player": "Ron Kline",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "257",
+          "player": "Walt Dropo",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "258",
+          "player": "Steve Gromek",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "259",
+          "player": "Eddie O'Brien",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "260",
+          "player": "Del Ennis",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "261",
+          "player": "Bob Chakales",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "262",
+          "player": "Bobby Thomson",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "263",
+          "player": "George Strickland",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "264",
+          "player": "Bob Turley",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 3",
+          "variant": null
+        },
+        {
+          "number": "265",
+          "player": "Harvey Haddix",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "266",
+          "player": "Ken Kuhn",
+          "team": "Cleveland Indians",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "267",
+          "player": "Danny Kravitz",
+          "team": "Pittsburgh Pirates",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "268",
+          "player": "Jack Collum",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "269",
+          "player": "Bob Cerv",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "270",
+          "player": "Washington Senators",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 4 (scarce) — Team",
+          "variant": null
+        },
+        {
+          "number": "271",
+          "player": "Danny O'Connell",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "272",
+          "player": "Bobby Shantz",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "273",
+          "player": "Jim Davis",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "274",
+          "player": "Don Hoak",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "275",
+          "player": "Cleveland Indians",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 4 (scarce) — Team",
+          "variant": "Uncorrected team-card text error"
+        },
+        {
+          "number": "276",
+          "player": "Jim Pyburn",
+          "team": "Baltimore Orioles",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "277",
+          "player": "Johnny Podres",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "278",
+          "player": "Fred Hatfield",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "279",
+          "player": "Bob Thurman",
+          "team": "Cincinnati Redlegs",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "280",
+          "player": "Alex Kellner",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "281",
+          "player": "Gail Harris",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "282",
+          "player": "Jack Dittmer",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "283",
+          "player": "Wes Covington",
+          "team": "Milwaukee Braves",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "284",
+          "player": "Don Zimmer",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "285",
+          "player": "Ned Garver",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "286",
+          "player": "Bobby Richardson",
+          "team": "New York Yankees",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "287",
+          "player": "Sam Jones",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "288",
+          "player": "Ted Lepcio",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "289",
+          "player": "Jim Bolger",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "290",
+          "player": "Andy Carey",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "291",
+          "player": "Windy McCall",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "292",
+          "player": "Billy Klaus",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "293",
+          "player": "Ted Abernathy",
+          "team": "Washington Senators",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "294",
+          "player": "Rocky Bridges",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "295",
+          "player": "Joe Collins",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "296",
+          "player": "Johnny Klippstein",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "297",
+          "player": "Jack Crimian",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "298",
+          "player": "Irv Noren",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "299",
+          "player": "Chuck Harmon",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "300",
+          "player": "Mike Garcia",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "301",
+          "player": "Sammy Esposito",
+          "team": "Chicago White Sox",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "302",
+          "player": "Sandy Koufax",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "303",
+          "player": "Billy Goodman",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "304",
+          "player": "Joe Cunningham",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "305",
+          "player": "Chico Fernandez",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "306",
+          "player": "Darrell Johnson",
+          "team": "New York Yankees",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "307",
+          "player": "Jack D. Phillips",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "308",
+          "player": "Dick Hall",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "309",
+          "player": "Jim Busby",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "310",
+          "player": "Max Surkont",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "311",
+          "player": "Al Pilarcik",
+          "team": "Baltimore Orioles",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "312",
+          "player": "Tony Kubek",
+          "team": "New York Yankees",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "313",
+          "player": "Mel Parnell",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "314",
+          "player": "Ed Bouchee",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4; Documented uncorrected error"
+        },
+        {
+          "number": "315",
+          "player": "Lou Berberet",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Double print within Series 4"
+        },
+        {
+          "number": "316",
+          "player": "Billy O'Dell",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "317",
+          "player": "New York Giants",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 4 (scarce) — Team",
+          "variant": null
+        },
+        {
+          "number": "318",
+          "player": "Mickey McDermott",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "319",
+          "player": "Gino Cimoli",
+          "team": "Brooklyn Dodgers",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "320",
+          "player": "Neil Chrisley",
+          "team": "Washington Senators",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "321",
+          "player": "Red Murff",
+          "team": "Milwaukee Braves",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "322",
+          "player": "Cincinnati Redlegs",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 4 (scarce) — Team",
+          "variant": null
+        },
+        {
+          "number": "323",
+          "player": "Wes Westrum",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "324",
+          "player": "Brooklyn Dodgers",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 4 (scarce) — Team",
+          "variant": null
+        },
+        {
+          "number": "325",
+          "player": "Frank Bolling",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "326",
+          "player": "Pedro Ramos",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "327",
+          "player": "Jim Pendleton",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "328",
+          "player": "Brooks Robinson",
+          "team": "Baltimore Orioles",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "329",
+          "player": "Chicago White Sox",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce) — Team",
+          "variant": null
+        },
+        {
+          "number": "330",
+          "player": "Jim Wilson",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "331",
+          "player": "Ray Katt",
+          "team": "New York Giants",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "332",
+          "player": "Bob Bowman",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "333",
+          "player": "Ernie Johnson",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "334",
+          "player": "Jerry Schoonmaker",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "335",
+          "player": "Granny Hamner",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "336",
+          "player": "Haywood Sullivan",
+          "team": "Boston Red Sox",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "337",
+          "player": "Rene Valdes",
+          "team": "Brooklyn Dodgers",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "338",
+          "player": "Jim Bunning",
+          "team": "Detroit Tigers",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "339",
+          "player": "Bob Speake",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "340",
+          "player": "Bill Wight",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "341",
+          "player": "Don Gross",
+          "team": "Cincinnati Redlegs",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "342",
+          "player": "Gene Mauch",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "343",
+          "player": "Taylor Phillips",
+          "team": "Milwaukee Braves",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "344",
+          "player": "Paul LaPalme",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "345",
+          "player": "Paul Smith",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "346",
+          "player": "Dick Littlefield",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "347",
+          "player": "Hal Naragon",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "348",
+          "player": "Jim Hearn",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "349",
+          "player": "Nelson King",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "350",
+          "player": "Eddie Miksis",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "351",
+          "player": "Dave Hillman",
+          "team": "Chicago Cubs",
+          "rc": true,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "352",
+          "player": "Ellis Kinder",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 4 (scarce)",
+          "variant": null
+        },
+        {
+          "number": "353",
+          "player": "Cal Neeman",
+          "team": "Chicago Cubs",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "354",
+          "player": "Rip Coleman",
+          "team": "Kansas City Athletics",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "355",
+          "player": "Frank Malzone",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "356",
+          "player": "Faye Throneberry",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "357",
+          "player": "Earl Torgeson",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "358",
+          "player": "Jerry Lynch",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "359",
+          "player": "Tom Cheney",
+          "team": "St. Louis Cardinals",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "360",
+          "player": "Johnny Groth",
+          "team": "Kansas City Athletics",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "361",
+          "player": "Curt Barclay",
+          "team": "New York Giants",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "362",
+          "player": "Roman Mejias",
+          "team": "Pittsburgh Pirates",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Series 5 short print; Documented uncorrected error"
+        },
+        {
+          "number": "363",
+          "player": "Eddie Kasko",
+          "team": "St. Louis Cardinals",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "364",
+          "player": "Cal McLish",
+          "team": "Cleveland Indians",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "365",
+          "player": "Ozzie Virgil Sr.",
+          "team": "New York Giants",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "366",
+          "player": "Ken Lehman",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "367",
+          "player": "Ed Fitzgerald",
+          "team": "Washington Senators",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "368",
+          "player": "Bob Purkey",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "369",
+          "player": "Milt Graff",
+          "team": "Kansas City Athletics",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "370",
+          "player": "Warren Hacker",
+          "team": "Cincinnati Redlegs",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "371",
+          "player": "Bob Lennon",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "372",
+          "player": "Norm Zauchin",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "373",
+          "player": "Pete Whisenant",
+          "team": "Cincinnati Redlegs",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "374",
+          "player": "Don Cardwell",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "375",
+          "player": "Jim Landis",
+          "team": "Chicago White Sox",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "376",
+          "player": "Don Elston",
+          "team": "Brooklyn Dodgers",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "377",
+          "player": "Andre Rodgers",
+          "team": "New York Giants",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "378",
+          "player": "Elmer Singleton",
+          "team": "Chicago Cubs",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "379",
+          "player": "Don Lee",
+          "team": "Detroit Tigers",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "380",
+          "player": "Walker Cooper",
+          "team": "St. Louis Cardinals",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "381",
+          "player": "Dean Stone",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "382",
+          "player": "Jim Brideweser",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "383",
+          "player": "Juan Pizarro",
+          "team": "Milwaukee Braves",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "384",
+          "player": "Bobby G. Smith",
+          "team": "St. Louis Cardinals",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "385",
+          "player": "Art Houtteman",
+          "team": "Cleveland Indians",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "386",
+          "player": "Lyle Luttrell",
+          "team": "Washington Senators",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "387",
+          "player": "Jack Sanford",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Documented uncorrected error"
+        },
+        {
+          "number": "388",
+          "player": "Pete Daley",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "389",
+          "player": "Dave Jolly",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "390",
+          "player": "Reno Bertoia",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "391",
+          "player": "Ralph Terry",
+          "team": "New York Yankees",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "392",
+          "player": "Chuck Tanner",
+          "team": "Milwaukee Braves",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "393",
+          "player": "Raul Sanchez",
+          "team": "Cincinnati Redlegs",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "394",
+          "player": "Luis Arroyo",
+          "team": "Pittsburgh Pirates",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "395",
+          "player": "Bubba Phillips",
+          "team": "Chicago White Sox",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "396",
+          "player": "Casey Wise",
+          "team": "Chicago Cubs",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "397",
+          "player": "Roy Smalley",
+          "team": "Philadelphia Phillies",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "398",
+          "player": "Al Cicotte",
+          "team": "New York Yankees",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "399",
+          "player": "Billy Consolo",
+          "team": "Boston Red Sox",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "400",
+          "player": "Carl Furillo / Gil Hodges / Roy Campanella / Duke Snider",
+          "team": "Brooklyn Dodgers",
+          "rc": false,
+          "subset": "Series 5 — Combination",
+          "variant": null
+        },
+        {
+          "number": "401",
+          "player": "Earl Battey",
+          "team": "Chicago White Sox",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "402",
+          "player": "Jim Pisoni",
+          "team": "Kansas City Athletics",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "403",
+          "player": "Dick Hyde",
+          "team": "Washington Senators",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "404",
+          "player": "Harry Anderson",
+          "team": "Philadelphia Phillies",
+          "rc": true,
+          "subset": "Series 5",
+          "variant": null
+        },
+        {
+          "number": "405",
+          "player": "Duke Maas",
+          "team": "Detroit Tigers",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "406",
+          "player": "Bob Hale",
+          "team": "Baltimore Orioles",
+          "rc": false,
+          "subset": "Series 5",
+          "variant": "Series 5 short print"
+        },
+        {
+          "number": "407",
+          "player": "Yogi Berra / Mickey Mantle",
+          "team": "New York Yankees",
+          "rc": false,
+          "subset": "Series 5 — Combination",
+          "variant": "Series 5 short print"
+        }
+      ]
+    },
+    {
+      "key": "Checklists",
+      "name": "Checklists (Advertising Backs)",
+      "odds": 48,
+      "defaults": [
+        2,
+        4,
+        12,
+        15,
+        20,
+        6
+      ],
+      "rows": [
+        {
+          "number": "CL1a",
+          "player": "Checklist 1-176",
+          "variant": "Big Blony ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL1b",
+          "player": "Checklist 1-176",
+          "variant": "Bazooka ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL2a",
+          "player": "Checklist 89-264",
+          "variant": "Big Blony ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL2b",
+          "player": "Checklist 89-264",
+          "variant": "Bazooka ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL3a",
+          "player": "Checklist 177-352",
+          "variant": "Big Blony ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL3b",
+          "player": "Checklist 177-352",
+          "variant": "Bazooka ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL4a",
+          "player": "Checklist 265-407",
+          "variant": "Big Blony ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CL4b",
+          "player": "Checklist 265-407",
+          "variant": "Bazooka ad back; unnumbered original insert",
+          "team": null,
+          "rc": false
+        }
+      ]
+    },
+    {
+      "key": "Contest",
+      "name": "Bazooka Baseball Contest",
+      "odds": 48,
+      "defaults": [
+        2,
+        4,
+        12,
+        15,
+        20,
+        6
+      ],
+      "rows": [
+        {
+          "number": "CC1",
+          "player": "Bazooka Contest May 4",
+          "variant": "Original Series 1 contest card; unnumbered",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CC2",
+          "player": "Bazooka Contest May 25",
+          "variant": "Original Series 2 contest card; unnumbered",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CC3",
+          "player": "Bazooka Contest June 22",
+          "variant": "Original Series 3 contest card; unnumbered",
+          "team": null,
+          "rc": false
+        },
+        {
+          "number": "CC4",
+          "player": "Bazooka Contest July 19",
+          "variant": "Original Series 4 contest card; unnumbered",
+          "team": null,
+          "rc": false
+        }
+      ]
+    },
+    {
+      "key": "Lucky_Penny",
+      "name": "Lucky Penny Charm Offer",
+      "odds": 120,
+      "defaults": [
+        2,
+        4,
+        12,
+        15,
+        20,
+        6
+      ],
+      "rows": [
+        {
+          "number": "NNO",
+          "player": "Lucky Penny Charm and Key Chain Offer",
+          "variant": "Original pack-issued paper offer; not the redeemed charm",
+          "team": null,
+          "rc": false
+        }
+      ]
+    }
+  ],
+  "overrides": {
+    "Base": {
+      "1": 145,
+      "2": 37,
+      "7": 12,
+      "10": 125,
+      "18": 80,
+      "20": 250,
+      "24": 65,
+      "25": 23,
+      "29": 11,
+      "30": 37,
+      "35": 135,
+      "38": 9,
+      "40": 8,
+      "55": 60,
+      "70": 15,
+      "76": 130,
+      "80": 23,
+      "85": 13,
+      "90": 29,
+      "95": 375,
+      "97": 14,
+      "125": 38,
+      "130": 13,
+      "138": 13,
+      "165": 25,
+      "170": 42,
+      "203": 9,
+      "210": 45,
+      "212": 26,
+      "215": 11,
+      "250": 25,
+      "270": 12,
+      "272": 24,
+      "275": 13,
+      "284": 19,
+      "286": 64,
+      "300": 8,
+      "302": 395,
+      "312": 42,
+      "317": 14,
+      "319": 14,
+      "322": 18,
+      "324": 44,
+      "328": 475,
+      "329": 16,
+      "338": 85,
+      "391": 9,
+      "400": 46,
+      "407": 245,
+      "176a": 90,
+      "176b": 4
+    },
+    "Checklists": {
+      "CL1a": 40,
+      "CL1b": 150,
+      "CL2a": 32,
+      "CL2b": 50,
+      "CL3a": 50,
+      "CL3b": 275,
+      "CL4a": 165,
+      "CL4b": 600
+    },
+    "Contest": {
+      "CC1": 14,
+      "CC2": 22,
+      "CC3": 24,
+      "CC4": 120
+    },
+    "Lucky_Penny": {
+      "NNO": 90
+    }
+  },
+  "notes": [
+    "408 numbered records for 407 designs, with #176a error and #176b correction per TCDB; 8 checklist backs, 4 contest dates, 1 Lucky Penny = 421 PSA master scope. No speculative corrected versions of UER cards.",
+    "Series 4 scarcity reflected through 1.5x ordinary card pricing, 1.15x for documented DP in that series; S5 short prints 1.25x. Uniform base collation is VCS approximation, not historical published odds. Keep unified base.",
+    "Insert odds estimates only: checklists and contests 1:48 each, Lucky Penny 1:120, rough scarcity-informed VCS model not published rates. Penny packs 1 card/120 packs per box; nickel 6/24 modeled.",
+    "Salesman samples are non-pack retailer promos; verified existence but inconsistent panel checklist and back variations, omitted rather than create incomplete collectible family. Topps Vault file copies are later archival sales, excluded. Contest-back oddities not confidently distinguished from samples, omitted. No VCS-only extras in this draft.",
+    "Tier defaults are exact verified 1969 Topps and Deckle reference vectors, then vintage market exceptions; player tier profile matches preserve existing assignments. Images pending, no substitutes. Keyman numbered checklist cross-checked with Hero Habit team list and T206 data; TCDB errors verified, full TCDB rookie list unavailable so use independent catalog RC labels (74)."
+  ],
+  "sources": [
+    "https://keymancollectibles.com/baseballcards/1957toppsbaseballcardchecklist.htm",
+    "https://herohabit.com/1957-topps-baseball/",
+    "https://t206cards.com/checklists/1957-topps/",
+    "https://www.tcdb.com/Errors.cfm/sid/38/1957-Topps",
+    "https://www.tcdb.com/Inserts.cfm/sid/38/1957-Topps",
+    "https://www.baseballcardpedia.com/index.php/1957_Topps",
+    "https://www.psacard.com/articles/articleview/5424/psa-set-registry-1957-topps-baseball-cards-setting-standard",
+    "https://www.sportscardspro.com/console/baseball-cards-1957-topps",
+    "https://hobbycardindex.com/sets/baseball-cards-1957-topps"
+  ]
+}
