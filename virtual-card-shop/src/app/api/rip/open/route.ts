@@ -14,6 +14,8 @@ import { bookValueToCents } from "@/lib/grading";
 import { collectorQuantity, readyQuantity } from "@/lib/collection-quantity";
 import { serverTimingHeader } from "@/lib/performance-timing";
 
+import { hasWeightedBase, pickWeightedBase } from "@/lib/base-collation";
+
 type Body = { productId?: string };
 
 const RAW_GRADE = 0;
@@ -205,7 +207,8 @@ export async function POST(req: Request) {
         );
       }
 
-      const chosenBase = pickUnique(baseCards, baseNeeded);
+      const chooseBase = (pool: PulledCard[], count: number) => hasWeightedBase(productId) ? pickWeightedBase(productId, pool, count) : pickUnique(pool, count);
+      const chosenBase = chooseBase(baseCards, baseNeeded);
 
       const chosenInserts: PulledCard[] = [];
 
@@ -250,7 +253,7 @@ export async function POST(req: Request) {
         const taken = new Set<number>(pulled.map((c) => c.id));
         const remainingBase = baseCards.filter((c) => !taken.has(c.id));
         const need = cardsPerPack - pulled.length;
-        pulled.push(...pickUnique(remainingBase, need));
+        pulled.push(...chooseBase(remainingBase, need));
       }
 
       const productSetIdsTouched = Array.from(
