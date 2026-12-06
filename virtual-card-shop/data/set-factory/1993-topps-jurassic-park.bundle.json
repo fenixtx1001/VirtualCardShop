@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/91972/1993-Topps-Jurassic-Park",
+    "checklistPage2": "https://www.tcdb.com/Checklist.cfm/sid/91972/1993-Topps-Jurassic-Park?PageIndex=2",
+    "series1": "https://www.tradercracks.com/1993-topps-jurassic-park-trading-cards",
+    "series2": "https://www.tradercracks.com/1993-topps-jurassic-park-series-2-trading-cards",
+    "stickers1": "https://www.tcdb.com/Checklist.cfm/sid/91974/1993-Topps-Jurassic-Park---Stickers-Series-1",
+    "stickers2": "https://www.tcdb.com/Checklist.cfm/sid/111978/1993-Topps-Jurassic-Park---Stickers-Series-2",
+    "holograms": "https://www.tcdb.com/Checklist.cfm/sid/91975/1993-Topps-Jurassic-Park---Holograms",
+    "errors": "https://www.tcdb.com/Errors.cfm/sid/91972/1993-Topps-Jurassic-Park",
+    "scanEvidence": [
+      "https://www.ebay.com/itm/145820404150",
+      "https://www.ebay.com/itm/145820402159",
+      "https://www.ebay.com/itm/276230958762",
+      "https://www.ebay.com/itm/287095702176"
+    ],
+    "nonpack": "https://www.tcdb.com/Checklist.cfm/sid/130389/1993-Topps-Jurassic-Park---Amberchrome-Hologram-Promos"
+  },
+  "decisions": {
+    "scope": "Original U.S. pack-issued standard set only. Amberchrome (comic #4), comic promos, general promos, Raptor comic issues, Gold, Lost World and international releases excluded rather than assign invented physical odds.",
+    "checklists": "154 continuous base cards, TCDB primary titles; TraderCracks series 2 incorrectly omits 90 and 91 and misprints 126. No catalogued base variants. 22 sticker cards preserve original series and numbers using S1/S2 prefixes; all 16 silver front/back combinations transcribed from TCDB. Standard checklist four subjects plus 12 number-back variants; letters are catalog IDs, not printed. Independent scan pairs directly substantiate T-Rex back 3 and Raptor back 4; other combinations supported by two catalogs, not every individual front/back pair directly inspected. No contradictory scan evidence found; image harvesting pending.",
+    "canonicalPackFormat": "Physical standard packs: 8 photo cards plus 1 sticker, 36 packs per box in both series, hologram 1:18. VCS uses prior non-sport four-card normalization from 1989 TMNT, preserving 36 packs per box. One guaranteed sticker from combined 22-card checklist, silver hologram 1:18 across both series, remaining slots base. Base/sticker distribution flattened across series and relative hologram back variants unknown; equal selection is a VCS assumption, not physical collation. No separately verified alternate pack-format rates.",
+    "metadata": "Player field is catalog card title/subject; team is franchise Jurassic Park, consistent with prior non-sport workflow. No sports rookie tags.",
+    "pricing": "Initial unverified six-tier defaults via existing frozen verified-reference algorithm; non-sport title/subject values provisional and owner review pending."
+  },
+  "product": {
+    "id": "1993_Topps_Jurassic_Park",
+    "year": 1993,
+    "brand": "Topps Jurassic Park",
+    "sport": "Non-Sport",
+    "cardsPerPack": 4,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "NOT_APPLICABLE",
+    "checklists": "COMPLETE_CATALOG_RECONCILED",
+    "hologramScans": "REPRESENTATIVE_PAIRS_VERIFIED_FULL_PAIR_AUDIT_PENDING",
+    "pricing": "PENDING_OWNER_VERIFICATION",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1993-topps-jurassic-park.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1993_Topps_Jurassic_Park_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 154,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/91972/1993-Topps-Jurassic-Park"
+    },
+    {
+      "key": "Stickers",
+      "id": "1993_Topps_Jurassic_Park_Stickers",
+      "name": "Stickers",
+      "kind": "INSERT",
+      "expectedCards": 22,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/91974/1993-Topps-Jurassic-Park---Stickers-Series-1",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tradercracks.com/1993-topps-jurassic-park-trading-cards",
+        "packFormat": "Standard Series 1 and Series 2 packs, 8 photo cards and 1 sticker, 36 packs/box",
+        "evidence": "Both series include one sticker per pack; TCDB separate 11-card sticker lists and TraderCracks both series confirm. Combined VCS pool guarantees exactly one sticker."
+      }
+    },
+    {
+      "key": "Silver_Action_Holograms",
+      "id": "1993_Topps_Jurassic_Park_Silver_Action_Holograms",
+      "name": "Silver Action Holograms",
+      "kind": "INSERT",
+      "expectedCards": 16,
+      "oddsPerPack": 18,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/91975/1993-Topps-Jurassic-Park---Holograms",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/91975/1993-Topps-Jurassic-Park---Holograms",
+        "packFormat": "Standard Series 1 and Series 2 packs, 36 packs/box",
+        "evidence": "TCDB and TraderCracks both series agree one silver hologram per 18 packs. Four designs with four printed backs each; no separately documented variant-specific probabilities."
+      }
+    }
+  ]
+}
