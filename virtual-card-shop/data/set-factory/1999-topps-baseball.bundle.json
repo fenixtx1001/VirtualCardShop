@@ -1,0 +1,388 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/1340/1999-Topps",
+    "secondary": "https://baseballcardpedia.com/index.php/1999_Topps",
+    "teamChecklist": "https://mycardbatch.com/checklists/topps-1999-baseball",
+    "odds": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/1340/1999-Topps",
+    "crosscheck": "https://www.collectioncount.com/checklists/1999-topps-baseball/"
+  },
+  "decisions": {
+    "identity": "Paper flagship, two series; retired #7; 462 printed numbers, 596 master versions, 11 cards/36 packs. Chrome/Traded excluded.",
+    "collation": "Weighted base profile implemented in PR #176: equal series weight, ordinary printed number weight split across 70 #220 and 66 #461 variants; VCS master checklist requires all variants, not traditional 462-card completion. Packs mix series rather than physically separate packs. Pricing uses weighted per-slot mean approximation. No global print caps; uneven numbered inserts remain flat within their collector sets.",
+    "checklists": "Complete base transcribed from MyCardBatch, number ranges and rookie subjects independently checked against CollectionCount and BCP; some source spelling and teams differ, original scans and exhaustive second-source row verification outstanding. 416 MVP parallel subjects map #1–199 excluding 7, #243–460; printed NNO, internal ID uses corresponding base number; 25 winners marked. All four 27-card Ryan checklists; paper and auto odd S1, Finest families even S1. Catalog scope includes 22 sets including base, parallels and nonpack issues. Nonpack issues assigned explicit virtual rates per standing policy. Christmas factory-set bonus one existing Finest reprint; no extra cards or regular odds. Factory-set reverse backs not separate cards.",
+    "odds": "Physical rates by series/format documented on each product set. Hobby model 50/50, published equal across both series used directly. No unsupported HTA Ryan S2 odds. MVP S1 HTA conflict 142 vs 242 recorded and irrelevant to hobby. Record Numbers Gold estimated using MVP-derived hobby-equivalent production proxy, not actual print-volume verification. No use of retail-only odds as hobby. Box toppers and mail-in/sample virtual-only. Historical serial numbering separate from odds.",
+    "pricing": "Seed initial defaults using owner-verified history, owner approval and individual book values pending."
+  },
+  "product": {
+    "id": "1999_Topps_Baseball",
+    "year": 1999,
+    "brand": "Topps",
+    "sport": "Baseball",
+    "cardsPerPack": 11,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE_EXCEPT_CHECKLISTS",
+    "rookieData": "27_CARDS_42_SUBJECTS",
+    "checklists": "TRANSCRIBED_SCOPE_AND_CORE_COUNTS_VERIFIED_ROW_SCAN_REVIEW_PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1999-topps-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1999_Topps_Baseball_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 596,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1340/1999-Topps"
+    },
+    {
+      "key": "MVP_Promotion",
+      "id": "1999_Topps_Baseball_MVP_Promotion",
+      "name": "MVP Promotion",
+      "kind": "PARALLEL",
+      "expectedCards": 416,
+      "oddsPerPack": 509,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11715/1999-Topps---MVP-Promotion",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11715/1999-Topps---MVP-Promotion",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "S1 H/R 1:515 HTA 1:142 (BCP 1:242 conflict); S2 H/R 1:504 HTA 1:139. 198 + 218 subjects, print run 100 per subject, not serial-numbered. Cards unnumbered.",
+        "estimateMethod": "Harmonic mean of 515 and 504 (50/50 standard hobby); 1:509 rounded. S1 HTA conflict does not affect modeled hobby rate."
+      }
+    },
+    {
+      "key": "Ryan_Reprints",
+      "id": "1999_Topps_Baseball_Ryan_Reprints",
+      "name": "Nolan Ryan Commemorative Reprints",
+      "kind": "INSERT",
+      "expectedCards": 27,
+      "oddsPerPack": 18,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1347/1999-Topps---Nolan-Ryan-Reprints",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1347/1999-Topps---Nolan-Ryan-Reprints",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Both series H/R 1:18, HTA 1:5; odd S1 even S2."
+      }
+    },
+    {
+      "key": "Ryan_Finest",
+      "id": "1999_Topps_Baseball_Ryan_Finest",
+      "name": "Nolan Ryan Commemorative Reprints Finest",
+      "kind": "PARALLEL",
+      "expectedCards": 27,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1346/1999-Topps---Nolan-Ryan-Commemorative-Reprints-Finest",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1346/1999-Topps---Nolan-Ryan-Commemorative-Reprints-Finest",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Both series H/R 1:72, HTA 1:16; even S1 odd S2."
+      }
+    },
+    {
+      "key": "Ryan_Finest_Refractors",
+      "id": "1999_Topps_Baseball_Ryan_Finest_Refractors",
+      "name": "Nolan Ryan Commemorative Reprints Finest Refractors",
+      "kind": "PARALLEL",
+      "expectedCards": 27,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Both series H/R 1:288, HTA 1:76; even S1 odd S2."
+      }
+    },
+    {
+      "key": "Ryan_Autographs",
+      "id": "1999_Topps_Baseball_Ryan_Autographs",
+      "name": "Nolan Ryan Commemorative Reprints Autographs",
+      "kind": "PARALLEL",
+      "expectedCards": 27,
+      "oddsPerPack": 4598,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11725/1999-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11725/1999-",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "S1 H 1:4250, HTA 1:1176; S2 H 1:5007, HTA not published; no retail. Odd S1, even S2.",
+        "estimateMethod": "Equal series harmonic mean of 4250 and 5007; rounded."
+      }
+    },
+    {
+      "key": "Picture_Perfect",
+      "id": "1999_Topps_Baseball_Picture_Perfect",
+      "name": "Picture Perfect?",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 16,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 1 H/R 1:8, HTA 1:2.",
+        "estimateMethod": "Equal series mix; exclusive to S1 -> 1:16."
+      }
+    },
+    {
+      "key": "Hall_of_Fame",
+      "id": "1999_Topps_Baseball_Hall_of_Fame",
+      "name": "Hall of Fame Collection",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 1 H/R 1:12, HTA 1:3.",
+        "estimateMethod": "Equal series mix; exclusive to S1 -> 1:24."
+      }
+    },
+    {
+      "key": "Lords_of_the_Diamond",
+      "id": "1999_Topps_Baseball_Lords_of_the_Diamond",
+      "name": "Lords of the Diamond",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 1 H/R 1:18, HTA 1:5.",
+        "estimateMethod": "Equal series mix; exclusive to S1 -> 1:36."
+      }
+    },
+    {
+      "key": "New_Breed",
+      "id": "1999_Topps_Baseball_New_Breed",
+      "name": "New Breed",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 1 H/R 1:18, HTA 1:5.",
+        "estimateMethod": "Equal series mix; exclusive to S1 -> 1:36."
+      }
+    },
+    {
+      "key": "Power_Brokers",
+      "id": "1999_Topps_Baseball_Power_Brokers",
+      "name": "Power Brokers",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 1 H/R 1:36, HTA 1:8.",
+        "estimateMethod": "Equal series mix; exclusive to S1 -> 1:72."
+      }
+    },
+    {
+      "key": "Power_Brokers_Refractors",
+      "id": "1999_Topps_Baseball_Power_Brokers_Refractors",
+      "name": "Power Brokers Refractors",
+      "kind": "PARALLEL",
+      "expectedCards": 20,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 1 H/R 1:144, HTA 1:32.",
+        "estimateMethod": "Equal series mix; exclusive to S1 -> 1:288."
+      }
+    },
+    {
+      "key": "Record_Numbers",
+      "id": "1999_Topps_Baseball_Record_Numbers",
+      "name": "Record Numbers",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 16,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 2 H/R 1:8, HTA 1:2.",
+        "estimateMethod": "Equal series mix; exclusive to S2 -> 1:16."
+      }
+    },
+    {
+      "key": "Record_Numbers_Gold",
+      "id": "1999_Topps_Baseball_Record_Numbers_Gold",
+      "name": "Record Numbers Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 5514,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11724/1999-Topps-Record-Numbers-Gold",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11724/1999-Topps-Record-Numbers-Gold",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 2 hobby/HTA only; 3985 actual numbered copies across ten subjects; no published insertion odds.",
+        "estimateMethod": "S2 MVP 218 x 100 x 504 = 10987200 hobby-equivalent packs across eligible channels; illustrative proxy assumes all gold copies distributed across that same equivalent volume; equal series weighting doubles 10987200/3985. Actual gold-eligible pack production unknown."
+      }
+    },
+    {
+      "key": "All_Matrix",
+      "id": "1999_Topps_Baseball_All_Matrix",
+      "name": "All-Matrix",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 36,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 2 H/R 1:18, HTA 1:5.",
+        "estimateMethod": "Equal series mix; exclusive to S2 -> 1:36."
+      }
+    },
+    {
+      "key": "Mystery_Finest",
+      "id": "1999_Topps_Baseball_Mystery_Finest",
+      "name": "All-Topps Mystery Finest",
+      "kind": "INSERT",
+      "expectedCards": 33,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 2 H/R 1:36, HTA 1:8.",
+        "estimateMethod": "Equal series mix; exclusive to S2 -> 1:72."
+      }
+    },
+    {
+      "key": "Mystery_Finest_Refractors",
+      "id": "1999_Topps_Baseball_Mystery_Finest_Refractors",
+      "name": "All-Topps Mystery Finest Refractors",
+      "kind": "PARALLEL",
+      "expectedCards": 33,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Series 2 H/R 1:144, HTA 1:32.",
+        "estimateMethod": "Equal series mix; exclusive to S2 -> 1:288."
+      }
+    },
+    {
+      "key": "Autographs",
+      "id": "1999_Topps_Baseball_Autographs",
+      "name": "Autographs",
+      "kind": "INSERT",
+      "expectedCards": 16,
+      "oddsPerPack": 516,
+      "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://baseballcardpedia.com/index.php/1999_Topps",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "S1 A1–8 H 1:532 HTA 1:146; S2 A9–16 H 1:501 HTA 1:138; no retail.",
+        "estimateMethod": "Equal series harmonic mean."
+      }
+    },
+    {
+      "key": "Oversized_S1",
+      "id": "1999_Topps_Baseball_Oversized_S1",
+      "name": "Oversized (Series One) 3x5",
+      "kind": "INSERT",
+      "expectedCards": 8,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "One per Series 1 hobby or HTA box, not regular packs.",
+        "estimateMethod": "One per 36-pack box, equal series weighting -> 1:72 per family; no actual pack odds.",
+        "originalDistribution": "Box topper; separate physical distribution."
+      }
+    },
+    {
+      "key": "Oversized_S2",
+      "id": "1999_Topps_Baseball_Oversized_S2",
+      "name": "Oversized (Series Two) 3x5",
+      "kind": "INSERT",
+      "expectedCards": 8,
+      "oddsPerPack": 72,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "One per Series 2 hobby or HTA box, not regular packs.",
+        "estimateMethod": "One per 36-pack box, equal series weighting -> 1:72 per family; no actual pack odds.",
+        "originalDistribution": "Box topper; separate physical distribution."
+      }
+    },
+    {
+      "key": "MVP_Exchange",
+      "id": "1999_Topps_Baseball_MVP_Exchange",
+      "name": "Topps MVP Exchange",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 720,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "25-card mail-in set for winning MVP Promotion cards.",
+        "estimateMethod": "Owner's standing policy: include nonpack collectible with explicit arbitrary virtual rate 1:720; not physical odds.",
+        "originalDistribution": "Mail-in redemption"
+      }
+    },
+    {
+      "key": "Preproduction",
+      "id": "1999_Topps_Baseball_Preproduction",
+      "name": "Pre-Production Samples",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 720,
+      "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/ReleaseNotes.cfm/sid/1340",
+        "packFormat": "11-card hobby packs, 36 packs per box, equal series weighting; mixed-series virtual packs",
+        "evidence": "Six PP dealer promotional samples.",
+        "estimateMethod": "Owner standing policy: arbitrary 1:720 virtual distribution, not physical odds.",
+        "originalDistribution": "Dealer promotional distribution"
+      }
+    }
+  ]
+}
