@@ -1,0 +1,3391 @@
+{
+  "product": {
+    "id": "1997_Topps_Chrome_Baseball",
+    "year": 1997,
+    "brand": "Topps Chrome",
+    "sport": "Baseball",
+    "cardsPerPack": 4,
+    "packsPerBox": 24,
+    "released": false
+  },
+  "sets": [
+    {
+      "key": "Base",
+      "name": "Base",
+      "odds": null,
+      "defaults": [
+        0.25,
+        0.5,
+        2.5,
+        4,
+        5,
+        1
+      ],
+      "rows": [
+        {
+          "number": "1",
+          "player": "Barry Bonds",
+          "team": "San Francisco Giants",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "2",
+          "player": "Jose Valentin",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "3",
+          "player": "Brady Anderson",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "4",
+          "player": "Wade Boggs",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "5",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "6",
+          "player": "Rusty Greer",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "7",
+          "player": "Derek Jeter",
+          "team": "New York Yankees",
+          "subset": "All-Star Rookie",
+          "variant": null
+        },
+        {
+          "number": "8",
+          "player": "Ricky Bottalico",
+          "team": "Philadelphia Phillies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "9",
+          "player": "Mike Piazza",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "10",
+          "player": "Garret Anderson",
+          "team": "California Angels",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "11",
+          "player": "Jeff King",
+          "team": "Pittsburgh Pirates",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "12",
+          "player": "Kevin Appier",
+          "team": "Kansas City Royals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "13",
+          "player": "Mark Grace",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "14",
+          "player": "Jeff D'Amico",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "15",
+          "player": "Jay Buhner",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "16",
+          "player": "Hal Morris",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "17",
+          "player": "Harold Baines",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "18",
+          "player": "Jeff Cirillo",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "19",
+          "player": "Tom Glavine",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "20",
+          "player": "Andy Pettitte",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "21",
+          "player": "Mark McGwire",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "22",
+          "player": "Chuck Knoblauch",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "23",
+          "player": "Raul Mondesi",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "24",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "25",
+          "player": "Trevor Hoffman",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "26",
+          "player": "Eric Young",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "27",
+          "player": "Brian McRae",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "28",
+          "player": "Jim Edmonds",
+          "team": "California Angels",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "29",
+          "player": "Robb Nen",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "30",
+          "player": "Reggie Sanders",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "31",
+          "player": "Mike Lansing",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "32",
+          "player": "Craig Biggio",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "33",
+          "player": "Ray Lankford",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "34",
+          "player": "Charles Nagy",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "35",
+          "player": "Paul Wilson",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "36",
+          "player": "John Wetteland",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "37",
+          "player": "Derek Bell",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "38",
+          "player": "Edgar Martinez",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "39",
+          "player": "Rickey Henderson",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "40",
+          "player": "Jim Thome",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "41",
+          "player": "Frank Thomas",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "42",
+          "player": "Jackie Robinson",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "43",
+          "player": "Terry Steinbach",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "44",
+          "player": "Kevin Brown",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "45",
+          "player": "Joey Hamilton",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "46",
+          "player": "Travis Fryman",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "47",
+          "player": "Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "48",
+          "player": "Ron Gant",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "49",
+          "player": "Greg Maddux",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "50",
+          "player": "Wally Joyner",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "51",
+          "player": "John Valentin",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "52",
+          "player": "Bret Boone",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "53",
+          "player": "Paul Molitor",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "54",
+          "player": "Rafael Palmeiro",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "55",
+          "player": "Todd Hundley",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "56",
+          "player": "Ellis Burks",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "57",
+          "player": "Bernie Williams",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "58",
+          "player": "Roberto Alomar",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "59",
+          "player": "Jose Mesa",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "60",
+          "player": "Troy Percival",
+          "team": "California Angels",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "61",
+          "player": "John Smoltz",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "62",
+          "player": "Jeff Conine",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "63",
+          "player": "Bernard Gilkey",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "64",
+          "player": "Mickey Tettleton",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "65",
+          "player": "Justin Thompson",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "66",
+          "player": "Tony Phillips",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "67",
+          "player": "Ryne Sandberg",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "68",
+          "player": "Geronimo Berroa",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "69",
+          "player": "Todd Hollandsworth",
+          "team": "Los Angeles Dodgers",
+          "subset": "All-Star Rookie",
+          "variant": null
+        },
+        {
+          "number": "70",
+          "player": "Rey Ordonez",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "71",
+          "player": "Marquis Grissom",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "72",
+          "player": "Tino Martinez",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "73",
+          "player": "Steve Finley",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "74",
+          "player": "Andy Benes",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "75",
+          "player": "Jason Kendall",
+          "team": "Pittsburgh Pirates",
+          "subset": "All-Star Rookie",
+          "variant": null
+        },
+        {
+          "number": "76",
+          "player": "Johnny Damon",
+          "team": "Kansas City Royals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "77",
+          "player": "Jason Giambi",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "78",
+          "player": "Henry Rodriguez",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "79",
+          "player": "Edgar Renteria",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "80",
+          "player": "Ray Durham",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "81",
+          "player": "Gregg Jefferies",
+          "team": "Philadelphia Phillies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "82",
+          "player": "Roberto Hernandez",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "83",
+          "player": "Joe Carter",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "84",
+          "player": "Jermaine Dye",
+          "team": "Atlanta Braves",
+          "subset": "All-Star Rookie",
+          "variant": null
+        },
+        {
+          "number": "85",
+          "player": "Julio Franco",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "86",
+          "player": "David Justice",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "87",
+          "player": "Jose Canseco",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "88",
+          "player": "Paul O'Neill",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "89",
+          "player": "Mariano Rivera",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "90",
+          "player": "Bobby Higginson",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "91",
+          "player": "Mark Grudzielanek",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "92",
+          "player": "Lance Johnson",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "93",
+          "player": "Ken Caminiti",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "94",
+          "player": "Gary Sheffield",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "95",
+          "player": "Luis Castillo",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "96",
+          "player": "Scott Rolen",
+          "team": "Philadelphia Phillies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "97",
+          "player": "Chipper Jones",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "98",
+          "player": "Darryl Strawberry",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "99",
+          "player": "Nomar Garciaparra",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "100",
+          "player": "Jeff Bagwell",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "101",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "102",
+          "player": "Sammy Sosa",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "103",
+          "player": "Jack McDowell",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "104",
+          "player": "James Baldwin",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "105",
+          "player": "Rocky Coppinger",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "106",
+          "player": "Manny Ramirez",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "107",
+          "player": "Tim Salmon",
+          "team": "California Angels",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "108",
+          "player": "Eric Karros",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "109",
+          "player": "Brett Butler",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "110",
+          "player": "Randy Johnson",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "111",
+          "player": "Pat Hentgen",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "112",
+          "player": "Rondell White",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "113",
+          "player": "Eddie Murray",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "114",
+          "player": "Ivan Rodriguez",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "115",
+          "player": "Jermaine Allensworth",
+          "team": "Pittsburgh Pirates",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "116",
+          "player": "Ed Sprague",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "117",
+          "player": "Kenny Lofton",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "118",
+          "player": "Alan Benes",
+          "team": "St. Louis Cardinals",
+          "subset": "All-Star Rookie",
+          "variant": null
+        },
+        {
+          "number": "119",
+          "player": "Fred McGriff",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "120",
+          "player": "Alex Fernandez",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "121",
+          "player": "Al Martin",
+          "team": "Pittsburgh Pirates",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "122",
+          "player": "Devon White",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "123",
+          "player": "David Cone",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "124",
+          "player": "Karim Garcia",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "125",
+          "player": "Chili Davis",
+          "team": "California Angels",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "126",
+          "player": "Roger Clemens",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "127",
+          "player": "Bobby Bonilla",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "128",
+          "player": "Mike Mussina",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "129",
+          "player": "Todd Walker",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "130",
+          "player": "Dante Bichette",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "131",
+          "player": "Carlos Baerga",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "132",
+          "player": "Matt Williams",
+          "team": "San Francisco Giants",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "133",
+          "player": "Will Clark",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "134",
+          "player": "Dennis Eckersley",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "135",
+          "player": "Ryan Klesko",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "136",
+          "player": "Dean Palmer",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "137",
+          "player": "Javy Lopez",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "138",
+          "player": "Greg Vaughn",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "139",
+          "player": "Vinny Castilla",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "140",
+          "player": "Cal Ripken Jr.",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "141",
+          "player": "Ruben Rivera",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "142",
+          "player": "Mark Wohlers",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "143",
+          "player": "Tony Clark",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": "No All-Star Rookie logo (as issued)"
+        },
+        {
+          "number": "144",
+          "player": "Jose Rosado",
+          "team": "Kansas City Royals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "145",
+          "player": "Tony Gwynn",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "146",
+          "player": "Cecil Fielder",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "147",
+          "player": "Brian Jordan",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "148",
+          "player": "Bobby Abreu",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": "Printed Bob Abreu"
+        },
+        {
+          "number": "149",
+          "player": "Barry Larkin",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "150",
+          "player": "Robin Ventura",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "151",
+          "player": "John Olerud",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "152",
+          "player": "Rod Beck",
+          "team": "San Francisco Giants",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "153",
+          "player": "Vladimir Guerrero",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "154",
+          "player": "Marty Cordova",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "155",
+          "player": "Todd Stottlemyre",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "156",
+          "player": "Hideo Nomo",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "157",
+          "player": "Denny Neagle",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "158",
+          "player": "John Jaha",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "159",
+          "player": "Mo Vaughn",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "160",
+          "player": "Andruw Jones",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "161",
+          "player": "Moises Alou",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "162",
+          "player": "Larry Walker",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "163",
+          "player": "Eddie Murray",
+          "team": "Baltimore Orioles",
+          "subset": "Season Highlights",
+          "variant": null
+        },
+        {
+          "number": "164",
+          "player": "Paul Molitor",
+          "team": "Minnesota Twins",
+          "subset": "Season Highlights",
+          "variant": null
+        },
+        {
+          "number": "165",
+          "player": "Checklist",
+          "team": "MLB",
+          "subset": "Checklist",
+          "variant": null
+        }
+      ]
+    },
+    {
+      "key": "Refractors",
+      "name": "Refractors",
+      "odds": 12,
+      "defaults": [
+        2.5,
+        4,
+        8,
+        12,
+        20,
+        6
+      ],
+      "rows": [
+        {
+          "number": "1",
+          "player": "Barry Bonds",
+          "team": "San Francisco Giants",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "2",
+          "player": "Jose Valentin",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "3",
+          "player": "Brady Anderson",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "4",
+          "player": "Wade Boggs",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "5",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "6",
+          "player": "Rusty Greer",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "7",
+          "player": "Derek Jeter",
+          "team": "New York Yankees",
+          "subset": "All-Star Rookie",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "8",
+          "player": "Ricky Bottalico",
+          "team": "Philadelphia Phillies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "9",
+          "player": "Mike Piazza",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "10",
+          "player": "Garret Anderson",
+          "team": "California Angels",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "11",
+          "player": "Jeff King",
+          "team": "Pittsburgh Pirates",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "12",
+          "player": "Kevin Appier",
+          "team": "Kansas City Royals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "13",
+          "player": "Mark Grace",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "14",
+          "player": "Jeff D'Amico",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "15",
+          "player": "Jay Buhner",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "16",
+          "player": "Hal Morris",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "17",
+          "player": "Harold Baines",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "18",
+          "player": "Jeff Cirillo",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "19",
+          "player": "Tom Glavine",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "20",
+          "player": "Andy Pettitte",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "21",
+          "player": "Mark McGwire",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "22",
+          "player": "Chuck Knoblauch",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "23",
+          "player": "Raul Mondesi",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "24",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "25",
+          "player": "Trevor Hoffman",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "26",
+          "player": "Eric Young",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "27",
+          "player": "Brian McRae",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "28",
+          "player": "Jim Edmonds",
+          "team": "California Angels",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "29",
+          "player": "Robb Nen",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "30",
+          "player": "Reggie Sanders",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "31",
+          "player": "Mike Lansing",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "32",
+          "player": "Craig Biggio",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "33",
+          "player": "Ray Lankford",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "34",
+          "player": "Charles Nagy",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "35",
+          "player": "Paul Wilson",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "36",
+          "player": "John Wetteland",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "37",
+          "player": "Derek Bell",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "38",
+          "player": "Edgar Martinez",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "39",
+          "player": "Rickey Henderson",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "40",
+          "player": "Jim Thome",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "41",
+          "player": "Frank Thomas",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "42",
+          "player": "Jackie Robinson",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "43",
+          "player": "Terry Steinbach",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "44",
+          "player": "Kevin Brown",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "45",
+          "player": "Joey Hamilton",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "46",
+          "player": "Travis Fryman",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "47",
+          "player": "Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "48",
+          "player": "Ron Gant",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "49",
+          "player": "Greg Maddux",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "50",
+          "player": "Wally Joyner",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "51",
+          "player": "John Valentin",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "52",
+          "player": "Bret Boone",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "53",
+          "player": "Paul Molitor",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "54",
+          "player": "Rafael Palmeiro",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "55",
+          "player": "Todd Hundley",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "56",
+          "player": "Ellis Burks",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "57",
+          "player": "Bernie Williams",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "58",
+          "player": "Roberto Alomar",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "59",
+          "player": "Jose Mesa",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "60",
+          "player": "Troy Percival",
+          "team": "California Angels",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "61",
+          "player": "John Smoltz",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "62",
+          "player": "Jeff Conine",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "63",
+          "player": "Bernard Gilkey",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "64",
+          "player": "Mickey Tettleton",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "65",
+          "player": "Justin Thompson",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "66",
+          "player": "Tony Phillips",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "67",
+          "player": "Ryne Sandberg",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "68",
+          "player": "Geronimo Berroa",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "69",
+          "player": "Todd Hollandsworth",
+          "team": "Los Angeles Dodgers",
+          "subset": "All-Star Rookie",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "70",
+          "player": "Rey Ordonez",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "71",
+          "player": "Marquis Grissom",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "72",
+          "player": "Tino Martinez",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "73",
+          "player": "Steve Finley",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "74",
+          "player": "Andy Benes",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "75",
+          "player": "Jason Kendall",
+          "team": "Pittsburgh Pirates",
+          "subset": "All-Star Rookie",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "76",
+          "player": "Johnny Damon",
+          "team": "Kansas City Royals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "77",
+          "player": "Jason Giambi",
+          "team": "Oakland Athletics",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "78",
+          "player": "Henry Rodriguez",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "79",
+          "player": "Edgar Renteria",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "80",
+          "player": "Ray Durham",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "81",
+          "player": "Gregg Jefferies",
+          "team": "Philadelphia Phillies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "82",
+          "player": "Roberto Hernandez",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "83",
+          "player": "Joe Carter",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "84",
+          "player": "Jermaine Dye",
+          "team": "Atlanta Braves",
+          "subset": "All-Star Rookie",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "85",
+          "player": "Julio Franco",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "86",
+          "player": "David Justice",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "87",
+          "player": "Jose Canseco",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "88",
+          "player": "Paul O'Neill",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "89",
+          "player": "Mariano Rivera",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "90",
+          "player": "Bobby Higginson",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "91",
+          "player": "Mark Grudzielanek",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "92",
+          "player": "Lance Johnson",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "93",
+          "player": "Ken Caminiti",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "94",
+          "player": "Gary Sheffield",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "95",
+          "player": "Luis Castillo",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "96",
+          "player": "Scott Rolen",
+          "team": "Philadelphia Phillies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "97",
+          "player": "Chipper Jones",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "98",
+          "player": "Darryl Strawberry",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "99",
+          "player": "Nomar Garciaparra",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "100",
+          "player": "Jeff Bagwell",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "101",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "102",
+          "player": "Sammy Sosa",
+          "team": "Chicago Cubs",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "103",
+          "player": "Jack McDowell",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "104",
+          "player": "James Baldwin",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "105",
+          "player": "Rocky Coppinger",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "106",
+          "player": "Manny Ramirez",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "107",
+          "player": "Tim Salmon",
+          "team": "California Angels",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "108",
+          "player": "Eric Karros",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "109",
+          "player": "Brett Butler",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "110",
+          "player": "Randy Johnson",
+          "team": "Seattle Mariners",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "111",
+          "player": "Pat Hentgen",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "112",
+          "player": "Rondell White",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "113",
+          "player": "Eddie Murray",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "114",
+          "player": "Ivan Rodriguez",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "115",
+          "player": "Jermaine Allensworth",
+          "team": "Pittsburgh Pirates",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "116",
+          "player": "Ed Sprague",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "117",
+          "player": "Kenny Lofton",
+          "team": "Cleveland Indians",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "118",
+          "player": "Alan Benes",
+          "team": "St. Louis Cardinals",
+          "subset": "All-Star Rookie",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "119",
+          "player": "Fred McGriff",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "120",
+          "player": "Alex Fernandez",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "121",
+          "player": "Al Martin",
+          "team": "Pittsburgh Pirates",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "122",
+          "player": "Devon White",
+          "team": "Florida Marlins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "123",
+          "player": "David Cone",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "124",
+          "player": "Karim Garcia",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "125",
+          "player": "Chili Davis",
+          "team": "California Angels",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "126",
+          "player": "Roger Clemens",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "127",
+          "player": "Bobby Bonilla",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "128",
+          "player": "Mike Mussina",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "129",
+          "player": "Todd Walker",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "130",
+          "player": "Dante Bichette",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "131",
+          "player": "Carlos Baerga",
+          "team": "New York Mets",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "132",
+          "player": "Matt Williams",
+          "team": "San Francisco Giants",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "133",
+          "player": "Will Clark",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "134",
+          "player": "Dennis Eckersley",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "135",
+          "player": "Ryan Klesko",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "136",
+          "player": "Dean Palmer",
+          "team": "Texas Rangers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "137",
+          "player": "Javy Lopez",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "138",
+          "player": "Greg Vaughn",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "139",
+          "player": "Vinny Castilla",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "140",
+          "player": "Cal Ripken Jr.",
+          "team": "Baltimore Orioles",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "141",
+          "player": "Ruben Rivera",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "142",
+          "player": "Mark Wohlers",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "143",
+          "player": "Tony Clark",
+          "team": "Detroit Tigers",
+          "subset": null,
+          "variant": "No All-Star Rookie logo (as issued); Refractor text above number on back"
+        },
+        {
+          "number": "144",
+          "player": "Jose Rosado",
+          "team": "Kansas City Royals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "145",
+          "player": "Tony Gwynn",
+          "team": "San Diego Padres",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "146",
+          "player": "Cecil Fielder",
+          "team": "New York Yankees",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "147",
+          "player": "Brian Jordan",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "148",
+          "player": "Bobby Abreu",
+          "team": "Houston Astros",
+          "subset": null,
+          "variant": "Printed Bob Abreu; Refractor text above number on back"
+        },
+        {
+          "number": "149",
+          "player": "Barry Larkin",
+          "team": "Cincinnati Reds",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "150",
+          "player": "Robin Ventura",
+          "team": "Chicago White Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "151",
+          "player": "John Olerud",
+          "team": "Toronto Blue Jays",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "152",
+          "player": "Rod Beck",
+          "team": "San Francisco Giants",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "153",
+          "player": "Vladimir Guerrero",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "154",
+          "player": "Marty Cordova",
+          "team": "Minnesota Twins",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "155",
+          "player": "Todd Stottlemyre",
+          "team": "St. Louis Cardinals",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "156",
+          "player": "Hideo Nomo",
+          "team": "Los Angeles Dodgers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "157",
+          "player": "Denny Neagle",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "158",
+          "player": "John Jaha",
+          "team": "Milwaukee Brewers",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "159",
+          "player": "Mo Vaughn",
+          "team": "Boston Red Sox",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "160",
+          "player": "Andruw Jones",
+          "team": "Atlanta Braves",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "161",
+          "player": "Moises Alou",
+          "team": "Montreal Expos",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "162",
+          "player": "Larry Walker",
+          "team": "Colorado Rockies",
+          "subset": null,
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "163",
+          "player": "Eddie Murray",
+          "team": "Baltimore Orioles",
+          "subset": "Season Highlights",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "164",
+          "player": "Paul Molitor",
+          "team": "Minnesota Twins",
+          "subset": "Season Highlights",
+          "variant": "Refractor text above number on back"
+        },
+        {
+          "number": "165",
+          "player": "Checklist",
+          "team": "MLB",
+          "subset": "Checklist",
+          "variant": "Refractor text above number on back"
+        }
+      ]
+    },
+    {
+      "key": "All_Stars_96",
+      "name": "All-Stars '96",
+      "odds": 24,
+      "defaults": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        6
+      ],
+      "rows": [
+        {
+          "number": "AS1",
+          "player": "Ivan Rodriguez",
+          "team": "Texas Rangers",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS2",
+          "player": "Todd Hundley",
+          "team": "New York Mets",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS3",
+          "player": "Frank Thomas",
+          "team": "Chicago White Sox",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS4",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS5",
+          "player": "Chuck Knoblauch",
+          "team": "Minnesota Twins",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS6",
+          "player": "Eric Young",
+          "team": "Colorado Rockies",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS7",
+          "player": "Jim Thome",
+          "team": "Cleveland Indians",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS8",
+          "player": "Chipper Jones",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS9",
+          "player": "Cal Ripken Jr.",
+          "team": "Baltimore Orioles",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS10",
+          "player": "Barry Larkin",
+          "team": "Cincinnati Reds",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS11",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS12",
+          "player": "Barry Bonds",
+          "team": "San Francisco Giants",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS13",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS14",
+          "player": "Ellis Burks",
+          "team": "Colorado Rockies",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS15",
+          "player": "Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS16",
+          "player": "Gary Sheffield",
+          "team": "Florida Marlins",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS17",
+          "player": "Andy Pettitte",
+          "team": "New York Yankees",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS18",
+          "player": "Tom Glavine",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS19",
+          "player": "Pat Hentgen",
+          "team": "Toronto Blue Jays",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS20",
+          "player": "John Smoltz",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS21",
+          "player": "Roberto Hernandez",
+          "team": "Chicago White Sox",
+          "subset": "All-Stars '96",
+          "variant": null
+        },
+        {
+          "number": "AS22",
+          "player": "Mark Wohlers",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": null
+        }
+      ]
+    },
+    {
+      "key": "All_Stars_96_Refractors",
+      "name": "All-Stars '96 Refractors",
+      "odds": 72,
+      "defaults": [
+        6,
+        8,
+        15,
+        20,
+        30,
+        12
+      ],
+      "rows": [
+        {
+          "number": "AS1",
+          "player": "Ivan Rodriguez",
+          "team": "Texas Rangers",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS2",
+          "player": "Todd Hundley",
+          "team": "New York Mets",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS3",
+          "player": "Frank Thomas",
+          "team": "Chicago White Sox",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS4",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS5",
+          "player": "Chuck Knoblauch",
+          "team": "Minnesota Twins",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS6",
+          "player": "Eric Young",
+          "team": "Colorado Rockies",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS7",
+          "player": "Jim Thome",
+          "team": "Cleveland Indians",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS8",
+          "player": "Chipper Jones",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS9",
+          "player": "Cal Ripken Jr.",
+          "team": "Baltimore Orioles",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS10",
+          "player": "Barry Larkin",
+          "team": "Cincinnati Reds",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS11",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS12",
+          "player": "Barry Bonds",
+          "team": "San Francisco Giants",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS13",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS14",
+          "player": "Ellis Burks",
+          "team": "Colorado Rockies",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS15",
+          "player": "Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS16",
+          "player": "Gary Sheffield",
+          "team": "Florida Marlins",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS17",
+          "player": "Andy Pettitte",
+          "team": "New York Yankees",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS18",
+          "player": "Tom Glavine",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS19",
+          "player": "Pat Hentgen",
+          "team": "Toronto Blue Jays",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS20",
+          "player": "John Smoltz",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS21",
+          "player": "Roberto Hernandez",
+          "team": "Chicago White Sox",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        },
+        {
+          "number": "AS22",
+          "player": "Mark Wohlers",
+          "team": "Atlanta Braves",
+          "subset": "All-Stars '96",
+          "variant": "Refractor text under number on back"
+        }
+      ]
+    },
+    {
+      "key": "Seasons_Best",
+      "name": "Season's Best",
+      "odds": 18,
+      "defaults": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        6
+      ],
+      "rows": [
+        {
+          "number": "SB1",
+          "player": "Tony Gwynn",
+          "team": "San Diego Padres",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB2",
+          "player": "Frank Thomas",
+          "team": "Chicago White Sox",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB3",
+          "player": "Ellis Burks",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB4",
+          "player": "Paul Molitor",
+          "team": "Minnesota Twins",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB5",
+          "player": "Chuck Knoblauch",
+          "team": "Minnesota Twins",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB6",
+          "player": "Mark McGwire",
+          "team": "Oakland Athletics",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB7",
+          "player": "Brady Anderson",
+          "team": "Baltimore Orioles",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB8",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB9",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB10",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB11",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB12",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB13",
+          "player": "Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB14",
+          "player": "Mo Vaughn",
+          "team": "Boston Red Sox",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB15",
+          "player": "Rafael Palmeiro",
+          "team": "Baltimore Orioles",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB16",
+          "player": "John Smoltz",
+          "team": "Atlanta Braves",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB17",
+          "player": "Andy Pettitte",
+          "team": "New York Yankees",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB18",
+          "player": "Pat Hentgen",
+          "team": "Toronto Blue Jays",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB19",
+          "player": "Mike Mussina",
+          "team": "Baltimore Orioles",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB20",
+          "player": "Andy Benes",
+          "team": "St. Louis Cardinals",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB21",
+          "player": "Kenny Lofton",
+          "team": "Cleveland Indians",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB22",
+          "player": "Tom Goodwin",
+          "team": "Kansas City Royals",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB23",
+          "player": "Otis Nixon",
+          "team": "Toronto Blue Jays",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB24",
+          "player": "Eric Young",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": null
+        },
+        {
+          "number": "SB25",
+          "player": "Lance Johnson",
+          "team": "New York Mets",
+          "subset": "Season's Best",
+          "variant": null
+        }
+      ]
+    },
+    {
+      "key": "Seasons_Best_Refractors",
+      "name": "Season's Best Refractors",
+      "odds": 54,
+      "defaults": [
+        6,
+        8,
+        15,
+        20,
+        30,
+        12
+      ],
+      "rows": [
+        {
+          "number": "SB1",
+          "player": "Tony Gwynn",
+          "team": "San Diego Padres",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB2",
+          "player": "Frank Thomas",
+          "team": "Chicago White Sox",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB3",
+          "player": "Ellis Burks",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB4",
+          "player": "Paul Molitor",
+          "team": "Minnesota Twins",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB5",
+          "player": "Chuck Knoblauch",
+          "team": "Minnesota Twins",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB6",
+          "player": "Mark McGwire",
+          "team": "Oakland Athletics",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB7",
+          "player": "Brady Anderson",
+          "team": "Baltimore Orioles",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB8",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB9",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB10",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB11",
+          "player": "Andres Galarraga",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB12",
+          "player": "Albert Belle",
+          "team": "Cleveland Indians",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB13",
+          "player": "Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB14",
+          "player": "Mo Vaughn",
+          "team": "Boston Red Sox",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB15",
+          "player": "Rafael Palmeiro",
+          "team": "Baltimore Orioles",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB16",
+          "player": "John Smoltz",
+          "team": "Atlanta Braves",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB17",
+          "player": "Andy Pettitte",
+          "team": "New York Yankees",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB18",
+          "player": "Pat Hentgen",
+          "team": "Toronto Blue Jays",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB19",
+          "player": "Mike Mussina",
+          "team": "Baltimore Orioles",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB20",
+          "player": "Andy Benes",
+          "team": "St. Louis Cardinals",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB21",
+          "player": "Kenny Lofton",
+          "team": "Cleveland Indians",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB22",
+          "player": "Tom Goodwin",
+          "team": "Kansas City Royals",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB23",
+          "player": "Otis Nixon",
+          "team": "Toronto Blue Jays",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB24",
+          "player": "Eric Young",
+          "team": "Colorado Rockies",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        },
+        {
+          "number": "SB25",
+          "player": "Lance Johnson",
+          "team": "New York Mets",
+          "subset": "Season's Best",
+          "variant": "R under number on back"
+        }
+      ]
+    },
+    {
+      "key": "Diamond_Duos",
+      "name": "Diamond Duos",
+      "odds": 36,
+      "defaults": [
+        2,
+        4,
+        8,
+        12,
+        15,
+        6
+      ],
+      "rows": [
+        {
+          "number": "DD1",
+          "player": "Chipper Jones / Andruw Jones",
+          "team": "Atlanta Braves",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD2",
+          "player": "Derek Jeter / Bernie Williams",
+          "team": "New York Yankees",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD3",
+          "player": "Ken Griffey Jr. / Jay Buhner",
+          "team": "Seattle Mariners",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD4",
+          "player": "Kenny Lofton / Manny Ramirez",
+          "team": "Cleveland Indians",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD5",
+          "player": "Jeff Bagwell / Craig Biggio",
+          "team": "Houston Astros",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD6",
+          "player": "Ivan Rodriguez / Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD7",
+          "player": "Cal Ripken Jr. / Brady Anderson",
+          "team": "Baltimore Orioles",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD8",
+          "player": "Mike Piazza / Hideo Nomo",
+          "team": "Los Angeles Dodgers",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD9",
+          "player": "Andres Galarraga / Dante Bichette",
+          "team": "Colorado Rockies",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        },
+        {
+          "number": "DD10",
+          "player": "Frank Thomas / Albert Belle",
+          "team": "Chicago White Sox",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome"
+        }
+      ]
+    },
+    {
+      "key": "Diamond_Duos_Refractors",
+      "name": "Diamond Duos Refractors",
+      "odds": 108,
+      "defaults": [
+        6,
+        8,
+        15,
+        20,
+        30,
+        12
+      ],
+      "rows": [
+        {
+          "number": "DD1",
+          "player": "Chipper Jones / Andruw Jones",
+          "team": "Atlanta Braves",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD2",
+          "player": "Derek Jeter / Bernie Williams",
+          "team": "New York Yankees",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD3",
+          "player": "Ken Griffey Jr. / Jay Buhner",
+          "team": "Seattle Mariners",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD4",
+          "player": "Kenny Lofton / Manny Ramirez",
+          "team": "Cleveland Indians",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD5",
+          "player": "Jeff Bagwell / Craig Biggio",
+          "team": "Houston Astros",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD6",
+          "player": "Ivan Rodriguez / Juan Gonzalez",
+          "team": "Texas Rangers",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD7",
+          "player": "Cal Ripken Jr. / Brady Anderson",
+          "team": "Baltimore Orioles",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD8",
+          "player": "Mike Piazza / Hideo Nomo",
+          "team": "Los Angeles Dodgers",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD9",
+          "player": "Andres Galarraga / Dante Bichette",
+          "team": "Colorado Rockies",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        },
+        {
+          "number": "DD10",
+          "player": "Frank Thomas / Albert Belle",
+          "team": "Chicago White Sox",
+          "subset": "Diamond Duos",
+          "variant": "Double-sided Chrome; R in diamond on reverse"
+        }
+      ]
+    },
+    {
+      "key": "Jumbos",
+      "name": "Oversized Jumbos (VCS-only)",
+      "odds": 120,
+      "defaults": [
+        1,
+        2,
+        4,
+        6,
+        10,
+        3
+      ],
+      "rows": [
+        {
+          "number": "9",
+          "player": "Mike Piazza",
+          "team": "Los Angeles Dodgers",
+          "subset": "Walmart five-pack box premium",
+          "variant": "Oversized; VCS-only pack distribution"
+        },
+        {
+          "number": "94",
+          "player": "Gary Sheffield",
+          "team": "Florida Marlins",
+          "subset": "Walmart five-pack box premium",
+          "variant": "Oversized; VCS-only pack distribution"
+        },
+        {
+          "number": "97",
+          "player": "Chipper Jones",
+          "team": "Atlanta Braves",
+          "subset": "Walmart five-pack box premium",
+          "variant": "Oversized; VCS-only pack distribution"
+        },
+        {
+          "number": "101",
+          "player": "Ken Griffey Jr.",
+          "team": "Seattle Mariners",
+          "subset": "Walmart five-pack box premium",
+          "variant": "Oversized; VCS-only pack distribution"
+        },
+        {
+          "number": "102",
+          "player": "Sammy Sosa",
+          "team": "Chicago Cubs",
+          "subset": "Walmart five-pack box premium",
+          "variant": "Oversized; VCS-only pack distribution"
+        },
+        {
+          "number": "140",
+          "player": "Cal Ripken Jr.",
+          "team": "Baltimore Orioles",
+          "subset": "Walmart five-pack box premium",
+          "variant": "Oversized; VCS-only pack distribution"
+        }
+      ]
+    }
+  ],
+  "overrides": {
+    "Base": {
+      "1": 3.25,
+      "7": 5.5,
+      "20": 6,
+      "42": 5,
+      "89": 2.5,
+      "96": 2.5,
+      "99": 2.5,
+      "101": 11,
+      "148": 2,
+      "153": 4.5,
+      "160": 3.5,
+      "165": 0.5
+    },
+    "Refractors": {
+      "1": 200,
+      "4": 24,
+      "7": 225,
+      "9": 30,
+      "19": 18,
+      "20": 35,
+      "21": 72,
+      "42": 55,
+      "49": 60,
+      "67": 35,
+      "89": 50,
+      "96": 30,
+      "97": 45,
+      "98": 28,
+      "99": 33,
+      "100": 33,
+      "101": 1250,
+      "102": 51,
+      "110": 35,
+      "140": 90,
+      "145": 45,
+      "148": 20,
+      "153": 96,
+      "160": 38,
+      "165": 6
+    },
+    "All_Stars_96": {
+      "AS13": 15
+    },
+    "All_Stars_96_Refractors": {
+      "AS13": 370,
+      "AS12": 120,
+      "AS9": 95,
+      "AS8": 60
+    },
+    "Seasons_Best": {
+      "SB8": 30,
+      "SB6": 3
+    },
+    "Seasons_Best_Refractors": {
+      "SB8": 250,
+      "SB6": 45,
+      "SB2": 35,
+      "SB1": 35,
+      "SB11": 3
+    },
+    "Diamond_Duos": {
+      "DD7": 10,
+      "DD8": 8.25,
+      "DD2": 20,
+      "DD3": 20
+    },
+    "Diamond_Duos_Refractors": {
+      "DD2": 150,
+      "DD3": 180,
+      "DD1": 65,
+      "DD7": 75
+    },
+    "Jumbos": {
+      "101": 9.5
+    }
+  },
+  "notes": [
+    "Full numbered checklist compared between BaseballCardPedia and TraderCracks; TCDB confirms counts and seven insert families plus base Refractors. No paper flagship numbering. Bob Abreu normalized to Bobby Abreu; ASR not RC. No distinct retail pack odds documented; Walmart five-pack premium kept separate, 1:120 VCS-only (one per modeled five hobby boxes), not 1:5 historical pack odds.",
+    "Refractor pool rates published; specific-card probability assumes uniform selection. No colored Refractors or greening as variants. Pricing defaults are exact owner-verified 1997 Bowman Chrome vectors, not carried over checklist data. Individual prices market-informed where data available, other estimates provisional; Griffey #101 raw guide volatile/mixed sales, conservative $1250 estimate. Authentic images pending. No live opening test.",
+    "Jumbo dimensions differ by catalog; no exact size asserted. All six numbered issues confirmed."
+  ],
+  "sources": [
+    "https://baseballcardpedia.com/index.php/1997_Topps_Chrome",
+    "https://www.tradercracks.com/1997-topps-chrome-baseball-cards",
+    "https://www.tcdb.com/Inserts.cfm/sid/1069/1997-Topps-Chrome",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome?sort=model-number",
+    "https://www.sportscardspro.com/game/baseball-cards-1997-topps-chrome/ken-griffey-jr-refractor-101",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome-all-star",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome-season%27s-best",
+    "https://www.sportscardspro.com/console/baseball-cards-1997-topps-chrome-diamond-duos"
+  ]
+}
