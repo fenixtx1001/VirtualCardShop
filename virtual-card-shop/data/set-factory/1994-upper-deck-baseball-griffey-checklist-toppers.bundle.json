@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/10380/1994-Upper-Deck---Ken-Griffey-Jr.-Checklists-5x7",
+    "secondary": "https://baseballcardpedia.com/index.php/1994_Upper_Deck",
+    "secondaryChecklist": "https://www.cardboardconnection.com/1994-upper-deck-baseball-cards"
+  },
+  "decisions": {
+    "identity": "Associated standalone bonus product for 1994 flagship S1 oversized checklist toppers, 4 distinct CL1–CL4 cards. One physical topper per Series One hobby box, no regular pack insertion. VCS one-card standalone bonus opening; not automatically awarded on buying/opening flagship box.",
+    "odds": "Physical box distribution 1 per qualifying S1 hobby box, not pack odds; relative CL1 most common and CL4 rarest, exact rates unverified. VCS-only flat 25% each within standalone one-card opening, not physical odds.",
+    "pricing": "Owner verification and individual values pending."
+  },
+  "product": {
+    "id": "1994_Upper_Deck_Baseball_Griffey_Checklist_Toppers",
+    "year": 1994,
+    "brand": "Upper Deck Griffey Oversized Checklists",
+    "sport": "Baseball",
+    "cardsPerPack": 1,
+    "packsPerBox": 1,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "FOUR_CHECKLISTS_CONFIRMED_BCP_TCDB_SCOPE",
+    "teamData": "COMPLETE",
+    "pricing": "PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1994-upper-deck-baseball-griffey-checklist-toppers.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1994_Upper_Deck_Baseball_Griffey_Checklist_Toppers_Base",
+      "name": "Ken Griffey Jr. Checklists 5x7",
+      "kind": "BASE",
+      "expectedCards": 4,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10380/1994-Upper-Deck---Ken-Griffey-Jr.-Checklists-5x7"
+    }
+  ]
+}
