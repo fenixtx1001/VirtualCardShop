@@ -1,0 +1,380 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/9011/1999-00-Pacific-Crown-Royale",
+    "secondary": "https://mycardbatch.com/checklists/pacific-crown-royale-1999-hockey",
+    "third": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+    "insertChecklists": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+    "goldCrown": "https://www.tcdb.com/Checklist.cfm/sid/49190/1999-00-",
+    "cardSupials": "https://www.tcdb.com/Checklist.cfm/sid/49180/1999-00-",
+    "iceElite": "https://www.tcdb.com/Checklist.cfm/sid/49191/1999-00-Pacific-Crown-Royale-Ice-Elite",
+    "premiere": "https://www.tcdb.com/Checklist.cfm/sid/49196/1999-00-",
+    "boxBreak": "https://www.youtube.com/watch?v=uPMaQM47q_w",
+    "miniConstruction": "https://marketplace.beckett.com/item/469/1999-00-crown-royale-card-supials-3-patrik-stefan_81116179"
+  },
+  "decisions": {
+    "identity": "144-card die-cut base; 6 cards/25 packs per hobby box, separate topper pack.",
+    "checklists": "All 144 numbered base rows sourced from MyCardBatch, crosschecked TCDB accessible first 100 and LastSticker base list; Patrick Roy restored from truncated Patrick. TCDB rookie tags differ from broad MyCardBatch RC tags; use 10 explicit TCDB RCs in #1-100, four provisional #116,118,131,136 corroborated by box-break description. TCDB second page and rookie index inaccessible; later RCs pending independent TCDB audit. 23 Prospects Parallel subjects /450; 24 short prints including #9 Patrik Stefan not in Prospects Parallel. 691 regular collector checklist entries corroborated by LastSticker count; sample Curtis Joseph #24 independently confirmed TCDB and MyCardBatch adds one. All inserts crosschecked Checklistcenter and MyCardBatch; jumbo variants also LastSticker and TCDB Gold. No invented memorabilia/autographs. Standard numbered identifiers use TCDB numeric checklist (LastSticker adds set-specific codes).",
+    "odds": "Documented Ice Elite and International Glory one per pack, Team Captain 1:25, Card-Supials 2:25 rounded to 1:13. Mini is physically paired, independent VCS rate same as outer. All numbered ordinary insert estimates use 240000 packs inferred from 6 x 960 Gold Crown toppers at 6 per 10 boxes and 25 packs per box, not confirmed production. VCS-only toppers: Cramer family modeled one per box based on Checklistcenter, color odds print-run weighted; Gold Crown 0.6 per box modeled separately, actual coexistence or substitution unresolved; promo sample arbitrary 1:250. All virtual inserts occupy pack slots; independent rolls do not guarantee pairing/one per box or physical short print scarcity, global serial supply not enforced.",
+    "pricing": "Initial defaults seeded from verified VCS comparable history; individual values and owner verification pending."
+  },
+  "product": {
+    "id": "1999_00_Pacific_Crown_Royale_Hockey",
+    "year": 1999,
+    "brand": "Pacific Crown Royale",
+    "sport": "Hockey",
+    "cardsPerPack": 6,
+    "packsPerBox": 25,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "10_TCDB_VERIFIED_4_PROVISIONAL_SECOND_PAGE_INACCESSIBLE",
+    "checklists": "BASE_AND_INSERT_COUNTS_CROSSCHECKED_FULL_SECONDARY_PARALLEL_ROW_AUDIT_PARTIAL",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1999-00-pacific-crown-royale-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 144,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/9011/1999-00-Pacific-Crown-Royale"
+    },
+    {
+      "key": "Limited_Series",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Limited_Series",
+      "name": "Limited Series",
+      "kind": "PARALLEL",
+      "expectedCards": 144,
+      "oddsPerPack": 17,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "144 subjects numbered /99; no exact per-pack rate independently located.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Estimated 240000 packs from Gold Crown topper 6 x 960 copies at 6 per 10 boxes, 25 packs/box; divide by 14256 copies and round. Assumes full distribution."
+      }
+    },
+    {
+      "key": "Premiere_Date",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Premiere_Date",
+      "name": "Premiere Date",
+      "kind": "PARALLEL",
+      "expectedCards": 144,
+      "oddsPerPack": 23,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49196/1999-00-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49196/1999-00-",
+        "evidence": "144 subjects numbered /73; no exact per-pack rate independently located.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Estimated 240000 packs from Gold Crown topper 6 x 960 copies at 6 per 10 boxes, 25 packs/box; divide by 10512 copies and round. Assumes full distribution."
+      }
+    },
+    {
+      "key": "Prospects_Parallel",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Prospects_Parallel",
+      "name": "Prospects Parallel",
+      "kind": "PARALLEL",
+      "expectedCards": 23,
+      "oddsPerPack": 23,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "23 subjects numbered /450; no exact per-pack rate independently located.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Estimated 240000 packs from Gold Crown topper 6 x 960 copies at 6 per 10 boxes, 25 packs/box; divide by 10350 copies and round. Assumes full distribution."
+      }
+    },
+    {
+      "key": "Card_Supials",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Card_Supials",
+      "name": "Card-Supials",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 13,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49180/1999-00-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49180/1999-00-",
+        "evidence": "Documented 2:25 packs (one outer with corresponding mini).",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Round 12.5 to integer denominator 13; matching mini modeled independently."
+      }
+    },
+    {
+      "key": "Card_Supials_Minis",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Card_Supials_Minis",
+      "name": "Card-Supials Minis",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 13,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49181/1999-00-Pacific-Crown-Royale-Card-Supials-Minis",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49181/1999-00-Pacific-Crown-Royale-Card-Supials-Minis",
+        "evidence": "Beckett describes mini inserted in outer card; outer documented 2:25 packs.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Assign same 1:13 integer-rounded rate as outer; VCS independent rolls cannot guarantee paired pulls."
+      }
+    },
+    {
+      "key": "Century_21",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Century_21",
+      "name": "Century 21",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 64,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "10 subjects numbered /375; no exact per-pack rate independently located.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Estimated 240000 packs from Gold Crown topper 6 x 960 copies at 6 per 10 boxes, 25 packs/box; divide by 3750 copies and round. Assumes full distribution."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos",
+      "name": "Cramer's Choice Jumbos",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 29,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "Checklistcenter lists one Cramer's Choice jumbo per box; numbered colors listed separately.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Model one Cramer's Choice family hit per 25 packs on average; subtract 1210 numbered copies from inferred 9600 boxes. Gold Crown additional topper modeled separately; exact relationship between topper types unconfirmed.",
+        "originalDistribution": "Oversized topper, not regular pack card."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Dark_Blue",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Dark_Blue",
+      "name": "Cramer's Choice Jumbos Dark Blue",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 686,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "10 subjects each /35, oversized box topper family.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "240000 estimated regular packs / 350 copies, rounded.",
+        "originalDistribution": "Numbered oversized topper, not a regular pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Green",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Green",
+      "name": "Cramer's Choice Jumbos Green",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 800,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "10 subjects each /30, oversized box topper family.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "240000 estimated regular packs / 300 copies, rounded.",
+        "originalDistribution": "Numbered oversized topper, not a regular pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Red",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Red",
+      "name": "Cramer's Choice Jumbos Red",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 960,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "10 subjects each /25, oversized box topper family.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "240000 estimated regular packs / 250 copies, rounded.",
+        "originalDistribution": "Numbered oversized topper, not a regular pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Light_Blue",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Light_Blue",
+      "name": "Cramer's Choice Jumbos Light Blue",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 1200,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "10 subjects each /20, oversized box topper family.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "240000 estimated regular packs / 200 copies, rounded.",
+        "originalDistribution": "Numbered oversized topper, not a regular pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Gold",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Gold",
+      "name": "Cramer's Choice Jumbos Gold",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 2400,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "10 subjects each /10, oversized box topper family.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "240000 estimated regular packs / 100 copies, rounded.",
+        "originalDistribution": "Numbered oversized topper, not a regular pack insert."
+      }
+    },
+    {
+      "key": "Cramers_Choice_Jumbos_Purple",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Cramers_Choice_Jumbos_Purple",
+      "name": "Cramer's Choice Jumbos Purple",
+      "kind": "PARALLEL",
+      "expectedCards": 10,
+      "oddsPerPack": 24000,
+      "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.laststicker.com/cards/pacific_crown_royale_nhl_1999-2000/",
+        "evidence": "10 subjects each /1, oversized box topper family.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "240000 estimated regular packs / 10 copies, rounded.",
+        "originalDistribution": "Numbered oversized topper, not a regular pack insert."
+      }
+    },
+    {
+      "key": "Gold_Crown_Die_Cuts_Jumbos",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Gold_Crown_Die_Cuts_Jumbos",
+      "name": "Gold Crown Die-Cuts Jumbos",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 42,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49190/1999-00-",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49190/1999-00-",
+        "evidence": "TCDB states 6 per 10 boxes; six subjects numbered /960.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "25 packs / 0.6 topper per box = 41.667, round to 42.",
+        "originalDistribution": "Oversized box topper; not regular pack insert."
+      }
+    },
+    {
+      "key": "Ice_Elite",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Ice_Elite",
+      "name": "Ice Elite",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49191/1999-00-Pacific-Crown-Royale-Ice-Elite",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49191/1999-00-Pacific-Crown-Royale-Ice-Elite",
+        "evidence": "TCDB notes 1 per pack; box-break reports 24 in one 25-pack box.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack"
+      }
+    },
+    {
+      "key": "Ice_Elite_Parallel",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Ice_Elite_Parallel",
+      "name": "Ice Elite Parallel",
+      "kind": "PARALLEL",
+      "expectedCards": 25,
+      "oddsPerPack": 960,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "25 subjects numbered /10; no exact per-pack rate independently located.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Estimated 240000 packs from Gold Crown topper 6 x 960 copies at 6 per 10 boxes, 25 packs/box; divide by 250 copies and round. Assumes full distribution."
+      }
+    },
+    {
+      "key": "International_Glory",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_International_Glory",
+      "name": "International Glory",
+      "kind": "INSERT",
+      "expectedCards": 25,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "Checklistcenter states 1 per pack.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack"
+      }
+    },
+    {
+      "key": "Passport_to_Glory",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Passport_to_Glory",
+      "name": "Passport to Glory",
+      "kind": "PARALLEL",
+      "expectedCards": 25,
+      "oddsPerPack": 480,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "25 subjects numbered /20; no exact per-pack rate independently located.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Estimated 240000 packs from Gold Crown topper 6 x 960 copies at 6 per 10 boxes, 25 packs/box; divide by 500 copies and round. Assumes full distribution."
+      }
+    },
+    {
+      "key": "Team_Captain_Die_Cuts",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Team_Captain_Die_Cuts",
+      "name": "Team Captain Die-Cuts",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 25,
+      "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.checklistcenter.com/ninja-update-1999-00-pacific-crown-royale/",
+        "evidence": "Checklistcenter states 1:25 packs.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack"
+      }
+    },
+    {
+      "key": "Ice_Elite_Samples",
+      "id": "1999_00_Pacific_Crown_Royale_Hockey_Ice_Elite_Samples",
+      "name": "Ice Elite Samples",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 250,
+      "sourceUrl": "https://www.tcdb.com/Person.cfm/pid/15143/col/1/yea/1999-00/Curtis-Joseph?PageIndex=2",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.tcdb.com/Person.cfm/pid/15143/col/1/yea/1999-00/Curtis-Joseph?PageIndex=2",
+        "evidence": "TCDB lists Curtis Joseph #24 SAM; MyCardBatch lists one sample.",
+        "packFormat": "Hobby 6 cards per pack, 25 regular packs per box, separate topper pack",
+        "estimateMethod": "Arbitrary virtual chase one per ten 25-pack boxes; no physical pack odds.",
+        "originalDistribution": "Promotional sample, distribution not confirmed; not documented as pack insert."
+      }
+    }
+  ]
+}
