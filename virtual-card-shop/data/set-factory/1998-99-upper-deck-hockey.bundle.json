@@ -1,0 +1,522 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/5511/1998-99-Upper-Deck",
+    "secondary": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+    "third": "https://mycardbatch.com/checklists/upper-deck-1998-hockey",
+    "rookies": "https://www.tcdb.com/Rookies.cfm/sid/5511/1998-99-Upper-Deck---Profiles",
+    "scope": "https://www.tcdb.com/Inserts.cfm/sid/5511/1998-99-Upper-Deck",
+    "seriesOnePack": "https://waxpackworld.com/1998-Upper-Deck-Hockey-Series-1-Pack_p_1780.html",
+    "seriesTwoBox": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+    "seriesOneBox": "https://bbcexchange.com/products/1998-99-upper-deck-hockey-series-1-box-h",
+    "seriesTwoPackFormat": "https://www.mirajtrading.com/en-us/products/1998-99-upper-deck-series-2-hockey-hobby-box",
+    "gameJerseys": "https://www.tcdb.com/Checklist.cfm/sid/49037/1998-99-Upper-Deck---Game-Jerseys",
+    "autographedJerseys": "https://www.tcdb.com/Checklist.cfm/sid/269378/1998-99-UpperDeck-GameJerseysAutographed",
+    "lastSticker": "https://www.laststicker.com/cards/upper_deck_hockey_1998-1999/",
+    "exclusives": "https://www.tcdb.com/Checklist.cfm/sid/49027/1998-99-Upper-Deck-UD-Exclusives",
+    "exclusives1of1": "https://www.tcdb.com/Checklist.cfm/sid/49028/1998-99-Upper-Deck---UD-Exclusives-SN1"
+  },
+  "decisions": {
+    "identity": "Flagship only; excludes MVP, Gold Reserve, SP Authentic and McDonald's. Both 210-card series, hobby 10 cards/24 packs. Base Star Rookies 1–15 and Rookie Rewind 16–30 (1:4 each Series 1), Program of Excellence 391–412 (1:3 Series 2), Calder Candidates 413–420 (1:8 Series 2) retained as base subsets; flat VCS base availability not original subset short printing.",
+    "checklists": "Full 420 numbered base transcribed from Hobby Insider. TCDB 59 RC numbers independently verified; excludes 10 and 283, includes 409. Both full Exclusives parallels /100 and /1; six 30-card inserts and all three Quantum tiers each. TCDB and MyCardBatch Game Jersey checklist preferred over Hobby Insider's numbering errors: GJ14b Shanahan (printed GJ14 intended GJ7), GJ15 Jagr, GJ16 Osgood. All four GJA and five Yzerman 5x7. Source team discrepancies on base/parallel (e.g. #92, #187, #298, #300) and some insert teams need scan verification. Full independent second-source row audit not complete. Specially-marked retail NHL FaceOff '99 game piece A (1:2) and redemption (no verified checklist) excluded from regular hobby pack card pool pending owner decision; nonplayer promotional contest pieces, not fabricated team. Retailer advertises cross-product Gretzky Year of the Great One autographed jersey /40 but specific flagship card identifier/design not confirmed; not imported pending evidence, no borrowing other brands. TCDB independently confirms #92 Bill Guerin Edmonton and #187 Mike Johnson Toronto in both parallels, FT16 Doug Gilmour Chicago, P20 Curtis Joseph Toronto. LastSticker lists cross-product /40 Gretzky autograph/jerseys as Black Diamond, MVP, SP Authentic and SPx Top Prospects only; exclude from flagship unless independent flagship-specific evidence emerges.",
+    "odds": "Hobby model 50/50 series. Game Jerseys 1:288 hobby, retail 1:2500 recorded but not applied. All six insert family rates normalized to half the original series rate. Unpublished numbered odds estimated from an illustrative 500000 hobby packs per series, 1000000 total; no verified print production. Quantum GN tiers use actual unequal printed counts across repeating groups; VCS flat within set. Frozen in Time 1:23 selected (other retailer 1:24); no separate retail rates asserted. S1 auto jersey 1:2500 on retailer listing not verified channel, combined estimated from printed quantities. Retail FaceOff 1:2 special-marked S2 only excluded from hobby. Topper 1:120 explicitly virtual. No enforcement of global serial-number caps. The illustrative Series One 500000 pack scenario is close to the 520000 implied by its 208 signed-jersey copies times a retailer-listed 1:2500 (channel unspecified); this is a sensitivity anchor, not a verified hobby production count. Expected independently rolled insert hits 0.6151 per 10-card pack. No guarantee of historical subset frequency or serial-number caps.",
+    "pricing": "Initial missing tier defaults seeded from owner-verified history; individual values and owner approval pending."
+  },
+  "product": {
+    "id": "1998_99_Upper_Deck_Hockey",
+    "year": 1998,
+    "brand": "Upper Deck",
+    "sport": "Hockey",
+    "cardsPerPack": 10,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE_SOURCE_CONFLICTS_SCAN_PENDING",
+    "rookieData": "VERIFIED_TCDB_59",
+    "checklists": "FULL_BASE_TRANSCRIBED_CORE_COUNTS_VERIFIED_SECOND_SOURCE_ROW_AUDIT_PARTIAL_FACE_OFF_AND_CROSS_PROMO_PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "pricing": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1998-99-upper-deck-hockey.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1998_99_Upper_Deck_Hockey_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 420,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/5511/1998-99-Upper-Deck"
+    },
+    {
+      "key": "UD_Exclusives",
+      "id": "1998_99_Upper_Deck_Hockey_UD_Exclusives",
+      "name": "UD Exclusives",
+      "kind": "PARALLEL",
+      "expectedCards": 420,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://opg.beckett.com/hockey/1998-99/upper-deck-exclusives",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://opg.beckett.com/hockey/1998-99/upper-deck-exclusives",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Hobby only; 420 subjects numbered /100.",
+        "estimateMethod": "Assumed 500000 hobby packs per series (1000000 total) / 42000 copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "UD_Exclusives_1_of_1",
+      "id": "1998_99_Upper_Deck_Hockey_UD_Exclusives_1_of_1",
+      "name": "UD Exclusives 1/1",
+      "kind": "PARALLEL",
+      "expectedCards": 420,
+      "oddsPerPack": 2381,
+      "sourceUrl": "https://opg.beckett.com/hockey/1998-99/upper-deck-exclusives",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://opg.beckett.com/hockey/1998-99/upper-deck-exclusives",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Hobby only; 420 subjects numbered /1.",
+        "estimateMethod": "Assumed 500000 hobby packs per series (1000000 total) / 420 copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers",
+      "id": "1998_99_Upper_Deck_Hockey_Fantastic_Finishers",
+      "name": "Fantastic Finishers",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Published 1:12 Series 1 packs; no separate channel rate confirmed for this family.",
+        "estimateMethod": "Assumed 50/50 hobby series mix -> 1:24."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers_Quantum_1",
+      "id": "1998_99_Upper_Deck_Hockey_Fantastic_Finishers_Quantum_1",
+      "name": "Fantastic Finishers Tier 1 (Quantum Silver)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 22,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /1500; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 45000 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers_Quantum_2",
+      "id": "1998_99_Upper_Deck_Hockey_Fantastic_Finishers_Quantum_2",
+      "name": "Fantastic Finishers Tier 2 (Quantum Bronze)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 667,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /50; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 1500 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Fantastic_Finishers_Quantum_3",
+      "id": "1998_99_Upper_Deck_Hockey_Fantastic_Finishers_Quantum_3",
+      "name": "Fantastic Finishers Tier 3 (Quantum Gold)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /1; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 30 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Frozen_in_Time",
+      "id": "1998_99_Upper_Deck_Hockey_Frozen_in_Time",
+      "name": "Frozen in Time",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 46,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Published 1:23 Series 1 packs; no separate channel rate confirmed for this family.",
+        "estimateMethod": "Assumed 50/50 hobby series mix -> 1:46."
+      }
+    },
+    {
+      "key": "Frozen_in_Time_Quantum_1",
+      "id": "1998_99_Upper_Deck_Hockey_Frozen_in_Time_Quantum_1",
+      "name": "Frozen in Time Tier 1 (Quantum Silver)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /1000; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 30000 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Frozen_in_Time_Quantum_2",
+      "id": "1998_99_Upper_Deck_Hockey_Frozen_in_Time_Quantum_2",
+      "name": "Frozen in Time Tier 2 (Quantum Bronze)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 1333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /25; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 750 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Frozen_in_Time_Quantum_3",
+      "id": "1998_99_Upper_Deck_Hockey_Frozen_in_Time_Quantum_3",
+      "name": "Frozen in Time Tier 3 (Quantum Gold)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /1; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 30 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Lord_Stanleys_Heroes",
+      "id": "1998_99_Upper_Deck_Hockey_Lord_Stanleys_Heroes",
+      "name": "Lord Stanley's Heroes",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Published 1:6 Series 1 packs; no separate channel rate confirmed for this family.",
+        "estimateMethod": "Assumed 50/50 hobby series mix -> 1:12."
+      }
+    },
+    {
+      "key": "Lord_Stanleys_Heroes_Quantum_1",
+      "id": "1998_99_Upper_Deck_Hockey_Lord_Stanleys_Heroes_Quantum_1",
+      "name": "Lord Stanley's Heroes Tier 1 (Quantum Silver)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 17,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /2000; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 60000 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Lord_Stanleys_Heroes_Quantum_2",
+      "id": "1998_99_Upper_Deck_Hockey_Lord_Stanleys_Heroes_Quantum_2",
+      "name": "Lord Stanley's Heroes Tier 2 (Quantum Bronze)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /100; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 3000 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Lord_Stanleys_Heroes_Quantum_3",
+      "id": "1998_99_Upper_Deck_Hockey_Lord_Stanleys_Heroes_Quantum_3",
+      "name": "Lord Stanley's Heroes Tier 3 (Quantum Gold)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 1, numbered /1; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 30 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Generation_Next",
+      "id": "1998_99_Upper_Deck_Hockey_Generation_Next",
+      "name": "Generation Next",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 46,
+      "sourceUrl": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Published 1:23 Series 2 packs; no separate channel rate confirmed for this family.",
+        "estimateMethod": "Assumed 50/50 hobby series mix -> 1:46."
+      }
+    },
+    {
+      "key": "Generation_Next_Quantum_1",
+      "id": "1998_99_Upper_Deck_Hockey_Generation_Next_Quantum_1",
+      "name": "Generation Next Tier 1 (Quantum Silver)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 57,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /1000, /500, /250; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 17500 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Generation_Next_Quantum_2",
+      "id": "1998_99_Upper_Deck_Hockey_Generation_Next_Quantum_2",
+      "name": "Generation Next Tier 2 (Quantum Bronze)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 909,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /75, /25, /10; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 1100 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Generation_Next_Quantum_3",
+      "id": "1998_99_Upper_Deck_Hockey_Generation_Next_Quantum_3",
+      "name": "Generation Next Tier 3 (Quantum Gold)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 16667,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /3, /2, /1; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 60 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Profiles",
+      "id": "1998_99_Upper_Deck_Hockey_Profiles",
+      "name": "Profiles",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Published 1:12 Series 2 packs; no separate channel rate confirmed for this family.",
+        "estimateMethod": "Assumed 50/50 hobby series mix -> 1:24."
+      }
+    },
+    {
+      "key": "Profiles_Quantum_1",
+      "id": "1998_99_Upper_Deck_Hockey_Profiles_Quantum_1",
+      "name": "Profiles Tier 1 (Quantum Silver)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 22,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /1500; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 45000 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Profiles_Quantum_2",
+      "id": "1998_99_Upper_Deck_Hockey_Profiles_Quantum_2",
+      "name": "Profiles Tier 2 (Quantum Bronze)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 667,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /50; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 1500 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Profiles_Quantum_3",
+      "id": "1998_99_Upper_Deck_Hockey_Profiles_Quantum_3",
+      "name": "Profiles Tier 3 (Quantum Gold)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /1; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 30 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Year_of_the_Great_One",
+      "id": "1998_99_Upper_Deck_Hockey_Year_of_the_Great_One",
+      "name": "Year of the Great One",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.steelcitycollectibles.com/i/1998-99-upper-deck-series-2-hockey-hobby-box",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Published 1:6 Series 2 packs; no separate channel rate confirmed for this family.",
+        "estimateMethod": "Assumed 50/50 hobby series mix -> 1:12."
+      }
+    },
+    {
+      "key": "Year_of_the_Great_One_Quantum_1",
+      "id": "1998_99_Upper_Deck_Hockey_Year_of_the_Great_One_Quantum_1",
+      "name": "Year of the Great One Tier 1 (Quantum Silver)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 17,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /1999; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 59970 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Year_of_the_Great_One_Quantum_2",
+      "id": "1998_99_Upper_Deck_Hockey_Year_of_the_Great_One_Quantum_2",
+      "name": "Year of the Great One Tier 2 (Quantum Bronze)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 337,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /99; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 2970 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Year_of_the_Great_One_Quantum_3",
+      "id": "1998_99_Upper_Deck_Hockey_Year_of_the_Great_One_Quantum_3",
+      "name": "Year of the Great One Tier 3 (Quantum Gold)",
+      "kind": "PARALLEL",
+      "expectedCards": 30,
+      "oddsPerPack": 33333,
+      "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.hobbyinsider.net/forum/threads/checklist-1998-99-upper-deck.436882/",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Series 2, numbered /1; 30 cards.",
+        "estimateMethod": "Assumed total 1000000 hobby packs / 30 numbered copies; rounded. Actual production unknown."
+      }
+    },
+    {
+      "key": "Game_Jerseys",
+      "id": "1998_99_Upper_Deck_Hockey_Game_Jerseys",
+      "name": "Game Jerseys",
+      "kind": "INSERT",
+      "expectedCards": 24,
+      "oddsPerPack": 288,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49037/1998-99-Upper-Deck---Game-Jerseys",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/49037/1998-99-Upper-Deck---Game-Jerseys",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "TCDB 1:288 hobby and 1:2500 retail; hobby rates corroborated by S2 box listing and Hobby Insider across both series."
+      }
+    },
+    {
+      "key": "Game_Jerseys_Autographed",
+      "id": "1998_99_Upper_Deck_Hockey_Game_Jerseys_Autographed",
+      "name": "Game Jerseys Autographed",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 3257,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/269378/1998-99-UpperDeck-GameJerseysAutographed",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/269378/1998-99-UpperDeck-GameJerseysAutographed",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Four cards numbered /9, /99, /100, /99; S1 retailer reports 1:2500 but channel unclear and S2 rate unknown.",
+        "estimateMethod": "Assumed 1000000 hobby packs / 307 copies = 3257.33; rounded. S1 1:2500 listing not treated as verified hobby odds."
+      }
+    },
+    {
+      "key": "Box_Toppers_5x7",
+      "id": "1998_99_Upper_Deck_Hockey_Box_Toppers_5x7",
+      "name": "Box Toppers 5x7",
+      "kind": "INSERT",
+      "expectedCards": 5,
+      "oddsPerPack": 120,
+      "sourceUrl": "https://mycardbatch.com/checklists/upper-deck-1998-hockey",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://mycardbatch.com/checklists/upper-deck-1998-hockey",
+        "packFormat": "10-card hobby packs, 24 packs per box; equal series weights; retail excluded except explicitly virtual collectibles",
+        "evidence": "Five Yzerman oversized cards listed by MyCardBatch and Hobby Insider; TCDB says various UD products.",
+        "estimateMethod": "Arbitrary virtual rate one per five modeled 24-pack boxes; no documented flagship box frequency.",
+        "originalDistribution": "Oversized multi-product box toppers, not ordinary pack inserts."
+      }
+    }
+  ]
+}
