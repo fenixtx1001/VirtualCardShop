@@ -15,6 +15,7 @@ import { collectorQuantity, readyQuantity } from "@/lib/collection-quantity";
 import { serverTimingHeader } from "@/lib/performance-timing";
 
 import { hasWeightedBase, pickWeightedBase } from "@/lib/base-collation";
+import { NINTENDO_PRODUCT_ID, nintendoScratchSlots } from "@/lib/nintendo-collation";
 
 type Body = { productId?: string };
 
@@ -164,9 +165,10 @@ export async function POST(req: Request) {
         },
       });
 
-      const insertsToPull: { setId: string; count: number }[] = [];
+      const fixedNintendo = productId === NINTENDO_PRODUCT_ID;
+      const insertsToPull: { setId: string; count: number }[] = fixedNintendo ? nintendoScratchSlots(product.productSets, cardsPerPack) : [];
 
-      for (const s of insertSets) {
+      for (const s of fixedNintendo ? [] : insertSets) {
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
           const hit = Math.floor(Math.random() * n) === 0;
@@ -248,6 +250,10 @@ export async function POST(req: Request) {
       }
 
       const pulled: PulledCard[] = [...chosenBase, ...chosenInserts];
+
+      if (fixedNintendo && (chosenBase.length !== 2 || chosenInserts.length !== 3 || pulled.length !== 5)) {
+        throw new Error("Nintendo pack collation failed: incomplete sticker or scratch-off pool.");
+      }
 
       if (pulled.length < cardsPerPack) {
         const taken = new Set<number>(pulled.map((c) => c.id));

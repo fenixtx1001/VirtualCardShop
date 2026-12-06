@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklist": "https://www.tcdb.com/Prices.cfm/sid/84501/1989-Topps-Nintendo",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+    "psa": "https://www.psacard.com/psasetregistry/non-sports/company-sets/1989-topps-nintendo-game-tip-stickers/6290",
+    "pack": "https://entertainment.ha.com/itm/memorabilia/trading-cards/1989-topps-nintendo-game-packs-certified-case-containing-24-sealed-boxes-one-of-the-first-appearances-of-princess-zelda-and/a/43240-74058.s",
+    "unscratchedReference": "https://tvmoviecards.com/products/nintendo-game-pack-60-card-set-with-33-stickers-topps-1989-unscratched-1",
+    "scanBackReference": "https://www.etsy.com/listing/1164674532/nintendo-gamepacks-complete-set-of-33"
+  },
+  "decisions": {
+    "scope": "US Topps Game Packs only. Exclude Canadian O-Pee-Chee and separately catalogued gum stickers/tattoos. 33 Game Tip Stickers and 6 sets of 10 screens. Donkey Kong sticker #13 is legitimate, not a seventh scratch-off set.",
+    "numbering": "Base sticker numbers 1–33, each scratch-off checklist independently numbered 1–10; do not combine or renumber. Screen titles use TCDB catalog labels, game in subset. Images reference genuine unscratched fronts and Topps US numbered backs; individual R2 image ingestion pending.",
+    "collation": "Exactly five cards: two distinct base stickers and one scratch-off from each of three uniformly chosen distinct game pools. Three distinct games is a VCS assumption to preserve exact fixed-slot mix with integer marginal odds. No documented historical game-level odds. 48 packs per box. Requires scoped engine implementation and tests before import; normal independent insert rolls cannot reproduce this.",
+    "pricing": "Unverified initial tier vectors; subject prices and authentic scans pending."
+  },
+  "product": {
+    "id": "1989_Topps_Nintendo",
+    "year": 1989,
+    "brand": "Topps Nintendo",
+    "sport": "Non-Sport",
+    "cardsPerPack": 5,
+    "packsPerBox": 48,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "rookieData": "NOT_APPLICABLE",
+    "checklists": "COMPLETE_CATALOG_RECONCILED",
+    "packCollation": "BLOCKED_UNTIL_FIXED_SLOT_ENGINE_VERIFIED",
+    "pricing": "PENDING",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1989-topps-nintendo.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1989_Topps_Nintendo_Base",
+      "name": "Base Stickers",
+      "kind": "BASE",
+      "expectedCards": 33,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Prices.cfm/sid/84501/1989-Topps-Nintendo"
+    },
+    {
+      "key": "Super_Mario_Bros_Scratch_Offs",
+      "id": "1989_Topps_Nintendo_Super_Mario_Bros_Scratch_Offs",
+      "name": "Super Mario Bros. Scratch-Offs",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/84622/1989-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+        "packFormat": "US wax pack: 2 stickers, 3 scratch-offs; 48 packs/box",
+        "evidence": "Published total scratch-off count is three per pack, not three rare inserts. Six games of ten screens each. Historical game-level collation not established.",
+        "estimateMethod": "VCS fixed-slot model chooses three distinct game checklists uniformly without replacement, one screen from each. Per-game hit probability 3/6 = 1/2; 1:2 is an estimated VCS marginal, not independent Bernoulli rolls or a published Topps rate."
+      }
+    },
+    {
+      "key": "Super_Mario_Bros_2_Scratch_Offs",
+      "id": "1989_Topps_Nintendo_Super_Mario_Bros_2_Scratch_Offs",
+      "name": "Super Mario Bros. 2 Scratch-Offs",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/84623/1989-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+        "packFormat": "US wax pack: 2 stickers, 3 scratch-offs; 48 packs/box",
+        "evidence": "Published total scratch-off count is three per pack, not three rare inserts. Six games of ten screens each. Historical game-level collation not established.",
+        "estimateMethod": "VCS fixed-slot model chooses three distinct game checklists uniformly without replacement, one screen from each. Per-game hit probability 3/6 = 1/2; 1:2 is an estimated VCS marginal, not independent Bernoulli rolls or a published Topps rate."
+      }
+    },
+    {
+      "key": "Legend_of_Zelda_Scratch_Offs",
+      "id": "1989_Topps_Nintendo_Legend_of_Zelda_Scratch_Offs",
+      "name": "The Legend of Zelda Scratch-Offs",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/84624/1989-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+        "packFormat": "US wax pack: 2 stickers, 3 scratch-offs; 48 packs/box",
+        "evidence": "Published total scratch-off count is three per pack, not three rare inserts. Six games of ten screens each. Historical game-level collation not established.",
+        "estimateMethod": "VCS fixed-slot model chooses three distinct game checklists uniformly without replacement, one screen from each. Per-game hit probability 3/6 = 1/2; 1:2 is an estimated VCS marginal, not independent Bernoulli rolls or a published Topps rate."
+      }
+    },
+    {
+      "key": "Zelda_II_Scratch_Offs",
+      "id": "1989_Topps_Nintendo_Zelda_II_Scratch_Offs",
+      "name": "Zelda II: The Adventure of Link Scratch-Offs",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/84625/1989-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+        "packFormat": "US wax pack: 2 stickers, 3 scratch-offs; 48 packs/box",
+        "evidence": "Published total scratch-off count is three per pack, not three rare inserts. Six games of ten screens each. Historical game-level collation not established.",
+        "estimateMethod": "VCS fixed-slot model chooses three distinct game checklists uniformly without replacement, one screen from each. Per-game hit probability 3/6 = 1/2; 1:2 is an estimated VCS marginal, not independent Bernoulli rolls or a published Topps rate."
+      }
+    },
+    {
+      "key": "Punch_Out_Scratch_Offs",
+      "id": "1989_Topps_Nintendo_Punch_Out_Scratch_Offs",
+      "name": "Punch-Out!! Scratch-Offs",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/84621/1989-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+        "packFormat": "US wax pack: 2 stickers, 3 scratch-offs; 48 packs/box",
+        "evidence": "Published total scratch-off count is three per pack, not three rare inserts. Six games of ten screens each. Historical game-level collation not established.",
+        "estimateMethod": "VCS fixed-slot model chooses three distinct game checklists uniformly without replacement, one screen from each. Per-game hit probability 3/6 = 1/2; 1:2 is an estimated VCS marginal, not independent Bernoulli rolls or a published Topps rate."
+      }
+    },
+    {
+      "key": "Double_Dragon_Scratch_Offs",
+      "id": "1989_Topps_Nintendo_Double_Dragon_Scratch_Offs",
+      "name": "Double Dragon Scratch-Offs",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 2,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/84620/1989-",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/84501/1989-Topps-Nintendo",
+        "packFormat": "US wax pack: 2 stickers, 3 scratch-offs; 48 packs/box",
+        "evidence": "Published total scratch-off count is three per pack, not three rare inserts. Six games of ten screens each. Historical game-level collation not established.",
+        "estimateMethod": "VCS fixed-slot model chooses three distinct game checklists uniformly without replacement, one screen from each. Per-game hit probability 3/6 = 1/2; 1:2 is an estimated VCS marginal, not independent Bernoulli rolls or a published Topps rate."
+      }
+    }
+  ]
+}
