@@ -1,0 +1,1909 @@
+{
+  "product": {
+    "id": "1992_Impel_Marvel_Universe",
+    "year": 1992,
+    "brand": "Impel Marvel Universe Series III",
+    "sport": "Non-Sport",
+    "cardsPerPack": 12,
+    "packsPerBox": 36,
+    "released": false
+  },
+  "sets": [
+    {
+      "name": "Base",
+      "count": 202,
+      "oddsPerPack": null,
+      "defaults": [
+        0.15,
+        0.4,
+        1,
+        2,
+        3,
+        0.6
+      ]
+    },
+    {
+      "name": "Holograms",
+      "count": 5,
+      "oddsPerPack": 12,
+      "defaults": [
+        3,
+        5,
+        7,
+        9,
+        10,
+        6
+      ]
+    }
+  ],
+  "decisions": "Owner authorized best judgment. Five hologram designs, no tint duplicates. Nonpack issues excluded. Equal selection within sets is VCS model. Character tiers are provisional popularity equivalents; pricing unverified. Images pending. Sources NSLists and ABS Cards full numbered checklists; TCDB variant metadata.",
+  "cards": [
+    {
+      "cardNumber": "1",
+      "player": "Spider-Man",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "2",
+      "player": "Quasar",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "3",
+      "player": "Sleepwalker",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "4",
+      "player": "Gambit",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "5",
+      "player": "Cannonball",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "6",
+      "player": "Beast",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "7",
+      "player": "Quicksilver",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "8",
+      "player": "Weapon Omega",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "9",
+      "player": "Doctor Strange",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "10",
+      "player": "Major Victory",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "11",
+      "player": "Phoenix",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "12",
+      "player": "Black Widow",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "13",
+      "player": "Hulk",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "14",
+      "player": "Sunfire",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "15",
+      "player": "Silver Surfer",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "16",
+      "player": "She-Hulk",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "17",
+      "player": "Captain Britain",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "18",
+      "player": "Cage",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "19",
+      "player": "Domino",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "20",
+      "player": "Daredevil",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "21",
+      "player": "Morbius",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "22",
+      "player": "Nightcrawler",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "23",
+      "player": "Black Panther",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "24",
+      "player": "Ant-Man",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "25",
+      "player": "Ghost Rider",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "26",
+      "player": "Darkhawk",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "27",
+      "player": "Iceman",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "28",
+      "player": "Punisher",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "29",
+      "player": "Wolfsbane",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "30",
+      "player": "Storm",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "31",
+      "player": "Wonder Man",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "32",
+      "player": "Moon Knight",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "33",
+      "player": "Mr. Fantastic",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "34",
+      "player": "Invisible Woman",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "35",
+      "player": "Shadowcat",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "36",
+      "player": "Warlock",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "37",
+      "player": "Captain America",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "38",
+      "player": "Wolverine",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "39",
+      "player": "Namor",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "40",
+      "player": "Nick Fury",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "41",
+      "player": "Professor X",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "42",
+      "player": "Shatterstar",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "43",
+      "player": "Multiple Man",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "44",
+      "player": "Blaze",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "45",
+      "player": "Deathlok",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "46",
+      "player": "Colossus",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "47",
+      "player": "Meggan",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "48",
+      "player": "Thor",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "49",
+      "player": "Namorita",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "50",
+      "player": "Cable",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "51",
+      "player": "Psylocke",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "52",
+      "player": "Warpath",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "53",
+      "player": "Nomad",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "54",
+      "player": "Polaris",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "55",
+      "player": "Charlie-27",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "56",
+      "player": "Thing",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "57",
+      "player": "Longshot",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "58",
+      "player": "Human Torch",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "59",
+      "player": "Night Thrasher",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "60",
+      "player": "Siryn",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "61",
+      "player": "Nova",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "62",
+      "player": "Iron Man",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "63",
+      "player": "Archangel",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "64",
+      "player": "Rogue",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "65",
+      "player": "Silver Sable",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "66",
+      "player": "Jean Grey",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "67",
+      "player": "Feral",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "68",
+      "player": "Cyclops",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "69",
+      "player": "Starhawk",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "70",
+      "player": "Havok",
+      "team": "Marvel",
+      "subset": "Super Heroes",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "71",
+      "player": "Spider-Man and Human Torch",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "72",
+      "player": "Spider-Man and Ghost Rider",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "73",
+      "player": "Spider-Man and Punisher",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "74",
+      "player": "Spider-Man and Wolverine",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "75",
+      "player": "Wolverine and Captain America",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "76",
+      "player": "Wolverine and Hulk",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "77",
+      "player": "Wolverine and Cable",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "78",
+      "player": "Magneto and Dr. Doom",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "79",
+      "player": "Ghost Rider and Blaze",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "80",
+      "player": "Captain America and Nomad",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "81",
+      "player": "Spider-Man and Darkhawk",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "82",
+      "player": "Iceman and Human Torch",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "83",
+      "player": "Captain America and U.S. Agent",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "84",
+      "player": "Wolverine and Daredevil",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "85",
+      "player": "Vision and Scarlet Witch",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "86",
+      "player": "Punisher and Deathlok",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "87",
+      "player": "Thor Corps",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "88",
+      "player": "Wolverine, Ghost Rider and Punisher",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "89",
+      "player": "Wonder Man and Beast",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "90",
+      "player": "Ghost Rider and Daredevil",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "91",
+      "player": "Wolverine and Havok",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "92",
+      "player": "Punisher and Daredevil",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "93",
+      "player": "Daredevil and Black Widow",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "94",
+      "player": "Punisher and Captain America",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "95",
+      "player": "Spider-Man and Sleepwalker",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "96",
+      "player": "Power Man and Iron Fist",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "97",
+      "player": "Spider-Man and Daredevil",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "98",
+      "player": "Hulk and Thing",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "99",
+      "player": "Red Skull and Baron Zemo",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "100",
+      "player": "Juggernaut and Black Tom",
+      "team": "Marvel",
+      "subset": "Team-Ups",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "101",
+      "player": "Abomination",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "102",
+      "player": "Zodiak",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "103",
+      "player": "Apocalypse",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "104",
+      "player": "Sphinx",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "105",
+      "player": "Destroyer",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "106",
+      "player": "Red Skull",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "107",
+      "player": "Puppet Master",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "108",
+      "player": "Venom",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "109",
+      "player": "Diablo",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "110",
+      "player": "The Rose",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "111",
+      "player": "Doctor Doom",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "112",
+      "player": "Magneto",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "113",
+      "player": "Necrom",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "114",
+      "player": "Green Goblin",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "115",
+      "player": "Dracula",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "116",
+      "player": "Sauron",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "117",
+      "player": "Cyber",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "118",
+      "player": "Mephisto",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "119",
+      "player": "Mad Thinker",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "120",
+      "player": "Carnage",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "121",
+      "player": "Hobgoblin",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "122",
+      "player": "Gideon",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "123",
+      "player": "White Queen",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "124",
+      "player": "Omega Red",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "125",
+      "player": "Maelstrom",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "126",
+      "player": "Thanos",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "127",
+      "player": "Zarrko",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "128",
+      "player": "Magus",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "129",
+      "player": "Sabretooth",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "130",
+      "player": "Kingpin",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "131",
+      "player": "Silvermane",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "132",
+      "player": "Cardiac",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "133",
+      "player": "Blackheart",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "134",
+      "player": "Terrax",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "135",
+      "player": "Mr. Sinister",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "136",
+      "player": "Slug",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "137",
+      "player": "Hate-Monger",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "138",
+      "player": "Crossbones",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "139",
+      "player": "Shiva",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "140",
+      "player": "Blackout",
+      "team": "Marvel",
+      "subset": "Super-Villains",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "141",
+      "player": "Pantheon",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "142",
+      "player": "Slapstick",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "143",
+      "player": "Cerise",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "144",
+      "player": "Darkhold Redeemers",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "145",
+      "player": "Strong Guy",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "146",
+      "player": "Bishop",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "147",
+      "player": "Silhouette",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "148",
+      "player": "Kylun",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "149",
+      "player": "Talon",
+      "team": "Marvel",
+      "subset": "Rookies",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "150",
+      "player": "Collector",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "151",
+      "player": "Galactus",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "152",
+      "player": "Watcher",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "153",
+      "player": "Living Tribunal",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "154",
+      "player": "Ego",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "155",
+      "player": "Eternity",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "156",
+      "player": "Celestials",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "157",
+      "player": "Death",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "158",
+      "player": "Stranger",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "159",
+      "player": "In-Betweener",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "160",
+      "player": "Epoch",
+      "team": "Marvel",
+      "subset": "Cosmic Beings",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "161",
+      "player": "Hulk",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "162",
+      "player": "Spider-Man",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "163",
+      "player": "Silver Surfer",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "164",
+      "player": "Wolverine",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "165",
+      "player": "Iron Man",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "166",
+      "player": "Captain America",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "167",
+      "player": "Ghost Rider",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "168",
+      "player": "Daredevil",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "169",
+      "player": "Fantastic Four",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "170",
+      "player": "Thor",
+      "team": "Marvel",
+      "subset": "Origins",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "171",
+      "player": "Avengers",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "172",
+      "player": "X-Force",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "173",
+      "player": "X-Factor",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "174",
+      "player": "New Warriors",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "175",
+      "player": "Alpha Flight",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "176",
+      "player": "Avengers West Coast",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "177",
+      "player": "Nightstalkers",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "178",
+      "player": "Guardians of the Galaxy",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "SEMI_STAR",
+      "bookValue": 0.4,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "179",
+      "player": "X-Men (Gold)",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "180",
+      "player": "Excalibur",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "181",
+      "player": "Fantastic Four",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "182",
+      "player": "X-Men (Blue)",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "183",
+      "player": "Serpent Society",
+      "team": "Marvel",
+      "subset": "Teams",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "184",
+      "player": "X-tinction Agenda",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "185",
+      "player": "Evolutionary War",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "186",
+      "player": "Operation Galactic Storm",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "187",
+      "player": "Secret Wars",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "188",
+      "player": "Inferno",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "189",
+      "player": "Infinity Gauntlet",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "190",
+      "player": "Kree vs. Skrull War",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "191",
+      "player": "Atlantis Attacks",
+      "team": "Marvel",
+      "subset": "Wars",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "192",
+      "player": "I Married a Skrull",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "193",
+      "player": "Days of Future Past",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "194",
+      "player": "All Hulks Unite",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "195",
+      "player": "Dark Phoenix Saga",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "196",
+      "player": "The Coming of Galactus",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_2",
+      "bookValue": 2,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "197a",
+      "player": "Death of Gwen Stacy",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base",
+      "variant": "Back text ends mere hour later!"
+    },
+    {
+      "cardNumber": "197b",
+      "player": "Death of Gwen Stacy",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base",
+      "variant": "Back text ends mere hour"
+    },
+    {
+      "cardNumber": "198",
+      "player": "Fall of the Kingpin",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_1",
+      "bookValue": 1,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "199",
+      "player": "Wedding of Spider-Man",
+      "team": "Marvel",
+      "subset": "Milestones",
+      "tier": "STAR_3",
+      "bookValue": 3,
+      "set": "Base"
+    },
+    {
+      "cardNumber": "200a",
+      "player": "Checklist",
+      "team": "Marvel",
+      "subset": "Checklist",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base",
+      "variant": "Purple-only back border"
+    },
+    {
+      "cardNumber": "200b",
+      "player": "Checklist",
+      "team": "Marvel",
+      "subset": "Checklist",
+      "tier": "COMMON",
+      "bookValue": 0.15,
+      "set": "Base",
+      "variant": "White border around checklist"
+    },
+    {
+      "cardNumber": "H-1",
+      "player": "Hulk",
+      "team": "Marvel",
+      "subset": "Holograms",
+      "tier": "STAR_2",
+      "bookValue": 9.5,
+      "set": "Holograms"
+    },
+    {
+      "cardNumber": "H-2",
+      "player": "Thing",
+      "team": "Marvel",
+      "subset": "Holograms",
+      "tier": "STAR_1",
+      "bookValue": 5,
+      "set": "Holograms"
+    },
+    {
+      "cardNumber": "H-3",
+      "player": "Wolverine",
+      "team": "Marvel",
+      "subset": "Holograms",
+      "tier": "STAR_3",
+      "bookValue": 10,
+      "set": "Holograms"
+    },
+    {
+      "cardNumber": "H-4",
+      "player": "Venom",
+      "team": "Marvel",
+      "subset": "Holograms",
+      "tier": "STAR_3",
+      "bookValue": 9,
+      "set": "Holograms"
+    },
+    {
+      "cardNumber": "H-5",
+      "player": "Ghost Rider",
+      "team": "Marvel",
+      "subset": "Holograms",
+      "tier": "STAR_2",
+      "bookValue": 7.5,
+      "set": "Holograms"
+    }
+  ]
+}
