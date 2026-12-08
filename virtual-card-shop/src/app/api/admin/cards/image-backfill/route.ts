@@ -87,6 +87,24 @@ export async function GET(req: NextRequest) {
     const limit = getLimit(req.nextUrl.searchParams.get("limit"));
 
     const rows = await prisma.$queryRaw<ImageBackfillRow[]>`
+      -- An unrevealed grading submission temporarily removes copies from inventory.
+      WITH owned_copies AS (
+        SELECT "cardId", SUM("quantity")::int AS "quantityOwned"
+        FROM (
+          SELECT "cardId", "quantity"
+          FROM "CardOwnership"
+          WHERE "quantity" > 0
+
+          UNION ALL
+
+          SELECT "cardId", "quantity"
+          FROM "GradingOrder"
+          WHERE "quantity" > 0
+            AND "status" IN ('PENDING', 'READY')
+            AND "revealedAt" IS NULL
+        ) copies
+        GROUP BY "cardId"
+      )
       SELECT
         c."id",
         c."setId",
@@ -98,7 +116,7 @@ export async function GET(req: NextRequest) {
         c."subset",
         c."variant",
         c."bookValue",
-        SUM(co."quantity")::int AS "quantityOwned",
+        co."quantityOwned" AS "quantityOwned",
         c."frontImageUrl",
         c."backImageUrl",
 
@@ -115,9 +133,8 @@ export async function GET(req: NextRequest) {
         s."sport" AS "setSport"
 
       FROM "Card" c
-      INNER JOIN "CardOwnership" co
+      INNER JOIN owned_copies co
         ON co."cardId" = c."id"
-        AND co."quantity" > 0
       LEFT JOIN "ProductSet" ps
         ON ps."id" = c."productSetId"
       LEFT JOIN "Product" p
@@ -129,16 +146,10 @@ export async function GET(req: NextRequest) {
       ${getMissingImageSql(imageGap)}
       ${getSearchSql(search)}
 
-      GROUP BY
-        c."id",
-        ps."id",
-        p."id",
-        s."id"
-
       ORDER BY
-        (c."bookValue" * SUM(co."quantity")) DESC,
+        (c."bookValue" * co."quantityOwned") DESC,
         c."bookValue" DESC,
-        SUM(co."quantity") DESC,
+        co."quantityOwned" DESC,
         c."player" ASC,
         c."cardNumber" ASC
 
