@@ -1,0 +1,6097 @@
+{
+  "product": {
+    "id": "1998_99_Topps_Basketball",
+    "year": 1998,
+    "brand": "Topps",
+    "sport": "Basketball",
+    "cardsPerPack": 11,
+    "packsPerBox": 36,
+    "released": false
+  },
+  "sets": [
+    {
+      "key": "Base",
+      "name": "1998-99 Topps",
+      "rows": [
+        {
+          "number": "1",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "2",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "3",
+          "player": "Rod Strickland",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "4",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "5",
+          "player": "Ray Allen",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "6",
+          "player": "Chris Mullin",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "7",
+          "player": "Anthony Parker",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "8",
+          "player": "Lindsey Hunter",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "9",
+          "player": "Mario Elie",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "10",
+          "player": "Jerry Stackhouse",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "11",
+          "player": "Eldridge Recasner",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "12",
+          "player": "Jeff Hornacek",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "13",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "14",
+          "player": "Lee Mayberry",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "15",
+          "player": "Erick Strickland",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "16",
+          "player": "Arvydas Sabonis",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "17",
+          "player": "Tim Thomas",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "18",
+          "player": "Luc Longley",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "19",
+          "player": "Detlef Schrempf",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "20",
+          "player": "Alonzo Mourning",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "21",
+          "player": "Adonal Foyle",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "22",
+          "player": "Tony Battie",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "23",
+          "player": "Robert Horry",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "24",
+          "player": "Derek Harper",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "25",
+          "player": "Jamal Mashburn",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "26",
+          "player": "Elliot Perry",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "27",
+          "player": "Jalen Rose",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "28",
+          "player": "Joe Smith",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "29",
+          "player": "Henry James",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "30",
+          "player": "Travis Knight",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "31",
+          "player": "Tom Gugliotta",
+          "team": null,
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "32",
+          "player": "Chris Anstey",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "33",
+          "player": "Antonio Daniels",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "34",
+          "player": "Elden Campbell",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "35",
+          "player": "Charlie Ward",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "36",
+          "player": "Eddie Johnson",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "37",
+          "player": "John Wallace",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "38",
+          "player": "Antonio Davis",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "39",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "40",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "41",
+          "player": "Doug Christie",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "42",
+          "player": "Andrew Lang",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "43",
+          "player": "Joe Dumars",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "44",
+          "player": "Jaren Jackson",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "45",
+          "player": "Loy Vaught",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "46",
+          "player": "Allan Houston",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "47",
+          "player": "Mark Jackson",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "48",
+          "player": "Tracy Murray",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "49",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "50",
+          "player": "Micheal Williams",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "51",
+          "player": "Steve Nash",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "52",
+          "player": "Matt Maloney",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "53",
+          "player": "Sam Cassell",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "54",
+          "player": "Voshon Lenard",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "55",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "56",
+          "player": "Malik Sealy",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "57",
+          "player": "Dell Curry",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "58",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "59",
+          "player": "Tariq Abdul-Wahad",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "60",
+          "player": "Isaiah Rider",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "61",
+          "player": "Kelvin Cato",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "62",
+          "player": "LaPhonso Ellis",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "63",
+          "player": "Jim Jackson",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "64",
+          "player": "Greg Ostertag",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "65",
+          "player": "Glenn Robinson",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "66",
+          "player": "Chris Carr",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "67",
+          "player": "Marcus Camby",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "68",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "69",
+          "player": "Bobby Jackson",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "70",
+          "player": "B.J. Armstrong",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "71",
+          "player": "Alan Henderson",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "72",
+          "player": "Terry Davis",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "73",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "74",
+          "player": "Lamond Murray",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "75",
+          "player": "Mark Price",
+          "team": null,
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "76",
+          "player": "Rex Chapman",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "77",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "78",
+          "player": "Terry Cummings",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "79",
+          "player": "Dan Majerle",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "80",
+          "player": "Charles Outlaw",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "81",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "82",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "83",
+          "player": "Clifford Robinson",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "84",
+          "player": "Greg Anthony",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "85",
+          "player": "Brevin Knight",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "86",
+          "player": "Jacque Vaughn",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "87",
+          "player": "Bobby Phills",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "88",
+          "player": "Sherman Douglas",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "89",
+          "player": "Kevin Johnson",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "90",
+          "player": "Mahmoud Abdul-Rauf",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "91",
+          "player": "Lorenzen Wright",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "92",
+          "player": "Eric Williams",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "93",
+          "player": "Will Perdue",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "94",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "95",
+          "player": "Kendall Gill",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "96",
+          "player": "Wesley Person",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "97",
+          "player": "Buck Williams",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "98",
+          "player": "Erick Dampier",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "99",
+          "player": "Nate McMillan",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "100",
+          "player": "Sean Elliott",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "101",
+          "player": "Rasheed Wallace",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "102",
+          "player": "Zydrunas Ilgauskas",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "103",
+          "player": "Eddie Jones",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "104",
+          "player": "Ron Mercer",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "105",
+          "player": "Horace Grant",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "106",
+          "player": "Corliss Williamson",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "107",
+          "player": "Anthony Mason",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "108",
+          "player": "Mookie Blaylock",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "109",
+          "player": "Dennis Rodman",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "110",
+          "player": "Checklist: 1-110 and Inserts",
+          "team": null,
+          "rc": false,
+          "series": 1,
+          "subset": "Checklist",
+          "variant": null
+        },
+        {
+          "number": "111",
+          "player": "Steve Smith",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "112",
+          "player": "Cedric Henderson",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "113",
+          "player": "Raef LaFrentz",
+          "team": "Denver Nuggets",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "114",
+          "player": "Calbert Cheaney",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "115",
+          "player": "Rik Smits",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "116",
+          "player": "Rony Seikaly",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "117",
+          "player": "Lawrence Funderburke",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "118",
+          "player": "Ricky Davis",
+          "team": "Charlotte Hornets",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "119",
+          "player": "Howard Eisley",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "120",
+          "player": "Kenny Anderson",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "121",
+          "player": "Corey Benjamin",
+          "team": "Chicago Bulls",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "122",
+          "player": "Maurice Taylor",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "123",
+          "player": "Eric Murdock",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "124",
+          "player": "Derek Fisher",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "125",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "126",
+          "player": "Walt Williams",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "127",
+          "player": "Bryce Drew",
+          "team": "Houston Rockets",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "128",
+          "player": "A.C. Green",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "129",
+          "player": "Ervin Johnson",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "130",
+          "player": "Christian Laettner",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "131",
+          "player": "Chauncey Billups",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "132",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "133",
+          "player": "Al Harrington",
+          "team": "Indiana Pacers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "134",
+          "player": "Danny Manning",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "135",
+          "player": "Paul Pierce",
+          "team": "Boston Celtics",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "136",
+          "player": "Terrell Brandon",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "137",
+          "player": "Bob Sura",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "138",
+          "player": "Chris Gatling",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "139",
+          "player": "Donyell Marshall",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "140",
+          "player": "Marcus Camby",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "141",
+          "player": "Brian Skinner",
+          "team": "Los Angeles Clippers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "142",
+          "player": "Charles Oakley",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "143",
+          "player": "Antawn Jamison",
+          "team": "Golden State Warriors",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "144",
+          "player": "Nazr Mohammed",
+          "team": "Philadelphia 76ers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "145",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "146",
+          "player": "Chris Mills",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "147",
+          "player": "Bison Dele",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "148",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "149",
+          "player": "Terry Porter",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "150",
+          "player": "Tim Hardaway",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "151",
+          "player": "Larry Hughes",
+          "team": "Philadelphia 76ers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "152",
+          "player": "Derek Anderson",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "153",
+          "player": "Jason Williams",
+          "team": "Sacramento Kings",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "154",
+          "player": "Dirk Nowitzki",
+          "team": "Dallas Mavericks",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "155",
+          "player": "Juwan Howard",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "156",
+          "player": "Avery Johnson",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "157",
+          "player": "Matt Harpring",
+          "team": "Orlando Magic",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "158",
+          "player": "Reggie Miller",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "159",
+          "player": "Walter McCarty",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "160",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "161",
+          "player": "Felipe Lopez",
+          "team": "Vancouver Grizzlies",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "162",
+          "player": "Tracy McGrady",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "163",
+          "player": "Damon Stoudamire",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "164",
+          "player": "Antonio McDyess",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "165",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "166",
+          "player": "Tyronn Lue",
+          "team": "Los Angeles Lakers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "167",
+          "player": "P.J. Brown",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "168",
+          "player": "Antonio Daniels",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "169",
+          "player": "Mitch Richmond",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "170",
+          "player": "David Robinson",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "171",
+          "player": "Shawn Bradley",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "172",
+          "player": "Shandon Anderson",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "173",
+          "player": "Chris Childs",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "174",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "175",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "176",
+          "player": "John Starks",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "177",
+          "player": "Tyrone Hill",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "178",
+          "player": "Jayson Williams",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "179",
+          "player": "Anfernee Hardaway",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "180",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "181",
+          "player": "Don Reid",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "182",
+          "player": "Stacey Augmon",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "183",
+          "player": "Hersey Hawkins",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "184",
+          "player": "Sam Mitchell",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "185",
+          "player": "Jason Kidd",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "186",
+          "player": "Nick Van Exel",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "187",
+          "player": "Larry Johnson",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "188",
+          "player": "Bryant Reeves",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "189",
+          "player": "Glen Rice",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "190",
+          "player": "Kerry Kittles",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "191",
+          "player": "Toni Kukoc",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "192",
+          "player": "Ron Harper",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "193",
+          "player": "Bryon Russell",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "194",
+          "player": "Vladimir Stepania",
+          "team": "Seattle SuperSonics",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "195",
+          "player": "Michael Olowokandi",
+          "team": "Los Angeles Clippers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "196",
+          "player": "Mike Bibby",
+          "team": "Vancouver Grizzlies",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "197",
+          "player": "Dale Ellis",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "198",
+          "player": "Muggsy Bogues",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "199",
+          "player": "Vince Carter",
+          "team": "Toronto Raptors",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "200",
+          "player": "Robert Traylor",
+          "team": "Milwaukee Bucks",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "201",
+          "player": "Predrag Stojakovic",
+          "team": "Sacramento Kings",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "202",
+          "player": "Aaron McKie",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "203",
+          "player": "Hubert Davis",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "204",
+          "player": "Dana Barros",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "205",
+          "player": "Bonzi Wells",
+          "team": "Portland Trail Blazers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "206",
+          "player": "Michael Doleac",
+          "team": "Orlando Magic",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "207",
+          "player": "Keon Clark",
+          "team": "Denver Nuggets",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "208",
+          "player": "Michael Dickerson",
+          "team": "Houston Rockets",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "209",
+          "player": "Nick Anderson",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "210",
+          "player": "Brent Price",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "211",
+          "player": "Cherokee Parks",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "212",
+          "player": "Sam Jacobson",
+          "team": "Los Angeles Lakers",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "213",
+          "player": "Pat Garrity",
+          "team": "Phoenix Suns",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "214",
+          "player": "Tyrone Corbin",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "215",
+          "player": "David Wesley",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "216",
+          "player": "Rodney Rogers",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "217",
+          "player": "Dean Garrett",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "218",
+          "player": "Roshown McLeod",
+          "team": "Atlanta Hawks",
+          "rc": true,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "219",
+          "player": "Dale Davis",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": null
+        },
+        {
+          "number": "220",
+          "player": "Checklist: 111-220 and Inserts",
+          "team": null,
+          "rc": false,
+          "series": 2,
+          "subset": "Checklist",
+          "variant": null
+        }
+      ],
+      "odds": null,
+      "defaults": [
+        0.1,
+        0.25,
+        0.75,
+        1.5,
+        2.5,
+        0.4
+      ],
+      "history": "110 per series",
+      "kind": "BASE",
+      "isBase": true,
+      "isInsert": false
+    },
+    {
+      "key": "OPC",
+      "name": "O-Pee-Chee (Canadian)",
+      "rows": [
+        {
+          "number": "1",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "2",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "3",
+          "player": "Rod Strickland",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "4",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "5",
+          "player": "Ray Allen",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "6",
+          "player": "Chris Mullin",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "7",
+          "player": "Anthony Parker",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "8",
+          "player": "Lindsey Hunter",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "9",
+          "player": "Mario Elie",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "10",
+          "player": "Jerry Stackhouse",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "11",
+          "player": "Eldridge Recasner",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "12",
+          "player": "Jeff Hornacek",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "13",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "14",
+          "player": "Lee Mayberry",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "15",
+          "player": "Erick Strickland",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "16",
+          "player": "Arvydas Sabonis",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "17",
+          "player": "Tim Thomas",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "18",
+          "player": "Luc Longley",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "19",
+          "player": "Detlef Schrempf",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "20",
+          "player": "Alonzo Mourning",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "21",
+          "player": "Adonal Foyle",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "22",
+          "player": "Tony Battie",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "23",
+          "player": "Robert Horry",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "24",
+          "player": "Derek Harper",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "25",
+          "player": "Jamal Mashburn",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "26",
+          "player": "Elliot Perry",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "27",
+          "player": "Jalen Rose",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "28",
+          "player": "Joe Smith",
+          "team": "Philadelphia 76ers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "29",
+          "player": "Henry James",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "30",
+          "player": "Travis Knight",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "31",
+          "player": "Tom Gugliotta",
+          "team": null,
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "32",
+          "player": "Chris Anstey",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "33",
+          "player": "Antonio Daniels",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "34",
+          "player": "Elden Campbell",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "35",
+          "player": "Charlie Ward",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "36",
+          "player": "Eddie Johnson",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "37",
+          "player": "John Wallace",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "38",
+          "player": "Antonio Davis",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "39",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "40",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "41",
+          "player": "Doug Christie",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "42",
+          "player": "Andrew Lang",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "43",
+          "player": "Joe Dumars",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "44",
+          "player": "Jaren Jackson",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "45",
+          "player": "Loy Vaught",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "46",
+          "player": "Allan Houston",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "47",
+          "player": "Mark Jackson",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "48",
+          "player": "Tracy Murray",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "49",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "50",
+          "player": "Micheal Williams",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "51",
+          "player": "Steve Nash",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "52",
+          "player": "Matt Maloney",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "53",
+          "player": "Sam Cassell",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "54",
+          "player": "Voshon Lenard",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "55",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "56",
+          "player": "Malik Sealy",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "57",
+          "player": "Dell Curry",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "58",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "59",
+          "player": "Tariq Abdul-Wahad",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "60",
+          "player": "Isaiah Rider",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "61",
+          "player": "Kelvin Cato",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "62",
+          "player": "LaPhonso Ellis",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "63",
+          "player": "Jim Jackson",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "64",
+          "player": "Greg Ostertag",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "65",
+          "player": "Glenn Robinson",
+          "team": "Milwaukee Bucks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "66",
+          "player": "Chris Carr",
+          "team": "Minnesota Timberwolves",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "67",
+          "player": "Marcus Camby",
+          "team": "Toronto Raptors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "68",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "69",
+          "player": "Bobby Jackson",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "70",
+          "player": "B.J. Armstrong",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "71",
+          "player": "Alan Henderson",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "72",
+          "player": "Terry Davis",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "73",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "74",
+          "player": "Lamond Murray",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "75",
+          "player": "Mark Price",
+          "team": null,
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "76",
+          "player": "Rex Chapman",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "77",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "78",
+          "player": "Terry Cummings",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "79",
+          "player": "Dan Majerle",
+          "team": "Miami Heat",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "80",
+          "player": "Charles Outlaw",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "81",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "82",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "83",
+          "player": "Clifford Robinson",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "84",
+          "player": "Greg Anthony",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "85",
+          "player": "Brevin Knight",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "86",
+          "player": "Jacque Vaughn",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "87",
+          "player": "Bobby Phills",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "88",
+          "player": "Sherman Douglas",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "89",
+          "player": "Kevin Johnson",
+          "team": "Phoenix Suns",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "90",
+          "player": "Mahmoud Abdul-Rauf",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "91",
+          "player": "Lorenzen Wright",
+          "team": "Los Angeles Clippers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "92",
+          "player": "Eric Williams",
+          "team": "Denver Nuggets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "93",
+          "player": "Will Perdue",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "94",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "95",
+          "player": "Kendall Gill",
+          "team": "New Jersey Nets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "96",
+          "player": "Wesley Person",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "97",
+          "player": "Buck Williams",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "98",
+          "player": "Erick Dampier",
+          "team": "Golden State Warriors",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "99",
+          "player": "Nate McMillan",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "100",
+          "player": "Sean Elliott",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "101",
+          "player": "Rasheed Wallace",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "102",
+          "player": "Zydrunas Ilgauskas",
+          "team": "Cleveland Cavaliers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "103",
+          "player": "Eddie Jones",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "104",
+          "player": "Ron Mercer",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "105",
+          "player": "Horace Grant",
+          "team": "Orlando Magic",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "106",
+          "player": "Corliss Williamson",
+          "team": "Sacramento Kings",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "107",
+          "player": "Anthony Mason",
+          "team": "Charlotte Hornets",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "108",
+          "player": "Mookie Blaylock",
+          "team": "Atlanta Hawks",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "109",
+          "player": "Dennis Rodman",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 1,
+          "subset": null,
+          "variant": "O-Pee-Chee logo"
+        },
+        {
+          "number": "110",
+          "player": "Checklist: 1-110 and Inserts",
+          "team": null,
+          "rc": false,
+          "series": 1,
+          "subset": "Checklist",
+          "variant": "O-Pee-Chee logo"
+        }
+      ],
+      "odds": 60,
+      "defaults": [
+        0.25,
+        0.5,
+        1.5,
+        3,
+        5,
+        0.75
+      ],
+      "history": "1:3 Series 1 Canadian; assumed 10% of S1 packs",
+      "kind": "PARALLEL",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Draft_Redemptions",
+      "name": "1998 NBA Draft Redemptions",
+      "rows": [
+        {
+          "number": "1",
+          "player": "Draft Pick No. 1",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Michael Olowokandi"
+        },
+        {
+          "number": "2",
+          "player": "Draft Pick No. 2",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Mike Bibby"
+        },
+        {
+          "number": "3",
+          "player": "Draft Pick No. 3",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Raef LaFrentz"
+        },
+        {
+          "number": "4",
+          "player": "Draft Pick No. 4",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Antawn Jamison"
+        },
+        {
+          "number": "5",
+          "player": "Draft Pick No. 5",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Vince Carter"
+        },
+        {
+          "number": "6",
+          "player": "Draft Pick No. 6",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Robert Traylor"
+        },
+        {
+          "number": "7",
+          "player": "Draft Pick No. 7",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Jason Williams"
+        },
+        {
+          "number": "8",
+          "player": "Draft Pick No. 8",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Larry Hughes"
+        },
+        {
+          "number": "9",
+          "player": "Draft Pick No. 9",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Dirk Nowitzki"
+        },
+        {
+          "number": "10",
+          "player": "Draft Pick No. 10",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Paul Pierce"
+        },
+        {
+          "number": "11",
+          "player": "Draft Pick No. 11",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Bonzi Wells"
+        },
+        {
+          "number": "12",
+          "player": "Draft Pick No. 12",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Michael Doleac"
+        },
+        {
+          "number": "13",
+          "player": "Draft Pick No. 13",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Keon Clark"
+        },
+        {
+          "number": "14",
+          "player": "Draft Pick No. 14",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Michael Dickerson"
+        },
+        {
+          "number": "15",
+          "player": "Draft Pick No. 15",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Matt Harpring"
+        },
+        {
+          "number": "16",
+          "player": "Draft Pick No. 16",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Bryce Drew"
+        },
+        {
+          "number": "17",
+          "player": "Draft Pick No. 17",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Radoslav Nesterovic; substitute card originally supplied"
+        },
+        {
+          "number": "18",
+          "player": "Draft Pick No. 18",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Mirsad Turkcan; substitute card originally supplied"
+        },
+        {
+          "number": "19",
+          "player": "Draft Pick No. 19",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Pat Garrity"
+        },
+        {
+          "number": "20",
+          "player": "Draft Pick No. 20",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Roshown McLeod"
+        },
+        {
+          "number": "21",
+          "player": "Draft Pick No. 21",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Ricky Davis"
+        },
+        {
+          "number": "22",
+          "player": "Draft Pick No. 22",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Brian Skinner"
+        },
+        {
+          "number": "23",
+          "player": "Draft Pick No. 23",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Tyronn Lue"
+        },
+        {
+          "number": "24",
+          "player": "Draft Pick No. 24",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Felipe Lopez"
+        },
+        {
+          "number": "25",
+          "player": "Draft Pick No. 25",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Al Harrington"
+        },
+        {
+          "number": "26",
+          "player": "Draft Pick No. 26",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Sam Jacobson"
+        },
+        {
+          "number": "27",
+          "player": "Draft Pick No. 27",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Vladimir Stepania"
+        },
+        {
+          "number": "28",
+          "player": "Draft Pick No. 28",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Corey Benjamin"
+        },
+        {
+          "number": "29",
+          "player": "Draft Pick No. 29",
+          "team": null,
+          "series": 1,
+          "variant": "Expired redemption for Nazr Mohammed"
+        }
+      ],
+      "odds": 36,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "1:18 Series 1; no live redemption",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Draft_Exchange",
+      "name": "Draft Pick Exchange (mail-in; non-pack)",
+      "rows": [
+        {
+          "number": "1",
+          "player": "Michael Olowokandi",
+          "team": "Los Angeles Clippers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "2",
+          "player": "Mike Bibby",
+          "team": "Vancouver Grizzlies",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "3",
+          "player": "Raef LaFrentz",
+          "team": "Denver Nuggets",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "4",
+          "player": "Antawn Jamison",
+          "team": "Golden State Warriors",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "5",
+          "player": "Vince Carter",
+          "team": "Toronto Raptors",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "6",
+          "player": "Robert Traylor",
+          "team": "Milwaukee Bucks",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "7",
+          "player": "Jason Williams",
+          "team": "Sacramento Kings",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "8",
+          "player": "Larry Hughes",
+          "team": "Philadelphia 76ers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "9",
+          "player": "Dirk Nowitzki",
+          "team": "Dallas Mavericks",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "10",
+          "player": "Paul Pierce",
+          "team": "Boston Celtics",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "11",
+          "player": "Bonzi Wells",
+          "team": "Portland Trail Blazers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "12",
+          "player": "Michael Doleac",
+          "team": "Orlando Magic",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "13",
+          "player": "Keon Clark",
+          "team": "Denver Nuggets",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "14",
+          "player": "Michael Dickerson",
+          "team": "Houston Rockets",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "15",
+          "player": "Matt Harpring",
+          "team": "Orlando Magic",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "16",
+          "player": "Bryce Drew",
+          "team": "Houston Rockets",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "19",
+          "player": "Pat Garrity",
+          "team": "Phoenix Suns",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "20",
+          "player": "Roshown McLeod",
+          "team": "Atlanta Hawks",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "21",
+          "player": "Ricky Davis",
+          "team": "Charlotte Hornets",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "22",
+          "player": "Brian Skinner",
+          "team": "Los Angeles Clippers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "23",
+          "player": "Tyronn Lue",
+          "team": "Los Angeles Lakers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "24",
+          "player": "Felipe Lopez",
+          "team": "Vancouver Grizzlies",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "25",
+          "player": "Al Harrington",
+          "team": "Indiana Pacers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "26",
+          "player": "Sam Jacobson",
+          "team": "Los Angeles Lakers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "27",
+          "player": "Vladimir Stepania",
+          "team": "Seattle SuperSonics",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "28",
+          "player": "Corey Benjamin",
+          "team": "Chicago Bulls",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        },
+        {
+          "number": "29",
+          "player": "Nazr Mohammed",
+          "team": "Philadelphia 76ers",
+          "variant": "Redeemed mail-in card; not original pack pull"
+        }
+      ],
+      "odds": null,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "27 issued; #17 and #18 not issued",
+      "kind": "NON_PACK",
+      "isBase": false,
+      "isInsert": false
+    },
+    {
+      "key": "Apparitions",
+      "name": "Apparitions (retail)",
+      "rows": [
+        {
+          "number": "A1",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A2",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A3",
+          "player": "Brent Barry",
+          "team": null,
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A4",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A5",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A6",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A7",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A8",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A9",
+          "player": "Anfernee Hardaway",
+          "team": "Orlando Magic",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A10",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A11",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A12",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A13",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A14",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "A15",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false
+        }
+      ],
+      "odds": 180,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 S1 retail; assumed 40% retail including Canadian; Canadian variation documented separately",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Autographs",
+      "name": "Autographs (hobby)",
+      "rows": [
+        {
+          "number": "AG1",
+          "player": "Joe Smith",
+          "team": "Philadelphia 76ers",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG2",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG3",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG4",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG5",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG6",
+          "player": "Eddie Jones",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG7",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG8",
+          "player": "Glen Rice",
+          "team": "Charlotte Hornets",
+          "series": 1,
+          "rc": false,
+          "variant": "Certified autograph; S1 hobby 1:329"
+        },
+        {
+          "number": "AG9",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG10",
+          "player": "Ron Mercer",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG11",
+          "player": "Glen Rice",
+          "team": "Charlotte Hornets",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG12",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG13",
+          "player": "Kerry Kittles",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG14",
+          "player": "Michael Olowokandi",
+          "team": "Los Angeles Clippers",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG15",
+          "player": "Antawn Jamison",
+          "team": "Golden State Warriors",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG16",
+          "player": "Mike Bibby",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG17",
+          "player": "Robert Traylor",
+          "team": "Milwaukee Bucks",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        },
+        {
+          "number": "AG18",
+          "player": "Paul Pierce",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false,
+          "variant": "Certified autograph; S2 hobby 1:378"
+        }
+      ],
+      "odds": 586,
+      "defaults": [
+        6,
+        8,
+        20,
+        35,
+        60,
+        12
+      ],
+      "history": "AG1–8 1:329 S1 hobby; AG9–18 1:378 S2 hobby; combined pool uniform selection",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Classic_Collection",
+      "name": "Classic Collection",
+      "rows": [
+        {
+          "number": "CL1",
+          "player": "Larry Bird",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL2",
+          "player": "Magic Johnson",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL3",
+          "player": "Kareem Abdul-Jabbar",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL4",
+          "player": "Julius Erving",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL5",
+          "player": "Bill Russell",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL6",
+          "player": "Wilt Chamberlain",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL7",
+          "player": "Oscar Robertson",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL8",
+          "player": "Jerry West",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL9",
+          "player": "Elgin Baylor",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CL10",
+          "player": "Bob Cousy",
+          "team": null,
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 24,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "1:12 Series 2",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Coast_to_Coast",
+      "name": "Coast to Coast (retail)",
+      "rows": [
+        {
+          "number": "CC1",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC2",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC3",
+          "player": "Eddie Jones",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC4",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC5",
+          "player": "Jason Kidd",
+          "team": "Phoenix Suns",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC6",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC7",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC8",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC9",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC10",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC11",
+          "player": "Glenn Robinson",
+          "team": "Milwaukee Bucks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC12",
+          "player": "Anfernee Hardaway",
+          "team": "Orlando Magic",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC13",
+          "player": "Tim Hardaway",
+          "team": "Miami Heat",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC14",
+          "player": "Ron Mercer",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "CC15",
+          "player": "Kerry Kittles",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 180,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 Series 2 retail; 40% assumed",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Cornerstones",
+      "name": "Cornerstones (hobby)",
+      "rows": [
+        {
+          "number": "C1",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C2",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C3",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C4",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C5",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C6",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C7",
+          "player": "Marcus Camby",
+          "team": "Toronto Raptors",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C8",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C9",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C10",
+          "player": "Bobby Jackson",
+          "team": "Denver Nuggets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C11",
+          "player": "Kerry Kittles",
+          "team": "New Jersey Nets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C12",
+          "player": "Ron Mercer",
+          "team": "Boston Celtics",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C13",
+          "player": "Eddie Jones",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C14",
+          "player": "Tim Thomas",
+          "team": "Philadelphia 76ers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "C15",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 1,
+          "rc": false
+        }
+      ],
+      "odds": 120,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 S1 hobby; 60% assumed",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "East_West",
+      "name": "East/West",
+      "rows": [
+        {
+          "number": "EW1",
+          "player": "Antoine Walker / Shareef Abdur-Rahim",
+          "team": "Boston Celtics / Vancouver Grizzlies",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW2",
+          "player": "Alonzo Mourning / Shaquille O'Neal",
+          "team": "Miami Heat / Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW3",
+          "player": "Tim Hardaway / John Stockton",
+          "team": "Miami Heat / Utah Jazz",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW4",
+          "player": "Scottie Pippen / Kevin Garnett",
+          "team": "Chicago Bulls / Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW5",
+          "player": "Michael Jordan / Kobe Bryant",
+          "team": "Chicago Bulls / Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW6",
+          "player": "Grant Hill / Michael Finley",
+          "team": "Detroit Pistons / Dallas Mavericks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW7",
+          "player": "Dikembe Mutombo / Hakeem Olajuwon",
+          "team": "Atlanta Hawks / Houston Rockets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW8",
+          "player": "Keith Van Horn / Tim Duncan",
+          "team": "New Jersey Nets / San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW9",
+          "player": "Allen Iverson / Gary Payton",
+          "team": "Philadelphia 76ers / Seattle SuperSonics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW10",
+          "player": "Patrick Ewing / David Robinson",
+          "team": "New York Knicks / San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW11",
+          "player": "Juwan Howard / Chris Webber",
+          "team": "Washington Wizards / Sacramento Kings",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW12",
+          "player": "Brevin Knight / Stephon Marbury",
+          "team": "Cleveland Cavaliers / Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW13",
+          "player": "Shawn Kemp / Vin Baker",
+          "team": "Cleveland Cavaliers / Seattle SuperSonics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW14",
+          "player": "Anthony Mason / Tom Gugliotta",
+          "team": "Charlotte Hornets / Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW15",
+          "player": "Anfernee Hardaway / Damon Stoudamire",
+          "team": "Orlando Magic / Portland Trail Blazers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW16",
+          "player": "Ron Mercer / Eddie Jones",
+          "team": "Boston Celtics / Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW17",
+          "player": "Rod Strickland / Jason Kidd",
+          "team": "Washington Wizards / Phoenix Suns",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW18",
+          "player": "Tim Thomas / Antonio McDyess",
+          "team": "Milwaukee Bucks / Denver Nuggets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW19",
+          "player": "Jayson Williams / Karl Malone",
+          "team": "New Jersey Nets / Utah Jazz",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "EW20",
+          "player": "Reggie Miller / Jim Jackson",
+          "team": "Indiana Pacers / Golden State Warriors",
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 72,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 S2",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "East_West_Refractors",
+      "name": "East/West Refractors",
+      "rows": [
+        {
+          "number": "EW1",
+          "player": "Antoine Walker / Shareef Abdur-Rahim",
+          "team": "Boston Celtics / Vancouver Grizzlies",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW2",
+          "player": "Alonzo Mourning / Shaquille O'Neal",
+          "team": "Miami Heat / Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW3",
+          "player": "Tim Hardaway / John Stockton",
+          "team": "Miami Heat / Utah Jazz",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW4",
+          "player": "Scottie Pippen / Kevin Garnett",
+          "team": "Chicago Bulls / Minnesota Timberwolves",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW5",
+          "player": "Michael Jordan / Kobe Bryant",
+          "team": "Chicago Bulls / Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW6",
+          "player": "Grant Hill / Michael Finley",
+          "team": "Detroit Pistons / Dallas Mavericks",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW7",
+          "player": "Dikembe Mutombo / Hakeem Olajuwon",
+          "team": "Atlanta Hawks / Houston Rockets",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW8",
+          "player": "Keith Van Horn / Tim Duncan",
+          "team": "New Jersey Nets / San Antonio Spurs",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW9",
+          "player": "Allen Iverson / Gary Payton",
+          "team": "Philadelphia 76ers / Seattle SuperSonics",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW10",
+          "player": "Patrick Ewing / David Robinson",
+          "team": "New York Knicks / San Antonio Spurs",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW11",
+          "player": "Juwan Howard / Chris Webber",
+          "team": "Washington Wizards / Sacramento Kings",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW12",
+          "player": "Brevin Knight / Stephon Marbury",
+          "team": "Cleveland Cavaliers / Minnesota Timberwolves",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW13",
+          "player": "Shawn Kemp / Vin Baker",
+          "team": "Cleveland Cavaliers / Seattle SuperSonics",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW14",
+          "player": "Anthony Mason / Tom Gugliotta",
+          "team": "Charlotte Hornets / Minnesota Timberwolves",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW15",
+          "player": "Anfernee Hardaway / Damon Stoudamire",
+          "team": "Orlando Magic / Portland Trail Blazers",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW16",
+          "player": "Ron Mercer / Eddie Jones",
+          "team": "Boston Celtics / Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW17",
+          "player": "Rod Strickland / Jason Kidd",
+          "team": "Washington Wizards / Phoenix Suns",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW18",
+          "player": "Tim Thomas / Antonio McDyess",
+          "team": "Milwaukee Bucks / Denver Nuggets",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW19",
+          "player": "Jayson Williams / Karl Malone",
+          "team": "New Jersey Nets / Utah Jazz",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        },
+        {
+          "number": "EW20",
+          "player": "Reggie Miller / Jim Jackson",
+          "team": "Indiana Pacers / Golden State Warriors",
+          "series": 2,
+          "rc": false,
+          "variant": "Refractor printed below number on reverse"
+        }
+      ],
+      "odds": 288,
+      "defaults": [
+        8,
+        12,
+        30,
+        40,
+        60,
+        20
+      ],
+      "history": "1:144 S2",
+      "kind": "PARALLEL",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Emissaries",
+      "name": "Emissaries",
+      "rows": [
+        {
+          "number": "E1",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E2",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E3",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E4",
+          "player": "Anfernee Hardaway",
+          "team": "Orlando Magic",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E5",
+          "player": "Detlef Schrempf",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E6",
+          "player": "Mitch Richmond",
+          "team": null,
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E7",
+          "player": "Vlade Divac",
+          "team": null,
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E8",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E9",
+          "player": "Luc Longley",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E10",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E11",
+          "player": "Christian Laettner",
+          "team": "Atlanta Hawks",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E12",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E13",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E14",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E15",
+          "player": "Toni Kukoc",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E16",
+          "player": "David Robinson",
+          "team": "San Antonio Spurs",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E17",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E18",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E19",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "E20",
+          "player": "Arvydas Sabonis",
+          "team": "Portland Trail Blazers",
+          "series": 1,
+          "rc": false
+        }
+      ],
+      "odds": 48,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "1:24 S1",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Kick_Start",
+      "name": "Kick Start",
+      "rows": [
+        {
+          "number": "KS1",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS2",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS3",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS4",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS5",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS6",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS7",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS8",
+          "player": "Ray Allen",
+          "team": "Milwaukee Bucks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS9",
+          "player": "Vince Carter",
+          "team": "Toronto Raptors",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS10",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS11",
+          "player": "Kerry Kittles",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS12",
+          "player": "Tim Thomas",
+          "team": "Philadelphia 76ers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS13",
+          "player": "Ron Mercer",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS14",
+          "player": "Antawn Jamison",
+          "team": "Golden State Warriors",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "KS15",
+          "player": "Mike Bibby",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 24,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "1:12 S2",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Legacies",
+      "name": "Legacies (hobby)",
+      "rows": [
+        {
+          "number": "L1",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L2",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L3",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L4",
+          "player": "Alonzo Mourning",
+          "team": "Miami Heat",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L5",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L6",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L7",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L8",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L9",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L10",
+          "player": "Tim Hardaway",
+          "team": "Miami Heat",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L11",
+          "player": "Reggie Miller",
+          "team": "Indiana Pacers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L12",
+          "player": "Glen Rice",
+          "team": "Charlotte Hornets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L13",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L14",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "L15",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 120,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 S2 hobby; 60% assumed",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Roundball_Royalty",
+      "name": "Roundball Royalty",
+      "rows": [
+        {
+          "number": "R1",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R2",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R3",
+          "player": "David Robinson",
+          "team": "San Antonio Spurs",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R4",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R5",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R6",
+          "player": "Anfernee Hardaway",
+          "team": "Orlando Magic",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R7",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R8",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R9",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R10",
+          "player": "Mitch Richmond",
+          "team": null,
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R11",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R12",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R13",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R14",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R15",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R16",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R17",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R18",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R19",
+          "player": "Terrell Brandon",
+          "team": "Milwaukee Bucks",
+          "series": 1,
+          "rc": false
+        },
+        {
+          "number": "R20",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false
+        }
+      ],
+      "odds": 72,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 S1",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Roundball_Refractors",
+      "name": "Roundball Royalty Refractors",
+      "rows": [
+        {
+          "number": "R1",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R2",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R3",
+          "player": "David Robinson",
+          "team": "San Antonio Spurs",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R4",
+          "player": "Allen Iverson",
+          "team": "Philadelphia 76ers",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R5",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R6",
+          "player": "Anfernee Hardaway",
+          "team": "Orlando Magic",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R7",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R8",
+          "player": "Scottie Pippen",
+          "team": "Chicago Bulls",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R9",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R10",
+          "player": "Mitch Richmond",
+          "team": null,
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R11",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R12",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R13",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R14",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R15",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R16",
+          "player": "Shawn Kemp",
+          "team": "Cleveland Cavaliers",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R17",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R18",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R19",
+          "player": "Terrell Brandon",
+          "team": "Milwaukee Bucks",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        },
+        {
+          "number": "R20",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "series": 1,
+          "rc": false,
+          "variant": "R printed below number on reverse; coating presence not a separate card"
+        }
+      ],
+      "odds": 288,
+      "defaults": [
+        8,
+        12,
+        30,
+        40,
+        60,
+        20
+      ],
+      "history": "1:144 S1",
+      "kind": "PARALLEL",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Seasons_Best",
+      "name": "Season's Best",
+      "rows": [
+        {
+          "number": "SB1",
+          "player": "Rod Strickland",
+          "team": "Washington Wizards",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB2",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB3",
+          "player": "Tim Hardaway",
+          "team": "Miami Heat",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB4",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB5",
+          "player": "Sam Cassell",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB6",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB7",
+          "player": "Mitch Richmond",
+          "team": null,
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB8",
+          "player": "Steve Smith",
+          "team": "Atlanta Hawks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB9",
+          "player": "Ray Allen",
+          "team": "Milwaukee Bucks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB10",
+          "player": "Isaiah Rider",
+          "team": "Portland Trail Blazers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB11",
+          "player": "Grant Hill",
+          "team": "Detroit Pistons",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB12",
+          "player": "Kevin Garnett",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB13",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB14",
+          "player": "Glenn Robinson",
+          "team": "Milwaukee Bucks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB15",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB16",
+          "player": "Karl Malone",
+          "team": "Utah Jazz",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB17",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB18",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB19",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB20",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB21",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB22",
+          "player": "David Robinson",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB23",
+          "player": "Alonzo Mourning",
+          "team": "Miami Heat",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB24",
+          "player": "Dikembe Mutombo",
+          "team": "Atlanta Hawks",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB25",
+          "player": "Hakeem Olajuwon",
+          "team": "Houston Rockets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB26",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB27",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB28",
+          "player": "Zydrunas Ilgauskas",
+          "team": "Cleveland Cavaliers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB29",
+          "player": "Brevin Knight",
+          "team": "Cleveland Cavaliers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "SB30",
+          "player": "Bobby Jackson",
+          "team": "Denver Nuggets",
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 12,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "1:6 S2; Canadian S1 observed 1:27 in Beckett break; not modeled",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Chrome_Previews",
+      "name": "Topps Chrome Previews",
+      "rows": [
+        {
+          "number": "6",
+          "player": "Chris Mullin",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "10",
+          "player": "Jerry Stackhouse",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "19",
+          "player": "Detlef Schrempf",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "40",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "43",
+          "player": "Joe Dumars",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "60",
+          "player": "Isaiah Rider",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "73",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "77",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "81",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        },
+        {
+          "number": "100",
+          "player": "Sean Elliott",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview issued in paper Topps packs"
+        }
+      ],
+      "odds": 72,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "1:36 S2",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Chrome_Preview_Refractors",
+      "name": "Topps Chrome Previews Refractors",
+      "rows": [
+        {
+          "number": "6",
+          "player": "Chris Mullin",
+          "team": "Indiana Pacers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "10",
+          "player": "Jerry Stackhouse",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "19",
+          "player": "Detlef Schrempf",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "40",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "43",
+          "player": "Joe Dumars",
+          "team": "Detroit Pistons",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "60",
+          "player": "Isaiah Rider",
+          "team": "Portland Trail Blazers",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "73",
+          "player": "John Stockton",
+          "team": "Utah Jazz",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "77",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "81",
+          "player": "Michael Finley",
+          "team": "Dallas Mavericks",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        },
+        {
+          "number": "100",
+          "player": "Sean Elliott",
+          "team": "San Antonio Spurs",
+          "rc": false,
+          "series": 2,
+          "subset": null,
+          "variant": "Chrome Preview Refractor; not Chrome base"
+        }
+      ],
+      "odds": 800,
+      "defaults": [
+        8,
+        12,
+        30,
+        40,
+        60,
+        20
+      ],
+      "history": "1:40 S2 Hobby Collector; assumed 10% of S2",
+      "kind": "PARALLEL",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Gold_Label",
+      "name": "Topps Gold Label",
+      "rows": [
+        {
+          "number": "GL1",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL2",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL3",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL4",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL5",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL6",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL7",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL8",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL9",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false
+        },
+        {
+          "number": "GL10",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 2,
+          "rc": false
+        }
+      ],
+      "odds": 24,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "1:12 S2",
+      "kind": "INSERT",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Gold_Label_Black",
+      "name": "Topps Gold Label Black Label",
+      "rows": [
+        {
+          "number": "GL1",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL2",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL3",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL4",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL5",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL6",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL7",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL8",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL9",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        },
+        {
+          "number": "GL10",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 2,
+          "rc": false,
+          "variant": "Black Label"
+        }
+      ],
+      "odds": 192,
+      "defaults": [
+        8,
+        12,
+        30,
+        40,
+        60,
+        20
+      ],
+      "history": "1:96 S2",
+      "kind": "PARALLEL",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Gold_Label_Red",
+      "name": "Topps Gold Label Red Label /100",
+      "rows": [
+        {
+          "number": "GL1",
+          "player": "Michael Jordan",
+          "team": "Chicago Bulls",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL2",
+          "player": "Shaquille O'Neal",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL3",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL4",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL5",
+          "player": "Charles Barkley",
+          "team": "Houston Rockets",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL6",
+          "player": "Keith Van Horn",
+          "team": "New Jersey Nets",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL7",
+          "player": "Tim Duncan",
+          "team": "San Antonio Spurs",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL8",
+          "player": "Stephon Marbury",
+          "team": "Minnesota Timberwolves",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL9",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        },
+        {
+          "number": "GL10",
+          "player": "Gary Payton",
+          "team": "Seattle SuperSonics",
+          "series": 2,
+          "rc": false,
+          "variant": "Red Label; serial numbered /100"
+        }
+      ],
+      "odds": 9934,
+      "defaults": [
+        10,
+        15,
+        50,
+        75,
+        100,
+        25
+      ],
+      "history": "1:4967 S2",
+      "kind": "PARALLEL",
+      "isBase": false,
+      "isInsert": true
+    },
+    {
+      "key": "Promos",
+      "name": "Promos (non-pack)",
+      "rows": [
+        {
+          "number": "2",
+          "player": "Shareef Abdur-Rahim",
+          "team": "Vancouver Grizzlies",
+          "rc": false,
+          "series": null,
+          "subset": null,
+          "variant": "Promotional issue; not pack eligible"
+        },
+        {
+          "number": "13",
+          "player": "Chris Webber",
+          "team": "Washington Wizards",
+          "rc": false,
+          "series": null,
+          "subset": null,
+          "variant": "Promotional issue; not pack eligible"
+        },
+        {
+          "number": "39",
+          "player": "Antoine Walker",
+          "team": "Boston Celtics",
+          "rc": false,
+          "series": null,
+          "subset": null,
+          "variant": "Promotional issue; not pack eligible"
+        },
+        {
+          "number": "40",
+          "player": "Patrick Ewing",
+          "team": "New York Knicks",
+          "rc": false,
+          "series": null,
+          "subset": null,
+          "variant": "Promotional issue; not pack eligible"
+        },
+        {
+          "number": "82",
+          "player": "Vin Baker",
+          "team": "Seattle SuperSonics",
+          "rc": false,
+          "series": null,
+          "subset": null,
+          "variant": "Promotional issue; not pack eligible"
+        },
+        {
+          "number": "103",
+          "player": "Eddie Jones",
+          "team": "Los Angeles Lakers",
+          "rc": false,
+          "series": null,
+          "subset": null,
+          "variant": "Promotional issue; not pack eligible"
+        }
+      ],
+      "odds": null,
+      "defaults": [
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4,
+        1
+      ],
+      "history": "Non-pack",
+      "kind": "NON_PACK",
+      "isBase": false,
+      "isInsert": false
+    },
+    {
+      "key": "Pre_Production",
+      "name": "Pre-Production (non-pack)",
+      "rows": [
+        {
+          "number": "PP7",
+          "player": "Kobe Bryant",
+          "team": "Los Angeles Lakers",
+          "variant": "Pre-production sample; non-pack"
+        }
+      ],
+      "odds": null,
+      "defaults": [
+        2,
+        2.5,
+        5,
+        8,
+        15,
+        3
+      ],
+      "history": "Non-pack",
+      "kind": "NON_PACK",
+      "isBase": false,
+      "isInsert": false
+    }
+  ],
+  "overrides": {
+    "Base": {
+      "68": 6,
+      "77": 5.75,
+      "135": 1.75,
+      "153": 2.75,
+      "154": 5.25,
+      "199": 3.25,
+      "201": 2.25
+    },
+    "OPC": {
+      "68": 15,
+      "77": 25
+    },
+    "Apparitions": {
+      "A15": 600,
+      "A1": 225,
+      "A5": 78,
+      "A14": 18
+    },
+    "Autographs": {
+      "AG2": 5500,
+      "AG9": 3200,
+      "AG18": 150,
+      "AG4": 31,
+      "AG6": 35
+    },
+    "Coast_to_Coast": {
+      "CC1": 165,
+      "CC9": 20
+    },
+    "Cornerstones": {
+      "C9": 140,
+      "C5": 15
+    },
+    "East_West": {
+      "EW5": 350,
+      "EW2": 35,
+      "EW9": 30
+    },
+    "East_West_Refractors": {
+      "EW5": 3500,
+      "EW2": 160,
+      "EW9": 200,
+      "EW4": 55
+    },
+    "Roundball_Royalty": {
+      "R1": 400,
+      "R18": 217.5,
+      "R9": 64,
+      "R4": 47.5,
+      "R2": 13,
+      "R6": 17.75,
+      "R8": 16.75
+    },
+    "Roundball_Refractors": {
+      "R1": 2400,
+      "R18": 1380,
+      "R9": 400,
+      "R4": 287.5,
+      "R6": 250,
+      "R8": 142,
+      "R2": 131,
+      "R3": 89,
+      "R5": 110,
+      "R11": 80,
+      "R12": 89.5,
+      "R17": 70,
+      "R13": 67.5,
+      "R14": 60.5,
+      "R20": 26,
+      "R19": 16
+    },
+    "Seasons_Best": {
+      "SB6": 610,
+      "SB21": 48
+    },
+    "Legacies": {
+      "L15": 645.5,
+      "L5": 34.75,
+      "L1": 27.5
+    },
+    "Kick_Start": {
+      "KS2": 140,
+      "KS9": 10,
+      "KS5": 15
+    },
+    "Chrome_Previews": {
+      "77": 112.75
+    },
+    "Chrome_Preview_Refractors": {
+      "77": 387.5
+    },
+    "Gold_Label": {
+      "GL1": 110.5,
+      "GL3": 100
+    },
+    "Gold_Label_Black": {
+      "GL1": 304.25,
+      "GL3": 250
+    },
+    "Gold_Label_Red": {
+      "GL1": 500,
+      "GL3": 814
+    },
+    "Draft_Exchange": {
+      "5": 10,
+      "9": 12,
+      "10": 6
+    }
+  },
+  "notes": [
+    "TCDB confirms 220, 28 rookies, no catalogued errors/variations; full numeric checklist reproduced from CardGrader and cross-checked with Verdict and available TCDB alphabetical rows. TCDB numbered pages intermittently inaccessible; not every row independently checked against TCDB. CardGrader/ Verdict errors in teams (e.g. #13/#180 Washington in TCDB) corrected where observed; team assignments outside directly confirmed entries should be reviewed.",
+    "TCDB individual Roundball Royalty Refractors, East/West Refractors, Chrome Previews, Autographs and OPC reference pages corroborate checklist families. Secondary CardGrader fills unavailable individual listings. No Golden Greats separate product imported. Coating presence not extra record.",
+    "VCS equal series mix. S1 60% hobby, 30% retail, 10% Canadian; S2 50% hobby, 10% hobby collector, 40% retail. Standard rates normalized by series; hobby collector included in hobby rates as estimate, Canadian-specific deviations not fully known. All odds VCS normalized estimates; historical odds separately stored. No exact original format switching. 11/36 modeled; Gold Label packs historically 9+1, engine fixed slots.",
+    "Mail-in exchange, promos and pre-production have no odds and flags false; redemption cards pack eligible but no live exchange. No additional coating/printing variations; TCDB errors list empty. Prices provisional; sparse/mixed raw sales especially rare Jordan Gold Red and East/West, conservative estimates where guides disagree. No scans ingested."
+  ],
+  "sources": [
+    "https://www.tcdb.com/Checklist.cfm/sid/2786/1998-99-Topps",
+    "https://www.tcdb.com/Rookies.cfm/sid/2786/1998-99-Topps",
+    "https://www.tcdb.com/Errors.cfm/sid/2786/1998-99-Topps",
+    "https://www.tcdb.com/Inserts.cfm/sid/2786/1998-99-Topps",
+    "https://www.tcdb.com/Checklist.cfm/sid/26029/1998-99-Topps---Roundball-Royalty-Refractors",
+    "https://www.tcdb.com/Checklist.cfm/sid/26020/1998-99-Topps---East/West-Refractors",
+    "https://www.tcdb.com/Checklist.cfm/sid/26014/1998-99-Topps---Autographs",
+    "https://www.tcdb.com/Checklist.cfm/sid/2789/1998-99-Topps---Topps-Chrome-Previews",
+    "https://api.getwaxroom.com/sports-card-database/basketball/1998-topps",
+    "https://verdict.cards/checklist/1999-topps-topps-basketball",
+    "https://www.collectioncount.com/checklists/1998-99-topps-basketball/",
+    "https://www.sportscardspro.com/console/basketball-cards-1998-topps",
+    "https://www.sportscardspro.com/console/basketball-cards-1998-topps-roundball-royalty",
+    "https://www.sportscardspro.com/console/basketball-cards-1998-topps-east-west",
+    "https://www.sportscardspro.com/console/basketball-cards-1998-topps-gold-label"
+  ]
+}
