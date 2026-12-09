@@ -176,6 +176,19 @@ export async function POST(req: Request) {
         }
       }
 
+      // The unified Pokémon TV catalog has nine independently rolled insert families.
+      // Never return more than eight cards; retain guaranteed and rarer hits first.
+      if (productId === "1999_Topps_Pokemon_TV_Animation_Edition_Series_1" &&
+          insertsToPull.length > cardsPerPack) {
+        const oddsBySet = new Map(insertSets.map(s => [s.id, s.oddsPerPack ?? 1]));
+        insertsToPull.sort((a, b) => {
+          const oa = oddsBySet.get(a.setId) ?? 1;
+          const ob = oddsBySet.get(b.setId) ?? 1;
+          return oa === 1 ? (ob === 1 ? 0 : -1) : ob === 1 ? 1 : ob - oa;
+        });
+        insertsToPull.splice(cardsPerPack);
+      }
+
       const totalInserts = insertsToPull.reduce((a, b) => a + b.count, 0);
       const baseNeeded = Math.max(0, cardsPerPack - totalInserts);
 
