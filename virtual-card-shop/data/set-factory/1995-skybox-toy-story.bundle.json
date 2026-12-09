@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/80942/1995-SkyBox-Toy-Story",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/80942/1995-SkyBox-Toy-Story-Foil-Embossed",
+    "allender": "https://www.nslists.com/toysto1.htm",
+    "traderCracks": "https://www.tradercracks.com/1995-skybox-toy-story-trading-cards",
+    "physicalBox": "https://comics.ha.com/itm/memorabilia/trading-cards/1995-sky-box-toy-story-trading-cards-factory-sealed/a/43200-78087.s",
+    "market": "https://www.pricecharting.com/console/1995-skybox-toy-story",
+    "foilMarket": "https://www.pricecharting.com/console/1995-skybox-toy-story-foil-embossed?sort=model-number"
+  },
+  "decisions": {
+    "scope": "Original US 1995 standard set. 90 numbered base, 8 badge stickers, 9 embossed foils, 2 motion, 8 separately cataloged video game stickers excluded from packs pending owner odds. Promos, sheets, collector chest and later series excluded.",
+    "checklist": "Base complete by Allender and TraderCracks, TCDB confirms 90 and partial titles; direct TCDB full base access failed. All four insert families cataloged; video game titles preserve catalog abbreviations.",
+    "canonicalPackFormat": "Hobby 16 x 36 verified by Heritage and Allender. Physical mix 6 #1-54, 1 #55-58, 4 #59-74, 4 #75-90, 1 badge; engine uses flattened base pool and guaranteed badge counted within total, rare inserts replace base. Jumbo 24 cards: foil 1:10, motion 1:24, not applied. TraderCracks 7-card report conflicts and not used.",
+    "pricing": "Provisional tier defaults and exact-issue guide benchmarks; thin sales evidence for motion and game stickers. No pricing verification on behalf of owner.",
+    "images": "No image substitutions; authentic scans pending capture."
+  },
+  "product": {
+    "id": "1995_SkyBox_Toy_Story",
+    "year": 1995,
+    "brand": "SkyBox Toy Story",
+    "sport": "Non-Sport",
+    "cardsPerPack": 16,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "checklists": "COMPLETE_CATALOG_RECONCILED_WITH_TCDB_BASE_ACCESS_LIMITATION",
+    "pricing": "PENDING_OWNER_VERIFICATION",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "cardsFile": "1995-skybox-toy-story.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1995_SkyBox_Toy_Story_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 90,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/80942/1995-SkyBox-Toy-Story"
+    },
+    {
+      "key": "Stickers",
+      "id": "1995_SkyBox_Toy_Story_Stickers",
+      "name": "Stickers",
+      "kind": "INSERT",
+      "expectedCards": 8,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/100669/1995-SkyBox-Toy-Story---Stickers",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.nslists.com/toysto1.htm",
+        "evidence": "Allender hobby rates corroborated by TCDB and TraderCracks. Exactly one badge per pack.",
+        "packFormat": "16-card hobby packs, 36 per box"
+      }
+    },
+    {
+      "key": "Foil_Embossed",
+      "id": "1995_SkyBox_Toy_Story_Foil_Embossed",
+      "name": "Foil Embossed",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 18,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/100670/1995-SkyBox-Toy-Story---Foil-Embossed",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.nslists.com/toysto1.htm",
+        "evidence": "Allender hobby rates corroborated by TCDB and TraderCracks. Hobby 1:18; jumbo 1:10.",
+        "packFormat": "16-card hobby packs, 36 per box"
+      }
+    },
+    {
+      "key": "3D_Motion",
+      "id": "1995_SkyBox_Toy_Story_3D_Motion",
+      "name": "3-D Motion",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 48,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/100671/1995-SkyBox-Toy-Story-3-D-Motion",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "sourceUrl": "https://www.nslists.com/toysto1.htm",
+        "evidence": "Allender hobby rates corroborated by TCDB and TraderCracks. Hobby 1:48; jumbo 1:24.",
+        "packFormat": "16-card hobby packs, 36 per box"
+      }
+    },
+    {
+      "key": "Video_Game_Stickers",
+      "id": "1995_SkyBox_Toy_Story_Video_Game_Stickers",
+      "name": "Toy Story The Video Game Stickers",
+      "kind": "INSERT",
+      "expectedCards": 8,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/418986/1995-SkyBox-Toy-Story---Toy-Story-The-Video-Game-Stickers",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/418986/1995-SkyBox-Toy-Story---Toy-Story-The-Video-Game-Stickers",
+        "evidence": "Eight separately cataloged video game stickers. Distribution/rate unknown; owner expressly requested odds deferred.",
+        "packFormat": "Excluded from VCS packs until owner assigns odds",
+        "excludedBecause": "OWNER_EXCLUDED"
+      }
+    }
+  ]
+}
