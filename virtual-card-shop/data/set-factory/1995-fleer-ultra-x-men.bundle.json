@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/74999/1995-Fleer-Ultra-X-Men",
+    "traderCracks": "https://www.tradercracks.com/1995-fleer-ultra-x-men-trading-cards-checklist",
+    "allender": "https://www.nslists.com/xmen95.htm",
+    "packaging": "https://www.tcdb.com/Packaging.cfm/sid/74999/1995-Fleer-Ultra-X-Men",
+    "beckett": "https://opg.beckett.com/non-sports/1995/fleer-ultra-x-men",
+    "market": "https://www.pricecharting.com/console/marvel-1995-ultra-x-men-hunters-stalkers?sort=model-number&view=table"
+  },
+  "product": {
+    "id": "1995_Fleer_Ultra_X_Men",
+    "year": 1995,
+    "brand": "Fleer Ultra X-Men",
+    "sport": "Non-Sport",
+    "cardsPerPack": 11,
+    "packsPerBox": 20,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "cardsFile": "1995-fleer-ultra-x-men.cards.csv",
+  "decisions": {
+    "scope": "Standard original US release only; separate All-Chromium product excluded; Sinister Observations included as standard-product chromium insert. 150 base, 47 pack inserts. Card 39 and 61 variants noted, not split. No normal logo foil variants.",
+    "packFormats": "Historical: hobby 10x36 Rainbow, jumbo 14x36 Silver, Walmart 11x20 Gold guaranteed. VCS unified shared pool per owner precedent, using 11x20 Walmart-sized configuration to honor one guaranteed Gold within total card count; other finishes/insert odds virtual, not separately selectable physical formats. Physical wrappers listed by TCDB but legible printed chase rates not independently confirmed.",
+    "nonPack": "10 UltraPrints case toppers; Walmart Wolverine preview, Weapon X comic insert, panels, Capcom Luck of the Drawn related listing, and Toy Biz figure cards excluded from regular packs. Toy Biz cardstock not interchangeable with acetate; collectors disagree six known vs ten subjects, no import. No non-pack products added.",
+    "checklists": "TCDB first page and Rainbow direct verified; TCDB page two and inserts overview inaccessible; reconciled continuous 1–150 with independent Allender and TraderCracks checklists. Insert subjects cross-checked against both.",
+    "pricing": "Provisional six-tier defaults guided by existing Marvel non-sport vectors, raw exact-finish guide signals and selected observed sale listings; no owner verification. Rainbow Wolverine unqualified vs explicitly labeled guide listings conflict; use conservative $5.25 pending direct scan-backed comps. No graded price used.",
+    "images": "Pending authentic scan harvesting; TCDB forum reports mislabeled Gold images in Rainbow, must confirm background not stamp alone. No generated substitutes."
+  },
+  "review": {
+    "checklists": "RECONCILED_SECONDARY_SOURCES_TCDB_ACCESS_PARTIAL",
+    "pricing": "PENDING_OWNER_VERIFICATION",
+    "cardImages": "PENDING",
+    "packImage": "PENDING",
+    "release": "DRAFT"
+  },
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1995_Fleer_Ultra_X_Men_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 150,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74999/1995-Fleer-Ultra-X-Men",
+      "tierPrices": {
+        "commonPrice": 0.15,
+        "semiStarPrice": 0.4,
+        "unlistedStarPrice": 0.6,
+        "star1Price": 1,
+        "star2Price": 2,
+        "star3Price": 3
+      }
+    },
+    {
+      "key": "Hunters & Stalkers Gold",
+      "id": "1995_Fleer_Ultra_X_Men_Hunters_Stalkers_Gold",
+      "name": "Hunters & Stalkers Gold",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/75437/1995-Fleer-Ultra-X-Men",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tradercracks.com/1995-fleer-ultra-x-men-trading-cards-checklist",
+        "packFormat": "Unified VCS 11 cards, 20 packs per box",
+        "evidence": "Original Walmart pack has exactly one Gold per pack, documented by Allender and TraderCracks. Physical odds 1:1; carry as one guaranteed slot into unified VCS model, not a claim about hobby distribution.",
+        "estimateMethod": "Original Walmart pack has exactly one Gold per pack, documented by Allender and TraderCracks. Physical odds 1:1; carry as one guaranteed slot into unified VCS model, not a claim about hobby distribution."
+      },
+      "tierPrices": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.25,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5
+      }
+    },
+    {
+      "key": "Hunters & Stalkers Rainbow",
+      "id": "1995_Fleer_Ultra_X_Men_Hunters_Stalkers_Rainbow",
+      "name": "Hunters & Stalkers Rainbow",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 9,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/75431/1995-Fleer-Ultra-X-Men",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tradercracks.com/1995-fleer-ultra-x-men-trading-cards-checklist",
+        "packFormat": "Unified VCS 11 cards, 20 packs per box",
+        "evidence": "Hobby exclusive; no legible manufacturer odds recovered. Virtual 1:9 gives four hits per 36-pack reference box, lower than guaranteed Gold; weak evidence, pending owner review.",
+        "estimateMethod": "Hobby exclusive; no legible manufacturer odds recovered. Virtual 1:9 gives four hits per 36-pack reference box, lower than guaranteed Gold; weak evidence, pending owner review."
+      },
+      "tierPrices": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 7
+      }
+    },
+    {
+      "key": "Hunters & Stalkers Silver",
+      "id": "1995_Fleer_Ultra_X_Men_Hunters_Stalkers_Silver",
+      "name": "Hunters & Stalkers Silver",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/75436/1995-Fleer-Ultra-X-Men",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tradercracks.com/1995-fleer-ultra-x-men-trading-cards-checklist",
+        "packFormat": "Unified VCS 11 cards, 20 packs per box",
+        "evidence": "Jumbo exclusive; exact rates not recovered. Virtual 1:12 gives three hits per 36 packs; scarcer virtual finish based on higher raw guide signals, not actual print run.",
+        "estimateMethod": "Jumbo exclusive; exact rates not recovered. Virtual 1:12 gives three hits per 36 packs; scarcer virtual finish based on higher raw guide signals, not actual print run."
+      },
+      "tierPrices": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 5,
+        "star2Price": 7,
+        "star3Price": 10
+      }
+    },
+    {
+      "key": "Sinister Observations",
+      "id": "1995_Fleer_Ultra_X_Men_Sinister_Observations",
+      "name": "Sinister Observations",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 9,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/75430/1995-Fleer-Ultra-X-Men",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.youtube.com/watch?v=yZurjGPz-Zs",
+        "packFormat": "Unified VCS 11 cards, 20 packs per box",
+        "evidence": "Collector hobby box opening description reports 1:9 (https://www.youtube.com/watch?v=yZurjGPz-Zs); primary wrapper not independently read. Adopt 1:9 as provisional VCS rate.",
+        "estimateMethod": "Collector hobby box opening description reports 1:9 (https://www.youtube.com/watch?v=yZurjGPz-Zs); primary wrapper not independently read. Adopt 1:9 as provisional VCS rate."
+      },
+      "tierPrices": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 5
+      }
+    },
+    {
+      "key": "Suspended Animation",
+      "id": "1995_Fleer_Ultra_X_Men_Suspended_Animation",
+      "name": "Suspended Animation",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/75432/1995-Fleer-Ultra-X-Men",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.tradercracks.com/1995-fleer-ultra-x-men-trading-cards-checklist",
+        "packFormat": "Unified VCS 11 cards, 20 packs per box",
+        "evidence": "Exact rate not recovered. Provisional 1:6 informed by analogous 1995 Fleer Ultra Reboot acetate insertion, not evidence of X-Men physical odds.",
+        "estimateMethod": "Exact rate not recovered. Provisional 1:6 informed by analogous 1995 Fleer Ultra Reboot acetate insertion, not evidence of X-Men physical odds."
+      },
+      "tierPrices": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 2.5,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 9.5
+      }
+    }
+  ]
+}
