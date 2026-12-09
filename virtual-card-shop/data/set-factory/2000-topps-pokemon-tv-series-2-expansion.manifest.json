@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "status": "OWNER_APPROVED_UNIFIED_EXPANSION",
+  "operation": "APPEND_ONLY_EXISTING_PRODUCT",
+  "productId": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1",
+  "createProduct": false,
+  "productName": "Topps Pokémon TV Animation Edition Series 1 & 2",
+  "cardsFile": "2000-topps-pokemon-tv-series-2-expansion.cards.csv",
+  "approvedByOwner": true,
+  "pack": {
+    "cardsPerPack": 8,
+    "packsPerBox": 36,
+    "collation": "Unified base and insert pools; retain existing Series 1 blue foil guarantee and all existing S1 odds. Independent S2 chase rolls. Rare overflow protection retains guaranteed and rarer hits.",
+    "guaranteed": "Existing Series 1 Blue Topps Logo Foil",
+    "historicalSeries2": [
+      {
+        "id": "S2_HOBBY_SILVER",
+        "series": 2,
+        "cardsPerPack": 8,
+        "packsPerBox": 36,
+        "foilFamily": "Foil",
+        "available": false,
+        "guaranteedFoilSlots": 1,
+        "baseFamily": "Base",
+        "chaseOdds": {
+          "Animation Stick-Ons": 6,
+          "Clear": 9,
+          "Die Cut Embossed": 12
+        },
+        "chaseModel": "Independent family rolls replace base slots; joint collation unknown (VCS estimate), one foil only."
+      },
+      {
+        "id": "S2_HOBBY_RAINBOW",
+        "series": 2,
+        "cardsPerPack": 8,
+        "packsPerBox": 36,
+        "foilFamily": "Rainbow Foil",
+        "available": false,
+        "guaranteedFoilSlots": 1,
+        "baseFamily": "Base",
+        "chaseOdds": {
+          "Animation Stick-Ons": 6,
+          "Clear": 9,
+          "Die Cut Embossed": 12
+        },
+        "chaseModel": "Independent family rolls replace base slots; joint collation unknown (VCS estimate), one foil only."
+      }
+    ],
+    "series2VirtualOdds": {
+      "Base": null,
+      "Foil": 2,
+      "Rainbow Foil": 6,
+      "Animation Stick-Ons": 6,
+      "Clear": 9,
+      "Die Cut Embossed": 12
+    },
+    "oddsNotes": "Silver 1:2 and Rainbow 1:6 are VCS estimates to keep both obtainable while retaining the existing blue foil guarantee; historical Series 2 had one foil in its own format, not independent foil odds. 1:6, 1:9, 1:12 chase rates retained from collector references as virtual unified pool rates; Stick-Ons source conflict remains. No separate physical formats offered. All existing sealed packs now use expanded pool."
+  },
+  "families": [
+    {
+      "family": "Base",
+      "count": 72,
+      "source": "https://www.tcdb.com/Checklist.cfm/sid/85810/2000-Topps-Pokemon-TV-Animation-Edition-Series-2",
+      "tierDefaults": {
+        "COMMON": 0.5,
+        "SEMI_STAR": 1,
+        "UNLISTED_STAR": 1.5,
+        "STAR_1": 2,
+        "STAR_2": 4,
+        "STAR_3": 8
+      },
+      "oddsPerPack": null,
+      "series": 2
+    },
+    {
+      "family": "Foil",
+      "count": 72,
+      "source": "https://www.tcdb.com/Checklist.cfm/sid/98151/2000-Topps-Pokemon-TV-Animation-Edition-Series-2",
+      "tierDefaults": {
+        "COMMON": 2,
+        "SEMI_STAR": 4,
+        "UNLISTED_STAR": 6,
+        "STAR_1": 8,
+        "STAR_2": 15,
+        "STAR_3": 30
+      },
+      "oddsPerPack": 2,
+      "series": 2
+    },
+    {
+      "family": "Rainbow Foil",
+      "count": 72,
+      "source": "https://www.tcdb.com/Checklist.cfm/sid/326344/2000-Topps-Pokemon-TV-Animation-Edition-Series-2",
+      "tierDefaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 9,
+        "STAR_1": 12,
+        "STAR_2": 22,
+        "STAR_3": 45
+      },
+      "oddsPerPack": 6,
+      "series": 2
+    },
+    {
+      "family": "Animation Stick-Ons",
+      "count": 10,
+      "source": "https://www.tcdb.com/Checklist.cfm/sid/85811/2000-Topps-Pokemon-TV-Animation-Edition-Series-2",
+      "tierDefaults": {
+        "COMMON": 2,
+        "SEMI_STAR": 3,
+        "UNLISTED_STAR": 4,
+        "STAR_1": 5,
+        "STAR_2": 8,
+        "STAR_3": 15
+      },
+      "oddsPerPack": 6,
+      "series": 2
+    },
+    {
+      "family": "Clear",
+      "count": 5,
+      "source": "https://www.tcdb.com/Checklist.cfm/sid/85812/2000-Topps-Pokemon-TV-Animation-Edition-Series-2",
+      "tierDefaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 5,
+        "UNLISTED_STAR": 7,
+        "STAR_1": 10,
+        "STAR_2": 15,
+        "STAR_3": 25
+      },
+      "oddsPerPack": 9,
+      "series": 2
+    },
+    {
+      "family": "Die Cut Embossed",
+      "count": 12,
+      "source": "https://www.tcdb.com/Checklist.cfm/sid/85813/2000-Topps-Pokemon-TV-Animation-Edition-Series-2",
+      "tierDefaults": {
+        "COMMON": 2,
+        "SEMI_STAR": 3,
+        "UNLISTED_STAR": 4,
+        "STAR_1": 6,
+        "STAR_2": 10,
+        "STAR_3": 16
+      },
+      "oddsPerPack": 12,
+      "series": 2
+    }
+  ],
+  "expected": {
+    "existing": 450,
+    "added": 243,
+    "combined": 693,
+    "base": 162
+  },
+  "originalSeries1Fingerprints": {
+    "count": 450,
+    "base": 90,
+    "readOnly": true,
+    "productFingerprint": "7ff993759220bc3ef8e3a6962b920e28",
+    "setFingerprint": "7d7426f8297be32e3666e64a3971ecbb",
+    "cardHashes": [
+      {
+        "id": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1_Base",
+        "cards": 90,
+        "fingerprint": "965208167eaf5824fb7a2956f8528023"
+      },
+      {
+        "id": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1_Black_Topps_Logo_Foil",
+        "cards": 90,
+        "fingerprint": "027f6160dc41b3e98b10fed979d7111b"
+      },
+      {
+        "id": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1_Foils",
+        "cards": 90,
+        "fingerprint": "35d3a1c02706264967c22753dd94c3a3"
+      },
+      {
+        "id": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1_Green_Topps_Logo_Foil",
+        "cards": 90,
+        "fingerprint": "361d1a5f236e27718cf4dcef412e215f"
+      },
+      {
+        "id": "1999_Topps_Pokemon_TV_Animation_Edition_Series_1_Red_Topps_Logo_Foil",
+        "cards": 90,
+        "fingerprint": "a4a9f2cc7161674aa7411eaf61a2b55c"
+      }
+    ]
+  },
+  "limitations": [
+    "TCDB base and rainbow direct pages inaccessible; TCDB foil 72 rows and TraderCracks/ Bulbapedia reconcile numbers; direct TCDB Clear, Stick-Ons, Die Cut verified.",
+    "TCDB/TraderCracks agree 1:6 Stick-Ons; Bulbapedia summary 1:2 conflicts. Adopt 1:6 provisional documented collector rate pending readable wrapper; clear 1:9, die cut 1:12 corroborated. No VCS-only cards proposed.",
+    "Regular packs silver and marked Special Collector's Edition rainbow; mutually exclusive single foil slot. US English smooth foil; no extra logo/back print records; reject foreign mixed-series cards, round Nintendo seal, Chrome, Series 3 PC6-PC10, overseas releases and oversized Chrome tin toppers. Exact print-run/market verification for every scan pending.",
+    "Default pricing uses existing Series 1 base and foil vectors, proposed premiums for rainbow and inserts; no existing tier changes, new tiers proposed only. Gengar rainbow price thin, exact raw sale lists not accessible; all guide overrides provisional. No verified pricing stamp.",
+    "No images imported or reconstructed; source checklist references staged, exact front/back scans pending."
+  ],
+  "imageStatus": "PENDING",
+  "pricingStatus": "PROVISIONAL_NOT_VERIFIED",
+  "release": "Preserve existing released=true; owner explicitly requested final unified release."
+}
