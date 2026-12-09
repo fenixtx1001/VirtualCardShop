@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "product": {
+    "id": "1994_SkyBox_The_Lion_King",
+    "year": 1994,
+    "brand": "SkyBox The Lion King",
+    "sport": "Non-Sport",
+    "cardsPerPack": 8,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "cardsFile": "1994-skybox-the-lion-king.cards.csv",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/80445/1994-SkyBox-The-Lion-King-Series-1-and-2",
+    "audit": "1994-skybox-the-lion-king.audit.md"
+  },
+  "decisions": {
+    "collation": "Owner explicitly authorizes unified series pool and cross-series pulls. Standard hobby rates retained as virtual unified rates; Walmart exclusive families assigned estimated 1:6 each, not historical rates. Jumbo not modeled.",
+    "pricing": "Provisional comparable non-sport tier vectors, selected exact issue guide overrides; not owner verified.",
+    "images": "Pending authentic scan harvesting."
+  },
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1994_SkyBox_The_Lion_King_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 170,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "tierPrices": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      }
+    },
+    {
+      "key": "Embossed Foil",
+      "id": "1994_SkyBox_The_Lion_King_Embossed_Foil",
+      "name": "Embossed Foil",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 12,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Retain historical standard series family rate in unified pool, not a claim about physical combined packs."
+      },
+      "tierPrices": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2,
+        "star2Price": 2.5,
+        "star3Price": 4
+      }
+    },
+    {
+      "key": "Lenticulars",
+      "id": "1994_SkyBox_The_Lion_King_Lenticulars",
+      "name": "Lenticulars",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 180,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Retain historical standard series family rate in unified pool, not a claim about physical combined packs."
+      },
+      "tierPrices": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 15,
+        "star1Price": 20,
+        "star2Price": 25,
+        "star3Price": 35
+      }
+    },
+    {
+      "key": "Pop-Ups",
+      "id": "1994_SkyBox_The_Lion_King_Pop_Ups",
+      "name": "Pop-Ups",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 24,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Retain historical standard series family rate in unified pool, not a claim about physical combined packs."
+      },
+      "tierPrices": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6
+      }
+    },
+    {
+      "key": "Color-Ins",
+      "id": "1994_SkyBox_The_Lion_King_Color_Ins",
+      "name": "Color-Ins",
+      "kind": "INSERT",
+      "expectedCards": 5,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Virtual allocation of one hit per six packs per family; not original Walmart guaranteed distribution.",
+        "originalDistribution": "Walmart exclusive guaranteed card in respective series packs"
+      },
+      "tierPrices": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1,
+        "star2Price": 1.5,
+        "star3Price": 2
+      }
+    },
+    {
+      "key": "Thermographics",
+      "id": "1994_SkyBox_The_Lion_King_Thermographics",
+      "name": "Thermographics",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 9,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Retain historical standard series family rate in unified pool, not a claim about physical combined packs."
+      },
+      "tierPrices": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4
+      }
+    },
+    {
+      "key": "Foil Border",
+      "id": "1994_SkyBox_The_Lion_King_Foil_Border",
+      "name": "Foil Border",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 90,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Retain historical standard series family rate in unified pool, not a claim about physical combined packs."
+      },
+      "tierPrices": {
+        "commonPrice": 5,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 10,
+        "star1Price": 12,
+        "star2Price": 15,
+        "star3Price": 20
+      }
+    },
+    {
+      "key": "Activity",
+      "id": "1994_SkyBox_The_Lion_King_Activity",
+      "name": "Activity",
+      "kind": "INSERT",
+      "expectedCards": 5,
+      "oddsPerPack": 6,
+      "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+      "oddsResearch": {
+        "status": "VCS_ONLY",
+        "sourceUrl": "https://www.cardboardconnection.com/1994-skybox-lion-king-trading-cards",
+        "packFormat": "VCS unified 8-card standard pack",
+        "evidence": "Historical series and format rates documented in audit; owner permits unified pulls.",
+        "estimateMethod": "Virtual allocation of one hit per six packs per family; not original Walmart guaranteed distribution.",
+        "originalDistribution": "Walmart exclusive guaranteed card in respective series packs"
+      },
+      "tierPrices": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1,
+        "star2Price": 1.5,
+        "star3Price": 2
+      }
+    }
+  ]
+}
