@@ -1,0 +1,323 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT_CATALOG_PACK_REVIEW_REQUIRED",
+  "operation": "IDEMPOTENT_NEW_OR_MATCHING_PRODUCT",
+  "product": {
+    "id": "1998_SkyBox_E-X2001_Baseball",
+    "year": 1998,
+    "brand": "SkyBox E-X2001",
+    "sport": "Baseball",
+    "released": false,
+    "cardsPerPack": 2,
+    "packsPerBox": 24,
+    "packPriceCents": 0,
+    "autoPackPricing": true
+  },
+  "cardsFile": "1998-skybox-e-x2001-baseball.cards.csv",
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+    "base2": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001?PageIndex=2",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/1212/1998-SkyBox-E-X2001",
+    "bc": "https://baseballcardpedia.com/index.php/1998_E-X_2001",
+    "rad": "https://www.radicards.com/baseball/1998-e-x2001-baseball-cards/",
+    "box": "https://bbcexchange.com/products/1998-skybox-e-x-2001-baseball-box-hobby-bbce",
+    "now": "https://www.tcdb.com/Checklist.cfm/sid/11260/1998-SkyBox-E-X2001-Essential-Credentials-Now",
+    "future": "https://www.tcdb.com/Checklist.cfm/sid/11259/1998-SkyBox-E-X2001---Essential-Credentials-Future",
+    "signatureGallery": "https://www.tcdb.com/Gallery.cfm/sid/1213/1998-SkyBox-E-X2001---Signature-2001",
+    "priceGriffey": "https://90swax.com/griffey/1998/e-x2001/",
+    "priceNow": "https://www.tcdb.com/Prices.cfm/sid/11260/1998-SkyBox-E-X2001---Essential-Credentials-Now",
+    "priceFuture": "https://www.tcdb.com/Prices.cfm/sid/11259/1998-SkyBox-E-X2001-Essential-Credentials-Future",
+    "priceFutureRolen": "https://www.tcdb.com/Price.cfm/sid/11259/cid/1925667/1998-SkyBox-E-X2001-Essential-Credentials-Future-97-Scott-Rolen"
+  },
+  "decisions": {
+    "scope": "100 pack base, 2 checklist cards and Wood redemption comprise 103 TCDB main listing; fulfilled Wood separately cataloged from BaseballCardPedia/Beckett/PSA; 2 nonpack promos. 200 parallel and 67 inserts, total 373. TCDB lists Wood voucher #101 while BaseballCardPedia calls voucher unnumbered; record TCDB catalog number and note. Distinct ProductSet avoids #101 collision. Signature 2001 cards unnumbered per TCDB, NNO-player keys are internal only; preserve original numbering in notes. TCDB full related-set page, some sell-sheet/packaging and signature checklist pages inaccessible; TCDB gallery and secondary catalogs reconcile 17 autograph subjects. No other verified variants added.",
+    "pack": "Hobby 2 x 24 (BBCE + BCP + Radicards). Family odds as published collector references 1:12, 1:24, 1:720, 1:60; Wood 1:50 per TCDB and consistent with equal base chance. Checklists and both Credentials are genuine pack issued but odds unknown, left null in unreleased draft, no invented rate. Current generic engine chooses inserts uniformly and independently; variable Credentials per-card print runs require weighted draw, Signature A-Rod SP split unknown; independent rolls can exceed two cards in rare cases. No release until reviewed or implemented. No nonpack odds assigned. If family rate R later verified, conditional probability of numbered card n is printRun/5050, per-pack approximate p=(1/R)*printRun/5050 under one hit per family and equal collation of copies; not published individual odds.",
+    "pricing": "Frozen owner-verified VCS tier vectors; inverse-print-run premium policy for Credentials, individually reviewed overrides unverified. 90sWax raw Griffey /91 $16000, base $44, DC $1225. Griffey Now /10 graded sale $240000 is context only; $30000 provisional raw estimate, not a sale. TCDB member medians for selected exact cards may be sparse/condition ambiguous, ignore obvious $0.18 outliers. Other star ultra-low-run estimates not backed by sufficient raw sales; review before release. No pricing verified.",
+    "images": "No authentic assets copied to R2; source scan references staged only, no reconstructions generated or represented as authentic."
+  },
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1998_SkyBox_E-X2001_Baseball_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 100,
+      "oddsPerPack": null,
+      "packStatus": "BASE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "referenceSetIds": [
+        "1998_Bowman_Base_Baseball",
+        "1998_Circa_Thunder_Baseball_Base",
+        "1998_Donruss_Baseball_Base"
+      ]
+    },
+    {
+      "key": "Checklists",
+      "id": "1998_SkyBox_E-X2001_Baseball_Checklists",
+      "name": "Checklists",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": null,
+      "packStatus": "PACK_RATE_UNKNOWN",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1997_Ultra_Baseball_Checklists_Series_One",
+        "1996_Ultra_Baseball_Checklists_Series_One"
+      ]
+    },
+    {
+      "key": "Kerry Wood Redemption",
+      "id": "1998_SkyBox_E-X2001_Baseball_Kerry_Wood_Redemption",
+      "name": "Kerry Wood Redemption",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 50,
+      "packStatus": "REPORTED_PACK_RATE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 5,
+        "unlistedStarPrice": 8,
+        "star1Price": 12,
+        "star2Price": 15,
+        "star3Price": 20
+      },
+      "referenceSetIds": [
+        "1998_Pacific_Revolution_Foul_Pole_Baseball",
+        "1998_Donruss_Baseball_Rated_Rookies_Medalists",
+        "1999_Pacific_Invincible_Baseball_diamond_magic"
+      ]
+    },
+    {
+      "key": "Kerry Wood Fulfilled Exchange",
+      "id": "1998_SkyBox_E-X2001_Baseball_Kerry_Wood_Fulfilled_Exchange",
+      "name": "Kerry Wood Fulfilled Exchange",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "MAIL_IN_NONPACK",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1998_Bowman_1999_Rookie_of_the_Year_Favorites_Baseball",
+        "1998_Circa_Thunder_Baseball_Boss"
+      ]
+    },
+    {
+      "key": "Essential Credentials Now",
+      "id": "1998_SkyBox_E-X2001_Baseball_Essential_Credentials_Now",
+      "name": "Essential Credentials Now",
+      "kind": "INSERT",
+      "expectedCards": 100,
+      "oddsPerPack": null,
+      "packStatus": "PACK_RATE_UNKNOWN",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11260/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 20,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 75
+      },
+      "referenceSetIds": [
+        "1998_Donruss_Baseball_Press_Proofs_Gold",
+        "1998_Metal_Universe_Baseball_platinum_portraits",
+        "1998_Pacific_Aurora_Baseball_Pennant_Fever_Platinum_Blue"
+      ]
+    },
+    {
+      "key": "Essential Credentials Future",
+      "id": "1998_SkyBox_E-X2001_Baseball_Essential_Credentials_Future",
+      "name": "Essential Credentials Future",
+      "kind": "INSERT",
+      "expectedCards": 100,
+      "oddsPerPack": null,
+      "packStatus": "PACK_RATE_UNKNOWN",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11259/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 20,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 75
+      },
+      "referenceSetIds": [
+        "1998_Donruss_Baseball_Press_Proofs_Gold",
+        "1998_Metal_Universe_Baseball_platinum_portraits",
+        "1998_Pacific_Aurora_Baseball_Pennant_Fever_Platinum_Blue"
+      ]
+    },
+    {
+      "key": "Stardate 2001",
+      "id": "1998_SkyBox_E-X2001_Baseball_Stardate_2001",
+      "name": "Stardate 2001",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 12,
+      "packStatus": "REPORTED_PACK_RATE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11261/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 1.25,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 5,
+        "star2Price": 6,
+        "star3Price": 8
+      },
+      "referenceSetIds": [
+        "1998_Bowman_1999_Rookie_of_the_Year_Favorites_Baseball",
+        "1998_Donruss_Baseball_Long_Ball_Leaders",
+        "1998_Pacific_Revolution_Showstoppers_Baseball"
+      ]
+    },
+    {
+      "key": "Cheap Seat Treats",
+      "id": "1998_SkyBox_E-X2001_Baseball_Cheap_Seat_Treats",
+      "name": "Cheap Seat Treats",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 24,
+      "packStatus": "REPORTED_PACK_RATE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11257/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 5,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "referenceSetIds": [
+        "1998_Circa_Thunder_Baseball_Fast_Track",
+        "1998_Donruss_Baseball_Elite_Series",
+        "1998_Pacific_Aurora_Baseball_Cubes"
+      ]
+    },
+    {
+      "key": "Destination Cooperstown",
+      "id": "1998_SkyBox_E-X2001_Baseball_Destination_Cooperstown",
+      "name": "Destination Cooperstown",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 720,
+      "packStatus": "REPORTED_PACK_RATE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/11258/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 50,
+        "semiStarPrice": 100,
+        "unlistedStarPrice": 200,
+        "star1Price": 400,
+        "star2Price": 800,
+        "star3Price": 1500
+      },
+      "referenceSetIds": [
+        "1999_UD_Choice_Starquest_Gold_Baseball",
+        "1999_Pacific_Crown_Royale_Cramer's_Choice_Gold_Baseball",
+        "1998_Metal_Universe_Baseball_precious_metal_gems"
+      ]
+    },
+    {
+      "key": "Signature 2001",
+      "id": "1998_SkyBox_E-X2001_Baseball_Signature_2001",
+      "name": "Signature 2001",
+      "kind": "INSERT",
+      "expectedCards": 17,
+      "oddsPerPack": 60,
+      "packStatus": "REPORTED_PACK_RATE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1213/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 6,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 30,
+        "star1Price": 50,
+        "star2Price": 75,
+        "star3Price": 125
+      },
+      "referenceSetIds": [
+        "1999_Fleer_Mystique_Fresh_Ink_Baseball",
+        "1997_Bowman_Certified_Autographs_Blue_Baseball",
+        "1994_Collectors_Choice_Baseball_Gold_Signature"
+      ]
+    },
+    {
+      "key": "Alex Rodriguez Promotional Sample",
+      "id": "1998_SkyBox_E-X2001_Baseball_Alex_Rodriguez_Promotional_Sample",
+      "name": "Alex Rodriguez Promotional Sample",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "NONPACK",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1998_Bowman_1999_Rookie_of_the_Year_Favorites_Baseball",
+        "1998_Circa_Thunder_Baseball_Boss"
+      ]
+    },
+    {
+      "key": "Alex Rodriguez Hawaii XIII Promo",
+      "id": "1998_SkyBox_E-X2001_Baseball_Alex_Rodriguez_Hawaii_XIII_Promo",
+      "name": "Alex Rodriguez Hawaii XIII Promo",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "NONPACK",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1212/1998-SkyBox-E-X2001",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.25,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1998_Bowman_1999_Rookie_of_the_Year_Favorites_Baseball",
+        "1998_Circa_Thunder_Baseball_Boss"
+      ]
+    }
+  ],
+  "review": {
+    "checklist": "RECONCILED_TCDB_AND_SECONDARY",
+    "pack": "HOLD_UNVERIFIED_CREDENTIALS_AND_CHECKLIST_ODDS_PLUS_COLLATION",
+    "pricing": "PENDING_OWNER_REVIEW",
+    "images": "PENDING",
+    "release": "UNRELEASED"
+  }
+}
