@@ -1,0 +1,985 @@
+{
+  "status": "STAGED_RESEARCH_ONLY_NOT_IMPORTABLE",
+  "proposedProductId": "1999_Finest_Baseball",
+  "matchingLiveProducts": 0,
+  "release": false,
+  "expected": {
+    "cards": 1322,
+    "productSets": 31,
+    "base": 300,
+    "frontBackSlots": 2644
+  },
+  "formats": {
+    "Hobby": {
+      "cardsPerPack": 6,
+      "packsPerBox": 24,
+      "baseShortPrintSlots": 1
+    },
+    "Retail": {
+      "cardsPerPack": null,
+      "packsPerBox": null,
+      "baseShortPrintSlots": 1
+    },
+    "HTA": {
+      "cardsPerPack": 13,
+      "packsPerBox": null,
+      "baseShortPrintSlots": 2,
+      "conflict": "BCP 10 packs per box versus Heritage physical S2 12 pack box; do not assume same series config"
+    }
+  },
+  "oddsOrder": [
+    "Hobby",
+    "Retail",
+    "HTA"
+  ],
+  "sets": [
+    {
+      "family": "Base",
+      "count": 300,
+      "odds": {
+        "S1": "base SP 1 Hobby/Retail or 2 HTA",
+        "S2": "same"
+      },
+      "defaults": {
+        "COMMON": 0.25,
+        "SEMI_STAR": 0.5,
+        "UNLISTED_STAR": 1,
+        "STAR_1": 2,
+        "STAR_2": 3.5,
+        "STAR_3": 5
+      },
+      "referenceSetIds": [
+        "1996_Finest_Baseball_base",
+        "1997_Finest_Baseball_base",
+        "1995_Finest_Base_Baseball"
+      ]
+    },
+    {
+      "family": "Refractors",
+      "count": 300,
+      "odds": {
+        "S1": [
+          12,
+          12,
+          5
+        ],
+        "S2": [
+          12,
+          12,
+          5
+        ]
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 25,
+        "STAR_2": 80,
+        "STAR_3": 150
+      },
+      "referenceSetIds": [
+        "1995_Finest_Refractors_Baseball",
+        "1997_Bowman_Chrome_Baseball_refractors",
+        "1998_Donruss_Baseball_Press_Proofs_Gold"
+      ]
+    },
+    {
+      "family": "Gold Refractors",
+      "count": 300,
+      "odds": {
+        "S1": [
+          82,
+          82,
+          38
+        ],
+        "S2": [
+          57,
+          57,
+          26
+        ]
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 10,
+        "STAR_1": 15,
+        "STAR_2": 25,
+        "STAR_3": 40
+      },
+      "referenceSetIds": [
+        "1999_Pacific_Prism_Holographic_Mirror_Baseball",
+        "1996_Ultra_Baseball_Rawhide_Gold_Medallion",
+        "1995_Ultra_Second_Year_Standouts_Gold_Medallion_Baseball"
+      ]
+    },
+    {
+      "family": "Split Screen Left Refractors",
+      "count": 14,
+      "odds": {
+        "series": 1,
+        "format": [
+          28,
+          28,
+          13
+        ],
+        "sharedFamily": "Split Screen Half Refractors",
+        "allocation": "50:50 conditional estimate; never independent full-family rolls"
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 10,
+        "STAR_1": 15,
+        "STAR_2": 25,
+        "STAR_3": 40
+      },
+      "referenceSetIds": [
+        "1996_Finest_Baseball_refractors",
+        "1999_Pacific_Invincible_Baseball_platinum_blue",
+        "1997_Bowman_Chrome_Baseball_international_refractors"
+      ]
+    },
+    {
+      "family": "Split Screen Right Refractors",
+      "count": 14,
+      "odds": {
+        "series": 1,
+        "format": [
+          28,
+          28,
+          13
+        ],
+        "sharedFamily": "Split Screen Half Refractors",
+        "allocation": "50:50 conditional estimate; never independent full-family rolls"
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 10,
+        "STAR_1": 15,
+        "STAR_2": 25,
+        "STAR_3": 40
+      },
+      "referenceSetIds": [
+        "1996_Finest_Baseball_refractors",
+        "1999_Pacific_Invincible_Baseball_platinum_blue",
+        "1997_Bowman_Chrome_Baseball_international_refractors"
+      ]
+    },
+    {
+      "family": "Split Screen Dual Refractors",
+      "count": 14,
+      "odds": {
+        "series": 1,
+        "format": [
+          82,
+          82,
+          42
+        ],
+        "sharedFamily": null,
+        "allocation": null
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 10,
+        "STAR_1": 15,
+        "STAR_2": 25,
+        "STAR_3": 40
+      },
+      "referenceSetIds": [
+        "1999_Pacific_Prism_Holographic_Mirror_Baseball",
+        "1996_Ultra_Baseball_Prime_Leather_Gold_Medallion",
+        "1997_Bowman_International_Best_Atomic_Refractors_Baseball"
+      ]
+    },
+    {
+      "family": "Complements Left Refractors",
+      "count": 7,
+      "odds": {
+        "series": 2,
+        "format": [
+          56,
+          null,
+          27
+        ],
+        "sharedFamily": "Complements Half Refractors",
+        "allocation": "50:50 conditional estimate; never independent full-family rolls"
+      },
+      "defaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 4,
+        "UNLISTED_STAR": 6,
+        "STAR_1": 8,
+        "STAR_2": 12,
+        "STAR_3": 15
+      },
+      "referenceSetIds": [
+        "1997_Bowman_Internation_Best_Refractors_Baseball",
+        "1999_Pacific_Prism_Holographic_Mirror_Baseball",
+        "1996_Ultra_Baseball_Golden_Prospects_Series_One_Gold_Medallion"
+      ]
+    },
+    {
+      "family": "Complements Right Refractors",
+      "count": 7,
+      "odds": {
+        "series": 2,
+        "format": [
+          56,
+          null,
+          27
+        ],
+        "sharedFamily": "Complements Half Refractors",
+        "allocation": "50:50 conditional estimate; never independent full-family rolls"
+      },
+      "defaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 4,
+        "UNLISTED_STAR": 6,
+        "STAR_1": 8,
+        "STAR_2": 12,
+        "STAR_3": 15
+      },
+      "referenceSetIds": [
+        "1997_Bowman_Internation_Best_Refractors_Baseball",
+        "1999_Pacific_Prism_Holographic_Mirror_Baseball",
+        "1996_Ultra_Baseball_Golden_Prospects_Series_One_Gold_Medallion"
+      ]
+    },
+    {
+      "family": "Complements Dual Refractors",
+      "count": 7,
+      "odds": {
+        "series": 2,
+        "format": [
+          168,
+          null,
+          81
+        ],
+        "sharedFamily": null,
+        "allocation": null
+      },
+      "defaults": {
+        "COMMON": 5,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 50
+      },
+      "referenceSetIds": [
+        "1996_Ultra_Baseball_Respect_Gold_Medallion",
+        "1996_Topps_Baseball_mystery_finest_refractors",
+        "1995_Ultra_RBI_Kings_Gold_Medallion_Baseball"
+      ]
+    },
+    {
+      "family": "Double Feature Left Refractors",
+      "count": 7,
+      "odds": {
+        "series": 2,
+        "format": [
+          56,
+          null,
+          27
+        ],
+        "sharedFamily": "Double Feature Half Refractors",
+        "allocation": "50:50 conditional estimate; never independent full-family rolls"
+      },
+      "defaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 4,
+        "UNLISTED_STAR": 6,
+        "STAR_1": 8,
+        "STAR_2": 12,
+        "STAR_3": 15
+      },
+      "referenceSetIds": [
+        "1997_Bowman_Internation_Best_Refractors_Baseball",
+        "1999_Pacific_Prism_Holographic_Mirror_Baseball",
+        "1996_Ultra_Baseball_Golden_Prospects_Series_One_Gold_Medallion"
+      ]
+    },
+    {
+      "family": "Double Feature Right Refractors",
+      "count": 7,
+      "odds": {
+        "series": 2,
+        "format": [
+          56,
+          null,
+          27
+        ],
+        "sharedFamily": "Double Feature Half Refractors",
+        "allocation": "50:50 conditional estimate; never independent full-family rolls"
+      },
+      "defaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 4,
+        "UNLISTED_STAR": 6,
+        "STAR_1": 8,
+        "STAR_2": 12,
+        "STAR_3": 15
+      },
+      "referenceSetIds": [
+        "1997_Bowman_Internation_Best_Refractors_Baseball",
+        "1999_Pacific_Prism_Holographic_Mirror_Baseball",
+        "1996_Ultra_Baseball_Golden_Prospects_Series_One_Gold_Medallion"
+      ]
+    },
+    {
+      "family": "Double Feature Dual Refractors",
+      "count": 7,
+      "odds": {
+        "series": 2,
+        "format": [
+          168,
+          null,
+          81
+        ],
+        "sharedFamily": null,
+        "allocation": null
+      },
+      "defaults": {
+        "COMMON": 5,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 50
+      },
+      "referenceSetIds": [
+        "1996_Ultra_Baseball_Respect_Gold_Medallion",
+        "1996_Topps_Baseball_mystery_finest_refractors",
+        "1995_Ultra_RBI_Kings_Gold_Medallion_Baseball"
+      ]
+    },
+    {
+      "family": "Prominent Figures",
+      "count": 50,
+      "odds": {
+        "series": 1,
+        "groups": [
+          [
+            1,
+            10,
+            1749
+          ],
+          [
+            11,
+            20,
+            145
+          ],
+          [
+            21,
+            30,
+            289
+          ],
+          [
+            31,
+            40,
+            644
+          ],
+          [
+            41,
+            50,
+            268
+          ]
+        ],
+        "HTA": null
+      },
+      "defaults": {
+        "COMMON": 1.5,
+        "SEMI_STAR": 3,
+        "UNLISTED_STAR": 5,
+        "STAR_1": 10,
+        "STAR_2": 15,
+        "STAR_3": 25
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1999_SP_Authentic_Epic_Figures_Baseball"
+      ]
+    },
+    {
+      "family": "Leading Indicators",
+      "count": 10,
+      "odds": {
+        "series": 1,
+        "format": [
+          24,
+          24,
+          11
+        ],
+        "conflict": "BCP HTA 1:10, TCDB 1:11; hold HTA pending wrapper"
+      },
+      "defaults": {
+        "COMMON": 2,
+        "SEMI_STAR": 3,
+        "UNLISTED_STAR": 4,
+        "STAR_1": 6,
+        "STAR_2": 8,
+        "STAR_3": 12
+      },
+      "referenceSetIds": [
+        "1995_Finest_Power_Kings_Baseball",
+        "1999_Bowman_Baseball_early_risers",
+        "1999_Fleer_Mystique_Prophetic_Baseball"
+      ]
+    },
+    {
+      "family": "Team Finest Blue",
+      "count": 20,
+      "odds": {
+        "S1": [
+          82,
+          82,
+          38
+        ],
+        "S2": [
+          57,
+          57,
+          26
+        ],
+        "HTAOnly": false
+      },
+      "defaults": {
+        "COMMON": 5,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 20,
+        "STAR_2": 35,
+        "STAR_3": 50
+      },
+      "referenceSetIds": [
+        "1999_Upper_Deck_Black_Diamond_Baseball_Quadruple",
+        "1996_Finest_Baseball_Landmark_Medallions",
+        "1999_Bowman_Baseball_gold"
+      ]
+    },
+    {
+      "family": "Team Finest Blue Refractors",
+      "count": 20,
+      "odds": {
+        "S1": [
+          816,
+          816,
+          377
+        ],
+        "S2": [
+          571,
+          571,
+          263
+        ],
+        "HTAOnly": false
+      },
+      "defaults": {
+        "COMMON": 10,
+        "SEMI_STAR": 25,
+        "UNLISTED_STAR": 40,
+        "STAR_1": 60,
+        "STAR_2": 100,
+        "STAR_3": 150
+      },
+      "referenceSetIds": [
+        "1996_Ultra_Baseball_Home_Run_Kings_Gold_Medallion",
+        "1998_Metal_Universe_Baseball_platinum_portraits",
+        "1995_Ultra_Power_Plus_Gold_Medallion_Baseball"
+      ]
+    },
+    {
+      "family": "Team Finest Red",
+      "count": 20,
+      "odds": {
+        "S1": [
+          null,
+          null,
+          25
+        ],
+        "S2": [
+          null,
+          null,
+          18
+        ],
+        "HTAOnly": true
+      },
+      "defaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 8,
+        "STAR_1": 15,
+        "STAR_2": 25,
+        "STAR_3": 30
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1999_Pacific_Prism_Red_Baseball"
+      ]
+    },
+    {
+      "family": "Team Finest Red Refractors",
+      "count": 20,
+      "odds": {
+        "S1": [
+          null,
+          null,
+          254
+        ],
+        "S2": [
+          null,
+          null,
+          182
+        ],
+        "HTAOnly": true
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 25,
+        "STAR_2": 60,
+        "STAR_3": 100
+      },
+      "referenceSetIds": [
+        "1996_Finest_Baseball_refractors",
+        "1995_Finest_Refractors_Baseball",
+        "1999_Pacific_Invincible_Baseball_red"
+      ]
+    },
+    {
+      "family": "Team Finest Gold",
+      "count": 20,
+      "odds": {
+        "S1": [
+          null,
+          null,
+          51
+        ],
+        "S2": [
+          null,
+          null,
+          37
+        ],
+        "HTAOnly": true
+      },
+      "defaults": {
+        "COMMON": 2,
+        "SEMI_STAR": 5,
+        "UNLISTED_STAR": 10,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 30
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1999_Bowman_Baseball_gold"
+      ]
+    },
+    {
+      "family": "Team Finest Gold Refractors",
+      "count": 20,
+      "odds": {
+        "S1": [
+          null,
+          null,
+          510
+        ],
+        "S2": [
+          null,
+          null,
+          369
+        ],
+        "HTAOnly": true
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 25,
+        "STAR_2": 60,
+        "STAR_3": 100
+      },
+      "referenceSetIds": [
+        "1996_Finest_Baseball_refractors",
+        "1995_Finest_Refractors_Baseball",
+        "1998_Ultra_Baseball_gold_medallion"
+      ]
+    },
+    {
+      "family": "Peel and Reveal Sparkle",
+      "count": 20,
+      "odds": {
+        "series": 1,
+        "format": [
+          30,
+          30,
+          15
+        ],
+        "sourceResolution": "TCDB + Beckett + Radicards support S1 over BCP S2 table"
+      },
+      "defaults": {
+        "COMMON": 3,
+        "SEMI_STAR": 5,
+        "UNLISTED_STAR": 8,
+        "STAR_1": 15,
+        "STAR_2": 30,
+        "STAR_3": 50
+      },
+      "referenceSetIds": [
+        "1999_Pacific_Crown_Royale_Limited_Series_Baseball",
+        "1997_Circa_Baseball_Rave",
+        "1997_Ultra_Baseball_Power_Plus_Series_Two"
+      ]
+    },
+    {
+      "family": "Peel and Reveal Hyperplaid",
+      "count": 20,
+      "odds": {
+        "series": 1,
+        "format": [
+          60,
+          60,
+          30
+        ],
+        "sourceResolution": "TCDB + Beckett + Radicards support S1 over BCP S2 table"
+      },
+      "defaults": {
+        "COMMON": 5,
+        "SEMI_STAR": 10,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 35
+      },
+      "referenceSetIds": [
+        "1998_Studio_Baseball_freeze_frame_die_cuts",
+        "1996_Finest_Baseball_Landmark",
+        "1999_UD_Ionix_Cyber_Baseball"
+      ]
+    },
+    {
+      "family": "Peel and Reveal Stadium Stars",
+      "count": 20,
+      "odds": {
+        "series": 1,
+        "format": [
+          120,
+          120,
+          60
+        ],
+        "sourceResolution": "TCDB + Beckett + Radicards support S1 over BCP S2 table"
+      },
+      "defaults": {
+        "COMMON": 8,
+        "SEMI_STAR": 12,
+        "UNLISTED_STAR": 20,
+        "STAR_1": 30,
+        "STAR_2": 50,
+        "STAR_3": 75
+      },
+      "referenceSetIds": [
+        "1999_Pacific_Invincible_Baseball_thunder_alley",
+        "1999_Pacific_Revolution_MLB_Icons_Baseball",
+        "1998_Pacific_Revolution_Rookies_and_Hardball_Heroes_Gold_Baseball"
+      ]
+    },
+    {
+      "family": "Future's Finest",
+      "count": 10,
+      "odds": {
+        "series": 2,
+        "format": [
+          171,
+          171,
+          79
+        ]
+      },
+      "defaults": {
+        "COMMON": 10,
+        "SEMI_STAR": 12,
+        "UNLISTED_STAR": 15,
+        "STAR_1": 25,
+        "STAR_2": 40,
+        "STAR_3": 60
+      },
+      "referenceSetIds": [
+        "1997_Ultra_Baseball_Fielders_Choice",
+        "2000_Topps_21st_Century_Topps_Limited_Edition_Baseball",
+        "1999_Pacific_Crown_Royale_Cramer's_Choice_Dark_Blue_Baseball"
+      ]
+    },
+    {
+      "family": "Hank Aaron Award Contenders",
+      "count": 9,
+      "odds": {
+        "series": 2,
+        "individual": true,
+        "Hobby": [
+          216,
+          108,
+          72,
+          54,
+          43,
+          36,
+          31,
+          27,
+          24
+        ],
+        "Retail": [
+          216,
+          108,
+          72,
+          54,
+          43,
+          36,
+          31,
+          27,
+          24
+        ],
+        "HTA": [
+          108,
+          54,
+          36,
+          27,
+          21,
+          18,
+          15,
+          13,
+          12
+        ],
+        "rule": "Individual odds; do not use a uniform card draw."
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 15,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 30
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1995_Finest_Flame_Throwers_Baseball"
+      ]
+    },
+    {
+      "family": "Hank Aaron Award Contenders Refractors",
+      "count": 9,
+      "odds": {
+        "series": 2,
+        "individual": true,
+        "Hobby": [
+          1728,
+          864,
+          576,
+          432,
+          344,
+          288,
+          248,
+          216,
+          192
+        ],
+        "Retail": [
+          1728,
+          864,
+          576,
+          432,
+          344,
+          288,
+          248,
+          216,
+          192
+        ],
+        "HTA": [
+          864,
+          432,
+          288,
+          216,
+          172,
+          144,
+          124,
+          108,
+          96
+        ],
+        "rule": "Individual odds; do not use a uniform card draw."
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 8,
+        "UNLISTED_STAR": 12,
+        "STAR_1": 25,
+        "STAR_2": 60,
+        "STAR_3": 100
+      },
+      "referenceSetIds": [
+        "1996_Finest_Baseball_refractors",
+        "1995_Finest_Refractors_Baseball",
+        "1999_Pacific_Invincible_Baseball_opening_day"
+      ]
+    },
+    {
+      "family": "Franchise Records",
+      "count": 10,
+      "odds": {
+        "series": 2,
+        "format": [
+          129,
+          129,
+          64
+        ],
+        "conflict": "BCP HTA 1:63 vs TCDB 1:64; hold HTA pending wrapper"
+      },
+      "defaults": {
+        "COMMON": 6,
+        "SEMI_STAR": 10,
+        "UNLISTED_STAR": 15,
+        "STAR_1": 25,
+        "STAR_2": 40,
+        "STAR_3": 50
+      },
+      "referenceSetIds": [
+        "1999_Pacific_Invincible_Baseball_thunder_alley",
+        "1999_Pacific_Revolution_MLB_Icons_Baseball",
+        "1998_Pacific_Revolution_Major_League_Icons_Baseball"
+      ]
+    },
+    {
+      "family": "Franchise Records Refractors",
+      "count": 10,
+      "odds": {
+        "series": 2,
+        "format": [
+          378,
+          378,
+          189
+        ]
+      },
+      "defaults": {
+        "COMMON": 12,
+        "SEMI_STAR": 15,
+        "UNLISTED_STAR": 25,
+        "STAR_1": 40,
+        "STAR_2": 60,
+        "STAR_3": 80
+      },
+      "referenceSetIds": [
+        "1998_Metal_Universe_Baseball_platinum_portraits",
+        "1995_Ultra_Power_Plus_Gold_Medallion_Baseball",
+        "1998_Pacific_Aurora_Baseball_Pennant_Fever_Platinum_Blue"
+      ]
+    },
+    {
+      "family": "Milestones",
+      "count": 40,
+      "odds": {
+        "series": 2,
+        "groups": [
+          {
+            "numbers": "M1–10",
+            "format": [
+              29,
+              29,
+              13
+            ]
+          },
+          {
+            "numbers": "M11–20 and M31–40",
+            "format": [
+              171,
+              171,
+              79
+            ],
+            "uncertainty": "TCDB phrasing combined /500 group; validate wrapper"
+          },
+          {
+            "numbers": "M21–30",
+            "format": [
+              61,
+              61,
+              28
+            ]
+          }
+        ]
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 15,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 30
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1995_Finest_Flame_Throwers_Baseball"
+      ]
+    },
+    {
+      "family": "Checklists",
+      "count": 4,
+      "odds": {
+        "status": "Unknown distribution/pack rate; no draw"
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 6,
+        "UNLISTED_STAR": 15,
+        "STAR_1": 20,
+        "STAR_2": 30,
+        "STAR_3": 30
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1995_Finest_Flame_Throwers_Baseball"
+      ]
+    },
+    {
+      "family": "Pre-Production",
+      "count": 6,
+      "odds": {
+        "status": "Excluded"
+      },
+      "defaults": {
+        "COMMON": 4,
+        "SEMI_STAR": 5,
+        "UNLISTED_STAR": 6,
+        "STAR_1": 10,
+        "STAR_2": 15,
+        "STAR_3": 25
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1996_Finest_Baseball_Landmark",
+        "1999_Upper_Deck_Ovation_Baseball_major_production"
+      ]
+    }
+  ],
+  "blockers": [
+    "Live pack engine filters all base sets and all sets with positive odds across product, not by series/format; persistent pack SKU routing and SP slot logic required before faithful import.",
+    "TCDB pages 2 and 3 inaccessible; names from BCP cross-checked with available TCDB first page and independent related set descriptions, remaining row-by-row TCDB verification and printed team verification pending. Do not import incomplete team metadata.",
+    "Wrapper/box conflicts: hobby 6 vs some auction listings 5, HTA 10 vs physical 12. Leading Indicators HTA 1:10 BCP vs 1:11 TCDB; Franchise Records HTA 1:63 vs 1:64. Retail and HTA rates unknown for some families. Peel and Reveal S1 corroborated by Beckett and Radicards, prefer TCDB over BCP table.",
+    "Split Screen, Complements and Double Feature shared half-refractor rate requires one family roll then conditional left/right selection; no duplicated rates. Aaron Award per-card odds and grouped PF/Milestones rates need weighted/category logic, not uniform set draw.",
+    "Exact scan ingestion unavailable in this pass; no reconstructions generated. Provisional tiers/prices, selected raw guide signals only; thin exact-finish sales, all unverified."
+  ],
+  "sources": [
+    "https://www.tcdb.com/ViewSet.cfm/sid/1305/1999-Finest",
+    "https://www.tcdb.com/Inserts.cfm/sid/1305/1999-Finest",
+    "https://www.tcdb.com/Checklist.cfm/sid/1305/1999-Finest?PageIndex=1",
+    "https://www.tcdb.com/Checklist.cfm/sid/11460/1999-Finest-Gold-Refractors",
+    "https://baseballcardpedia.com/index.php/1999_Finest",
+    "https://www.radicards.com/baseball/1999-finest-baseball-cards/",
+    "https://www.beckett.com/baseball/1999/finest-peel-and-reveal-hyperplaid/",
+    "https://www.tcdb.com/Checklist.cfm/sid/164548/1999-Finest-Checklists",
+    "https://www.sportscardspro.com/console/baseball-cards-1999-finest",
+    "https://www.sportscardspro.com/console/baseball-cards-1999-finest-team-gold",
+    "https://90swax.com/griffey/1999/finest/"
+  ],
+  "pricing": "Provisional deterministic verified comparable vectors; no existing player tier changes. Paired cards use highest component tier; team assignments pending. No prices verified."
+}
