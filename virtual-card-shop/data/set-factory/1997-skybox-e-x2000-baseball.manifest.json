@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT_CATALOG_IMPORTED_PACK_COLLATION_REVIEW_REQUIRED",
+  "operation": "UPSERT_EXISTING_PRODUCT_ONLY",
+  "product": {
+    "id": "1997 Skybox E-X2000",
+    "year": 1997,
+    "brand": "Skybox E-X2000",
+    "sport": "Baseball",
+    "released": false,
+    "cardsPerPack": 2,
+    "packsPerBox": 24,
+    "preserveExistingPrice": true,
+    "preserveImages": true
+  },
+  "cardsFile": "1997-skybox-e-x2000-baseball.cards.csv",
+  "source": {
+    "checklistUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/1014/1997-SkyBox-E-X2000",
+    "baseballCardPedia": "https://baseballcardpedia.com/index.php/1997_E-X2000",
+    "packaging": "https://www.tcdb.com/Packaging.cfm/sid/1014/1997-SkyBox-E-X2000",
+    "box": "https://bbcexchange.com/products/1997-fleer-skybox-ex-2000-baseball-box-hobby-24-2-read",
+    "radicards": "https://www.radicards.com/baseball/1997-e-x2000-baseball-cards/",
+    "voucherNumberFallback": "https://verdict.cards/checklist/1997-skybox-e-x2000-baseball",
+    "compGriffey": "https://90swax.com/griffey/1997/e-x-2000/",
+    "compRawCredentials": "https://www.cardladder.com/ladder/card/h83uCZQU1uoqzqtNMpyi",
+    "compEssential": "https://www.tcdb.com/Prices.cfm/sid/1017/1997-SkyBox-E-X2000---Essential-Credentials",
+    "compBase": "https://www.tcdb.com/Prices.cfm/sid/1014/1997-SkyBox-E-X2000"
+  },
+  "decisions": {
+    "scope": "Original 1997 baseball, existing product id reused. TCDB 100 base cards + 2 plain checklists. Full parallels and separate documented Gold 20. Voucher AU1-AU6 alphabetical numbering from secondary catalog; TCDB direct voucher checklist inaccessible; Scott Rolen AU5 corroborated by TCDB person index. Fulfillments retain base numbers. All non-pack items separate; no invented odds.",
+    "pack": "Physical 2 premium cards plus checklist OR redemption extra, 24 packs. VCS draft stores 2 premium cards and historical family odds. Generic engine cannot represent extra mutually exclusive slot, and would treat voucher as replacing a premium card. Checklists remain disabled, 1:500 voucher family recorded for review only while product unreleased. Do NOT release until extra-slot behavior is accepted or implemented. Hall or Nothing family 1:20 currently copper pool only, Gold disabled until split established; do not roll second 1:20. Credentials 1:60 and Essential 1:200 reported by TCDB and Radicards/Beckett, BaseballCardPedia leaves odds unknown; not derived from serials; primary printed wrapper rates not independently read. Separate baseball voucher rate unknown, excluded from draws pending owner review. No VCS-only pack odds imposed.",
+    "pricing": "Frozen complete owner-verified VCS Baseball reference vectors, positive blanks only. Selected raw exact-number market anchors, all provisional. Griffey /299 historical raw 378.25 vs later guide 1050–1200, 1000 provisional; /99 no comparable raw sale recovered, estimate 2x /299 to avoid inversion; no PSA10 prices used as raw. Other scarce defaults thin; price overrides not certified. No prices marked verified.",
+    "images": "Preserve existing product pack/box images. All 383 card images missing; separate Image Factory pass."
+  },
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1997 Skybox E-X2000_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 100,
+      "oddsPerPack": null,
+      "packStatus": "MAIN_BASE",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "referenceSetIds": [
+        "1997_Bowman_Base_Baseball",
+        "1997_Bowman_Chrome_Baseball_base",
+        "1997_Circa_Baseball_Base"
+      ]
+    },
+    {
+      "key": "Checklists",
+      "id": "1997 Skybox E-X2000_Checklists",
+      "name": "Checklists",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": null,
+      "packStatus": "EXTRA_SLOT_PENDING",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1997_Ultra_Baseball_Checklists_Series_One",
+        "1996_Ultra_Baseball_Checklists_Series_One"
+      ]
+    },
+    {
+      "key": "Credentials",
+      "id": "1997 Skybox E-X2000_Credentials",
+      "name": "Credentials",
+      "kind": "INSERT",
+      "expectedCards": 100,
+      "oddsPerPack": 60,
+      "packStatus": "MAIN_PARALLEL_REPORTED",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10956/1997-SkyBox-E-X2000",
+      "printRun": 299,
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 6,
+        "star1Price": 12,
+        "star2Price": 15,
+        "star3Price": 25
+      },
+      "referenceSetIds": [
+        "1997_Donruss_Baseball_ArmedAndDangerous",
+        "1996_Circa_Rave_Baseball",
+        "1996_Donruss_Baseball_Diamond_Kings"
+      ]
+    },
+    {
+      "key": "Essential Credentials",
+      "id": "1997 Skybox E-X2000_Essential_Credentials",
+      "name": "Essential Credentials",
+      "kind": "INSERT",
+      "expectedCards": 100,
+      "oddsPerPack": 200,
+      "packStatus": "MAIN_PARALLEL_REPORTED",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1017/1997-SkyBox-E-X2000",
+      "printRun": 99,
+      "tierDefaults": {
+        "commonPrice": 10,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 40,
+        "star1Price": 60,
+        "star2Price": 100,
+        "star3Price": 150
+      },
+      "referenceSetIds": [
+        "1997_Donruss_Baseball_PowerAlleyDieCuts",
+        "1998_Metal_Universe_Baseball_all_galactic_team",
+        "1999_Pacific_Crown_Royale_Cramer's_Choice_Dark_Blue_Baseball"
+      ]
+    },
+    {
+      "key": "Star Date 2000",
+      "id": "1997 Skybox E-X2000_Star_Date_2000",
+      "name": "Star Date 2000",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 9,
+      "packStatus": "MAIN_INSERT",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1019/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 10
+      },
+      "referenceSetIds": [
+        "1997_Ultra_Baseball_Golden_Prospects",
+        "1997_Studio_Baseball_hard_hats",
+        "1995_Flair_Hot_Numbers_Baseball"
+      ]
+    },
+    {
+      "key": "Hall or Nothing",
+      "id": "1997 Skybox E-X2000_Hall_or_Nothing",
+      "name": "Hall or Nothing",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 20,
+      "packStatus": "FAMILY_RATE_COPPER_DRAFT",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1018/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "referenceSetIds": [
+        "1996_Flair_Baseball_Diamond_Cuts",
+        "1996_Topps_Laser_Bright_Spots_Baseball",
+        "1996_Ultra_Baseball_Diamond_Producers"
+      ]
+    },
+    {
+      "key": "Hall or Nothing Gold",
+      "id": "1997 Skybox E-X2000_Hall_or_Nothing_Gold",
+      "name": "Hall or Nothing Gold",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": null,
+      "packStatus": "FAMILY_SPLIT_PENDING",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/350202/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 10,
+        "star3Price": 15
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1995_Score_Baseball_Hall_of_Gold",
+        "1996_SPx_Gold_Baseball"
+      ]
+    },
+    {
+      "key": "A Cut Above",
+      "id": "1997 Skybox E-X2000_A_Cut_Above",
+      "name": "A Cut Above",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 288,
+      "packStatus": "MAIN_INSERT",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1015/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 10,
+        "semiStarPrice": 15,
+        "unlistedStarPrice": 25,
+        "star1Price": 40,
+        "star2Price": 75,
+        "star3Price": 100
+      },
+      "referenceSetIds": [
+        "1997_Circa_Baseball_Rave_Reviews",
+        "1997_Ultra_Baseball_Diamond_Producers",
+        "1996_Ultra_Baseball_Hitting_Machines"
+      ]
+    },
+    {
+      "key": "Emerald Autographs Redemptions",
+      "id": "1997 Skybox E-X2000_Emerald_Autographs_Redemptions",
+      "name": "Emerald Autographs Redemptions",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 500,
+      "packStatus": "EXTRA_SLOT_VOUCHER_DRAFT",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1016/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 30,
+        "unlistedStarPrice": 60,
+        "star1Price": 100,
+        "star2Price": 300,
+        "star3Price": 500
+      },
+      "referenceSetIds": [
+        "1997_Bowman_Certified_Autographs_Black_Baseball",
+        "2000_Topps_Stars_Autographs_Baseball",
+        "1999_Bowman_Baseball_certified_autographs_silver"
+      ]
+    },
+    {
+      "key": "Emerald Autographs Exchange",
+      "id": "1997 Skybox E-X2000_Emerald_Autographs_Exchange",
+      "name": "Emerald Autographs Exchange",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": null,
+      "packStatus": "MAIL_IN_EXCLUDED",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/10957/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 30,
+        "unlistedStarPrice": 60,
+        "star1Price": 75,
+        "star2Price": 100,
+        "star3Price": 150
+      },
+      "referenceSetIds": [
+        "1997_Circa_Baseball_Emerald_Autographs_Exchange",
+        "1997_Bowman_Certified_Autographs_Black_Baseball",
+        "1998_Bowman_Certified_Autographs_Blue_Baseball"
+      ]
+    },
+    {
+      "key": "Alex Rodriguez Baseball Redemption",
+      "id": "1997 Skybox E-X2000_Alex_Rodriguez_Baseball_Redemption",
+      "name": "Alex Rodriguez Baseball Redemption",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "PACK_ISSUED_RATE_UNKNOWN",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+      "printRun": 100,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1997_Bowman__Scout's_Honor_Roll_Baseball",
+        "1997_Bowman_Chrome_Baseball_international"
+      ]
+    },
+    {
+      "key": "Alex Rodriguez SAMPLE",
+      "id": "1997 Skybox E-X2000_Alex_Rodriguez_SAMPLE",
+      "name": "Alex Rodriguez SAMPLE",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "DEALER_PROMO_EXCLUDED",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1997_Bowman__Scout's_Honor_Roll_Baseball",
+        "1997_Bowman_Chrome_Baseball_international"
+      ]
+    },
+    {
+      "key": "Alex Rodriguez Commemorative",
+      "id": "1997 Skybox E-X2000_Alex_Rodriguez_Commemorative",
+      "name": "Alex Rodriguez Commemorative",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "DEALER_PROMO_EXCLUDED",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+      "printRun": 3000,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1997_Bowman__Scout's_Honor_Roll_Baseball",
+        "1997_Bowman_Chrome_Baseball_international"
+      ]
+    },
+    {
+      "key": "Alex Rodriguez Oversized Promo Strip",
+      "id": "1997 Skybox E-X2000_Alex_Rodriguez_Oversized_Promo_Strip",
+      "name": "Alex Rodriguez Oversized Promo Strip",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "packStatus": "PROMO_EXCLUDED",
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/1014/1997-SkyBox-E-X2000",
+      "printRun": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2.5,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 8
+      },
+      "referenceSetIds": [
+        "1971_Topps_Baseball_coins",
+        "1997_Zenith_Baseball_oversized_8x10",
+        "1997_Studio_Baseball_oversized_portraits"
+      ]
+    }
+  ],
+  "review": {
+    "catalog": "COMPLETE_WITH_VOUCHER_DIRECT_TCDB_ACCESS_LIMITATION",
+    "pack": "HOLD_EXTRA_SLOT_AND_GOLD_SPLIT",
+    "pricing": "PENDING_OWNER_REVIEW",
+    "images": "PENDING",
+    "release": "UNRELEASED"
+  }
+}
