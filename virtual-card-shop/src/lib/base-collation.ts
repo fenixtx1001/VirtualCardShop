@@ -1,9 +1,14 @@
 // Explicit opt-in collation profiles; unlisted products retain uniform sampling.
 type Card = { cardNumber: string; bookValue: number };
 export function hasWeightedBase(productId: string) {
-  return productId === "1999_Topps_Baseball";
+  return productId === "1999_Topps_Baseball" || productId === "1998_SP_Authentic_Football";
 }
 export function baseWeight(productId: string, cardNumber: string): number {
+  if (productId === "1998_SP_Authentic_Football") {
+    const n = Number(cardNumber);
+    if (!Number.isInteger(n) || n < 1 || n > 126) throw new Error("Invalid SP Authentic base number");
+    return n <= 42 ? 1 / 25 : 1; // VCS estimate; not historical odds
+  }
   if (!hasWeightedBase(productId)) return 1;
   const match = /^(\d+)([a-z]*)$/i.exec(cardNumber);
   if (!match) throw new Error("Invalid 1999 Topps base identifier: " + cardNumber);
