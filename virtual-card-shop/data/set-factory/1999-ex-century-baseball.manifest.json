@@ -207,20 +207,34 @@
     "tcdbMilestonesGallery": "https://www.tcdb.com/Gallery.cfm/sid/11643/1999-SkyBox-E-X-Century---Milestones-of-the-Century"
   },
   "simulation": {
-    "status": "PRODUCTION_RECORD_TEST_PENDING",
-    "prior": {
-      "status": "STANDALONE_PARTIAL_POOL_NOT_LIVE",
-      "packs": 120000,
-      "invalid": 0,
-      "count": {
-        "Prospects": 60300,
-        "E-X Quisite": 6760,
-        "Favorites for Fenway Park '99": 3391,
-        "Essential Credentials Now": 936,
-        "Essential Credentials Future": 847,
-        "Milestones of the Century": 179
-      }
-    }
+    "status": "PASS_LIVE_RECORDS_READ_ONLY_MIRROR",
+    "packs": 1000000,
+    "invalid": 0,
+    "counts": {
+      "Regular": 399896,
+      "Prospects": 499806,
+      "Favorites for Fenway Park '99": 27770,
+      "Authen-Kicks": 1700,
+      "E-X Quisite": 55037,
+      "Essential Credentials Future": 7315,
+      "Essential Credentials Now": 7245,
+      "Milestones of the Century": 1231
+    },
+    "authenCounts": {
+      "4AK": 214,
+      "8AK": 222,
+      "2AK": 178,
+      "3AK": 160,
+      "9AK": 167,
+      "6AK": 210,
+      "7AK": 199,
+      "5AK": 196,
+      "1AK": 140,
+      "B1AK": 8,
+      "R1AK": 6
+    },
+    "avgEV": 6.885121650004596,
+    "notes": "Read-only independent mirror of deployed model using fresh production records; no actual user inventory consumed or authenticated opening performed."
   },
   "images": {
     "filled": 0,
@@ -241,5 +255,27 @@
   "ev": {
     "estimated": 6.858622190103083,
     "packPriceCents": 345
+  },
+  "liveValidation": {
+    "productId": "1999_SkyBox_E-X_Century_Baseball",
+    "released": false,
+    "totalCards": 418,
+    "uniqueWithinSets": 418,
+    "positivePrices": 418,
+    "tiered": 418,
+    "sets": 9,
+    "packEligible": 416,
+    "nonPack": 2,
+    "serialPairs": 120,
+    "nowWeight": 7260,
+    "futureWeight": 7260,
+    "milestonesWeight": 1273,
+    "authenWeight": 1705,
+    "deployments": {
+      "model": "dpl_CTMWfJEV4kXfYyXY8SkkQogAxD1N",
+      "opening": "dpl_2NAqSa8JbT569WxxpZjNaJ119wGK",
+      "pricing": "dpl_A7rZBmXiN36BRpeAXM8rQndEL8o7",
+      "status": "READY"
+    }
   }
 }
