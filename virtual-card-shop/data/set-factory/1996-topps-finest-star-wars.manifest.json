@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 2,
+  "status": "UNRELEASED_DRAFT",
+  "product": {
+    "id": "1996_Topps_Finest_Star_Wars",
+    "year": 1996,
+    "brand": "Topps Finest Star Wars",
+    "sport": "Non-Sport",
+    "cardsPerPack": 5,
+    "packsPerBox": 36,
+    "packPriceCents": 355,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "expectedCards": 199,
+  "packEligibleCards": 191,
+  "sets": [
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 90,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.15,
+        "semiStarPrice": 0.4,
+        "unlistedStarPrice": 0.6,
+        "star1Price": 1,
+        "star2Price": 2,
+        "star3Price": 3
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/72995/1996-Finest-Star-Wars"
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Refractors",
+      "name": "Refractors",
+      "kind": "PARALLEL",
+      "expectedCards": 90,
+      "oddsPerPack": 12,
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 5,
+        "star2Price": 7,
+        "star3Price": 10
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/73068/1996-Finest-Star-Wars-Refractors",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/72995/1996-Finest-Star-Wars-Matrix",
+        "evidence": "TCDB and TraderCracks concordant; original wrapper image not independently readable"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Embossed_Foils",
+      "name": "Embossed Foils",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 9,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 5
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/73069/1996-Finest-Star-Wars---Embossed-Foil?PageIndex=1",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/72995/1996-Finest-Star-Wars-Matrix",
+        "evidence": "TCDB and TraderCracks concordant; original wrapper image not independently readable"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Matrix",
+      "name": "Matrix",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 12,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 5
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/73070/1996-Finest-Star-Wars-Matrix",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/72995/1996-Finest-Star-Wars-Matrix",
+        "evidence": "TCDB and TraderCracks concordant; original wrapper image not independently readable"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Matrix_Redemption",
+      "name": "Matrix Redemption",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": 360,
+      "tierDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 15,
+        "star1Price": 20,
+        "star2Price": 25,
+        "star3Price": 35
+      },
+      "sourceUrl": "https://www.tcdb.com/ViewCard.cfm/sid/72995/cid/27342204/1996-Finest-Star-Wars-NNO-Matrix-Redemption",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/72995/1996-Finest-Star-Wars-Matrix",
+        "evidence": "TCDB and TraderCracks concordant; original wrapper image not independently readable"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Jedi_Legacy_Mastervisions",
+      "name": "Jedi Legacy Mastervisions",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 15,
+        "star1Price": 20,
+        "star2Price": 25,
+        "star3Price": 35
+      },
+      "sourceUrl": "https://www.jeditemplearchives.com/topps-trading-cards/1996-star-wars-finest/",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "sourceUrl": "https://www.jeditemplearchives.com/topps-trading-cards/1996-star-wars-finest/",
+        "evidence": "Non-pack distribution; no ordinary pack roll"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Magazine_Promos",
+      "name": "Magazine Promos",
+      "kind": "INSERT",
+      "expectedCards": 3,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 5,
+        "star3Price": 6
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/149486/1996-Finest-Star-Wars-Promos",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/149486/1996-Finest-Star-Wars-Promos",
+        "evidence": "Non-pack distribution; no ordinary pack roll"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Binder_Promo",
+      "name": "Binder Promo",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "sourceUrl": "https://www.tradercracks.com/1996-topps-star-wars-finest-trading-cards-checklist",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "sourceUrl": "https://www.tradercracks.com/1996-topps-star-wars-finest-trading-cards-checklist",
+        "evidence": "Non-pack distribution; no ordinary pack roll"
+      }
+    },
+    {
+      "id": "1996_Topps_Finest_Star_Wars_Dealer_Oversized_Promos",
+      "name": "Dealer Oversized Promos",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "sourceUrl": "https://www.sandcrawler.com/SWB/tpromos.html",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "sourceUrl": "https://www.sandcrawler.com/SWB/tpromos.html",
+        "evidence": "Non-pack distribution; no ordinary pack roll"
+      }
+    }
+  ],
+  "decisions": {
+    "checklist": "TCDB 72995, 73068, 73069, 73070 full checklists corroborated by TraderCracks. TCDB uses Captain Palleon, Talon Karrde; some secondary references use alternate spellings. Preserve TCDB names pending individual scans. #87 separator differs base and Refractors in TCDB. Expanded Universe retained; no unreleased Vehicles.",
+    "finish": "Only one Refractor parallel. Gold-tone illustration and number on reverse, prismatic front; base silver reverse. No extra Gold parallel.",
+    "pack": "Five cards x 36, sealed Heritage/BBCE and Beckett confirmed. TCDB odds 1:9 foil, 1:12 Matrix and Refractors, 1:360 purple voucher. StarWarsCards.net historical description of six Refractors/box conflicts with 1:12; favor TCDB and multiple collector references. Original wrapper image link located but inaccessible, original odds text not directly read. Independent bonus rolls replace base cards, uniform within each checklist: VCS model only. Max four insert hits, five total. No box guarantee. Shadows of the Empire reservation coupon and SOTE3 cross-product promotion not part of this five-card collectible pool, excluded; coupon reported as pack insert or once per box; no format assumption.",
+    "nonpack": "Standard uncut Matrix/A Jedi Legacy reward cataloged once; JTA lists standard and Refractor Jedi Legacy case toppers, standard not proven distinct from redeemed reward, no duplicate standard. Refractor case topper distinct listed finish. Dealer montage standard/refractor different artwork, separately cataloged. Three magazine promos follow TCDB indexed SWF2 and TraderCracks/JTA/Sandcrawler, alternate Old Republic City/Jedi Council Chamber descriptions conflict. Binder B1 nonpack. Unconfirmed split-level holo-chrome promo held out pending identity. No other product promos.",
+    "pricing": "Existing provisional non-sport six-tier reference vectors, adapted for chromium. No owner-verified non-sport vectors found. Exact issue raw guides and limited sales noted per row. Duplicate price guide entries conflict, especially Fett; provisional estimate, not verified. No graded sales used. No invented voucher comp.",
+    "images": "Source pages and finish-specific checklist references retained, sketch.cards scan gallery candidate provenance; no per-side binary verified/uploaded. All blank."
+  },
+  "sources": {
+    "tcdbIndex": "https://www.tcdb.com/Inserts.cfm/sid/72995/1996-Finest-Star-Wars-Matrix",
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/72995/1996-Finest-Star-Wars",
+    "ref": "https://www.tcdb.com/Checklist.cfm/sid/73068/1996-Finest-Star-Wars-Refractors",
+    "foil": "https://www.tcdb.com/Checklist.cfm/sid/73069/1996-Finest-Star-Wars---Embossed-Foil?PageIndex=1",
+    "matrix": "https://www.pricecharting.com/console/star-wars-1996-topps-matrix",
+    "redemption": "https://www.tcdb.com/ViewCard.cfm/sid/72995/cid/27342204/1996-Finest-Star-Wars-NNO-Matrix-Redemption",
+    "reward": "https://www.tcdb.com/ViewCard.cfm/sid/72995/cid/27342238/1996-Finest-Star-Wars-NNO-Uncut-Matrix",
+    "packaging": "https://www.tcdb.com/Packaging.cfm/sid/72995/1996-Finest-Star-Wars",
+    "wrapper": "https://www.tcdb.com/Images/Packaging/Non-Sport/72995Pack7642.jpg",
+    "heritage": "https://sports.ha.com/itm/non-sport-cards/unopened-packs-display-boxes/1996-topps-finest-star-wars-unopened-box-with-36-packs/a/152436-41178.s",
+    "bbce": "https://bbcexchange.com/products/1996-topps-finest-star-wars-box-series-1-characters-36-5",
+    "tradercracks": "https://www.tradercracks.com/1996-topps-star-wars-finest-trading-cards-checklist",
+    "jta": "https://www.jeditemplearchives.com/topps-trading-cards/1996-star-wars-finest/",
+    "bible": "https://www.sandcrawler.com/SWB/tpromos.html",
+    "sketch": "https://sketch.cards/checklists/1996-finest",
+    "raw": "https://www.pricecharting.com/console/star-wars-1996-topps?sort=model-number",
+    "raw2": "https://www.pricecharting.com/console/star-wars-1996-finest?sort=model-number",
+    "alternate": "https://starwarscards.net/checklists/1996-topps-us-star-wars-finest/",
+    "coupon": "https://www.tcdb.com/ViewSet.cfm/sid/72997/1996-Topps-Star-Wars-Shadows-of-the-Empire"
+  },
+  "ev": {
+    "estimated": 7.11138425925926,
+    "priceCents": 355
+  },
+  "images": {
+    "filled": 0,
+    "total": 398
+  }
+}
