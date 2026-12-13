@@ -1,0 +1,211 @@
+{
+  "status": "STAGED_NOT_IMPORTABLE",
+  "proposedProductId": "2000_Playoff_Contenders_Football",
+  "released": false,
+  "counts": {
+    "Base": 197,
+    "Championship Ticket": 195,
+    "Championship Fabric": 48,
+    "Hawaii 5-O": 50,
+    "MVP Contenders": 30,
+    "Contender Quads": 15,
+    "Ultimate Quads": 15,
+    "Rookie of the Year Contenders": 20,
+    "Rookie of the Year Contenders Signatures": 16,
+    "Touchdown Tandems": 30,
+    "Touchdown Tandems Total": 30,
+    "Round Numbers Autographs": 12,
+    "Round Numbers Autographs Gold": 14
+  },
+  "total": 672,
+  "positivePrices": 671,
+  "odds": {
+    "cardsPerPack": 5,
+    "packsPerBox": 12,
+    "reported": {
+      "Hawaii 5-O": 11,
+      "MVP Contenders": 35,
+      "Contender Quads": 59,
+      "Rookie of the Year Contenders": 23,
+      "Touchdown Tandems": 11,
+      "Round Numbers Autographs": 173
+    },
+    "roundNumbers": "173 reported by TCDB, Beckett and Steel City; Charm City 117; wrapper unreadable; proposed 173 VCS estimate only",
+    "unknown": [
+      "Championship Ticket",
+      "Championship Fabric",
+      "Ultimate Quads",
+      "Touchdown Tandems Total",
+      "Rookie of the Year Contenders Signatures",
+      "Round Numbers Autographs Gold"
+    ],
+    "baseGroupWeights": "Not set; no reliable autograph group frequencies; avoid guarantee"
+  },
+  "missingNumbers": {
+    "Base": [
+      161,
+      187,
+      195
+    ],
+    "Championship Ticket": [
+      128,
+      161,
+      187,
+      191,
+      195
+    ],
+    "Rookie of the Year Contenders Signatures": [
+      9,
+      11,
+      12,
+      18
+    ],
+    "Round Numbers Autographs": [
+      3,
+      6,
+      14
+    ],
+    "Round Numbers Autographs Gold": [
+      14
+    ]
+  },
+  "warnings": [
+    "18 Touchdown Tandems Total individual serial limits not verified; missing fields intentional.",
+    "Kurt Warner CF15 TCDB /300 vs retailer /250, CF15a /50; do not treat /300 plus /50 as verified aggregate.",
+    "Redemption and replacement identity routing incomplete; RN3 Gold EXCH confirmed; no duplicate vouchers added. Base and Championship exchanges not mapped. Promos and aftermarket/uncut sheets withheld.",
+    "Brady Championship Ticket raw price unavailable; misleading $49.99 guide rejected. Base guide provisional, most 'raw' sales authentic/altered slabs; no high-grade sale converted. Other prices provisional tier estimates.",
+    "Several primary insert checklist pages inaccessible; secondary subject reconciliation used. Printed CF suffixes and exact MVP punctuation require scans.",
+    "No live writes or deployment; no image assets transferred; no complete pack simulation because autograph frequencies and redemption mapping unresolved."
+  ],
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/4411/2000-Playoff-Contenders",
+    "base2": "https://www.tcdb.com/Checklist.cfm/sid/4411/2000-Playoff-Contenders?PageIndex=2",
+    "psa": "https://www.psacard.com/cardfacts/football-cards/2000-playoff-contenders/751/",
+    "champ": "https://www.tcdb.com/ReleaseNotes.cfm/sid/36076",
+    "fabric": "https://www.tcdb.com/Checklist.cfm/sid/36075/2000-Playoff-Contenders-Championship-Fabric",
+    "fabricBeckett": "https://opg.beckett.com/football/2000/playoff-contenders-championship-fabric",
+    "quads": "https://www.tcdb.com/Checklist.cfm/sid/4413/2000-Playoff-Contenders-Ultimate-Quads",
+    "rn": "https://www.tcdb.com/Checklist.cfm/sid/36078/2000-Playoff-Contenders---Round-Numbers-Autographs",
+    "rnGold": "https://www.tcdb.com/Checklist.cfm/sid/36079/2000-",
+    "roy": "https://www.tcdb.com/Checklist.cfm/sid/36080/2000-Playoff-Contenders-Rookie-of-the-Year-Contenders",
+    "roySigned": "https://www.tcdb.com/Checklist.cfm/sid/36081/2000-Playoff-Contenders---Rookie-of-the-Year-Contenders-Signatures",
+    "hof": "https://www.tcdb.com/SetHOF.cfm/sid/4411/2000-Playoff-Contenders?MODE=INS",
+    "secondary": "https://mycardbatch.com/checklists/playoff-contenders-2000-football",
+    "secondary2": "https://api.getwaxroom.com/sports-card-database/football/2000-panini-playoff-contenders",
+    "box": "https://www.steelcitycollectibles.com/i/2000-playoff-contenders-football-hobby-box",
+    "conflict": "https://www.charmcitycards.com/2000-playoff-contenders-football-1953.html",
+    "beckett": "https://www.beckett.com/football/2000/playoff-contenders-round-numbers-autographs/",
+    "brady": "https://www.sportscardspro.com/game/football-cards-2000-playoff-contenders/tom-brady-autograph-144",
+    "bradyChamp": "https://www.tcdb.com/Price.cfm/sid/36076/cid/3701659/2000-Playoff-Contenders---Championship-Ticket-144-Tom-Brady"
+  },
+  "vectors": {
+    "Base": [
+      0.2,
+      0.4,
+      0.75,
+      1.5,
+      3,
+      4
+    ],
+    "Championship Ticket": [
+      3,
+      6,
+      10,
+      20,
+      40,
+      100
+    ],
+    "Championship Fabric": [
+      4,
+      8,
+      12,
+      20,
+      30,
+      40
+    ],
+    "Hawaii 5-O": [
+      0.75,
+      1.5,
+      3,
+      5,
+      8,
+      10
+    ],
+    "MVP Contenders": [
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6
+    ],
+    "Contender Quads": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      12
+    ],
+    "Ultimate Quads": [
+      12,
+      20,
+      30,
+      50,
+      75,
+      125
+    ],
+    "Rookie of the Year Contenders": [
+      0.75,
+      1.5,
+      3,
+      5,
+      8,
+      10
+    ],
+    "Rookie of the Year Contenders Signatures": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ],
+    "Touchdown Tandems": [
+      0.75,
+      1.5,
+      3,
+      5,
+      8,
+      10
+    ],
+    "Touchdown Tandems Total": [
+      12,
+      20,
+      30,
+      50,
+      75,
+      125
+    ],
+    "Round Numbers Autographs": [
+      12,
+      20,
+      50,
+      75,
+      150,
+      300
+    ],
+    "Round Numbers Autographs Gold": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ]
+  },
+  "images": {
+    "filled": 0,
+    "total": 1344
+  }
+}
