@@ -168,7 +168,18 @@ export async function POST(req: Request) {
       const fixedNintendo = productId === NINTENDO_PRODUCT_ID;
       const insertsToPull: { setId: string; count: number }[] = fixedNintendo ? nintendoScratchSlots(product.productSets, cardsPerPack) : [];
 
+      const fixedSPAuthentic1998 = productId === "1998_SP_Authentic_Football";
+      const spAutoIds = ["Players_Ink_Green", "Players_Ink_Silver", "Players_Ink_Gold"].map(s => productId + "_" + s);
+      if (fixedSPAuthentic1998) {
+        if (cardsPerPack !== 5 || spAutoIds.some(id => !insertSets.some(s => s.id === id))) throw new Error("SP Authentic autograph pools missing");
+        if (Math.random() < 1 / 23) {
+          const finish = Math.random();
+          const index = finish < .90 ? 0 : finish < .97 ? 1 : 2;
+          insertsToPull.push({setId: spAutoIds[index], count: 1});
+        }
+      }
       for (const s of fixedNintendo ? [] : insertSets) {
+        if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
           const hit = Math.floor(Math.random() * n) === 0;
@@ -189,6 +200,12 @@ export async function POST(req: Request) {
         insertsToPull.splice(cardsPerPack);
       }
 
+      // Keep the five-card limit even on exceptionally rare simultaneous hits.
+      if (fixedSPAuthentic1998 && insertsToPull.length > cardsPerPack) {
+        const ordinary = insertsToPull.findIndex(x=>x.setId === productId+"_Maximum_Impact");
+        if (ordinary < 0) throw new Error("SP Authentic unexpected insert overflow");
+        insertsToPull.splice(ordinary, 1);
+      }
       const totalInserts = insertsToPull.reduce((a, b) => a + b.count, 0);
       const baseNeeded = Math.max(0, cardsPerPack - totalInserts);
 
@@ -274,7 +291,12 @@ export async function POST(req: Request) {
         if (filtered.length === 0) continue;
 
         const pick = pickUnique(filtered, 1)[0];
-        if (pick) chosenInserts.push(pick);
+        if (pick && fixedSPAuthentic1998 && spAutoIds.includes(ins.setId) && pick.cardNumber === "AW") {
+          // The known AW-X exchange voucher substitutes for Wadsworth signed fulfillment.
+          const voucher = await tx.card.findFirst({where:{productSetId:productId+"_Players_Ink_Redemption",cardNumber:"AW-X"},select:{id:true,productSetId:true,cardNumber:true,player:true,team:true,subset:true,variant:true,frontImageUrl:true,backImageUrl:true,bookValue:true,productSet:{select:{id:true,name:true,isBase:true,oddsPerPack:true}}}});
+          if (!voucher) throw new Error("SP Authentic AW-X voucher missing");
+          chosenInserts.push(voucher);
+        } else if (pick) chosenInserts.push(pick);
       }
 
       const pulled: PulledCard[] = [...chosenBase, ...chosenInserts];
@@ -301,6 +323,8 @@ export async function POST(req: Request) {
         const need = cardsPerPack - pulled.length;
         pulled.push(...chooseBase(remainingBase, need));
       }
+
+      if (fixedSPAuthentic1998 && (pulled.length !== 5 || new Set(pulled.map(c=>c.id)).size !== 5 || pulled.filter(c=>spAutoIds.includes(c.productSetId ?? "") || c.productSetId === productId+"_Players_Ink_Redemption").length > 1 || pulled.some(c=>spAutoIds.includes(c.productSetId ?? "") && c.cardNumber === "AW"))) throw new Error("SP Authentic collation failed");
 
       const productSetIdsTouched = Array.from(
         new Set(pulled.map((c) => String(c.productSetId ?? "").trim()).filter(Boolean))
