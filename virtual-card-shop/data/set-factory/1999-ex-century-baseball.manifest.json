@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 2,
+  "status": "IMPORTED_UNRELEASED",
+  "proposedProductId": "1999_SkyBox_E-X_Century_Baseball",
+  "year": 1999,
+  "sport": "Baseball",
+  "released": false,
+  "cardsPerPack": 3,
+  "packsPerBox": 18,
+  "expectedCards": 418,
+  "checklists": {
+    "status": "CATALOGED_NONPACK",
+    "notes": "MyCardBatch lists NNO Checklist: 1-96; eBay listing corroborates separate unnumbered baseball checklist. Historical distribution not verified; kept out of packs."
+  },
+  "sets": [
+    {
+      "family": "Base",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Base",
+      "count": 120,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 2.5,
+        "star3Price": 4
+      },
+      "oddsStatus": "BASE"
+    },
+    {
+      "family": "Essential Credentials Now",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Essential_Credentials_Now",
+      "count": 120,
+      "oddsPerPack": 138,
+      "tierDefaults": {
+        "commonPrice": 20,
+        "semiStarPrice": 40,
+        "unlistedStarPrice": 60,
+        "star1Price": 100,
+        "star2Price": 250,
+        "star3Price": 500
+      },
+      "oddsStatus": "ESTIMATED"
+    },
+    {
+      "family": "Essential Credentials Future",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Essential_Credentials_Future",
+      "count": 120,
+      "oddsPerPack": 138,
+      "tierDefaults": {
+        "commonPrice": 20,
+        "semiStarPrice": 40,
+        "unlistedStarPrice": 60,
+        "star1Price": 100,
+        "star2Price": 250,
+        "star3Price": 500
+      },
+      "oddsStatus": "ESTIMATED"
+    },
+    {
+      "family": "E-X Quisite",
+      "id": "1999_SkyBox_E-X_Century_Baseball_E_X_Quisite",
+      "count": 15,
+      "oddsPerPack": 18,
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "oddsStatus": "PUBLISHED"
+    },
+    {
+      "family": "Favorites for Fenway Park '99",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Favorites_for_Fenway_Park_99",
+      "count": 20,
+      "oddsPerPack": 36,
+      "tierDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 6,
+        "unlistedStarPrice": 10,
+        "star1Price": 15,
+        "star2Price": 20,
+        "star3Price": 25
+      },
+      "oddsStatus": "PUBLISHED"
+    },
+    {
+      "family": "Milestones of the Century",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Milestones_of_the_Century",
+      "count": 10,
+      "oddsPerPack": 786,
+      "tierDefaults": {
+        "commonPrice": 20,
+        "semiStarPrice": 40,
+        "unlistedStarPrice": 60,
+        "star1Price": 100,
+        "star2Price": 250,
+        "star3Price": 500
+      },
+      "oddsStatus": "ESTIMATED"
+    },
+    {
+      "family": "Authen-Kicks",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Authen_Kicks",
+      "count": 11,
+      "oddsPerPack": 587,
+      "tierDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 30,
+        "star3Price": 40
+      },
+      "oddsStatus": "ESTIMATED"
+    },
+    {
+      "family": "Promotional Sample",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Promotional_Sample",
+      "count": 1,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 2.5,
+        "star3Price": 4
+      },
+      "oddsStatus": "EXCLUDED"
+    },
+    {
+      "family": "Checklists",
+      "id": "1999_SkyBox_E-X_Century_Baseball_Checklists",
+      "count": 1,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 2.5,
+        "star3Price": 4
+      },
+      "oddsStatus": "EXCLUDED"
+    }
+  ],
+  "serialValidation": {
+    "nowTotal": 7260,
+    "futureTotal": 7260,
+    "pairs": 120,
+    "eachPair": 121,
+    "method": "Formula verified against indexed TCDB samples and BCP; physical backs not individually inspected."
+  },
+  "odds": {
+    "prospects": {
+      "denominator": 2,
+      "status": "PUBLISHED"
+    },
+    "reported": {
+      "E-X Quisite": 18,
+      "Favorites for Fenway Park '99": 36
+    },
+    "estimated": {
+      "Essential Credentials Now": 138,
+      "Essential Credentials Future": 138,
+      "Milestones of the Century": 786,
+      "Authen-Kicks": 587
+    },
+    "rationale": "Illustrative 1 million packs divided by respective print-run sums 7260,7260,1273,1705; not actual known production. One categorical middle slot, 50% unconditional Prospects, family marginal odds exact within virtual model. All serial-weighted draws."
+  },
+  "decisions": {
+    "rookies": "BCP marks 97 RC*, 104/112/114/119 RC. Collector RC convention (not MLB eligibility year). Scott Hunter no MLB debut; leave unsuffixed pending owner policy; TCDB marks RC. Rob Fick is TCDB display name, BCP Robert Fick.",
+    "teams": "Reconciled against MyCardBatch full team list; corrected Alex Gonzalez, Carlos Guillen, Peter Tucci and Toronto Blue Jays Clemens Milestones. Exact physical scans remain pending.",
+    "authen": "Preserve /160 relic, /8 black, /8 red separately. BCP says 16 copies of his card; CollectionCount derivative says on top. VCS conservative assumption: 144 unsigned + 8 black + 8 red = 160, family total effective weight 1705. This is not confirmed historical distribution.",
+    "pricing": "Existing owner-verified 2001 E-X references with explicit serial scarcity estimates; sparse exact raw comps. No graded prices used. Jeter Now/Future guide anomaly rejected; price estimates remain unverified.",
+    "image": "No image binaries uploaded; BCP exact-version illustrated examples and source references preserved. All image slots blank."
+  },
+  "blockers": [
+    "No release blockers for virtual draft after owner instruction to finalize using estimates; historical Drew inclusion and actual checklist distribution remain unconfirmed.",
+    "Direct TCDB pages inaccessible; indexed TCDB and independent complete BCP/MyCardBatch reconciliation used; printed backs still require Image Factory verification.",
+    "Pricing unverified, especially very low print runs."
+  ],
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/1328/1999-SkyBox-E-X-Century",
+    "index": "https://www.tcdb.com/ViewSet.cfm/sid/1328/1999-SkyBox-E-X-Century",
+    "now": "https://www.tcdb.com/Checklist.cfm/sid/11640/1999-SkyBox-E-X-Century-Essential-Credentials-Now",
+    "future": "https://www.tcdb.com/Checklist.cfm/sid/11639/1999-SkyBox-E-X-Century-Essential-Credentials-Future",
+    "quisite": "https://www.tcdb.com/Checklist.cfm/sid/11641/1999-SkyBox-E-X-Century---E-X-Quisite",
+    "milestones": "https://www.tcdb.com/Checklist.cfm/sid/11643/1999-SkyBox-E-X-Century---Milestones-of-the-Century",
+    "bcp": "https://baseballcardpedia.com/index.php/1999_E-X_Century",
+    "box": "https://bbcexchange.com/products/1999-skybox-e-x-century-baseball-box-h",
+    "heritage": "https://sports.ha.com/itm/baseball-cards/unopened-packs-display-boxes/1999-fleer-skybox-e-x-century-baseball-factory-sealed-hobby-case-with-six-boxes/a/60006-59193.s",
+    "beckett": "https://www.beckett.com/baseball/1999/e-x-century/",
+    "raw": "https://www.sportscardspro.com/console/baseball-cards-1999-skybox-ex-century",
+    "rolen": "https://www.sportscardinvestor.com/cards/scott-rolen-baseball/1999-skybox-e-x-century-essential-credentials-future-120-1",
+    "griffey": "https://www.sportscardinvestor.com/cards/ken-griffey-jr-baseball/1999-skybox-e-x-century-essential-credentials-future-104-17",
+    "asks": "https://marketplace.beckett.com/search_new?manufacturer=Fleer+Inc.&set_type=202&sport=Baseball&year_start=1999",
+    "collection": "https://www.collectioncount.com/checklists/1999-e-x-century-baseball/",
+    "teamChecklist": "https://mycardbatch.com/checklists/skybox-e-x-century-1999-baseball",
+    "checklistListing": "https://www.ebay.com/itm/226775253629",
+    "review": "https://oldschoolbreaks.wordpress.com/2008/10/06/1999-e-x-century-baseball-review/",
+    "tcdbMilestonesGallery": "https://www.tcdb.com/Gallery.cfm/sid/11643/1999-SkyBox-E-X-Century---Milestones-of-the-Century"
+  },
+  "simulation": {
+    "status": "PRODUCTION_RECORD_TEST_PENDING",
+    "prior": {
+      "status": "STANDALONE_PARTIAL_POOL_NOT_LIVE",
+      "packs": 120000,
+      "invalid": 0,
+      "count": {
+        "Prospects": 60300,
+        "E-X Quisite": 6760,
+        "Favorites for Fenway Park '99": 3391,
+        "Essential Credentials Now": 936,
+        "Essential Credentials Future": 847,
+        "Milestones of the Century": 179
+      }
+    }
+  },
+  "images": {
+    "filled": 0,
+    "total": 836
+  },
+  "product": {
+    "id": "1999_SkyBox_E-X_Century_Baseball",
+    "year": 1999,
+    "brand": "SkyBox E-X Century",
+    "sport": "Baseball",
+    "cardsPerPack": 3,
+    "packsPerBox": 18,
+    "packPriceCents": 345,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "packEligibleCards": 416,
+  "ev": {
+    "estimated": 6.858622190103083,
+    "packPriceCents": 345
+  }
+}
