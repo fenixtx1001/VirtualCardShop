@@ -1,3 +1,4 @@
+import { CONTENDERS_2000, CONTENDERS_BASE_GROUPS, contendersWeight } from "./contenders-2000";
 import { EX_CENTURY_1999, exCenturyWeight } from "./ex-century-1999";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
@@ -204,6 +205,27 @@ export async function calculateProductPackPricing(
         entry.avgInsertValue=pool.reduce((sum,c)=>sum+num(c.bookValue)*exCenturyWeight(entry.productSetId,c.cardNumber),0)/total;
         evPerPack+=entry.pHit*(entry.avgInsertValue-ordinary);
       }
+    }
+  }
+
+  if(productId===CONTENDERS_2000){
+    const cards=await db.card.findMany({where:{productSetId:{in:setIds}},select:{productSetId:true,cardNumber:true,subset:true,variant:true,bookValue:true}});
+    const baseIds=new Set(baseSets.map(s=>s.id));
+    const base=cards.filter(c=>c.productSetId&&baseIds.has(c.productSetId)&&contendersWeight(c)>0);
+    const mean=(pool:typeof cards,weighted=false)=>{
+      const weight=(c:typeof cards[number])=>weighted?contendersWeight(c):1;
+      const total=pool.reduce((sum,c)=>sum+weight(c),0);
+      if(!total)throw new Error("Contenders empty pricing pool");
+      return pool.reduce((sum,c)=>sum+num(c.bookValue)*weight(c),0)/total;
+    };
+    const ordinary=mean(base.filter(c=>c.subset==="Regular"));
+    evPerPack=cardsPerPack*ordinary;
+    for(const g of CONTENDERS_BASE_GROUPS)evPerPack+=g.rate*(mean(base.filter(c=>c.subset===g.name))-ordinary);
+    for(const entry of inserts){
+      const pool=cards.filter(c=>c.productSetId===entry.productSetId&&contendersWeight(c)>0);
+      entry.avgInsertValue=mean(pool,true);
+      entry.insertCardCount=pool.length;
+      evPerPack+=entry.pHit*(entry.avgInsertValue-ordinary);
     }
   }
 
