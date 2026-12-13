@@ -152,6 +152,19 @@ export async function calculateProductPackPricing(
     };
   });
 
+  // Match the dedicated 1993-94 Finest jumbo slot collation.
+  if (productId === "1993-94_Finest_Base_Basketball" && cardsPerPack === 14) {
+    const cards = await db.card.findMany({where:{productSetId:{in:baseSets.map(s=>s.id)}}, select:{cardNumber:true,bookValue:true}});
+    const division = cards.filter(c=>Number(c.cardNumber)>=90 && Number(c.cardNumber)<=129);
+    const regular = cards.filter(c=>!(Number(c.cardNumber)>=90 && Number(c.cardNumber)<=129));
+    const ref = inserts.find(s=>s.productSetId===productId+"_Refractors");
+    const main = inserts.find(s=>s.productSetId===productId+"_Main_Attraction");
+    if (regular.length===180 && division.length===40 && ref && main) {
+      const mean=(a:typeof cards)=>a.reduce((sum,c)=>sum+num(c.bookValue),0)/a.length;
+      evPerPack=(11-ref.pHit)*mean(regular)+2*mean(division)+ref.pHit*ref.avgInsertValue+main.avgInsertValue;
+    }
+  }
+
   const packPriceCents = product.autoPackPricing
     ? automaticPackPriceCents(evPerPack)
     : product.packPriceCents ?? 0;
