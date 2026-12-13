@@ -1,0 +1,484 @@
+{
+  "schemaVersion": 2,
+  "status": "STAGED_ONLY_NOT_IMPORTABLE",
+  "productId": "1993-94_Finest_Base_Basketball",
+  "release": false,
+  "expected": {
+    "Base": 220,
+    "Refractors": 220,
+    "Main Attraction": 27,
+    "total": 467,
+    "baseRegular": 180,
+    "baseDivision": 40
+  },
+  "formats": {
+    "hobby": {
+      "cardsPerPack": 7,
+      "packsPerBox": 24,
+      "regularSlots": 6,
+      "divisionSlots": 1,
+      "mainAttractionSlots": 0,
+      "refractorDenominator": 9
+    },
+    "jumbo": {
+      "cardsPerPack": 14,
+      "packsPerBox": 24,
+      "regularSlots": 11,
+      "divisionSlots": 2,
+      "mainAttractionSlots": 1,
+      "refractorDenominator": 4
+    }
+  },
+  "odds": {
+    "hobbyRefractor": "1:9 Topps-attributed via Beckett and TCDB",
+    "jumboRefractor": "Approximately 1:4 Topps-attributed via Beckett and TCDB; VCS uses 1:4",
+    "alternate": "Radicards reports 1:14 jumbo; not corroborated. Its 12-pack jumbo box claim also conflicts with authenticated BBCE and Steel City 24-pack boxes. No readable original wrapper odds recovered.",
+    "refractorReplacement": "VCS estimate replaces a regular base slot; preserve division and guaranteed Main Attraction slots. Physical substitution not confirmed. All 220 refractors in one checklist. SP metadata only; no per-card odds or print runs inferred."
+  },
+  "sets": [
+    {
+      "family": "Base",
+      "count": 220,
+      "tierDefaults": {
+        "commonPrice": 0.25,
+        "semiStarPrice": 0.5,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 3,
+        "star3Price": 4
+      },
+      "referenceSetId": "1994-95_Finest_Base_Basketball"
+    },
+    {
+      "family": "Refractors",
+      "count": 220,
+      "tierDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 60,
+        "star3Price": 100
+      },
+      "referenceSetId": "1994-95_Finest_Refractors_Basketball"
+    },
+    {
+      "family": "Main Attraction",
+      "count": 27,
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2.5,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 10
+      },
+      "referenceSetId": "1994-95_Finest_Lottery_Prize_Basketball"
+    }
+  ],
+  "sp": {
+    "reportedNumbers": [
+      3,
+      7,
+      10,
+      11,
+      12,
+      28,
+      33,
+      35,
+      36,
+      40,
+      41,
+      47,
+      48,
+      49,
+      53,
+      56,
+      57,
+      64,
+      66,
+      74,
+      78,
+      84,
+      89,
+      91,
+      105,
+      106,
+      107,
+      113,
+      116,
+      118,
+      128,
+      133,
+      139,
+      140,
+      142,
+      147,
+      155,
+      165,
+      170,
+      173,
+      180,
+      182,
+      190,
+      204,
+      208,
+      211,
+      212,
+      217,
+      218
+    ],
+    "disputed": [
+      172
+    ],
+    "notes": "TCDB SP markings corroborate the historical Beckett list quoted in Collectors Universe except #172 not marked in TCDB. No Topps print runs or ratio available. Some TCDB rows not directly accessible in full; verify all annotations again before production."
+  },
+  "identity": "Base Shawn Kemp has printed #136, intended #159. Proposed internal key 136-Kemp, preserve printed 136 in metadata. Jim Jackson #136 remains unchanged. TCDB labels Refractor Kemp #159; physical printed number not independently checked; secondary collector catalog says misnumbered 136. Reconcile exact scan before production.",
+  "checklist": "All 220 intended positions from Cardboard Connection matched to available TCDB Refractor pages, with TCDB #177 John Salley Miami Heat overriding incorrect Detroit in secondary guide. Direct TCDB base pages failed; verify all base identities and rookie flags independently before apply. Main Attraction direct TCDB complete. Only genuine RC base entries suffixed. Related nonpack material excluded.",
+  "pricing": {
+    "status": "PROVISIONAL",
+    "reference": "Owner-verified adjacent-year Finest tier vectors; no mutation of profiles or prices",
+    "jordanBaseEvidence": [
+      {
+        "date": "2026-12-13",
+        "price": 198.5
+      },
+      {
+        "date": "2026-12-12",
+        "price": 177.5
+      }
+    ],
+    "jordanRefEvidence": [
+      {
+        "date": "2026-12-02",
+        "price": 3383.33
+      },
+      {
+        "date": "2026-11-21",
+        "price": 1626.5
+      },
+      {
+        "date": "2026-11-20",
+        "price": 2125
+      }
+    ],
+    "notes": "Median raw listing benchmark; graded-labeled entries excluded; images not independently authenticated. Other key cards use exact issue raw guide benchmarks with thin/variable evidence, not verified multiple sales. No owner verification."
+  },
+  "blockers": [
+    "Production Product has only a single cardsPerPack/packsPerBox and oddsPerPack per ProductSet; sealedInventory and ripBox keyed by product, no persistent format identifier; opening uses generic independent rolls and uniform base fill. Must add format identity to purchase, inventory, opening, pricing/EV, box tracking and UI; ensure existing products unchanged. Do not make duplicate product or enable incorrect pack pools.",
+    "Direct TCDB base checklist access failed; complete secondary data staged but final direct reconciliation pending.",
+    "Original wrapper substitution and jumbo odds conflict not fully resolved; proposed VCS estimates documented.",
+    "No exact scans ingested; no image overwrites."
+  ],
+  "sources": {
+    "tcdbBase": "https://www.tcdb.com/Checklist.cfm/sid/2139/1993-94-Finest",
+    "tcdbRefractors": [
+      "https://www.tcdb.com/Checklist.cfm/sid/2141/1993-94-?PageIndex=1",
+      "https://www.tcdb.com/Checklist.cfm/sid/2141/1993-94-?PageIndex=2",
+      "https://www.tcdb.com/Checklist.cfm/sid/2141/1993-94-?PageIndex=3"
+    ],
+    "tcdbMain": "https://www.tcdb.com/Checklist.cfm/sid/2140/1993-94-",
+    "tcdbKemp": "https://www.tcdb.com/Person.cfm/pid/7405/col/1/yea/1993-94/Shawn-Kemp",
+    "psa": "https://www.psacard.com/cardfacts/basketball-cards/1993-finest/33559",
+    "secondary": "https://www.cardboardconnection.com/1993-94-topps-finest-basketball-cards",
+    "beckett": "https://www.beckett.com/basketball/1993-94/finest-refractors",
+    "historicalSP": "https://forums.collectors.com/discussion/914714/1993-94-finest-basketball-refractors-short-prints",
+    "alternate": "https://www.radicards.com/basketball/1993-94-finest-basketball-cards/",
+    "jumboBox": "https://bbcexchange.com/products/1993-94-topps-finest-basketball-unopened-jumbo-box-fasc",
+    "jumboBox2": "https://www.steelcitycollectibles.com/i/1993-94-topps-finest-basketball-jumbo-box",
+    "rawGuide": "https://www.sportscardspro.com/console/basketball-cards-1993-finest",
+    "rawGuide2": "https://www.cardcenteringtool.com/sets/basketball/1993-finest",
+    "mainRaw": "https://www.sportscardspro.com/console/basketball-cards-1993-finest-main-attraction",
+    "mainRaw2": "https://mazidex.com/set/basketball/1993-finest-main-attraction",
+    "jordanBase": "https://www.sportscardspro.com/game/basketball-cards-1993-finest/michael-jordan-1",
+    "jordanRef": "https://www.sportscardspro.com/game/basketball-cards-1993-finest/michael-jordan-refractor-1"
+  },
+  "simulation": {
+    "status": "PASS_STANDALONE_NOT_PRODUCTION",
+    "results": [
+      {
+        "format": "hobby",
+        "packs": 36000,
+        "hits": 4083,
+        "observedDenominator": 8.81704628949302,
+        "invalid": 0,
+        "examples": {
+          "hit": [
+            {
+              "family": "Base",
+              "number": "3",
+              "player": "Shaquille O'Neal",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "139",
+              "player": "Vin Baker RC",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "156",
+              "player": "Popeye Jones RC",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "205",
+              "player": "Mark Price",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "21",
+              "player": "David Robinson",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "109",
+              "player": "Larry Johnson",
+              "slot": "division"
+            },
+            {
+              "family": "Refractors",
+              "number": "121",
+              "player": "Dan Majerle",
+              "slot": "division"
+            }
+          ],
+          "noHit": [
+            {
+              "family": "Base",
+              "number": "182",
+              "player": "Rick Fox",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "8",
+              "player": "Mark Jackson",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "174",
+              "player": "Kenny Anderson",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "214",
+              "player": "Sam Bowie",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "14",
+              "player": "Toni Kukoc RC",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "165",
+              "player": "Patrick Ewing",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "108",
+              "player": "Ken Norman",
+              "slot": "division"
+            }
+          ]
+        }
+      },
+      {
+        "format": "jumbo",
+        "packs": 36000,
+        "hits": 9114,
+        "observedDenominator": 3.949967083607637,
+        "invalid": 0,
+        "examples": {
+          "noHit": [
+            {
+              "family": "Base",
+              "number": "71",
+              "player": "Ervin Johnson RC",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "150",
+              "player": "Kevin Gamble",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "198",
+              "player": "Tim Hardaway",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "86",
+              "player": "Loy Vaught",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "181",
+              "player": "James Worthy",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "140",
+              "player": "Gary Payton",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "70",
+              "player": "Steve Smith",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "143",
+              "player": "Avery Johnson",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "173",
+              "player": "Dennis Rodman",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "80",
+              "player": "Derrick Coleman",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "35",
+              "player": "Pervis Ellison",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "107",
+              "player": "Mark Price",
+              "slot": "division"
+            },
+            {
+              "family": "Base",
+              "number": "91",
+              "player": "Clarence Weatherspoon",
+              "slot": "division"
+            },
+            {
+              "family": "Main Attraction",
+              "number": "4",
+              "player": "Scottie Pippen",
+              "slot": "jumbo-only"
+            }
+          ],
+          "hit": [
+            {
+              "family": "Base",
+              "number": "21",
+              "player": "David Robinson",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "137",
+              "player": "Tom Gugliotta",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "18",
+              "player": "Charles Smith",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "3",
+              "player": "Shaquille O'Neal",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "164",
+              "player": "Dikembe Mutombo",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "78",
+              "player": "Kevin Willis",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "203",
+              "player": "Anthony Avent",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "212",
+              "player": "Chris Webber RC",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "59",
+              "player": "A.C. Green",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "41",
+              "player": "Danny Ainge",
+              "slot": "regular"
+            },
+            {
+              "family": "Base",
+              "number": "105",
+              "player": "Scottie Pippen",
+              "slot": "division"
+            },
+            {
+              "family": "Base",
+              "number": "127",
+              "player": "Tim Hardaway",
+              "slot": "division"
+            },
+            {
+              "family": "Main Attraction",
+              "number": "6",
+              "player": "Jamal Mashburn",
+              "slot": "jumbo-only"
+            },
+            {
+              "family": "Refractors",
+              "number": "12",
+              "player": "Sarunas Marciulionis",
+              "slot": "regular"
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "images": {
+    "fronts": 0,
+    "backs": 0,
+    "totalSlots": 934
+  }
+}
