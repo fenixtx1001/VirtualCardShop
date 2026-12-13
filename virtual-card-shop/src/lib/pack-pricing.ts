@@ -165,6 +165,26 @@ export async function calculateProductPackPricing(
     }
   }
 
+  // Match the shared Player's Ink roll, not three independent finish rolls.
+  if (productId === "1998_SP_Authentic_Football") {
+    const autoIds=["Players_Ink_Green","Players_Ink_Silver","Players_Ink_Gold"].map(k=>productId+"_"+k);
+    const voucher=await db.card.findMany({where:{productSetId:productId+"_Players_Ink_Redemption",cardNumber:"AW-X"},select:{bookValue:true}});
+    const finishes=await db.card.findMany({where:{productSetId:{in:autoIds}},select:{productSetId:true,cardNumber:true,bookValue:true}});
+    if (voucher.length===1) {
+      for (const [i,id] of autoIds.entries()) {
+        const entry=inserts.find(s=>s.productSetId===id);
+        const pool=finishes.filter(c=>c.productSetId===id);
+        if (!entry || !pool.length) continue;
+        evPerPack-=entry.pHit*(entry.avgInsertValue-avgBaseValue);
+        expectedInsertsPerPack-=entry.pHit;
+        entry.pHit=[.90,.07,.03][i]/23;
+        entry.avgInsertValue=pool.reduce((sum,c)=>sum+num(c.cardNumber==="AW"?voucher[0].bookValue:c.bookValue),0)/pool.length;
+        evPerPack+=entry.pHit*(entry.avgInsertValue-avgBaseValue);
+        expectedInsertsPerPack+=entry.pHit;
+      }
+    }
+  }
+
   const packPriceCents = product.autoPackPricing
     ? automaticPackPriceCents(evPerPack)
     : product.packPriceCents ?? 0;
