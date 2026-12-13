@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 2,
+  "status": "UNRELEASED_DRAFT",
+  "product": {
+    "id": "1995_Fleer_Ultra_Batman_Forever",
+    "year": 1995,
+    "brand": "Fleer Ultra Batman Forever",
+    "sport": "Non-Sport",
+    "cardsPerPack": 8,
+    "packsPerBox": 36,
+    "packPriceCents": 210,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "expectedCards": 182,
+  "eligibleCards": 168,
+  "sets": [
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 120,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.15,
+        "semiStarPrice": 0.4,
+        "unlistedStarPrice": 0.6,
+        "star1Price": 1,
+        "star2Price": 2,
+        "star3Price": 3
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74217/1995-Ultra-Batman-Forever"
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Holograms",
+      "name": "Holograms",
+      "kind": "INSERT",
+      "expectedCards": 36,
+      "oddsPerPack": 1,
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.25,
+        "star1Price": 1.5,
+        "star2Price": 1.75,
+        "star3Price": 2
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74218/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74217/1995-Ultra-Batman-Forever",
+        "evidence": "TCDB insert index corroborated by Allender and TraderCracks; original packaging scans archived, text not independently read in this pass"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Chromium_Animaction",
+      "name": "Chromium Animaction",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 4,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 2.5,
+        "star2Price": 3,
+        "star3Price": 4
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74219/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74217/1995-Ultra-Batman-Forever",
+        "evidence": "TCDB insert index corroborated by Allender and TraderCracks; original packaging scans archived, text not independently read in this pass"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Acclaim_Video_Game_Tips",
+      "name": "Acclaim Video Game Tips",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": 18,
+      "tierDefaults": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 5,
+        "star3Price": 6
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74220/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Hobby",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74217/1995-Ultra-Batman-Forever",
+        "evidence": "TCDB insert index corroborated by Allender and TraderCracks; original packaging scans archived, text not independently read in this pass"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Film_Cels",
+      "name": "Film Cels",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 6,
+        "unlistedStarPrice": 8,
+        "star1Price": 10,
+        "star2Price": 15,
+        "star3Price": 20
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74221/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "originalDistribution": "Mail-in or promotional distribution; no regular packs",
+        "sourceUrl": "https://www.non-sport.cards/card-sets/batman-forever-ultra-1995/",
+        "evidence": "Documented non-pack item"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Film_Cel_Certificate",
+      "name": "Film Cel Certificate",
+      "kind": "INSERT",
+      "expectedCards": 1,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 5,
+        "star3Price": 6
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74221/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "originalDistribution": "Mail-in or promotional distribution; no regular packs",
+        "sourceUrl": "https://www.non-sport.cards/card-sets/batman-forever-ultra-1995/",
+        "evidence": "Documented non-pack item"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Target_Giveaway_Cards",
+      "name": "Target Giveaway Cards",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "originalDistribution": "Mail-in or promotional distribution; no regular packs",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever-Promos",
+        "evidence": "Documented non-pack item"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Promotional_Panels",
+      "name": "Promotional Panels",
+      "kind": "INSERT",
+      "expectedCards": 3,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "originalDistribution": "Mail-in or promotional distribution; no regular packs",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever-Promos",
+        "evidence": "Documented non-pack item"
+      }
+    },
+    {
+      "id": "1995_Fleer_Ultra_Batman_Forever_Soundtrack_Promos",
+      "name": "Soundtrack Promos",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 5,
+        "star3Price": 6
+      },
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever",
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "originalDistribution": "Mail-in or promotional distribution; no regular packs",
+        "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever-Promos",
+        "evidence": "Documented non-pack item"
+      }
+    }
+  ],
+  "decisions": {
+    "checklist": "TCDB base both pages, insert index and promo checklist accessible; direct three insert and mail-in detail pages failed. Exact full chase lists corroborated by Allender and non-sport.cards and TraderCracks. #74 TCDB title Peak vs Peek elsewhere; keep TCDB spelling pending scan. #75 reported missing number in same box, no separate variation. Keep #120 checklist.",
+    "pack": "Eight total, 36 packs per hobby box. One guaranteed hologram within eight; independent Animaction and game tip rolls replace base slots; joint historical collation unknown, VCS estimate. No box guarantee. Equal within-family selection is a VCS model, not individual published odds. 17-card Ultra rack format reported, separate bonus odds not verified; no separate format. Original wrapper and dealer sheet photographs identified in archive, lettering not independently verified; collector references agree.",
+    "nonPack": "Four film cel subjects plus COA (facsimile signature), four numbered separated Target cards, three distinct promo panels (Target, Six Flags and nonperforated), two soundtrack promos per TCDB including Riddler NNO. Catalog intact and separated Target formats independently as verified collectible forms. No wrappers, packaging, dealer sheets, or box-mounted hologram duplicates.",
+    "pricing": "No owner-verified Non-Sport vectors found. Existing 1995 Ultra X-Men and Spider-Man provisional comparable vectors adapted to low-cost movie cards and frequency. Individual ungraded PriceCharting guides for exact chase variants, very sparse, no graded comps used; no pricing marked verified. Character aliases and scene titles retained as display titles, existing profile tier never overwritten. Scene titles without character evidence use common defaults.",
+    "images": "Archive and TCDB source provenance recorded per row. No independently verified direct image binaries transferred; all slots blank.",
+    "ev": {
+      "estimated": 4.2259722222222145,
+      "priceCents": 210
+    }
+  },
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/74217/1995-Ultra-Batman-Forever",
+    "base2": "https://www.tcdb.com/Checklist.cfm/sid/74217/1995-Ultra-Batman-Forever?PageIndex=2",
+    "index": "https://www.tcdb.com/Inserts.cfm/sid/74217/1995-Ultra-Batman-Forever",
+    "promos": "https://www.tcdb.com/Checklist.cfm/sid/74222/1995-Ultra-Batman-Forever-Promos",
+    "archive": "https://www.non-sport.cards/card-sets/batman-forever-ultra-1995/",
+    "allender": "https://www.nslists.com/batforul.htm",
+    "tradercracks": "https://www.tradercracks.com/1995-fleer-ultra-batman-forever-trading-cards-checklist",
+    "marketH": "https://www.pricecharting.com/console/1995-ultra-batman-forever-hologram?view=table",
+    "marketA": "https://www.pricecharting.com/console/1995-ultra-batman-forever-chromium-animaction?view=table"
+  },
+  "images": {
+    "filled": 0,
+    "total": 364
+  }
+}
