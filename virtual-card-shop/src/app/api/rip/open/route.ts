@@ -17,6 +17,8 @@ import { serverTimingHeader } from "@/lib/performance-timing";
 import { hasWeightedBase, pickWeightedBase } from "@/lib/base-collation";
 import { NINTENDO_PRODUCT_ID, nintendoScratchSlots } from "@/lib/nintendo-collation";
 
+import { EX_CENTURY_1999, exCenturyMiddle, exCenturyPick } from "@/lib/ex-century-1999";
+
 type Body = { productId?: string };
 
 const RAW_GRADE = 0;
@@ -178,7 +180,10 @@ export async function POST(req: Request) {
           insertsToPull.push({setId: spAutoIds[index], count: 1});
         }
       }
-      for (const s of fixedNintendo ? [] : insertSets) {
+      const fixedEXCentury1999 = productId === EX_CENTURY_1999;
+      const exMiddle = fixedEXCentury1999 ? exCenturyMiddle(insertSets) : null;
+      if (exMiddle?.setId) insertsToPull.push({setId:exMiddle.setId,count:1});
+      for (const s of fixedNintendo || fixedEXCentury1999 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -252,7 +257,12 @@ export async function POST(req: Request) {
           baseCards.length !== 220)) {
         throw new Error("1993-94 Finest jumbo pool configuration invalid.");
       }
-      const chosenBase = fixedFinest1993
+      const exRegular = fixedEXCentury1999 ? baseCards.filter(c=>Number(c.cardNumber)>=1 && Number(c.cardNumber)<=90 && c.subset==="Regular") : [];
+      const exProspects = fixedEXCentury1999 ? baseCards.filter(c=>Number(c.cardNumber)>=91 && Number(c.cardNumber)<=120 && c.subset==="Prospects") : [];
+      if (fixedEXCentury1999 && (cardsPerPack!==3 || baseCards.length!==120 || exRegular.length!==90 || exProspects.length!==30 || !exMiddle)) throw new Error("E-X Century base pool invalid");
+      const chosenBase = fixedEXCentury1999
+        ? [...pickUnique(exRegular, baseNeeded-(exMiddle?.prospect?1:0)),...pickUnique(exProspects,exMiddle?.prospect?1:0)]
+        : fixedFinest1993
         ? [...pickUnique(baseCards.filter(card => !finestDivision(card)), baseNeeded - 2),
            ...pickUnique(baseCards.filter(finestDivision), 2)]
         : chooseBase(baseCards, baseNeeded);
@@ -290,7 +300,7 @@ export async function POST(req: Request) {
         const filtered = pool.filter((c) => !taken.has(c.id));
         if (filtered.length === 0) continue;
 
-        const pick = pickUnique(filtered, 1)[0];
+        const pick = fixedEXCentury1999 ? exCenturyPick(ins.setId,filtered) : pickUnique(filtered, 1)[0];
         if (pick && fixedSPAuthentic1998 && spAutoIds.includes(ins.setId) && pick.cardNumber === "AW") {
           // The known AW-X exchange voucher substitutes for Wadsworth signed fulfillment.
           const voucher = await tx.card.findFirst({where:{productSetId:productId+"_Players_Ink_Redemption",cardNumber:"AW-X"},select:{id:true,productSetId:true,cardNumber:true,player:true,team:true,subset:true,variant:true,frontImageUrl:true,backImageUrl:true,bookValue:true,productSet:{select:{id:true,name:true,isBase:true,oddsPerPack:true}}}});
@@ -299,7 +309,16 @@ export async function POST(req: Request) {
         } else if (pick) chosenInserts.push(pick);
       }
 
-      const pulled: PulledCard[] = [...chosenBase, ...chosenInserts];
+      const pulled: PulledCard[] = fixedEXCentury1999 && chosenInserts.length===1
+        ? [chosenBase[0],chosenInserts[0],chosenBase[1]]
+        : fixedEXCentury1999 && exMiddle?.prospect
+          ? [chosenBase[0],chosenBase[2],chosenBase[1]]
+          : [...chosenBase, ...chosenInserts];
+      if (fixedEXCentury1999 && (pulled.length!==3 || new Set(pulled.map(c=>c.id)).size!==3 ||
+          chosenInserts.length!==(exMiddle?.setId?1:0) ||
+          chosenBase.filter(c=>c.subset==="Prospects").length!==(exMiddle?.prospect?1:0) ||
+          chosenBase.filter(c=>c.subset==="Regular").length!==2+(exMiddle?.prospect||exMiddle?.setId?0:1)))
+        throw new Error("E-X Century three-card collation failed");
 
       if (fixedFinest1993) {
         const mainId = productId + "_Main_Attraction";
