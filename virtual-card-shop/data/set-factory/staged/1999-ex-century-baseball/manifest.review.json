@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 2,
+  "status": "STAGED_REVIEW_NOT_IMPORTABLE",
+  "proposedProductId": "1999_SkyBox_E-X_Century_Baseball",
+  "year": 1999,
+  "sport": "Baseball",
+  "released": false,
+  "cardsPerPack": 3,
+  "packsPerBox": 18,
+  "expectedCards": 417,
+  "checklists": {
+    "status": "UNRESOLVED",
+    "notes": "TCDB master related-set index lists Checklists, MyCardBatch lists one; identity and pack eligibility not independently established. No invented card row."
+  },
+  "sets": [
+    {
+      "family": "Base",
+      "count": 120,
+      "tierDefaults": [
+        0.25,
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4
+      ]
+    },
+    {
+      "family": "Essential Credentials Now",
+      "count": 120,
+      "tierDefaults": [
+        20,
+        40,
+        60,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "family": "Essential Credentials Future",
+      "count": 120,
+      "tierDefaults": [
+        20,
+        40,
+        60,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "family": "E-X Quisite",
+      "count": 15,
+      "tierDefaults": [
+        2,
+        3,
+        4,
+        6,
+        8,
+        12
+      ]
+    },
+    {
+      "family": "Favorites for Fenway Park '99",
+      "count": 20,
+      "tierDefaults": [
+        4,
+        6,
+        10,
+        15,
+        20,
+        25
+      ]
+    },
+    {
+      "family": "Milestones of the Century",
+      "count": 10,
+      "tierDefaults": [
+        20,
+        40,
+        60,
+        100,
+        250,
+        500
+      ]
+    },
+    {
+      "family": "Authen-Kicks",
+      "count": 11,
+      "tierDefaults": [
+        4,
+        8,
+        12,
+        20,
+        30,
+        40
+      ]
+    },
+    {
+      "family": "Promotional Sample",
+      "count": 1,
+      "tierDefaults": [
+        0.25,
+        0.5,
+        0.75,
+        1.5,
+        2.5,
+        4
+      ]
+    }
+  ],
+  "serialValidation": {
+    "nowTotal": 7260,
+    "futureTotal": 7260,
+    "pairs": 120,
+    "eachPair": 121,
+    "method": "Formula verified against indexed TCDB samples and BCP; physical backs not individually inspected."
+  },
+  "odds": {
+    "prospects": 2,
+    "reported": {
+      "E-X Quisite": 18,
+      "Favorites for Fenway Park '99": 36
+    },
+    "proposedEstimates": {
+      "Essential Credentials Now": 138,
+      "Essential Credentials Future": 138,
+      "Milestones of the Century": 786
+    },
+    "rationale": "Illustrative 1M packs / 7260 each and /1273 Milestones; not a documented production quantity. Model uses mutually exclusive middle-slot marginal probabilities, 50% Prospects protected. Authen-Kicks held pending signed allocation; no active odds."
+  },
+  "decisions": {
+    "rookies": "BCP marks 97 RC*, 104/112/114/119 RC. Collector RC convention (not MLB eligibility year). Scott Hunter no MLB debut; leave unsuffixed pending owner policy; TCDB marks RC. Rob Fick is TCDB display name, BCP Robert Fick.",
+    "teams": "Team codes based on available TCDB and 1999 team references; exact printed teams need complete reconciliation.",
+    "authen": "9 relics plus B1 AK and R1 AK. Both signed /8. BCP says signed 16 copies of his card; CollectionCount derivative interprets as additional. Cannot independently verify whether /160 includes 16. Preserve printed /160, withhold entire family odds and weights rather than double count.",
+    "pricing": "2001 E-X owner-verified vectors used as provisional defaults, serial scarcity multiplier is a VCS estimate, not market comp. Exact raw references where available, no graded premium transferred. Jeter Now and Future guide data contradictory/suspect; no individual raw comp asserted. Milestones and /1s thin. All unverified.",
+    "image": "Source provenance only; zero images uploaded. No exact scan verification per card."
+  },
+  "blockers": [
+    "TCDB direct base, parallel and related-set pages inaccessible; indexed partial verification and full BCP fallback only.",
+    "Authen-Kicks Drew signed allocation and printed B1/R1 backs not confirmed.",
+    "Separate checklist identity and distribution unknown.",
+    "Production generic engine must be updated to preserve Prospects 1:2 and serial weights; review-only model implemented.",
+    "Exact comps for many rare cards unavailable."
+  ],
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/1328/1999-SkyBox-E-X-Century",
+    "index": "https://www.tcdb.com/ViewSet.cfm/sid/1328/1999-SkyBox-E-X-Century",
+    "now": "https://www.tcdb.com/Checklist.cfm/sid/11640/1999-SkyBox-E-X-Century-Essential-Credentials-Now",
+    "future": "https://www.tcdb.com/Checklist.cfm/sid/11639/1999-SkyBox-E-X-Century-Essential-Credentials-Future",
+    "quisite": "https://www.tcdb.com/Checklist.cfm/sid/11641/1999-SkyBox-E-X-Century---E-X-Quisite",
+    "milestones": "https://www.tcdb.com/Checklist.cfm/sid/11643/1999-SkyBox-E-X-Century---Milestones-of-the-Century",
+    "bcp": "https://baseballcardpedia.com/index.php/1999_E-X_Century",
+    "box": "https://bbcexchange.com/products/1999-skybox-e-x-century-baseball-box-h",
+    "heritage": "https://sports.ha.com/itm/baseball-cards/unopened-packs-display-boxes/1999-fleer-skybox-e-x-century-baseball-factory-sealed-hobby-case-with-six-boxes/a/60006-59193.s",
+    "beckett": "https://www.beckett.com/baseball/1999/e-x-century/",
+    "raw": "https://www.sportscardspro.com/console/baseball-cards-1999-skybox-ex-century",
+    "rolen": "https://www.sportscardinvestor.com/cards/scott-rolen-baseball/1999-skybox-e-x-century-essential-credentials-future-120-1",
+    "griffey": "https://www.sportscardinvestor.com/cards/ken-griffey-jr-baseball/1999-skybox-e-x-century-essential-credentials-future-104-17",
+    "asks": "https://marketplace.beckett.com/search_new?manufacturer=Fleer+Inc.&set_type=202&sport=Baseball&year_start=1999",
+    "collection": "https://www.collectioncount.com/checklists/1999-e-x-century-baseball/"
+  },
+  "simulation": {
+    "status": "STANDALONE_PARTIAL_POOL_NOT_LIVE",
+    "packs": 120000,
+    "invalid": 0,
+    "count": {
+      "Prospects": 60300,
+      "E-X Quisite": 6760,
+      "Favorites for Fenway Park '99": 3391,
+      "Essential Credentials Now": 936,
+      "Essential Credentials Future": 847,
+      "Milestones of the Century": 179
+    }
+  },
+  "images": {
+    "filled": 0,
+    "total": 834
+  }
+}
