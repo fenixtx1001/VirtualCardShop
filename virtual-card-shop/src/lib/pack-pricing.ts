@@ -1,3 +1,4 @@
+import { EX_CENTURY_1999, exCenturyWeight } from "./ex-century-1999";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
 import { hasWeightedBase, weightedBaseMean } from "./base-collation";
@@ -181,6 +182,27 @@ export async function calculateProductPackPricing(
         entry.avgInsertValue=pool.reduce((sum,c)=>sum+num(c.cardNumber==="AW"?voucher[0].bookValue:c.bookValue),0)/pool.length;
         evPerPack+=entry.pHit*(entry.avgInsertValue-avgBaseValue);
         expectedInsertsPerPack+=entry.pHit;
+      }
+    }
+  }
+
+  // The E-X Century middle slot is categorical: 50% prospects, insert
+  // probabilities are marginal, and the remaining probability is ordinary base.
+  if (productId === EX_CENTURY_1999) {
+    const cards=await db.card.findMany({where:{productSetId:{in:setIds}},select:{productSetId:true,cardNumber:true,bookValue:true}});
+    const baseIds=new Set(baseSets.map(s=>s.id));
+    const regular=cards.filter(c=>c.productSetId&&baseIds.has(c.productSetId)&&Number(c.cardNumber)<=90);
+    const prospects=cards.filter(c=>c.productSetId&&baseIds.has(c.productSetId)&&Number(c.cardNumber)>90);
+    if(regular.length===90&&prospects.length===30){
+      const mean=(pool:typeof cards)=>pool.reduce((sum,c)=>sum+num(c.bookValue),0)/pool.length;
+      const ordinary=mean(regular);
+      evPerPack=2.5*ordinary+.5*mean(prospects);
+      for(const entry of inserts){
+        const pool=cards.filter(c=>c.productSetId===entry.productSetId);
+        if(!pool.length)continue;
+        const total=pool.reduce((sum,c)=>sum+exCenturyWeight(entry.productSetId,c.cardNumber),0);
+        entry.avgInsertValue=pool.reduce((sum,c)=>sum+num(c.bookValue)*exCenturyWeight(entry.productSetId,c.cardNumber),0)/total;
+        evPerPack+=entry.pHit*(entry.avgInsertValue-ordinary);
       }
     }
   }
