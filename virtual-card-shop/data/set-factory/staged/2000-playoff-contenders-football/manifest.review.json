@@ -70,7 +70,7 @@
     ]
   },
   "warnings": [
-    "18 Touchdown Tandems Total individual serial limits not verified; missing fields intentional.",
+    "11 Touchdown Tandems Total individual serial limits not verified; missing fields intentional. Seven additional serials confirmed through TCDB individual player indexes; TD11 /17 and TD18 /27 are unconfirmed collector-list leads.",
     "Kurt Warner CF15 TCDB /300 vs retailer /250, CF15a /50; do not treat /300 plus /50 as verified aggregate.",
     "Redemption and replacement identity routing incomplete; RN3 Gold EXCH confirmed; no duplicate vouchers added. Base and Championship exchanges not mapped. Promos and aftermarket/uncut sheets withheld.",
     "Brady Championship Ticket raw price unavailable; misleading $49.99 guide rejected. Base guide provisional, most 'raw' sales authentic/altered slabs; no high-grade sale converted. Other prices provisional tier estimates.",
@@ -96,7 +96,41 @@
     "conflict": "https://www.charmcitycards.com/2000-playoff-contenders-football-1953.html",
     "beckett": "https://www.beckett.com/football/2000/playoff-contenders-round-numbers-autographs/",
     "brady": "https://www.sportscardspro.com/game/football-cards-2000-playoff-contenders/tom-brady-autograph-144",
-    "bradyChamp": "https://www.tcdb.com/Price.cfm/sid/36076/cid/3701659/2000-Playoff-Contenders---Championship-Ticket-144-Tom-Brady"
+    "bradyChamp": "https://www.tcdb.com/Price.cfm/sid/36076/cid/3701659/2000-Playoff-Contenders---Championship-Ticket-144-Tom-Brady",
+    "additionalTotalSerials": {
+      "TD4": [
+        15,
+        "https://www.tcdb.com/Person.cfm/pid/18596/col/1/yea/2000/Eddie-George?PageIndex=4"
+      ],
+      "TD8": [
+        33,
+        "https://www.tcdb.com/Person.cfm/pid/8868/col/1/yea/2000/Drew-Bledsoe?PageIndex=6"
+      ],
+      "TD9": [
+        21,
+        "https://www.tcdb.com/Person.cfm/pid/11614/col/1/yea/2000/Steve-McNair?PageIndex=3"
+      ],
+      "TD16": [
+        22,
+        "https://www.tcdb.com/Person.cfm/pid/19309/col/1/yea/0/James-Stewart?PageIndex=12"
+      ],
+      "TD20": [
+        7,
+        "https://www.tcdb.com/Person.cfm/pid/19270/col/1/yea/2000/Jimmy-Smith?PageIndex=3"
+      ],
+      "TD21": [
+        17,
+        "https://www.tcdb.com/Person.cfm/pid/19450/col/1/yea/2000/Michael-Westbrook?PageIndex=2"
+      ],
+      "TD22": [
+        7,
+        "https://www.tcdb.com/Person.cfm/pid/19488/col/1/yea/2000/Ricky-Williams?PageIndex=6"
+      ]
+    },
+    "unconfirmedTotalSerialLeads": {
+      "TD11": "https://www.sportscardforum.com/threads/144201-Need-this-checklist-plz%21%21%21",
+      "TD18": "https://forums.collectors.com/discussion/139595/brian-griese-wantlist"
+    }
   },
   "vectors": {
     "Base": [
@@ -207,5 +241,17 @@
   "images": {
     "filled": 0,
     "total": 1344
+  },
+  "partialSlotSimulation": {
+    "packs": 120000,
+    "observed": {
+      "Hawaii 5-O": 10802,
+      "Touchdown Tandems": 10982,
+      "Rookie of the Year Contenders": 5165,
+      "MVP Contenders": 3451,
+      "Contender Quads": 2030
+    },
+    "invalid": 0,
+    "scope": "Ordinary reported insert families only; arithmetic slot-cap test, not full catalog or production pack validation. Ticket group frequencies, redemption mapping and serial-numbered families excluded."
   }
 }
