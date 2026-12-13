@@ -244,5 +244,31 @@
   "images": {
     "filled": 0,
     "total": 398
+  },
+  "liveValidation": {
+    "status": "PASS_LIVE_DATABASE",
+    "released": false,
+    "totalCards": 199,
+    "packEligible": 191,
+    "nonPack": 8,
+    "sets": 9,
+    "uniqueWithinSets": 199,
+    "priced": 199,
+    "tiered": 199,
+    "parallelPairs": 90,
+    "imagesFilled": 0
+  },
+  "simulation": {
+    "status": "PASS_READ_ONLY_LIVE_RECORDS_MIRROR",
+    "packs": 120000,
+    "invalid": 0,
+    "counts": {
+      "Refractors": 10039,
+      "Embossed Foils": 13340,
+      "Matrix": 9898,
+      "Matrix Redemption": 377
+    },
+    "meanEV": 7.126454999994202,
+    "notes": "Independent read-only simulation matching existing generic pack algorithm. No authenticated live inventory opening. Maximum four independent chase hits plus one base fits five."
   }
 }
