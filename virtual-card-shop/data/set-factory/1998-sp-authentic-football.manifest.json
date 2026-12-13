@@ -1,0 +1,329 @@
+{
+  "status": "IMPORTED_UNRELEASED_WITH_REVIEW_ITEMS",
+  "proposedProductId": "1998_SP_Authentic_Football",
+  "released": false,
+  "counts": {
+    "Base": 126,
+    "Die Cuts": 126,
+    "Maximum Impact": 30,
+    "Maximum Impact SE Die Cut": 30,
+    "Special Forces": 30,
+    "Player's Ink Green": 30,
+    "Player's Ink Silver": 30,
+    "Player's Ink Gold": 30,
+    "Memorabilia Redemptions": 30,
+    "Player's Ink Redemption": 1
+  },
+  "total": 463,
+  "odds": {
+    "hobby": {
+      "cardsPerPack": 5,
+      "packsPerBox": 24
+    },
+    "maximumImpact": 4,
+    "playersInkOverall": 23,
+    "proposedAllocation": {
+      "status": "REVIEW_ONLY_VCS_ESTIMATE",
+      "Green": 0.9,
+      "Silver": 0.08,
+      "Gold": 0.02,
+      "notes": "Illustrative conditional weights; not historical. Do not activate before voucher routing and Gold membership resolved."
+    },
+    "unknown": [
+      "Base numbered subset frequency",
+      "Die Cuts",
+      "Maximum Impact SE Die Cut",
+      "Special Forces",
+      "Memorabilia Redemptions",
+      "Autograph finish and redemption splits"
+    ]
+  },
+  "blockers": [
+    "28 exact Gold serial limits pending",
+    "Some direct TCDB pages unavailable, secondary checklist reconciliation used",
+    "Original precise odds and other autograph redemption-only subjects unresolved",
+    "Images pending; prices unverified"
+  ],
+  "sources": [
+    "https://www.tcdb.com/Checklist.cfm/sid/4254/1998-SP-Authentic",
+    "https://www.tcdb.com/Checklist.cfm/sid/4254/1998-SP-Authentic?PageIndex=2",
+    "https://www.tcdb.com/Checklist.cfm/sid/34817/1998-SP-Authentic-Die-Cuts",
+    "https://www.tcdb.com/Checklist.cfm/sid/34822/1998-SP-Authentic-Players-Ink-Green",
+    "https://www.tcdb.com/Checklist.cfm/sid/34823/1998-SP-Authentic-Players-Ink-Silver",
+    "https://www.psacard.com/psasetregistry/football/company-sets/1998-sp-authentic-players-ink-silver/composition/24727",
+    "https://www.cardboardconnection.com/1998-sp-authentic-football-cards",
+    "https://opg.beckett.com/football/1998/sp-authentic-maximum-impact",
+    "https://www.steelcitycollectibles.com/i/1998-upper-deck-sp-authentic-football-hobby-box--please-read-",
+    "https://www.sportscollectorsdaily.com/1998-sp-authentic-football-set/",
+    "https://cardgrader.ai/sports-card-database/football/1998-upper-deck-sp-authentic",
+    "https://www.jaysfootballcards.com/autograph-redemptions",
+    "https://www.sportscardspro.com/console/football-cards-1998-sp-authentic",
+    "https://www.cardcenteringtool.com/sets/football/1998-sp-authentic",
+    "https://www.cardcenteringtool.com/sets/football/1998-sp-authentic-player-s-ink",
+    "https://www.sportscardspro.com/console/football-cards-1998-sp-authentic-player%27s-ink?sort=model-number",
+    "https://www.beckett.com/football/1998/sp-authentic-players-ink-gold/jr-jerry-rice80-2240746",
+    "https://marketplace.beckett.com/search_new/?attr=24466&print_run=90&result_type=59&set_type=202&sport=185224",
+    "https://www.tcdb.com/Person.cfm/pid/12360/col/1/yea/0/Jerry-Rice?PageIndex=48&sBrand=&sCardNum=&sNote=&sSetName=&sTeam=San+Francisco+49ers"
+  ],
+  "vectors": {
+    "Base": [
+      0.5,
+      0.75,
+      1,
+      2,
+      3,
+      5
+    ],
+    "Die Cuts": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ],
+    "Maximum Impact": [
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6
+    ],
+    "Maximum Impact SE Die Cut": [
+      100,
+      200,
+      400,
+      750,
+      1500,
+      2500
+    ],
+    "Special Forces": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ],
+    "Player's Ink Green": [
+      12,
+      20,
+      50,
+      75,
+      150,
+      300
+    ],
+    "Player's Ink Silver": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ],
+    "Player's Ink Gold": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ],
+    "Memorabilia Redemptions": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ],
+    "Player's Ink Redemption": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ]
+  },
+  "pricingReference": "Owner-verified same-year SPx Base/Gold, Collector's Edge Masters 50-Point/Gold/Super Masters Autographs, Metal Universe Autographics/PMG Masters; provisional, no existing tiers changed. Raw-guide estimates only, no graded sales converted.",
+  "simulation": {
+    "status": "PARTIAL_SLOT_ARITHMETIC_ONLY_NOT_LIVE_OR_FULL_POOL_TEST",
+    "packs": 36000,
+    "maximumImpactHits": 9038,
+    "autographFamilyHits": 1522,
+    "finishCounts": {
+      "Green": 1374,
+      "Silver": 114,
+      "Gold": 34
+    },
+    "invalid": 0
+  },
+  "imageSlots": {
+    "filled": 0,
+    "total": 926
+  },
+  "product": {
+    "id": "1998_SP_Authentic_Football",
+    "year": 1998,
+    "brand": "SP Authentic",
+    "sport": "Football",
+    "cardsPerPack": 5,
+    "packsPerBox": 24,
+    "packPriceCents": 650,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "sets": [
+    {
+      "key": "Base",
+      "id": "1998_SP_Authentic_Football",
+      "count": 126,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 0.75,
+        "unlistedStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5
+      }
+    },
+    {
+      "key": "Die Cuts",
+      "id": "1998_SP_Authentic_Football_Die_Cuts",
+      "count": 126,
+      "oddsPerPack": 16,
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 5,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20
+      }
+    },
+    {
+      "key": "Maximum Impact",
+      "id": "1998_SP_Authentic_Football_Maximum_Impact",
+      "count": 30,
+      "oddsPerPack": 4,
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6
+      }
+    },
+    {
+      "key": "Maximum Impact SE Die Cut",
+      "id": "1998_SP_Authentic_Football_Maximum_Impact_SE_Die_Cut",
+      "count": 30,
+      "oddsPerPack": 33333,
+      "tierDefaults": {
+        "commonPrice": 100,
+        "semiStarPrice": 200,
+        "unlistedStarPrice": 400,
+        "star1Price": 750,
+        "star2Price": 1500,
+        "star3Price": 2500
+      }
+    },
+    {
+      "key": "Special Forces",
+      "id": "1998_SP_Authentic_Football_Special_Forces",
+      "count": 30,
+      "oddsPerPack": 33,
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 5,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20
+      }
+    },
+    {
+      "key": "Player's Ink Green",
+      "id": "1998_SP_Authentic_Football_Players_Ink_Green",
+      "count": 30,
+      "oddsPerPack": 26,
+      "tierDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 50,
+        "star1Price": 75,
+        "star2Price": 150,
+        "star3Price": 300
+      }
+    },
+    {
+      "key": "Player's Ink Silver",
+      "id": "1998_SP_Authentic_Football_Players_Ink_Silver",
+      "count": 30,
+      "oddsPerPack": 329,
+      "tierDefaults": {
+        "commonPrice": 30,
+        "semiStarPrice": 50,
+        "unlistedStarPrice": 75,
+        "star1Price": 125,
+        "star2Price": 200,
+        "star3Price": 300
+      }
+    },
+    {
+      "key": "Player's Ink Gold",
+      "id": "1998_SP_Authentic_Football_Players_Ink_Gold",
+      "count": 30,
+      "oddsPerPack": 767,
+      "tierDefaults": {
+        "commonPrice": 30,
+        "semiStarPrice": 50,
+        "unlistedStarPrice": 75,
+        "star1Price": 125,
+        "star2Price": 200,
+        "star3Price": 300
+      }
+    },
+    {
+      "key": "Memorabilia Redemptions",
+      "id": "1998_SP_Authentic_Football_Memorabilia_Redemptions",
+      "count": 30,
+      "oddsPerPack": 1200,
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 5,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20
+      }
+    },
+    {
+      "key": "Player's Ink Redemption",
+      "id": "1998_SP_Authentic_Football_Players_Ink_Redemption",
+      "count": 1,
+      "oddsPerPack": null,
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 5,
+        "star1Price": 8,
+        "star2Price": 12,
+        "star3Price": 20
+      }
+    }
+  ],
+  "decisions": {
+    "odds": "Maximum Impact 1:4 and Player's Ink overall 1:23 reported by collector/retailer sources. VCS estimates Die Cuts 1:16, Special Forces 1:33, SE Die Cut 1:33333, assuming a hypothetical 1 million packs, not actual documented production. Memorabilia vouchers 1:1200 discretionary virtual estimate, no known historical rate. Autograph family exactly 1:23; finish shares 90/7/3 estimate; stored denominators 26/329/767 display approximations, actual engine uses shared roll. AW-X routed on Wadsworth selection, not independently rolled; signed AW ineligible. Other exchange-only subjects not identified from historical evidence. On rare six hits remove common Maximum Impact; never exceed 5. Base #1–42 weight 1/25 of regular base per draw, approximate without-replacement EV. No physical quantities asserted.",
+    "identity": "All 30 Gold subjects independently corroborated by SportsCardsPro 90-item checklist and CardGrader. Beckett verifies AW /90 (corrected from tentative /98) and JR /80. Remaining 28 exact limits not populated; preserve jersey-number rule only. M1–M30 subject checklist corroborated by CardGrader; TCDB indexed Enis M1 and Rice M29 explicitly RDM. Prize details pending. Catalog vouchers only; no fulfilled memorabilia invented. AW-X voucher verified collector scan. Signed Wadsworth cards are cataloged, not direct draws. Reconciliation of other autograph redemption-only subjects remains unresolved. Direct TCDB parallel page access incomplete.",
+    "pricing": "All provisional; existing tier defaults retained; market guide benchmarks not independently verified multi-sale comps. Existing profiles reused."
+  },
+  "ev": {
+    "estimated": 12.970666464146602,
+    "packPriceCents": 650
+  }
+}
