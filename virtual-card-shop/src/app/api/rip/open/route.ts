@@ -19,6 +19,8 @@ import { NINTENDO_PRODUCT_ID, nintendoScratchSlots } from "@/lib/nintendo-collat
 
 import { EX_CENTURY_1999, exCenturyMiddle, exCenturyPick } from "@/lib/ex-century-1999";
 
+import { CONTENDERS_2000, contendersSlots, contendersPick, contendersWeight } from "@/lib/contenders-2000";
+
 type Body = { productId?: string };
 
 const RAW_GRADE = 0;
@@ -183,7 +185,10 @@ export async function POST(req: Request) {
       const fixedEXCentury1999 = productId === EX_CENTURY_1999;
       const exMiddle = fixedEXCentury1999 ? exCenturyMiddle(insertSets) : null;
       if (exMiddle?.setId) insertsToPull.push({setId:exMiddle.setId,count:1});
-      for (const s of fixedNintendo || fixedEXCentury1999 ? [] : insertSets) {
+      const fixedContenders2000 = productId === CONTENDERS_2000;
+      const contenders = fixedContenders2000 ? contendersSlots(insertSets) : null;
+      if (contenders) for(const setId of contenders.insertIds) insertsToPull.push({setId,count:1});
+      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -260,7 +265,12 @@ export async function POST(req: Request) {
       const exRegular = fixedEXCentury1999 ? baseCards.filter(c=>Number(c.cardNumber)>=1 && Number(c.cardNumber)<=90 && c.subset==="Regular") : [];
       const exProspects = fixedEXCentury1999 ? baseCards.filter(c=>Number(c.cardNumber)>=91 && Number(c.cardNumber)<=120 && c.subset==="Prospects") : [];
       if (fixedEXCentury1999 && (cardsPerPack!==3 || baseCards.length!==120 || exRegular.length!==90 || exProspects.length!==30 || !exMiddle)) throw new Error("E-X Century base pool invalid");
-      const chosenBase = fixedEXCentury1999
+      const contendersRegular= fixedContenders2000 ? baseCards.filter(c=>c.subset==="Regular"&&contendersWeight(c)>0):[];
+      const contendersGroup= contenders?.baseGroup ? baseCards.filter(c=>c.subset===contenders.baseGroup&&contendersWeight(c)>0):[];
+      if(fixedContenders2000&&(cardsPerPack!==5||baseCards.length!==197||contendersRegular.length!==100||!contenders||(contenders.baseGroup&&!contendersGroup.length)))throw new Error("Contenders base pool invalid");
+      const chosenBase = fixedContenders2000
+        ? [...pickUnique(contendersRegular,baseNeeded-(contenders?.baseGroup?1:0)),...pickUnique(contendersGroup,contenders?.baseGroup?1:0)]
+        : fixedEXCentury1999
         ? [...pickUnique(exRegular, baseNeeded-(exMiddle?.prospect?1:0)),...pickUnique(exProspects,exMiddle?.prospect?1:0)]
         : fixedFinest1993
         ? [...pickUnique(baseCards.filter(card => !finestDivision(card)), baseNeeded - 2),
@@ -300,7 +310,7 @@ export async function POST(req: Request) {
         const filtered = pool.filter((c) => !taken.has(c.id));
         if (filtered.length === 0) continue;
 
-        const pick = fixedEXCentury1999 ? exCenturyPick(ins.setId,filtered) : pickUnique(filtered, 1)[0];
+        const pick = fixedContenders2000 ? contendersPick(filtered) : fixedEXCentury1999 ? exCenturyPick(ins.setId,filtered) : pickUnique(filtered, 1)[0];
         if (pick && fixedSPAuthentic1998 && spAutoIds.includes(ins.setId) && pick.cardNumber === "AW") {
           // The known AW-X exchange voucher substitutes for Wadsworth signed fulfillment.
           const voucher = await tx.card.findFirst({where:{productSetId:productId+"_Players_Ink_Redemption",cardNumber:"AW-X"},select:{id:true,productSetId:true,cardNumber:true,player:true,team:true,subset:true,variant:true,frontImageUrl:true,backImageUrl:true,bookValue:true,productSet:{select:{id:true,name:true,isBase:true,oddsPerPack:true}}}});
@@ -319,6 +329,8 @@ export async function POST(req: Request) {
           chosenBase.filter(c=>c.subset==="Prospects").length!==(exMiddle?.prospect?1:0) ||
           chosenBase.filter(c=>c.subset==="Regular").length!==2+(exMiddle?.prospect||exMiddle?.setId?0:1)))
         throw new Error("E-X Century three-card collation failed");
+
+      if(fixedContenders2000&&(pulled.length!==5||new Set(pulled.map(c=>c.id)).size!==5||pulled.some(c=>contendersWeight(c)<=0)||chosenInserts.length!==contenders?.insertIds.length||chosenBase.filter(c=>c.subset!=="Regular").length!==(contenders?.baseGroup?1:0)))throw new Error("Contenders five-card collation failed");
 
       if (fixedFinest1993) {
         const mainId = productId + "_Main_Attraction";
