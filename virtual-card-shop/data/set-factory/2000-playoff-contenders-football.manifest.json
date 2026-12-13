@@ -1,0 +1,509 @@
+{
+  "status": "IMPORTED_UNRELEASED_REVIEW_REQUIRED",
+  "proposedProductId": "2000_Playoff_Contenders_Football",
+  "released": false,
+  "counts": {
+    "Base": 197,
+    "Championship Ticket": 195,
+    "Championship Fabric": 48,
+    "Hawaii 5-O": 50,
+    "MVP Contenders": 30,
+    "Contender Quads": 15,
+    "Ultimate Quads": 15,
+    "Rookie of the Year Contenders": 20,
+    "Rookie of the Year Contenders Signatures": 16,
+    "Touchdown Tandems": 30,
+    "Touchdown Tandems Total": 30,
+    "Round Numbers Autographs": 12,
+    "Round Numbers Autographs Gold": 14
+  },
+  "total": 672,
+  "positivePrices": 672,
+  "odds": {
+    "cardsPerPack": 5,
+    "packsPerBox": 12,
+    "reported": {
+      "Touchdown Tandems": 11,
+      "Hawaii 5-O": 11,
+      "Rookie of the Year Contenders": 23,
+      "MVP Contenders": 35,
+      "Contender Quads": 59
+    },
+    "estimated": {
+      "Championship Ticket": 51,
+      "Championship Fabric": 130,
+      "Ultimate Quads": 1100,
+      "Rookie of the Year Contenders Signatures": 625,
+      "Touchdown Tandems Total": 2500,
+      "Round Numbers Autographs": 173,
+      "Round Numbers Autographs Gold": 2600
+    },
+    "baseGroups": [
+      {
+        "name": "NFL Rookie Ticket",
+        "probability": 0.1,
+        "status": "VCS_ESTIMATE"
+      },
+      {
+        "name": "NFL Europe Ticket",
+        "probability": 0.03333333333333333,
+        "status": "VCS_ESTIMATE"
+      },
+      {
+        "name": "Veteran Playoff Ticket",
+        "probability": 0.016666666666666666,
+        "status": "VCS_ESTIMATE"
+      }
+    ],
+    "model": "Two independent categorical slots: ticket group or Championship parallel or nothing; other insert family or nothing. Regular base fills five. No guaranteed autos per box. BBCE describes stated two autos per box; model approximates two on average, not a guarantee. Numbered pools weighted by documented serial; CF15 effective weight 250 estimate. Rare family rates discretionary estimates, not published or proven production totals. Round Numbers 1:173 preferred over retailer 1:117."
+  },
+  "missingNumbers": {
+    "Base": [
+      161,
+      187,
+      195
+    ],
+    "Championship Ticket": [
+      128,
+      161,
+      187,
+      191,
+      195
+    ],
+    "Rookie of the Year Contenders Signatures": [
+      9,
+      11,
+      12,
+      18
+    ],
+    "Round Numbers Autographs": [
+      3,
+      6,
+      14
+    ],
+    "Round Numbers Autographs Gold": [
+      14
+    ]
+  },
+  "warnings": [
+    "11 Touchdown Tandems Total individual print runs unresolved; catalog only, exclude by VCS_PACK_EXCLUDED marker. Do not invent numbers.",
+    "RN3 Exact Numbers exchange-only; catalog only pending verified voucher identity. No physical redemption cards separately created; other issued ticket designs may represent direct or fulfilled virtual awards, exact distribution mapping unresolved. No duplicate redemption hits.",
+    "CF15 unsigned /300 per TCDB, /250 per Steel City alongside signed /50. Preserve /300 in catalog, estimate 250 effective weight. Championship #107 unsigned; /100 set rule not individually verified.",
+    "Brady standard $13,000 and Championship $150,000 estimated, not verified raw sales; Championship two altered/authenticated sales same cert. RN11 values provisional. All pricing unverified.",
+    "Original wrapper lettering not independently read; sealed box corroboration and retailer/collector odds used.",
+    "No images uploaded. Several direct TCDB pages inaccessible; secondary reconciliation and per-card print confirmation still needed. Product unreleased pending owner review."
+  ],
+  "sources": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/4411/2000-Playoff-Contenders",
+    "base2": "https://www.tcdb.com/Checklist.cfm/sid/4411/2000-Playoff-Contenders?PageIndex=2",
+    "psa": "https://www.psacard.com/cardfacts/football-cards/2000-playoff-contenders/751/",
+    "champ": "https://www.tcdb.com/ReleaseNotes.cfm/sid/36076",
+    "fabric": "https://www.tcdb.com/Checklist.cfm/sid/36075/2000-Playoff-Contenders-Championship-Fabric",
+    "fabricBeckett": "https://opg.beckett.com/football/2000/playoff-contenders-championship-fabric",
+    "quads": "https://www.tcdb.com/Checklist.cfm/sid/4413/2000-Playoff-Contenders-Ultimate-Quads",
+    "rn": "https://www.tcdb.com/Checklist.cfm/sid/36078/2000-Playoff-Contenders---Round-Numbers-Autographs",
+    "rnGold": "https://www.tcdb.com/Checklist.cfm/sid/36079/2000-",
+    "roy": "https://www.tcdb.com/Checklist.cfm/sid/36080/2000-Playoff-Contenders-Rookie-of-the-Year-Contenders",
+    "roySigned": "https://www.tcdb.com/Checklist.cfm/sid/36081/2000-Playoff-Contenders---Rookie-of-the-Year-Contenders-Signatures",
+    "hof": "https://www.tcdb.com/SetHOF.cfm/sid/4411/2000-Playoff-Contenders?MODE=INS",
+    "secondary": "https://mycardbatch.com/checklists/playoff-contenders-2000-football",
+    "secondary2": "https://api.getwaxroom.com/sports-card-database/football/2000-panini-playoff-contenders",
+    "box": "https://www.steelcitycollectibles.com/i/2000-playoff-contenders-football-hobby-box",
+    "conflict": "https://www.charmcitycards.com/2000-playoff-contenders-football-1953.html",
+    "beckett": "https://www.beckett.com/football/2000/playoff-contenders-round-numbers-autographs/",
+    "brady": "https://www.sportscardspro.com/game/football-cards-2000-playoff-contenders/tom-brady-autograph-144",
+    "bradyChamp": "https://www.tcdb.com/Price.cfm/sid/36076/cid/3701659/2000-Playoff-Contenders---Championship-Ticket-144-Tom-Brady",
+    "additionalTotalSerials": {
+      "TD4": [
+        15,
+        "https://www.tcdb.com/Person.cfm/pid/18596/col/1/yea/2000/Eddie-George?PageIndex=4"
+      ],
+      "TD8": [
+        33,
+        "https://www.tcdb.com/Person.cfm/pid/8868/col/1/yea/2000/Drew-Bledsoe?PageIndex=6"
+      ],
+      "TD9": [
+        21,
+        "https://www.tcdb.com/Person.cfm/pid/11614/col/1/yea/2000/Steve-McNair?PageIndex=3"
+      ],
+      "TD16": [
+        22,
+        "https://www.tcdb.com/Person.cfm/pid/19309/col/1/yea/0/James-Stewart?PageIndex=12"
+      ],
+      "TD20": [
+        7,
+        "https://www.tcdb.com/Person.cfm/pid/19270/col/1/yea/2000/Jimmy-Smith?PageIndex=3"
+      ],
+      "TD21": [
+        17,
+        "https://www.tcdb.com/Person.cfm/pid/19450/col/1/yea/2000/Michael-Westbrook?PageIndex=2"
+      ],
+      "TD22": [
+        7,
+        "https://www.tcdb.com/Person.cfm/pid/19488/col/1/yea/2000/Ricky-Williams?PageIndex=6"
+      ]
+    },
+    "unconfirmedTotalSerialLeads": {
+      "TD11": "https://www.sportscardforum.com/threads/144201-Need-this-checklist-plz%21%21%21",
+      "TD18": "https://forums.collectors.com/discussion/139595/brian-griese-wantlist"
+    },
+    "baseRaw": "https://www.cardladder.com/ladder/card?id=LUh6InmqQOrEfN5BUyU8",
+    "bradyAltered2026": "https://www.fanaticscollect.com/premier/b9553daa-7483-11f1-b185-0a58a9feac02/2000-playoff-contenders-championship-ticket-tom-brady-rookie-auto-100-bas-bgs-altered-auth",
+    "bradyAltered2025": "https://www.fanaticscollect.com/premier/8f853d6a-60e1-11f0-bf62-0a58a9feac02/2000-playoff-contenders-championship-ticket-tom-brady-rc-auto-100-bas-bgs-auth",
+    "bbce": "https://bid.bbceauctions.com/bids/bidplace?itemid=382",
+    "rea": "https://collectrea.com/archives/2022/Summer/2041/2000-playoff-contenders-football-unopened-hobby-box-12-packs-tom-brady-rookie-year",
+    "urlacher": "https://mazidex.com/set/football/2000-playoff-contenders",
+    "rawGuide": "https://www.cardcenteringtool.com/sets/football/2000-playoff-contenders"
+  },
+  "vectors": {
+    "Base": [
+      0.2,
+      0.4,
+      0.75,
+      1.5,
+      3,
+      4
+    ],
+    "Championship Ticket": [
+      3,
+      6,
+      10,
+      20,
+      40,
+      100
+    ],
+    "Championship Fabric": [
+      4,
+      8,
+      12,
+      20,
+      30,
+      40
+    ],
+    "Hawaii 5-O": [
+      0.75,
+      1.5,
+      3,
+      5,
+      8,
+      10
+    ],
+    "MVP Contenders": [
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6
+    ],
+    "Contender Quads": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      12
+    ],
+    "Ultimate Quads": [
+      12,
+      20,
+      30,
+      50,
+      75,
+      125
+    ],
+    "Rookie of the Year Contenders": [
+      0.75,
+      1.5,
+      3,
+      5,
+      8,
+      10
+    ],
+    "Rookie of the Year Contenders Signatures": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ],
+    "Touchdown Tandems": [
+      0.75,
+      1.5,
+      3,
+      5,
+      8,
+      10
+    ],
+    "Touchdown Tandems Total": [
+      12,
+      20,
+      30,
+      50,
+      75,
+      125
+    ],
+    "Round Numbers Autographs": [
+      12,
+      20,
+      50,
+      75,
+      150,
+      300
+    ],
+    "Round Numbers Autographs Gold": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ]
+  },
+  "images": {
+    "filled": 0,
+    "total": 1344
+  },
+  "partialSlotSimulation": {
+    "packs": 120000,
+    "observed": {
+      "Hawaii 5-O": 10802,
+      "Touchdown Tandems": 10982,
+      "Rookie of the Year Contenders": 5165,
+      "MVP Contenders": 3451,
+      "Contender Quads": 2030
+    },
+    "invalid": 0,
+    "scope": "Ordinary reported insert families only; arithmetic slot-cap test, not full catalog or production pack validation. Ticket group frequencies, redemption mapping and serial-numbered families excluded."
+  },
+  "product": {
+    "id": "2000_Playoff_Contenders_Football",
+    "year": 2000,
+    "brand": "Playoff Contenders",
+    "sport": "Football",
+    "cardsPerPack": 5,
+    "packsPerBox": 12,
+    "packPriceCents": 2615,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "packEligibleCards": 660,
+  "sets": [
+    {
+      "family": "Base",
+      "id": "2000_Playoff_Contenders_Football_Base",
+      "count": 197,
+      "eligible": 197,
+      "oddsPerPack": null,
+      "oddsStatus": "BASE",
+      "tierDefaults": {
+        "commonPrice": 0.2,
+        "semiStarPrice": 0.4,
+        "unlistedStarPrice": 0.75,
+        "star1Price": 1.5,
+        "star2Price": 3,
+        "star3Price": 4
+      }
+    },
+    {
+      "family": "Championship Ticket",
+      "id": "2000_Playoff_Contenders_Football_Championship_Ticket",
+      "count": 195,
+      "eligible": 195,
+      "oddsPerPack": 51,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 6,
+        "unlistedStarPrice": 10,
+        "star1Price": 20,
+        "star2Price": 40,
+        "star3Price": 100
+      }
+    },
+    {
+      "family": "Championship Fabric",
+      "id": "2000_Playoff_Contenders_Football_Championship_Fabric",
+      "count": 48,
+      "eligible": 48,
+      "oddsPerPack": 130,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 30,
+        "star3Price": 40
+      }
+    },
+    {
+      "family": "Hawaii 5-O",
+      "id": "2000_Playoff_Contenders_Football_Hawaii_5_O",
+      "count": 50,
+      "eligible": 50,
+      "oddsPerPack": 11,
+      "oddsStatus": "REPORTED",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 3,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 10
+      }
+    },
+    {
+      "family": "MVP Contenders",
+      "id": "2000_Playoff_Contenders_Football_MVP_Contenders",
+      "count": 30,
+      "eligible": 30,
+      "oddsPerPack": 35,
+      "oddsStatus": "REPORTED",
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6
+      }
+    },
+    {
+      "family": "Contender Quads",
+      "id": "2000_Playoff_Contenders_Football_Contender_Quads",
+      "count": 15,
+      "eligible": 15,
+      "oddsPerPack": 59,
+      "oddsStatus": "REPORTED",
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      }
+    },
+    {
+      "family": "Ultimate Quads",
+      "id": "2000_Playoff_Contenders_Football_Ultimate_Quads",
+      "count": 15,
+      "eligible": 15,
+      "oddsPerPack": 1100,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 30,
+        "star1Price": 50,
+        "star2Price": 75,
+        "star3Price": 125
+      }
+    },
+    {
+      "family": "Rookie of the Year Contenders",
+      "id": "2000_Playoff_Contenders_Football_Rookie_of_the_Year_Contenders",
+      "count": 20,
+      "eligible": 20,
+      "oddsPerPack": 23,
+      "oddsStatus": "REPORTED",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 3,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 10
+      }
+    },
+    {
+      "family": "Rookie of the Year Contenders Signatures",
+      "id": "2000_Playoff_Contenders_Football_Rookie_of_the_Year_Contenders_Signatures",
+      "count": 16,
+      "eligible": 16,
+      "oddsPerPack": 625,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 30,
+        "semiStarPrice": 50,
+        "unlistedStarPrice": 75,
+        "star1Price": 125,
+        "star2Price": 200,
+        "star3Price": 300
+      }
+    },
+    {
+      "family": "Touchdown Tandems",
+      "id": "2000_Playoff_Contenders_Football_Touchdown_Tandems",
+      "count": 30,
+      "eligible": 30,
+      "oddsPerPack": 11,
+      "oddsStatus": "REPORTED",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 3,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 10
+      }
+    },
+    {
+      "family": "Touchdown Tandems Total",
+      "id": "2000_Playoff_Contenders_Football_Touchdown_Tandems_Total",
+      "count": 30,
+      "eligible": 19,
+      "oddsPerPack": 2500,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 30,
+        "star1Price": 50,
+        "star2Price": 75,
+        "star3Price": 125
+      }
+    },
+    {
+      "family": "Round Numbers Autographs",
+      "id": "2000_Playoff_Contenders_Football_Round_Numbers_Autographs",
+      "count": 12,
+      "eligible": 12,
+      "oddsPerPack": 173,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 50,
+        "star1Price": 75,
+        "star2Price": 150,
+        "star3Price": 300
+      }
+    },
+    {
+      "family": "Round Numbers Autographs Gold",
+      "id": "2000_Playoff_Contenders_Football_Round_Numbers_Autographs_Gold",
+      "count": 14,
+      "eligible": 13,
+      "oddsPerPack": 2600,
+      "oddsStatus": "ESTIMATED",
+      "tierDefaults": {
+        "commonPrice": 30,
+        "semiStarPrice": 50,
+        "unlistedStarPrice": 75,
+        "star1Price": 125,
+        "star2Price": 200,
+        "star3Price": 300
+      }
+    }
+  ],
+  "ev": {
+    "estimated": 52.281586417174694,
+    "packPriceCents": 2615
+  },
+  "simulation": {
+    "status": "PENDING_LIVE_RECORD_VALIDATION"
+  }
+}
