@@ -223,7 +223,22 @@ export async function POST(req: Request) {
       }
 
       const chooseBase = (pool: PulledCard[], count: number) => hasWeightedBase(productId) ? pickWeightedBase(productId, pool, count) : pickUnique(pool, count);
-      const chosenBase = chooseBase(baseCards, baseNeeded);
+      // 1993-94 Finest uses a single jumbo VCS SKU; preserve its two division slots.
+      // A Refractor replaces one ordinary base card (documented VCS estimate).
+      const fixedFinest1993 = productId === "1993-94_Finest_Base_Basketball";
+      const finestDivision = (card: PulledCard) => {
+        const n = Number(card.cardNumber);
+        return Number.isInteger(n) && n >= 90 && n <= 129;
+      };
+      if (fixedFinest1993 && (cardsPerPack !== 14 || baseNeeded < 2 ||
+          baseCards.filter(finestDivision).length !== 40 ||
+          baseCards.length !== 220)) {
+        throw new Error("1993-94 Finest jumbo pool configuration invalid.");
+      }
+      const chosenBase = fixedFinest1993
+        ? [...pickUnique(baseCards.filter(card => !finestDivision(card)), baseNeeded - 2),
+           ...pickUnique(baseCards.filter(finestDivision), 2)]
+        : chooseBase(baseCards, baseNeeded);
 
       const chosenInserts: PulledCard[] = [];
 
@@ -263,6 +278,18 @@ export async function POST(req: Request) {
       }
 
       const pulled: PulledCard[] = [...chosenBase, ...chosenInserts];
+
+      if (fixedFinest1993) {
+        const mainId = productId + "_Main_Attraction";
+        const refId = productId + "_Refractors";
+        const refs = chosenInserts.filter(c => c.productSetId === refId).length;
+        if (pulled.length !== 14 || chosenBase.filter(finestDivision).length !== 2 ||
+            chosenBase.filter(c => !finestDivision(c)).length !== 11 - refs ||
+            refs > 1 || chosenInserts.filter(c => c.productSetId === mainId).length !== 1 ||
+            chosenInserts.length !== refs + 1 || new Set(pulled.map(c => c.id)).size !== 14) {
+          throw new Error("1993-94 Finest jumbo pack collation failed.");
+        }
+      }
 
       if (fixedNintendo && (chosenBase.length !== 2 || chosenInserts.length !== 3 || pulled.length !== 5)) {
         throw new Error("Nintendo pack collation failed: incomplete sticker or scratch-off pool.");
