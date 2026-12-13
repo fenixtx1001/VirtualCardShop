@@ -504,6 +504,57 @@
     "packPriceCents": 2615
   },
   "simulation": {
-    "status": "PENDING_LIVE_RECORD_VALIDATION"
+    "status": "PASS_READ_ONLY_MIRROR",
+    "packs": 240000,
+    "invalid": 0,
+    "counts": {
+      "Championship Ticket": 4715,
+      "MVP Contenders": 6834,
+      "Touchdown Tandems": 21698,
+      "NFL Rookie Ticket": 23852,
+      "Rookie of the Year Contenders": 10499,
+      "NFL Europe Ticket": 7979,
+      "Hawaii 5-O": 21541,
+      "Contender Quads": 4089,
+      "Veteran Playoff Ticket": 3943,
+      "Championship Fabric": 1802,
+      "Round Numbers Autographs": 1408,
+      "Rookie of the Year Contenders Signatures": 381,
+      "Round Numbers Autographs Gold": 101,
+      "Touchdown Tandems Total": 98,
+      "Ultimate Quads": 234
+    },
+    "meanEV": 48.15167729166691,
+    "autographCardsPerBox": 1.9753,
+    "dualChasePacks": 11539,
+    "brady": {
+      "base": 455,
+      "championship": 19,
+      "roundNumbers": 118,
+      "exactNumbers": 18
+    },
+    "notes": "Independent mirror using fresh live records; no actual authenticated pack opening, no inventory consumed. Simulated EV variation driven by very high-value Brady chase cards."
+  },
+  "liveValidation": {
+    "status": "PASS_UNRELEASED_WITH_CARD_LEVEL_HOLDS",
+    "productId": "2000_Playoff_Contenders_Football",
+    "released": false,
+    "totalCards": 672,
+    "uniqueWithinSets": 672,
+    "priced": 672,
+    "tiered": 672,
+    "sets": 13,
+    "eligible": 660,
+    "excluded": 12,
+    "baseSigned": 96,
+    "championshipSigned": 94,
+    "championshipCatalogSerial100": 195,
+    "imagesFilled": 0,
+    "deployments": {
+      "collation": "dpl_3h6u7AiZYzcFg7G9zR76rVrxHY5L",
+      "opening": "dpl_GJ3AuFCnhcYcJXjChoG5vuSB9Cui",
+      "pricing": "dpl_4UC7QKtrnEbhanrXedxuSNUbZxch",
+      "status": "READY"
+    }
   }
 }
