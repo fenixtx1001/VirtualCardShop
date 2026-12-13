@@ -1,0 +1,165 @@
+{
+  "status": "STAGED_NOT_IMPORTABLE",
+  "proposedProductId": "1998_SP_Authentic_Football",
+  "released": false,
+  "counts": {
+    "Base": 126,
+    "Die Cuts": 126,
+    "Maximum Impact": 30,
+    "Maximum Impact SE Die Cut": 30,
+    "Special Forces": 30,
+    "Player's Ink Green": 30,
+    "Player's Ink Silver": 30,
+    "Player's Ink Gold": 30,
+    "Memorabilia Redemptions": 30,
+    "Player's Ink Redemption": 1
+  },
+  "total": 463,
+  "odds": {
+    "hobby": {
+      "cardsPerPack": 5,
+      "packsPerBox": 24
+    },
+    "maximumImpact": 4,
+    "playersInkOverall": 23,
+    "proposedAllocation": {
+      "status": "REVIEW_ONLY_VCS_ESTIMATE",
+      "Green": 0.9,
+      "Silver": 0.08,
+      "Gold": 0.02,
+      "notes": "Illustrative conditional weights; not historical. Do not activate before voucher routing and Gold membership resolved."
+    },
+    "unknown": [
+      "Base numbered subset frequency",
+      "Die Cuts",
+      "Maximum Impact SE Die Cut",
+      "Special Forces",
+      "Memorabilia Redemptions",
+      "Autograph finish and redemption splits"
+    ]
+  },
+  "blockers": [
+    "Gold complete checklist and actual jersey serials unavailable from TCDB; candidate numbers are jersey references, not verified card serials.",
+    "M1–M30 secondary checklist lists subjects but actual voucher versus prize descriptions and physical evidence unavailable; hold entire family and AW-X until verified.",
+    "TCDB direct Die Cuts and several insert pages unavailable; full secondary parallel/checklist reconciliation is provisional.",
+    "Generic production engine independently rolls sets and uniformly selects base; one shared autograph family hit with conditional finish selection and a max-five slot guard needed. Numbered base scarcity requires review. Do not treat all numbered cards as equally available as unnumbered without acknowledging estimate.",
+    "No verified wrapper odds for the serial-numbered families; no invented historical odds. Five-card box configuration corroborated by retailer and collectors.",
+    "No image assets ingested; all pricing unverified."
+  ],
+  "sources": [
+    "https://www.tcdb.com/Checklist.cfm/sid/4254/1998-SP-Authentic",
+    "https://www.tcdb.com/Checklist.cfm/sid/4254/1998-SP-Authentic?PageIndex=2",
+    "https://www.tcdb.com/Checklist.cfm/sid/34817/1998-SP-Authentic-Die-Cuts",
+    "https://www.tcdb.com/Checklist.cfm/sid/34822/1998-SP-Authentic-Players-Ink-Green",
+    "https://www.tcdb.com/Checklist.cfm/sid/34823/1998-SP-Authentic-Players-Ink-Silver",
+    "https://www.psacard.com/psasetregistry/football/company-sets/1998-sp-authentic-players-ink-silver/composition/24727",
+    "https://www.cardboardconnection.com/1998-sp-authentic-football-cards",
+    "https://opg.beckett.com/football/1998/sp-authentic-maximum-impact",
+    "https://www.steelcitycollectibles.com/i/1998-upper-deck-sp-authentic-football-hobby-box--please-read-",
+    "https://www.sportscollectorsdaily.com/1998-sp-authentic-football-set/",
+    "https://cardgrader.ai/sports-card-database/football/1998-upper-deck-sp-authentic",
+    "https://www.jaysfootballcards.com/autograph-redemptions",
+    "https://www.sportscardspro.com/console/football-cards-1998-sp-authentic",
+    "https://www.cardcenteringtool.com/sets/football/1998-sp-authentic",
+    "https://www.cardcenteringtool.com/sets/football/1998-sp-authentic-player-s-ink"
+  ],
+  "vectors": {
+    "Base": [
+      0.5,
+      0.75,
+      1,
+      2,
+      3,
+      5
+    ],
+    "Die Cuts": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ],
+    "Maximum Impact": [
+      1,
+      1.5,
+      2,
+      3,
+      4,
+      6
+    ],
+    "Maximum Impact SE Die Cut": [
+      100,
+      200,
+      400,
+      750,
+      1500,
+      2500
+    ],
+    "Special Forces": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ],
+    "Player's Ink Green": [
+      12,
+      20,
+      50,
+      75,
+      150,
+      300
+    ],
+    "Player's Ink Silver": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ],
+    "Player's Ink Gold": [
+      30,
+      50,
+      75,
+      125,
+      200,
+      300
+    ],
+    "Memorabilia Redemptions": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ],
+    "Player's Ink Redemption": [
+      3,
+      4,
+      5,
+      8,
+      12,
+      20
+    ]
+  },
+  "pricingReference": "Owner-verified same-year SPx Base/Gold, Collector's Edge Masters 50-Point/Gold/Super Masters Autographs, Metal Universe Autographics/PMG Masters; provisional, no existing tiers changed. Raw-guide estimates only, no graded sales converted.",
+  "simulation": {
+    "status": "PARTIAL_SLOT_ARITHMETIC_ONLY_NOT_LIVE_OR_FULL_POOL_TEST",
+    "packs": 36000,
+    "maximumImpactHits": 9038,
+    "autographFamilyHits": 1522,
+    "finishCounts": {
+      "Green": 1374,
+      "Silver": 114,
+      "Gold": 34
+    },
+    "invalid": 0
+  },
+  "imageSlots": {
+    "filled": 0,
+    "total": 926
+  }
+}
