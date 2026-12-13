@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT_UNRELEASED",
+  "operation": "IDEMPOTENT_CREATE_OR_REUSE",
+  "product": {
+    "id": "1995_Fleer_Ultra_Spider_Man",
+    "year": 1995,
+    "brand": "Fleer Ultra Spider-Man Premiere Edition",
+    "sport": "Non-Sport",
+    "cardsPerPack": 10,
+    "packsPerBox": 36,
+    "packPriceCents": 0,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "cardsFile": "1995-fleer-ultra-spider-man.cards.csv",
+  "source": {
+    "base": "https://www.tcdb.com/Checklist.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+    "base2": "https://www.tcdb.com/Checklist.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man?PageIndex=2",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+    "collector": "https://www.tradercracks.com/1995-fleer-ultra-spider-man-trading-cards-checklist",
+    "alternate": "https://www.cardboardconnection.com/1995-fleer-ultra-spider-man-trading-cards",
+    "allender": "https://www.nslists.com/spid95ul.htm",
+    "packaging": "https://www.steelcitycollectibles.com/i/1995-fleer-ultra-spider-man-hobby-box",
+    "sealedBox": "https://collectibleentertainment.com/product/1995-ultra-spider-man-premiere-edition-sealed-trading-card-box/",
+    "sellSheets": "https://www.tcdb.com/SellSheets.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+    "market": "https://www.pricecharting.com/console/1995-fleer-ultra-spider-man"
+  },
+  "decisions": {
+    "checklist": "TCDB base pages accessible; printed subset ranges reconciled with Allender/TraderCracks; #63 Warrant included in Characters; TCDB titles #93 Power and Responsibility, #98 Death of a Parker, #99–108 subject names (not descriptive battle title), #140 Hollywood Sign. Gold #1–149 only. Insert numbers stored as numeric original ordinal, actual 'x of y' printed metadata preserved. Unnumbered UltraPrints and panels use NNO descriptive internal keys; no fictitious printed number.",
+    "pack": "10 total cards × 36 packs confirmed by sealed-box seller and SpiderFan; guaranteed 1 signature within 10; remaining 9 slots minus optional insert hits filled with base. No physical wrapper/sell sheet odds readable independently. TCDB/TraderCracks report ClearChrome 1:7, Golden Web 1:3, Masterpieces 1:3, HoloBlast 1:9; Cardboard Connection reports 1:6, 1:2, 1:2, 1:9. Ewbank auction claims HoloBlast 1:18. No evidence these are format-specific. Use TCDB rates as provisional virtual estimates for optional families, independent rolls (joint physical collation unknown). Gold guarantee corroborated. Maximum 5 inserts, minimum 5 base. No extra cards.",
+    "nonPack": "10 oversized UltraPrints, reported set per case by TraderCracks/Cardboard Connection; TCDB wording one per case is ambiguous. No case pack roll. 2 verified uncut promotional panels and 5 related Ralston Foods cereal cards included solely as nonpack family (TCDB separate listing). Do not split panels into artificial singles. Dealer sell sheet, binder, poster and 30-card uncut ClearChrome sheet documented as related non-card artifacts, not counted as card records. Allender lists Bagley signed /1000 9-up panel with 1994-style art; connection to 1995 product unconfirmed, held outside catalog pending evidence. No standalone sample verified.",
+    "pricing": "No owner-verified complete Marvel vectors available in current queried references; use existing 1992 Impel and 1995 Ultra X-Men non-sport vectors as provisional starting point. Review exact numbered raw guide signals and TCDB submitted medians; prices unverified, no graded-to-raw inference. ClearChrome #9 estimate between $5.02 TCDB median and $9.99 reported sale. No existing tiers overwritten.",
+    "images": "No verified image binaries ingested in this pass; blank slots only, no placeholders. Separate Image Factory."
+  },
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1995_Fleer_Ultra_Spider_Man_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 150,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 0.15,
+        "semiStarPrice": 0.4,
+        "unlistedStarPrice": 0.6,
+        "star1Price": 1,
+        "star2Price": 2,
+        "star3Price": 3
+      }
+    },
+    {
+      "key": "Gold Foil Signature",
+      "id": "1995_Fleer_Ultra_Spider_Man_Gold_Foil_Signature",
+      "name": "Gold Foil Signature",
+      "kind": "INSERT",
+      "expectedCards": 149,
+      "oddsPerPack": 1,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/83008/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.25,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5
+      },
+      "oddsResearch": {
+        "status": "PUBLISHED",
+        "packFormat": "Standard VCS hobby 10 total cards",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+        "evidence": "Guaranteed one per pack corroborated by TCDB and independent collector sources",
+        "estimateMethod": null
+      }
+    },
+    {
+      "key": "ClearChrome",
+      "id": "1995_Fleer_Ultra_Spider_Man_ClearChrome",
+      "name": "ClearChrome",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 7,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/83006/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 1.5,
+        "semiStarPrice": 2.5,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 6,
+        "star3Price": 9.5
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "packFormat": "Standard VCS hobby 10 total cards",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+        "evidence": "Conflicting historical sources; use TCDB lead as VCS estimate, not manufacturer verified",
+        "estimateMethod": "Use TCDB reported family rate, independent rolls; historical physical collation not established"
+      }
+    },
+    {
+      "key": "Golden Web",
+      "id": "1995_Fleer_Ultra_Spider_Man_Golden_Web",
+      "name": "Golden Web",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 3,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/83003/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 5
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "packFormat": "Standard VCS hobby 10 total cards",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+        "evidence": "Conflicting historical sources; use TCDB lead as VCS estimate, not manufacturer verified",
+        "estimateMethod": "Use TCDB reported family rate, independent rolls; historical physical collation not established"
+      }
+    },
+    {
+      "key": "HoloBlast",
+      "id": "1995_Fleer_Ultra_Spider_Man_HoloBlast",
+      "name": "HoloBlast",
+      "kind": "INSERT",
+      "expectedCards": 6,
+      "oddsPerPack": 9,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/83005/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 3,
+        "semiStarPrice": 5,
+        "unlistedStarPrice": 6,
+        "star1Price": 7,
+        "star2Price": 9,
+        "star3Price": 10
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "packFormat": "Standard VCS hobby 10 total cards",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+        "evidence": "Conflicting historical sources; use TCDB lead as VCS estimate, not manufacturer verified",
+        "estimateMethod": "Use TCDB reported family rate, independent rolls; historical physical collation not established"
+      }
+    },
+    {
+      "key": "Masterpieces",
+      "id": "1995_Fleer_Ultra_Spider_Man_Masterpieces",
+      "name": "Masterpieces",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 3,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/83004/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 5
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "packFormat": "Standard VCS hobby 10 total cards",
+        "sourceUrl": "https://www.tcdb.com/Inserts.cfm/sid/74979/1995-Fleer-Ultra-Spider-Man",
+        "evidence": "Conflicting historical sources; use TCDB lead as VCS estimate, not manufacturer verified",
+        "estimateMethod": "Use TCDB reported family rate, independent rolls; historical physical collation not established"
+      }
+    },
+    {
+      "key": "UltraPrints",
+      "id": "1995_Fleer_Ultra_Spider_Man_UltraPrints",
+      "name": "UltraPrints",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/83007/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "packFormat": "Standard hobby",
+        "originalDistribution": "Case topper",
+        "evidence": "Documented non-pack issue; owner excluded from regular packs",
+        "sourceUrl": "https://www.nslists.com/spid95ul.htm"
+      }
+    },
+    {
+      "key": "Promotional Panels",
+      "id": "1995_Fleer_Ultra_Spider_Man_Promotional_Panels",
+      "name": "Promotional Panels",
+      "kind": "INSERT",
+      "expectedCards": 2,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tradercracks.com/1995-fleer-ultra-spider-man-trading-cards-checklist",
+      "tierDefaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "packFormat": "Standard hobby",
+        "originalDistribution": "Magazine promo panel",
+        "evidence": "Documented non-pack issue; owner excluded from regular packs",
+        "sourceUrl": "https://www.nslists.com/spid95ul.htm"
+      }
+    },
+    {
+      "key": "Ralston Foods Promos",
+      "id": "1995_Fleer_Ultra_Spider_Man_Ralston_Foods_Promos",
+      "name": "Ralston Foods Promos",
+      "kind": "INSERT",
+      "expectedCards": 5,
+      "oddsPerPack": null,
+      "sourceUrl": "https://www.tcdb.com/Checklist.cfm/sid/143861/1995-Fleer-Ultra-Spider-Man",
+      "tierDefaults": {
+        "commonPrice": 0.75,
+        "semiStarPrice": 1,
+        "unlistedStarPrice": 1.25,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 5
+      },
+      "oddsResearch": {
+        "status": "EXCLUDED",
+        "excludedBecause": "OWNER_EXCLUDED",
+        "packFormat": "Standard hobby",
+        "originalDistribution": "Cereal promotion",
+        "evidence": "Documented non-pack issue; owner excluded from regular packs",
+        "sourceUrl": "https://www.nslists.com/spid95ul.htm"
+      }
+    }
+  ],
+  "review": {
+    "pricing": "PROVISIONAL",
+    "images": "PENDING",
+    "release": "UNRELEASED"
+  }
+}
