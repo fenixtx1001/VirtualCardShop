@@ -2,6 +2,14 @@
 
 The [catalog manifest](2001-topps-baseball.manifest.json) and [priced checklist](2001-topps-baseball.cards.csv) define the unreleased VCS product. One ten-card Hobby pack is the VCS format. Each pack chooses one of the two series with equal probability and uses that series for every card. A VCS box contains 36 such packs. A physical box was sold by series. The shop, opener, and admin pricing use the same Hobby collation profile.
 
+## Production verification
+
+The catalog is live as one unreleased product, `2001_Topps_Baseball`. The [production deployment](https://vercel.com/johns-projects-e8f37906/virtualcardshop/G97iW2TNA8Wnzo5QXasYTNsaWjNj) contains the [merged import and collation code](https://github.com/fenixtx1001/VirtualCardShop/pull/181).
+
+- Compared all 4,406 cards across 30 ProductSets against the committed CSV for card number, subject, team, subset, variant, and book value. Every row matched and linked to the expected set. Base and Gold each had 405 Series 1 cards, 385 Series 2 cards, and no missing or duplicate numbers. All 915 tier identities had live tier assignments. Card scans and owner price verification are pending.
+- Verified the live settings of 10 cards per pack, 36 packs per box, and an automatic VCS pack price of $2.40. The model gives $4.75 in expected book value per pack.
+- TypeScript and 60 tests passed. A 160,000-pack simulation using the checked-in catalog produced no cross-series cards. Gold appeared in 4,750 of 80,089 Series 1 packs and 5,694 of 79,911 Series 2 packs, consistent with the 1:17 and 1:14 Hobby rates. The simulation used the deployed collation rules without opening production packs.
+
 ## Checklist audit
 
 | Checklist | Series 1 | Series 2 | Total |
