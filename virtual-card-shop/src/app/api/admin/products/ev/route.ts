@@ -1,7 +1,8 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireUser } from "@/lib/current-user";
-import { automaticPackPriceCents } from "@/lib/pack-pricing";
+import { TOPPS_2001 } from "@/lib/topps-2001";
+import { automaticPackPriceCents, calculateProductPackPricing } from "@/lib/pack-pricing";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -136,7 +137,17 @@ export async function GET(req: Request) {
     packPriceCents: number;
   }> = [];
 
-  const items = products.map((product) => {
+  const items = await Promise.all(products.map(async (product) => {
+    if (product.id === TOPPS_2001) {
+      const pricing = await calculateProductPackPricing(product.id);
+      if (!pricing) throw new Error("2001 Topps product disappeared during pricing.");
+      const { packPriceCents, ...item } = pricing;
+      if (pricing.autoPackPricing && packPriceCents !== product.packPriceCents) {
+        priceUpdates.push({ productId: product.id, packPriceCents });
+      }
+      return item;
+    }
+
     const cardsPerPack =
       typeof product.cardsPerPack === "number" &&
       product.cardsPerPack > 0
@@ -253,7 +264,7 @@ export async function GET(req: Request) {
 
       inserts,
     };
-  });
+  }));
 
   if (priceUpdates.length > 0) {
     await prisma.$transaction(

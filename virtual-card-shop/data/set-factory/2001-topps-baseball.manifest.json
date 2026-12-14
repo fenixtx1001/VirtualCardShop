@@ -1,0 +1,731 @@
+{
+  "product": {
+    "id": "2001_Topps_Baseball",
+    "sport": "Baseball",
+    "year": 2001,
+    "brand": "Topps",
+    "released": false,
+    "cardsPerPack": 10,
+    "packsPerBox": 36,
+    "autoPackPricing": true
+  },
+  "cardsFile": "2001-topps-baseball.cards.csv",
+  "packModel": "10-card Hobby; each VCS pack independently selects Series 1 or Series 2 with equal probability",
+  "excludedFromHobby": [
+    "Factory sets",
+    "Promotional cards",
+    "Retail Hit Parade",
+    "HTA Triple Relics",
+    "Channel checklist cards without confirmed slot rates",
+    "Autograph fulfillment without confirmed pack placement",
+    "Open-ended History and Vintage buybacks",
+    "Unallocated Team Topps Legends"
+  ],
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "2001_Topps_Baseball_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 790,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "A_Look_Ahead",
+      "id": "2001_Topps_Baseball_A_Look_Ahead",
+      "name": "A Look Ahead",
+      "kind": "INSERT",
+      "oddsPerPack": 50,
+      "hobbyOddsBySeries": [
+        25,
+        null
+      ],
+      "expectedCards": 10,
+      "defaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 30,
+        "star3Price": 40
+      },
+      "pricingReferences": [
+        "2001_Fleer_EX_Baseball_Autographed_Rookies_Prospects",
+        "2001_Topps_Stars_Baseball_Onyx",
+        "2000_Topps_All-Star_Rookie_Team_Baseball"
+      ]
+    },
+    {
+      "key": "A_Tradition_Continues",
+      "id": "2001_Topps_Baseball_A_Tradition_Continues",
+      "name": "A Tradition Continues",
+      "kind": "INSERT",
+      "oddsPerPack": 34,
+      "hobbyOddsBySeries": [
+        17,
+        null
+      ],
+      "expectedCards": 30,
+      "defaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 5,
+        "star3Price": 8
+      },
+      "pricingReferences": [
+        "2000_Topps_All-Star_Rookie_Team_Baseball",
+        "1996_Topps_Baseball_mystery_finest",
+        "2001_Fleer_EX_Baseball_Essential_Credentials"
+      ]
+    },
+    {
+      "key": "Archives_Future_Rookie_Reprints",
+      "id": "2001_Topps_Baseball_Archives_Future_Rookie_Reprints",
+      "name": "Archives Future Rookie Reprints",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 20,
+      "defaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2.5,
+        "star1Price": 3.5,
+        "star2Price": 5,
+        "star3Price": 8
+      },
+      "pricingReferences": [
+        "1996_Topps_Baseball_mystery_finest_refractors",
+        "2000_UD_Ionix_Baseball_Reciprocal",
+        "1994_Topps_Baseball_gold"
+      ]
+    },
+    {
+      "key": "Archives_Future_Rookie_Reprints_Gold_Border",
+      "id": "2001_Topps_Baseball_Archives_Future_Rookie_Reprints_Gold_Border",
+      "name": "Archives Future Rookie Reprints Gold Border",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 20,
+      "defaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2.5,
+        "star1Price": 3.5,
+        "star2Price": 5,
+        "star3Price": 8
+      },
+      "pricingReferences": [
+        "1996_Topps_Baseball_mystery_finest_refractors",
+        "2000_UD_Ionix_Baseball_Reciprocal",
+        "1994_Topps_Baseball_gold"
+      ]
+    },
+    {
+      "key": "Base_Hit_Autograph_Relics",
+      "id": "2001_Topps_Baseball_Base_Hit_Autograph_Relics",
+      "name": "Base Hit Autograph Relics",
+      "kind": "INSERT",
+      "oddsPerPack": 2924,
+      "hobbyOddsBySeries": [
+        null,
+        1462
+      ],
+      "expectedCards": 28,
+      "defaults": {
+        "commonPrice": 25,
+        "semiStarPrice": 40,
+        "unlistedStarPrice": 60,
+        "star1Price": 100,
+        "star2Price": 200,
+        "star3Price": 300
+      },
+      "pricingReferences": [
+        "1998_Bowman_Certified_Autographs_Gold_Baseball",
+        "2001_Bowman_Baseball_Rookie_Reprints_Autographs",
+        "2000_Topps_Autographs_Baseball"
+      ]
+    },
+    {
+      "key": "Before_There_Was_Topps",
+      "id": "2001_Topps_Baseball_Before_There_Was_Topps",
+      "name": "Before There Was Topps",
+      "kind": "INSERT",
+      "oddsPerPack": 50,
+      "hobbyOddsBySeries": [
+        null,
+        25
+      ],
+      "expectedCards": 10,
+      "defaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 30,
+        "star3Price": 40
+      },
+      "pricingReferences": [
+        "2001_Fleer_EX_Baseball_Autographed_Rookies_Prospects",
+        "2001_Topps_Stars_Baseball_Onyx",
+        "2000_Topps_All-Star_Rookie_Team_Baseball"
+      ]
+    },
+    {
+      "key": "Combos",
+      "id": "2001_Topps_Baseball_Combos",
+      "name": "Combos",
+      "kind": "INSERT",
+      "oddsPerPack": 12,
+      "hobbyOddsBySeries": [
+        12,
+        12
+      ],
+      "expectedCards": 20,
+      "defaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 0.75,
+        "unlistedStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 3,
+        "star3Price": 4
+      },
+      "pricingReferences": [
+        "2000_Topps_All-Topps_Team_Baseball",
+        "1996_Topps_Baseball_profiles_al",
+        "2001_Topps_Stars_Baseball_Player_s_Choice_Awards"
+      ]
+    },
+    {
+      "key": "For_Topps_Employees",
+      "id": "2001_Topps_Baseball_For_Topps_Employees",
+      "name": "For Topps Employees Factory Set",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 790,
+      "defaults": {
+        "commonPrice": 2.5,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 6,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30
+      },
+      "pricingReferences": [
+        "1998_Donruss_Baseball_Press_Proofs_Gold",
+        "1997_Studio_Baseball_press_proofs_gold",
+        "1997_Bowman_Chrome_Baseball_refractors"
+      ]
+    },
+    {
+      "key": "Golden_Anniversary",
+      "id": "2001_Topps_Baseball_Golden_Anniversary",
+      "name": "Golden Anniversary",
+      "kind": "INSERT",
+      "oddsPerPack": 20,
+      "hobbyOddsBySeries": [
+        10,
+        null
+      ],
+      "expectedCards": 50,
+      "defaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 5,
+        "star2Price": 6,
+        "star3Price": 8
+      },
+      "pricingReferences": [
+        "2000_Topps_21st_Century_Topps_Baseball",
+        "2001_Fleer_EX_Baseball_E_Xtra_Innings",
+        "1996_Topps_Baseball_master_of_the_game"
+      ]
+    },
+    {
+      "key": "Golden_Anniversary_Autographs",
+      "id": "2001_Topps_Baseball_Golden_Anniversary_Autographs",
+      "name": "Golden Anniversary Autographs",
+      "kind": "INSERT",
+      "oddsPerPack": 266,
+      "hobbyOddsBySeries": [
+        346,
+        216
+      ],
+      "expectedCards": 97,
+      "defaults": {
+        "commonPrice": 20,
+        "semiStarPrice": 25,
+        "unlistedStarPrice": 40,
+        "star1Price": 75,
+        "star2Price": 150,
+        "star3Price": 200
+      },
+      "pricingReferences": [
+        "2000_Topps_Autographs_Baseball",
+        "2001_Topps_Stars_Baseball_Autographs",
+        "2000_Topps_Stars_Autographs_Baseball"
+      ]
+    },
+    {
+      "key": "Hit_Parade_Bat_Relics",
+      "id": "2001_Topps_Baseball_Hit_Parade_Bat_Relics",
+      "name": "Hit Parade Bat Relics",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 6,
+      "defaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 30,
+        "star1Price": 50,
+        "star2Price": 75,
+        "star3Price": 100
+      },
+      "pricingReferences": [
+        "2000_Topps_Stadium_Relics_Baseball",
+        "2001_Topps_Stars_Baseball_Player_s_Choice_Awards_Relics",
+        "2002_Bowman_Baseball_Relics"
+      ]
+    },
+    {
+      "key": "Home_Team_Advantage",
+      "id": "2001_Topps_Baseball_Home_Team_Advantage",
+      "name": "Home Team Advantage Factory Set",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 790,
+      "defaults": {
+        "commonPrice": 2.5,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 6,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30
+      },
+      "pricingReferences": [
+        "1998_Donruss_Baseball_Press_Proofs_Gold",
+        "1997_Studio_Baseball_press_proofs_gold",
+        "1997_Bowman_Chrome_Baseball_refractors"
+      ]
+    },
+    {
+      "key": "King_of_Kings_Relics",
+      "id": "2001_Topps_Baseball_King_of_Kings_Relics",
+      "name": "King of Kings Relics",
+      "kind": "INSERT",
+      "oddsPerPack": 2211,
+      "hobbyOddsBySeries": [
+        2056,
+        2391
+      ],
+      "expectedCards": 8,
+      "defaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 30,
+        "star1Price": 50,
+        "star2Price": 75,
+        "star3Price": 100
+      },
+      "pricingReferences": [
+        "2000_Topps_Stadium_Relics_Baseball",
+        "2001_Topps_Stars_Baseball_Player_s_Choice_Awards_Relics",
+        "2002_Bowman_Baseball_Relics"
+      ]
+    },
+    {
+      "key": "Limited_Edition",
+      "id": "2001_Topps_Baseball_Limited_Edition",
+      "name": "Limited Edition Factory Set",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 790,
+      "defaults": {
+        "commonPrice": 2.5,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 6,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30
+      },
+      "pricingReferences": [
+        "1998_Donruss_Baseball_Press_Proofs_Gold",
+        "1997_Studio_Baseball_press_proofs_gold",
+        "1997_Bowman_Chrome_Baseball_refractors"
+      ]
+    },
+    {
+      "key": "Noteworthy",
+      "id": "2001_Topps_Baseball_Noteworthy",
+      "name": "Noteworthy",
+      "kind": "INSERT",
+      "oddsPerPack": 16,
+      "hobbyOddsBySeries": [
+        null,
+        8
+      ],
+      "expectedCards": 50,
+      "defaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 0.75,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2.5,
+        "star2Price": 3.5,
+        "star3Price": 5
+      },
+      "pricingReferences": [
+        "2000_Topps_21st_Century_Topps_Baseball",
+        "1996_Topps_Baseball_master_of_the_game",
+        "2000_Bowman_Baseball_bowmans_best_previews"
+      ]
+    },
+    {
+      "key": "Pre_Production_Promos",
+      "id": "2001_Topps_Baseball_Pre_Production_Promos",
+      "name": "Pre-Production Promos",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 3,
+      "defaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 30,
+        "star3Price": 40
+      },
+      "pricingReferences": [
+        "2001_Fleer_EX_Baseball_Autographed_Rookies_Prospects",
+        "2001_Topps_Stars_Baseball_Onyx",
+        "2000_Topps_All-Star_Rookie_Team_Baseball"
+      ]
+    },
+    {
+      "key": "Press_Release_Jumbos",
+      "id": "2001_Topps_Baseball_Press_Release_Jumbos",
+      "name": "Press Release Jumbos",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 8,
+      "defaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 5,
+        "star2Price": 6,
+        "star3Price": 8
+      },
+      "pricingReferences": [
+        "2000_Topps_21st_Century_Topps_Baseball",
+        "2001_Fleer_EX_Baseball_E_Xtra_Innings",
+        "1996_Topps_Baseball_master_of_the_game"
+      ]
+    },
+    {
+      "key": "Series_1_HTA_Jumbo_Checklists",
+      "id": "2001_Topps_Baseball_Series_1_HTA_Jumbo_Checklists",
+      "name": "Series 1 HTA Jumbo Checklists",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 4,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "Series_1_Red_Hobby_Checklists",
+      "id": "2001_Topps_Baseball_Series_1_Red_Hobby_Checklists",
+      "name": "Series 1 Red Hobby Checklists",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 4,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "Series_1_Yellow_Retail_Checklists",
+      "id": "2001_Topps_Baseball_Series_1_Yellow_Retail_Checklists",
+      "name": "Series 1 Yellow Retail Checklists",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 4,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "Series_2_HTA_Jumbo_Checklists",
+      "id": "2001_Topps_Baseball_Series_2_HTA_Jumbo_Checklists",
+      "name": "Series 2 HTA Jumbo Checklists",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 4,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "Series_2_Red_Hobby_Checklists",
+      "id": "2001_Topps_Baseball_Series_2_Red_Hobby_Checklists",
+      "name": "Series 2 Red Hobby Checklists",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 4,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "Series_2_Yellow_Retail_Checklists",
+      "id": "2001_Topps_Baseball_Series_2_Yellow_Retail_Checklists",
+      "name": "Series 2 Yellow Retail Checklists",
+      "kind": "CATALOG_ONLY",
+      "oddsPerPack": null,
+      "hobbyOddsBySeries": null,
+      "expectedCards": 4,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReferences": [
+        "2000_Topps_Base_Baseball",
+        "1998_Topps_Baseball_base",
+        "1996_Topps_Baseball_base"
+      ]
+    },
+    {
+      "key": "Shot_Heard_Round_the_World_Dual_Autograph",
+      "id": "2001_Topps_Baseball_Shot_Heard_Round_the_World_Dual_Autograph",
+      "name": "Shot Heard Round the World Dual Autograph",
+      "kind": "INSERT",
+      "oddsPerPack": 14598,
+      "hobbyOddsBySeries": [
+        7299,
+        null
+      ],
+      "expectedCards": 1,
+      "defaults": {
+        "commonPrice": 50,
+        "semiStarPrice": 100,
+        "unlistedStarPrice": 150,
+        "star1Price": 250,
+        "star2Price": 400,
+        "star3Price": 750
+      },
+      "pricingReferences": [
+        "2001_Bowman_Baseball_Rookie_Reprints_Bats_Autographs",
+        "2000_Topps_Autographs_Baseball",
+        "1998_Bowman_Certified_Autographs_Gold_Baseball"
+      ]
+    },
+    {
+      "key": "Through_the_Years_Reprints",
+      "id": "2001_Topps_Baseball_Through_the_Years_Reprints",
+      "name": "Through the Years Reprints",
+      "kind": "INSERT",
+      "oddsPerPack": 16,
+      "hobbyOddsBySeries": [
+        8,
+        null
+      ],
+      "expectedCards": 50,
+      "defaults": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 0.75,
+        "unlistedStarPrice": 1.5,
+        "star1Price": 2.5,
+        "star2Price": 3.5,
+        "star3Price": 5
+      },
+      "pricingReferences": [
+        "2000_Topps_21st_Century_Topps_Baseball",
+        "1996_Topps_Baseball_master_of_the_game",
+        "2000_Bowman_Baseball_bowmans_best_previews"
+      ]
+    },
+    {
+      "key": "Gold",
+      "id": "2001_Topps_Baseball_Gold",
+      "name": "Topps Gold /2001",
+      "kind": "PARALLEL",
+      "oddsPerPack": 15,
+      "hobbyOddsBySeries": [
+        17,
+        14
+      ],
+      "expectedCards": 790,
+      "defaults": {
+        "commonPrice": 2.5,
+        "semiStarPrice": 4,
+        "unlistedStarPrice": 6,
+        "star1Price": 8,
+        "star2Price": 15,
+        "star3Price": 30
+      },
+      "pricingReferences": [
+        "1998_Donruss_Baseball_Press_Proofs_Gold",
+        "1997_Studio_Baseball_press_proofs_gold",
+        "1997_Bowman_Chrome_Baseball_refractors"
+      ]
+    },
+    {
+      "key": "Topps_Originals_Game_Worn_Jerseys",
+      "id": "2001_Topps_Baseball_Topps_Originals_Game_Worn_Jerseys",
+      "name": "Topps Originals Game-Worn Jerseys",
+      "kind": "INSERT",
+      "oddsPerPack": 1092,
+      "hobbyOddsBySeries": [
+        1172,
+        1023
+      ],
+      "expectedCards": 10,
+      "defaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 15,
+        "unlistedStarPrice": 20,
+        "star1Price": 40,
+        "star2Price": 60,
+        "star3Price": 75
+      },
+      "pricingReferences": [
+        "2000_Topps_Stadium_Relics_Baseball",
+        "2001_Topps_Stars_Baseball_Game_Gear_Jerseys",
+        "2000_Topps_Stars_Game_Gear_Jerseys_Baseball"
+      ]
+    },
+    {
+      "key": "Two_of_a_Kind_Bat_Relic",
+      "id": "2001_Topps_Baseball_Two_of_a_Kind_Bat_Relic",
+      "name": "Two of a Kind Bat Relic",
+      "kind": "INSERT",
+      "oddsPerPack": 60334,
+      "hobbyOddsBySeries": [
+        null,
+        30167
+      ],
+      "expectedCards": 1,
+      "defaults": {
+        "commonPrice": 12,
+        "semiStarPrice": 20,
+        "unlistedStarPrice": 30,
+        "star1Price": 50,
+        "star2Price": 75,
+        "star3Price": 100
+      },
+      "pricingReferences": [
+        "2001_Bowman_Baseball_Rookie_Reprints_Bats",
+        "2001_Topps_Stars_Baseball_Player_s_Choice_Awards_Relics",
+        "2000_Topps_Stars_Game_Gear_Bats_Baseball"
+      ]
+    },
+    {
+      "key": "What_Could_Have_Been",
+      "id": "2001_Topps_Baseball_What_Could_Have_Been",
+      "name": "What Could Have Been",
+      "kind": "INSERT",
+      "oddsPerPack": 50,
+      "hobbyOddsBySeries": [
+        null,
+        25
+      ],
+      "expectedCards": 10,
+      "defaults": {
+        "commonPrice": 4,
+        "semiStarPrice": 8,
+        "unlistedStarPrice": 12,
+        "star1Price": 20,
+        "star2Price": 30,
+        "star3Price": 40
+      },
+      "pricingReferences": [
+        "2001_Fleer_EX_Baseball_Autographed_Rookies_Prospects",
+        "2001_Topps_Stars_Baseball_Onyx",
+        "2000_Topps_All-Star_Rookie_Team_Baseball"
+      ]
+    }
+  ]
+}
