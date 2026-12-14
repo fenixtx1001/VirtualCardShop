@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireUser } from "@/lib/current-user";
+import { DONRUSS_PREFERRED_1997 } from "@/lib/donruss-preferred-1997";
 import { TOPPS_2001 } from "@/lib/topps-2001";
 import { automaticPackPriceCents, calculateProductPackPricing } from "@/lib/pack-pricing";
 
@@ -138,9 +139,9 @@ export async function GET(req: Request) {
   }> = [];
 
   const items = await Promise.all(products.map(async (product) => {
-    if (product.id === TOPPS_2001) {
+    if (product.id === TOPPS_2001 || product.id === DONRUSS_PREFERRED_1997) {
       const pricing = await calculateProductPackPricing(product.id);
-      if (!pricing) throw new Error("2001 Topps product disappeared during pricing.");
+      if (!pricing) throw new Error(`Product disappeared during collation pricing: ${product.id}`);
       const { packPriceCents, ...item } = pricing;
       if (pricing.autoPackPricing && packPriceCents !== product.packPriceCents) {
         priceUpdates.push({ productId: product.id, packPriceCents });
