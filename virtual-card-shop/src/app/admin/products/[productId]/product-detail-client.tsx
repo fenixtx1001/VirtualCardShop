@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { DONRUSS_PREFERRED_1997 } from "@/lib/donruss-preferred-1997";
 import { useEffect, useState } from "react";
 
 type ProductSetRow = {
@@ -360,6 +361,12 @@ export default function ProductDetailClient({ productId }: { productId: string }
 
           <h2 style={{ fontSize: 18, fontWeight: 800, marginBottom: 8 }}>Existing Product Sets</h2>
           <p className="vcs-admin-inline-guidance">Open a linked product set to manage its checklist, card values, rarity settings, and images.</p>
+          {productId === DONRUSS_PREFERRED_1997 && (
+            <p className="vcs-admin-inline-guidance">
+              Original tins report approximately one insert per four tins. Odds for Cut to the Chase, Precious Metals,
+              Staremasters, and X-Ponential Power are VCS estimates within that rate.
+            </p>
+          )}
           <div style={{ border: "1px solid #ddd" }}>
             <table style={{ width: "100%", borderCollapse: "collapse" }}>
               <thead style={{ background: "#f7f7f7" }}>
