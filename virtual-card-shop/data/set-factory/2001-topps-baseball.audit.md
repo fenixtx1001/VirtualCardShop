@@ -1,62 +1,59 @@
-# 2001 Topps Baseball — Set Factory research / validation HOLD
+# 2001 Topps Baseball Set Factory review
 
-Status: research only; NOT an importable bundle. No production writes. Product ID proposed: 2001_Topps_Baseball; released=false. Existing 2001 Topps Stars and Heritage must not be touched.
+**Status: Validation hold.** The live catalog was inspected read-only. No matching 2001 paper flagship Product, ProductSet, or legacy Set was found. The 2001 Topps Heritage and Stars records identify separate releases. The intended product ID is `2001_Topps_Baseball`, with one Base ProductSet and one Topps Gold ProductSet. The review CSV contains candidate rows only. Its schema deliberately cannot be passed to the Set Factory importer.
 
-## Scope and identity
-- Paper flagship: 405 S1 cards (1–406 except 7), 385 S2 (407–791). #7 intentionally unissued. Ichiro Suzuki RC #726, Seattle; exclude Pujols Traded & Rookies (including T99/T247), Chrome and Heritage. 790 base numbers confirmed by TCDB, Beckett, Cardboard Connection and BCP. 790 each Gold /2001, HTA factory, Limited factory and employee factory; expected core 3,950. Limited print run reported 3,905, employee about 151. HTA jumbo packs are not the HTA factory-set parallel.
-- Rookie status must be verified by player, not prospect design; sources flag Peavy #728, Hafner #371, Encarnacion #746 and Ichiro #726. Row-level names, teams and RC flags still need reconciliation.
-- Standard hobby box 36 x 10 both series. Proposed VCS model: equal S1/S2 standard hobby packs, preserve collector checklists, no HTA jumbo in standard model. Round harmonic probability aggregate to nearest positive integer. Do not claim mixed-model rates are physical pack odds.
+The [candidate checklist](2001-topps-baseball.catalog-review.csv) and this audit supersede the earlier research-only assessment.
 
-## Odds evidence (denominators)
-Dash = not eligible or not established, as identified in notes. H/R = hobby/retail (where both documented), J = HTA jumbo. VCS column proposed, not applied.
-| Family | Count | S1 H/R | S1 J | S2 H/R | S2 J | VCS standard hobby model |
-|---|---:|---:|---:|---:|---:|---:|
-| Gold |790|17|4|14|3|15 estimated mixed|
-| Combos |20|12|4|12|4|12 published both|
-| Through the Years |50|8|1|—|—|16 mixed|
-| Golden Anniversary |50|10|1|—|—|20 mixed|
-| A Tradition Continues |30|17|5|—|—|34 mixed|
-| A Look Ahead |10|25|5|—|—|50 mixed|
-| Noteworthy |50|—|—|8|1|16 mixed|
-| Before There Was Topps |10|—|—|25|5|50 mixed|
-| What Could Have Been |10|—|—|25|5|50 mixed|
-| Golden Anniversary Autographs |99 candidate unique; disputed|346 H aggregate|group rates below|216 H aggregate|group rates below|266 aggregate estimate; group mapping pending|
-| Topps Originals |10|1172 H|unknown|1023 H|unknown|1092 mixed|
-| King of Kings singles |6|2056|457|2391 H|unknown|2211 mixed|
-| King of Kings triple |2|ineligible|8903|ineligible|7615 (conflicting report 7205)|exclude from physical standard hobby; VCS-only estimate separately if included|
-| Thomson/Branca dual signed buyback |1|7299|1625|—|—|14598 mixed|
-| Two of a Kind dual bat |1|—|—|30167|6753|60334 mixed|
-| Base Hit autographed relic |28|—|—|1462|325|2924 mixed|
-| Hit Parade |6 candidate|—|—|2607 retail only|—|not eligible in physical hobby; VCS-only rate if included|
-| Topps History original buybacks |unresolved|911 H|unknown|686 H|unknown|783 mixed; identity/scope unresolved|
-| Vintage originals / Vintage Stars |unresolved|4363 H|unknown|3656 H|unknown|3978 mixed; competing Beckett 812 H S2 header requires reconciliation|
-| Mantle vintage original |unresolved|27370 H|unknown|unknown|unknown|hold|
-| Team Topps Legends |shared cross-product checklist|unknown|unknown|unknown|unknown|hold: identify flagship-eligible cards, estimate only with evidence|
+## Checklist audit
 
-Autograph group published reports, H/R and J respectively: S1 A 22866/505, B 3054/678, C 1431/318, D 18339/4095, E 13737/3050, F 11015/243, G 625/139; S2 A 10583/235, B 11781/261, C 4236/942, D 981/218, E 14157/313, F 3532/785, G 3532/785, H 2037/452, I 481/107. Some reported jumbo denominators appear inconsistent with other groups and may have transcription errors. Do not silently correct without evidence. S1/S2 counts 32+70 are placements, with three subjects in both series per BCP (99 implied unique); TCDB 97, MyCardBatch 92. Distinguish actual signed cards from eight reported exchange-card placements, plus duplicate printed codes (e.g. GAA-DA, GAA-EB); reconcile authentic issued variants and groups. Do not create duplicate physical cards just to model odds.
+| Checklist | Series 1 | Series 2 | Total |
+|---|---:|---:|---:|
+| Base | 405 | 385 | 790 |
+| Topps Gold /2001 | 405 | 385 | 790 |
 
-## Non-pack and auxiliary scope
-- Three factory-only base parallels 790 each, no historical pack odds. Proposed VCS-only 1:720 HTA, 1:1440 Limited, 1:28800 employee (illustrative relative scarcity, not print-run conversion).
-- Archives Future Rookie Reprints 20 each regular factory, gold HTA factory, Reserve Limited factory: five per respective factory set. Proposed VCS-only 1:144, 1:288, 1:576 respectively.
-- Eight giant promotional cards (9 x 12.5 in), three per dealer/media promo pack; isolate from standard pack and consider separate product. Three pre-production promos (PP1–PP3), no regular pack odds; proposed VCS-only 1:720.
-- Pack checklist cards: 4 per series per color/format (red hobby, yellow retail, green HTA), 24 records candidate; confirm actual card numbering, odds and whether VCS should model these as collector inserts. Investigate fantasy baseball sluggers and any advertising-only items; exclude non-card advertisements rather than invent collectible identities.
-- Blank-front anomalies described by Beckett/BCP; no verified complete checklist; do not invent variations.
-- Factory-exclusive cards, retail-only or jumbo-only rates in standard hobby model must be clearly identified as VCS-only, not represented as historical hobby odds.
+Both number sets are exactly #1–791 with #7 omitted. Each Gold row has the same subject, number, and series as its Base counterpart. The Gold parallel has a gold-foil border and a back serial number out of 2,001. Ordinary base cards have the gold anniversary logo. HTA factory-set cards carry the Home Team Advantage stamp. [TCDB flagship](https://www.tcdb.com/ViewSet.cfm/sid/1486/2001-Topps) · [TCDB Gold](https://www.tcdb.com/Checklist.cfm/sid/13046/2001-Topps-Gold) · [Beckett Gold](https://www.beckett.com/baseball/2001/topps-gold/)
 
-## Validation remaining
-1. Full row-level base and insert CSV, with actual card numbers, team assignments, multi-subject RC verification, collector-facing variants, source reconciliation.
-2. Reconcile autograph totals, repeated codes and exchange cards, original buyback checklist, Team Topps Legends flagship eligibility, and conflicting triple relic/other odds. Decide how open-ended buyback pools are represented without fictitious cards.
-3. Confirm auxiliary checklist/promo scope and all modeled odds, price vectors and EV; run actual bundle validator and dry run; only then apply with released=false, seed pricing and verify counts, price coverage and release state in production. No import or release permitted from this audit alone.
+Both versions of #726 show Ichiro Suzuki, Seattle Mariners. Both versions of #728 show Phil Wilson, Jake Peavy, and Darwin Cubillan, with Anaheim Angels, San Diego Padres, and Texas Rangers listed by TCDB. Peavy is spelled “Peavey” on the printed card. The RC marker is attached to Peavy in the preview. Separate review is needed before adding an RC designation for either of the other subjects. Managers, Draft Picks, Prospects, Golden Moments, Season Highlights, League Leaders, Postseason Highlights, and Team Cards are represented in Base and Gold. Numbers #362, #369, #738 and #740 illustrate secondary-source subject errors. #782 Bucky Dent is present in TCDB and the comparison checklist but omitted by BaseballCardPedia. [TCDB flagship rookie index](https://www.tcdb.com/Rookies.cfm/sid/1486/2001-Topps-ForToppsEmployees) · [TCDB Series 1 page 4](https://www.tcdb.com/Checklist.cfm/sid/1486/2001-Topps?PageIndex=4) · [TCDB Yankees checklist](https://www.tcdb.com/ViewTeams.cfm/sid/1486/team/19/New%20York%20Yankees) · [CollectionCount](https://www.collectioncount.com/checklists/2001-topps-baseball/) · [BaseballCardPedia](https://baseballcardpedia.com/index.php/2001_Topps)
 
-## Sources
-- https://baseballcardpedia.com/index.php/2001_Topps
-- https://www.cardboardconnection.com/2001-topps-baseball-cards
-- https://www.tcdb.com/Checklist.cfm/sid/1486/2001-Topps
-- https://www.tcdb.com/Inserts.cfm/sid/1486/2001-Topps
-- https://www.tcdb.com/Checklist.cfm/sid/13048/2001-Topps-Golden-Anniversary-Autographs
-- https://mycardbatch.com/checklists/topps-2001-baseball
-- https://opg.beckett.com/baseball/2001/topps
-- https://lifetimetopps.wordpress.com/2015/02/18/2001-topps-autographs-memorabilia/
-- https://www.midwestcards.com/products/2001-topps-series-1-baseball-hobby-box
-- https://www.steelcitycollectibles.com/i/2001-topps-series-2-baseball-hobby-box
-- https://baseballcardpedia.com/index.php/2001_Team_Topps_Legends_Autographs
+The candidate CSV includes the 1,580 Base and Gold rows and 423 insert or factory-bonus candidates. The insert candidates include 50 Golden Anniversary, 28 Base Hit Autograph Relics, 10 Topps Originals Game-Worn Jerseys and eight King of Kings Relics. It preserves the two factory-set Archives reprint designs in TCDB and the HTA-only triple relics. The earlier audit also found a reported Limited factory bonus Reserve version. Its separate checklist remains open. Set-level checklist totals and full parallel correspondence are distinct from individual-row verification. Rows with source disagreements, missing teams, disputed codes, or uncertain pack eligibility remain flagged. [TCDB Inserts & Related Sets](https://www.tcdb.com/Inserts.cfm/sid/1486/2001-Topps-Gold) · [BaseballCardPedia](https://baseballcardpedia.com/index.php/2001_Topps) · [Cardboard Connection](https://www.cardboardconnection.com/2001-topps-baseball-cards)
+
+The six color and format checklist sets are tracked here as an open collation item. TCDB separates Series 1 and 2 red Hobby, yellow Retail, and HTA checklist cards. Its Series 2 red checklist #3 describes a printed range ending at 792. The base numbering ends at #791. No base placeholder is created. [Series 1 Hobby](https://www.tcdb.com/Gallery.cfm/sid/163655/2001-Topps---Checklists-Series-1-Red-%28Hobby%29) · [Series 2 Hobby](https://www.tcdb.com/Gallery.cfm/sid/163666/2001-Topps---Checklists-Series-2-Red-%28Hobby%29) · [TCDB Inserts & Related Sets](https://www.tcdb.com/Inserts.cfm/sid/1486/2001-Topps-Gold)
+
+Factory-set HTA, Limited and Employee cards, factory-set Archives bonus reprints, press-release jumbos, foldout and pre-production promos, other promos and any box toppers have no ordinary-pack eligibility. The promo and factory-only inventory outside the named bonus reprints is recorded as excluded scope in this audit. [TCDB Inserts & Related Sets](https://www.tcdb.com/Inserts.cfm/sid/1486/2001-Topps-Gold) · [Lifetime Topps](https://lifetimetopps.wordpress.com/2015/01/27/2001-topps-overview/)
+
+## Pack format evidence
+
+| Pack format | Series 1 | Series 2 | Gold evidence |
+|---|---|---|---|
+| Hobby, 10 cards | 36 packs per box | 36 packs per box | 1:17 and 1:14 reported by dealers and checklist sources. Legible original odds panels were unavailable in this review. |
+| Standard retail, 10 cards | 36-pack display reported | 36-pack display reported | 1:17 and 1:14 in checklist sources. Separate wrapper verification is open. |
+| HTA Hobby Jumbo, 45 cards | 12 packs per box | 12 packs per box | Original pack photos distinguish HTA Jumbo from the factory set. The reported 1:4 and 1:3 odds await legible backs. |
+| Retail Jumbo, 15 cards | Wrapper shows 15 cards | Wrapper shows 15 cards | Series 1 original wrapper prints **1:11**. Series 2 odds still open. |
+| Value or blaster retail, 7 cards | Original 99¢ wrapper | Original 99¢ wrapper and blaster packaging | No odds assigned from count or from other formats. |
+
+[TCDB packaging gallery](https://www.tcdb.com/Packaging.cfm/sid/1486/2001-Topps) · [Original Series 1 retail jumbo wrapper front and back](https://www.ebay.com/itm/177849815549) · [Series 2 retail jumbo wrapper](https://www.tcdb.com/Images/Packaging/Baseball/1486Pack47880.jpg) · [Series 1 Hobby](https://www.midwestcards.com/products/2001-topps-series-1-baseball-hobby-box) · [Series 2 Hobby](https://www.midwestcards.com/products/2001-topps-series-2-baseball-hobby-box) · [Series 1 HTA Jumbo](https://bbcexchange.com/products/2001-topps-baseball-series-1-jumbo-box-hta) · [Series 2 HTA Jumbo](https://bbcexchange.com/products/2001-topps-baseball-series-2-jumbo-box-hta) · [Lifetime Topps](https://lifetimetopps.wordpress.com/2015/01/27/2001-topps-overview/)
+
+The Series 1 retail jumbo wrapper also gives Combos 1:8, Through the Years 1:5, Golden Anniversary 1:7, A Look Ahead 1:16, and A Tradition Continues 1:11. Checklist-source standard Hobby and Retail rates for those same inserts are 1:12, 1:8, 1:10, 1:25, and 1:17 respectively. Secondary sources report Series 2 Combos 1:12, Noteworthy 1:8, Before There Was Topps and What Could Have Been 1:25 each, Base Hit 1:1,462, and Retail Hit Parade 1:2,607. HTA-only King of Kings triples are reported at 1:8,903 in Series 1 and 1:7,615 in Series 2. The earlier audit reported a conflicting Series 2 triple denominator of 1:7,205. Gold and relic rates remain separated by format and evidence level. [Series 1 retail jumbo wrapper](https://i.ebayimg.com/images/g/EL4AAeSwuThpimod/s-l1600.webp) · [BaseballCardPedia ratios](https://baseballcardpedia.com/index.php/2001_Topps#Insertion_Ratios) · [TCDB inserts](https://www.tcdb.com/Inserts.cfm/sid/1486/2001-Topps-Gold)
+
+## Remaining validation holds
+
+- TCDB lists 97 Golden Anniversary Autographs, Beckett lists 98, and BaseballCardPedia transcribes 99 named checklist entries including Todd Zeile and alternate Matt Wheatland and Mike Stodolka codes. Beckett identifies Zeile as a Series 1 pack-in exchange. Signed fulfillment and the apparent alternate codes need exact evidence. TCDB currently catalogs Wheatland under GAA-MW and Stodolka under GAA-MJS. Candidate GAA-MJW and GAA-MS rows from BaseballCardPedia remain on hold. TCDB identifies Juan Rincon as GAA-JRI while BaseballCardPedia uses GAA-JR, which TCDB assigns to Joe Rudi. Published group rates need a confirmed card-to-group map and wrapper confirmation. Some published group ratios also differ materially across the listed formats. [TCDB Golden Anniversary Autographs](https://www.tcdb.com/Checklist.cfm/sid/13048/2001-Topps-GoldenAnniversaryAutographs) · [Beckett Golden Anniversary Autographs](https://www.beckett.com/baseball/2001/topps-golden-anniversary-autographs/) · [BaseballCardPedia autograph notes](https://baseballcardpedia.com/index.php/2001_Topps#Golden_Anniversary_Autographs)
+- Team Topps Legends has a shared checklist. BaseballCardPedia confirms that an unknown subset went into Series 1 and Series 2 flagship packs and Bowman Heritage. No card can be assigned to a specific VCS series on the strength of the shared list alone. The original Series 1 retail jumbo wrapper also advertises History and Vintage buybacks. The earlier audit found distinct claims for History, Vintage Stars, and Mantle original buybacks. Exact printed-card lists and format rates for those pools need verification. [TCDB Team Topps Legends release notes](https://www.tcdb.com/ReleaseNotes.cfm/sid/13056) · [BaseballCardPedia cross-product distribution](https://baseballcardpedia.com/index.php/2001_Team_Topps_Legends_Autographs) · [Series 1 retail jumbo back](https://i.ebayimg.com/images/g/EL4AAeSwuThpimod/s-l1600.webp)
+- VCS currently has one cards-per-pack value on Product and one odds denominator per ProductSet. This set needs pack-level series selection and eligibility filtering before the engine chooses any Base, Gold, or insert card. Simply combining the checklists and assigning an average Gold rate would make mixed-series draws possible. The runtime and pack-pricing validation must use the same series-specific pools. No runtime change or live import is included in this hold.
+
+## Pricing review
+
+The CSV previews the existing VCS six-tier seeding algorithm using 744 complete, owner-verified Baseball reference vectors. Base tier prices are $0.10, $0.25, $0.40, $0.75, $1.50, and $2.50. Gold tier prices are $2.50, $4, $6, $8, $15, and $30 and are broader-match defaults. The price preview uses the highest matched player tier for multi-subject cards and Common for team cards. Names without a matching live profile remain flagged for identity or tier review. Each row has a default to inspect. Scarce cards with thin evidence hold the raw override open. The preview resolves 1,752 card rows to a live player profile, references multiple subjects for 111, and assigns Common to 70 team-card rows. Another 70 rows have at least one unresolved subject profile. The CSV provides 1,848 raw price previews and flags 155 for further exact-version sale review. No proposed price has been marked owner-verified.
+
+| Exact card | Raw book value preview | Evidence |
+|---|---:|---|
+| Ichiro Suzuki #726 Base | $19.50 | Multiple raw sales around $17.50–$22. [Sales](https://www.sportscardspro.com/game/baseball-cards-2001-topps/ichiro-suzuki-726) |
+| Phil Wilson / Jake Peavy / Darwin Cubillan #728 Base | $1.50 | Multiple raw sales around $1.00–$1.89. [Sales](https://www.sportscardspro.com/game/baseball-cards-2001-topps/phil-wilson-jake-peavy-darwin-cubillan-728) |
+| Cal Ripken Jr. #1 Gold /2001 | $28.00 | Multiple serial-numbered raw sales, with several around $25–$30. [Sales](https://www.sportscardspro.com/game/baseball-cards-2001-topps-gold/cal-ripken-jr-1) |
+| Derek Jeter #100 Gold /2001 | $37.50 | Serial-numbered sales include $32.23, $34.99, $35, $39.99, $45, and higher results. Ordinary gold-logo and HTA-stamped sales were filtered out. [Sales](https://www.sportscardspro.com/game/baseball-cards-2001-topps-gold/derek-jeter-100) |
+| Ken Griffey Jr. #593 Gold /2001 | $48.00 | Multiple serial-numbered sales cluster around $45–$55. [Sales](https://www.sportscardspro.com/game/baseball-cards-2001-topps-gold/ken-griffey-jr-593) |
+| Ichiro Suzuki #726 Gold /2001 | Open | A $455 raw sale is identified as bricked. Graded sales confirm the premium but cannot set a raw price by themselves. [Raw and graded sales](https://www.sportscardspro.com/game/baseball-cards-2001-topps-gold/ichiro-suzuki-gold-726) · [Fanatics PSA 9 sale](https://www.fanaticscollect.com/weekly/948e194a-980d-11f0-a055-0a9fbc602ecb) |
+| Phil Wilson / Jake Peavy / Darwin Cubillan #728 Gold /2001 | Open | Exact version is documented. No defensible exact raw sale sample was found. [TCDB card gallery](https://www.tcdb.com/GalleryP.cfm/pid/30645/col/1/yea/0/Phil-Wilson?sBrand=&sCardNum=&sNote=&sSetName=&sTeam=Anaheim+Angels) |
+| Roberto Clemente #1 Topps Originals jersey | Open | One exact $119 Heritage sale located. [Auction](https://sports.ha.com/itm/baseball-cards/singles-1970-now-/2001-topps-originals-relic-roberto-clemente-1/a/152420-42108.s) |
+
+Scarce autograph and relic values without sufficient exact-version raw sales retain their tier reference and an open individual market review. No card, tier profile, image, or pack setting was written to live VCS.
