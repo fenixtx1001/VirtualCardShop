@@ -6,17 +6,24 @@ export type PreferredFinish = (typeof preferredFinishes)[number];
 export const preferredFinishCounts = { Bronze: 100, Silver: 60, Gold: 30, Platinum: 10 };
 
 export const preferredBaseOdds = { Silver: 3, Gold: 12, Platinum: 48 };
-// Card quantities and relative scarcity inform these VCS estimates. The
-// accompanying audit records the packaging assumptions and source evidence.
-export const preferredDieCutOdds = { Bronze: 8, Silver: 64, Gold: 192, Platinum: 768 };
-const preferredDieCutRate = preferredFinishes.reduce((rate, finish) => rate + 1 / preferredDieCutOdds[finish], 0);
+// The original tin prints approximately one insert per four tins. Estimate
+// the named print runs at the documented Hobby scale and allocate the balance
+// to the four die-cut finishes.
+export const preferredOverallInsertRate = 1 / 4;
+const preciousMetalsOdds = 288;
+const staremastersOdds = 24;
+const xPonentialPowerOdds = 12;
+const preferredDieCutRate = preferredOverallInsertRate
+  - 1 / preciousMetalsOdds - 1 / staremastersOdds - 1 / xPonentialPowerOdds;
+export const preferredDieCutWeights = { Bronze: 96, Silver: 12, Gold: 4, Platinum: 1 };
+const preferredDieCutWeight = Object.values(preferredDieCutWeights).reduce((sum, weight) => sum + weight, 0);
 
 export const preferredSetRules = {
   Base: { count: 200, odds: null },
   Cut_to_the_Chase: { count: 200, odds: Math.round(1 / preferredDieCutRate) },
-  Precious_Metals: { count: 25, odds: 288 },
-  Staremasters: { count: 20, odds: 24 },
-  X_Ponential_Power: { count: 20, odds: 12 },
+  Precious_Metals: { count: 25, odds: preciousMetalsOdds },
+  Staremasters: { count: 20, odds: staremastersOdds },
+  X_Ponential_Power: { count: 20, odds: xPonentialPowerOdds },
 } as const;
 export type PreferredSetKey = keyof typeof preferredSetRules;
 export const preferredSetKeys = Object.keys(preferredSetRules) as PreferredSetKey[];
@@ -34,8 +41,12 @@ const baseSlots: Slot[] = Object.entries(preferredBaseOdds).map(([finish, odds])
   rate: 1 / odds,
 }));
 
+export const preferredDieCutSlots = preferredFinishes.map((finish) => ({
+  pool: poolKey("Cut_to_the_Chase", finish),
+  rate: preferredDieCutRate * preferredDieCutWeights[finish] / preferredDieCutWeight,
+}));
 const insertSlots: Slot[] = [
-  ...preferredFinishes.map((finish) => ({ pool: poolKey("Cut_to_the_Chase", finish), rate: 1 / preferredDieCutOdds[finish] })),
+  ...preferredDieCutSlots,
   ...(["Precious_Metals", "Staremasters", "X_Ponential_Power"] as const)
     .map((key) => ({ pool: poolKey(key), rate: 1 / preferredSetRules[key].odds })),
 ];
