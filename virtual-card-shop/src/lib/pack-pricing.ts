@@ -1,6 +1,7 @@
 import { TOPPS_2001, summarizeTopps2001Hobby, validateTopps2001Sets } from "./topps-2001";
 import { CONTENDERS_2000, CONTENDERS_BASE_GROUPS, contendersWeight } from "./contenders-2000";
 import { EX_CENTURY_1999, exCenturyWeight } from "./ex-century-1999";
+import { DONRUSS_PREFERRED_1997, summarizePreferredTin, validatePreferredSets } from "./donruss-preferred-1997";
 import { prisma } from "@/lib/prisma";
 import type { Prisma } from "@prisma/client";
 import { hasWeightedBase, weightedBaseMean } from "./base-collation";
@@ -61,6 +62,7 @@ export async function calculateProductPackPricing(
         select: {
           id: true,
           isBase: true,
+          isInsert: true,
           oddsPerPack: true,
         },
       },
@@ -237,6 +239,15 @@ export async function calculateProductPackPricing(
       select: { productSetId: true, cardNumber: true, variant: true, bookValue: true },
     });
     ({ avgBaseValue, evPerPack, expectedInsertsPerPack, inserts } = summarizeTopps2001Hobby(cards));
+  }
+
+  if (productId === DONRUSS_PREFERRED_1997) {
+    validatePreferredSets(product.productSets, cardsPerPack);
+    const cards = await db.card.findMany({
+      where: { productSetId: { in: setIds } },
+      select: { productSetId: true, cardNumber: true, variant: true, bookValue: true },
+    });
+    ({ avgBaseValue, evPerPack, expectedInsertsPerPack, inserts } = summarizePreferredTin(cards));
   }
 
   const packPriceCents = product.autoPackPricing

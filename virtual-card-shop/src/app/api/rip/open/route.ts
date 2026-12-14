@@ -23,6 +23,8 @@ import { CONTENDERS_2000, contendersSlots, contendersPick, contendersWeight } fr
 
 import { TOPPS_2001, rollTopps2001HobbyPack, topps2001Eligible } from "@/lib/topps-2001";
 
+import { DONRUSS_PREFERRED_1997, validatePreferredSets, preferredPools, drawPreferredTin } from "@/lib/donruss-preferred-1997";
+
 type Body = { productId?: string };
 
 const RAW_GRADE = 0;
@@ -171,6 +173,9 @@ export async function POST(req: Request) {
         },
       });
 
+      const fixedPreferred1997 = productId === DONRUSS_PREFERRED_1997;
+      if (fixedPreferred1997) validatePreferredSets(product.productSets, cardsPerPack);
+
       const fixedNintendo = productId === NINTENDO_PRODUCT_ID;
       const insertsToPull: { setId: string; count: number }[] = fixedNintendo ? nintendoScratchSlots(product.productSets, cardsPerPack) : [];
 
@@ -194,7 +199,7 @@ export async function POST(req: Request) {
         ? rollTopps2001HobbyPack(product.productSets, cardsPerPack)
         : null;
       if (topps2001) insertsToPull.push(...topps2001.inserts);
-      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 ? [] : insertSets) {
+      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || fixedPreferred1997 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -225,8 +230,9 @@ export async function POST(req: Request) {
       const totalInserts = insertsToPull.reduce((a, b) => a + b.count, 0);
       const baseNeeded = Math.max(0, cardsPerPack - totalInserts);
 
-      const allBaseCards = await tx.card.findMany({
-        where: { productSetId: { in: baseSetIds } },
+      const baseQueryIds = fixedPreferred1997 ? product.productSets.map((set) => set.id) : baseSetIds;
+      const packCards = await tx.card.findMany({
+        where: { productSetId: { in: baseQueryIds } },
         select: {
           id: true,
           productSetId: true,
@@ -249,6 +255,8 @@ export async function POST(req: Request) {
         },
       });
 
+      const preferred = fixedPreferred1997 ? drawPreferredTin(preferredPools(packCards)) : null;
+      const allBaseCards = preferred ? preferred.base : packCards;
       const baseCards = topps2001
         ? allBaseCards.filter((card) => topps2001Eligible(card, topps2001.series))
         : allBaseCards;
@@ -256,7 +264,7 @@ export async function POST(req: Request) {
         throw new Error("2001 Topps base pool is incomplete for the selected series.");
       }
 
-      if (baseCards.length < baseNeeded) {
+      if (!preferred && baseCards.length < baseNeeded) {
         throw new Error(
           `Not enough base cards to build a pack. Need ${baseNeeded}, found ${baseCards.length}.`
         );
@@ -281,7 +289,7 @@ export async function POST(req: Request) {
       const contendersRegular= fixedContenders2000 ? baseCards.filter(c=>c.subset==="Regular"&&contendersWeight(c)>0):[];
       const contendersGroup= contenders?.baseGroup ? baseCards.filter(c=>c.subset===contenders.baseGroup&&contendersWeight(c)>0):[];
       if(fixedContenders2000&&(cardsPerPack!==5||baseCards.length!==197||contendersRegular.length!==100||!contenders||(contenders.baseGroup&&!contendersGroup.length)))throw new Error("Contenders base pool invalid");
-      const chosenBase = fixedContenders2000
+      const chosenBase = preferred ? preferred.base : fixedContenders2000
         ? [...pickUnique(contendersRegular,baseNeeded-(contenders?.baseGroup?1:0)),...pickUnique(contendersGroup,contenders?.baseGroup?1:0)]
         : fixedEXCentury1999
         ? [...pickUnique(exRegular, baseNeeded-(exMiddle?.prospect?1:0)),...pickUnique(exProspects,exMiddle?.prospect?1:0)]
@@ -290,7 +298,7 @@ export async function POST(req: Request) {
            ...pickUnique(baseCards.filter(finestDivision), 2)]
         : chooseBase(baseCards, baseNeeded);
 
-      const chosenInserts: PulledCard[] = [];
+      const chosenInserts: PulledCard[] = preferred?.inserts ?? [];
 
       for (const ins of insertsToPull) {
         const insertCards = await tx.card.findMany({

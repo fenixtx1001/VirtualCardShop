@@ -1,0 +1,182 @@
+{
+  "product": {
+    "id": "1997_Donruss_Preferred_Baseball",
+    "year": 1997,
+    "brand": "Donruss Preferred",
+    "sport": "Baseball",
+    "released": false,
+    "cardsPerPack": 5,
+    "packsPerBox": 24
+  },
+  "cardsFile": "1997-donruss-preferred-baseball.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1997_Donruss_Preferred_Baseball_Base",
+      "name": "1997 Donruss Preferred",
+      "kind": "BASE",
+      "expectedCards": 200,
+      "oddsPerPack": null,
+      "defaults": {
+        "commonPrice": 0.1,
+        "semiStarPrice": 0.25,
+        "unlistedStarPrice": 0.4,
+        "star1Price": 0.75,
+        "star2Price": 1.5,
+        "star3Price": 2.5
+      },
+      "pricingReference": {
+        "confidence": "comparable",
+        "comparativeProductSetIds": [
+          "1997_Bowman_Base_Baseball",
+          "1997_Bowman_Chrome_Baseball_base",
+          "1997_Circa_Baseball_Base"
+        ]
+      }
+    },
+    {
+      "key": "Cut_to_the_Chase",
+      "id": "1997_Donruss_Preferred_Baseball_Cut_to_the_Chase",
+      "name": "1997 Donruss Preferred Cut to the Chase",
+      "kind": "PARALLEL",
+      "expectedCards": 200,
+      "oddsPerPack": 7,
+      "defaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 1.5,
+        "unlistedStarPrice": 2.5,
+        "star1Price": 4,
+        "star2Price": 8,
+        "star3Price": 15
+      },
+      "pricingReference": {
+        "confidence": "comparable",
+        "comparativeProductSetIds": [
+          "1997_Donruss_Baseball_PressProofsSilver",
+          "1996_Studio_Baseball_press_proofs_bronze",
+          "1995_Bowman_Baseball_Gold_Foil"
+        ]
+      }
+    },
+    {
+      "key": "Precious_Metals",
+      "id": "1997_Donruss_Preferred_Baseball_Precious_Metals",
+      "name": "1997 Donruss Preferred Precious Metals",
+      "kind": "PARALLEL",
+      "expectedCards": 25,
+      "oddsPerPack": 288,
+      "defaults": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "unlistedStarPrice": 20,
+        "star1Price": 30,
+        "star2Price": 60,
+        "star3Price": 75
+      },
+      "pricingReference": {
+        "confidence": "comparable",
+        "comparativeProductSetIds": [
+          "1998_Pacific_Aurora_Baseball_Pennant_Fever_Platinum_Blue",
+          "1996_Ultra_Baseball_Call_to_the_Hall_Gold_Medallion",
+          "1998_Metal_Universe_Baseball_platinum_portraits"
+        ]
+      }
+    },
+    {
+      "key": "Staremasters",
+      "id": "1997_Donruss_Preferred_Baseball_Staremasters",
+      "name": "1997 Donruss Preferred Staremasters",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 24,
+      "defaults": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "unlistedStarPrice": 4,
+        "star1Price": 6,
+        "star2Price": 8,
+        "star3Price": 12
+      },
+      "pricingReference": {
+        "confidence": "comparable",
+        "comparativeProductSetIds": [
+          "1997_Bowman_Chrome_Baseball_rookie_of_the_year_favorites",
+          "1997_Circa_Baseball_Fast_Track",
+          "1997_Donruss_Baseball_Dominators"
+        ]
+      }
+    },
+    {
+      "key": "X_Ponential_Power",
+      "id": "1997_Donruss_Preferred_Baseball_X_Ponential_Power",
+      "name": "1997 Donruss Preferred X-Ponential Power",
+      "kind": "INSERT",
+      "expectedCards": 20,
+      "oddsPerPack": 12,
+      "defaults": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "unlistedStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 5,
+        "star3Price": 8
+      },
+      "pricingReference": {
+        "confidence": "comparable",
+        "comparativeProductSetIds": [
+          "1996_Ultra_Baseball_Power_Plus",
+          "1997_Bowman__Scout's_Honor_Roll_Baseball",
+          "1997_Bowman_Chrome_Baseball_scouts_honor_roll"
+        ]
+      }
+    }
+  ],
+  "sources": {
+    "base": "https://baseballcardpedia.com/index.php/1997_Donruss_Preferred",
+    "inserts": "https://www.tcdb.com/Inserts.cfm/sid/906/1997-Donruss-Preferred",
+    "corroboratingChecklist": "https://mycardbatch.com/checklists/donruss-preferred-1997-baseball",
+    "baseOdds": "https://www.beckett.com/baseball/1997/donruss-preferred/",
+    "packaging": "https://www.tcdb.com/Packaging.cfm/sid/906/1997-Donruss-Preferred",
+    "cutToTheChase": "https://www.tcdb.com/Checklist.cfm/sid/10890/1997-Donruss-Preferred---Cut-to-the-Chase",
+    "preciousMetals": "https://www.tcdb.com/Checklist.cfm/sid/907/1997-Donruss-Preferred---Precious-Metals",
+    "staremasters": "https://www.tcdb.com/Checklist.cfm/sid/908/1997-Donruss-Preferred---Staremasters",
+    "xPonentialPower": "https://www.tcdb.com/Checklist.cfm/sid/909/1997-Donruss-Preferred---X-Ponential-Power"
+  },
+  "collation": {
+    "sku": "Standard Hobby tin",
+    "credit": "Reported base rates from Beckett and BaseballCardPedia; original odds panel unavailable",
+    "baseOddsPerTin": {
+      "Silver": 3,
+      "Gold": 12,
+      "Platinum": 48
+    },
+    "estimatedDieCutOddsPerTin": {
+      "Bronze": 8,
+      "Silver": 64,
+      "Gold": 192,
+      "Platinum": 768
+    },
+    "estimatedInsertOddsPerTin": {
+      "Precious_Metals": 288,
+      "Staremasters": 24,
+      "X_Ponential_Power": 12
+    },
+    "slots": "Up to one scarcer base finish and one chase card each replace Bronze slots in a five-card tin."
+  },
+  "packaging": {
+    "cardsPerTin": 5,
+    "tinsPerBox": 24,
+    "lidSubjects": 25,
+    "standardHobby": "Blue display box lids /1,200 per subject, loose collectible tins",
+    "goldPackTin": "Hobby-exclusive small Gold pack tins /1,200 per subject",
+    "goldHobby": "Second-wave hobby display box lids /299 per subject; channel-specific contents and odds unverified",
+    "retail": "24 blister-carded tins in a plain corrugated display box; separate odds unverified",
+    "fanFest": "Blue-style tin with gold Donruss logo, distributed to dealers at the 1997 Cleveland All-Star FanFest",
+    "slotExclusions": [
+      "Staremasters Samples",
+      "Frank Thomas sample tin",
+      "All tin and lid variants",
+      "Big Heart Charity Card Set Offer"
+    ]
+  }
+}
