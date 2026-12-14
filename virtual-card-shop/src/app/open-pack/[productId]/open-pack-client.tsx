@@ -2,6 +2,7 @@
 "use client";
 
 import Link from "next/link";
+import { preferredDieCutSlots, preferredFinish, preferredSetId, preferredSetKeys } from "@/lib/donruss-preferred-1997";
 import { binderHref } from "@/lib/collection/set-view-links";
 import SubmitForGradingButton from "@/components/grading/SubmitForGradingButton";
 import {
@@ -132,6 +133,12 @@ function getInsertOddsLabel(card: Card | null) {
   const odds = card.productSetOddsPerPack;
   if (!odds || odds <= 0) return null;
 
+  const preferredSet = preferredSetKeys.find((key) => preferredSetId(key) === card.productSetId);
+  if (preferredSet && preferredSet !== "Base") {
+    const finish = preferredSet === "Cut_to_the_Chase" ? preferredFinish(card.variant) : null;
+    const rate = finish ? preferredDieCutSlots.find(({ pool }) => pool === `Cut_to_the_Chase/${finish}`)?.rate : undefined;
+    return `1:${rate ? Math.round(1 / rate) : odds} tins · VCS estimate`;
+  }
   return `1:${odds} packs`;
 }
 

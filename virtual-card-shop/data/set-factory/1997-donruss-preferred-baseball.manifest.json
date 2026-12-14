@@ -40,21 +40,21 @@
       "name": "1997 Donruss Preferred Cut to the Chase",
       "kind": "PARALLEL",
       "expectedCards": 200,
-      "oddsPerPack": 7,
+      "oddsPerPack": 8,
       "defaults": {
-        "commonPrice": 1,
-        "semiStarPrice": 1.5,
-        "unlistedStarPrice": 2.5,
-        "star1Price": 4,
-        "star2Price": 8,
+        "commonPrice": 0.4,
+        "semiStarPrice": 0.75,
+        "unlistedStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 6,
         "star3Price": 15
       },
       "pricingReference": {
         "confidence": "comparable",
         "comparativeProductSetIds": [
           "1997_Donruss_Baseball_PressProofsSilver",
-          "1996_Studio_Baseball_press_proofs_bronze",
-          "1995_Bowman_Baseball_Gold_Foil"
+          "1995_Studio_Baseball_Platinum",
+          "1996_Studio_Baseball_press_proofs_bronze"
         ]
       }
     },
@@ -137,6 +137,8 @@
     "corroboratingChecklist": "https://mycardbatch.com/checklists/donruss-preferred-1997-baseball",
     "baseOdds": "https://www.beckett.com/baseball/1997/donruss-preferred/",
     "packaging": "https://www.tcdb.com/Packaging.cfm/sid/906/1997-Donruss-Preferred",
+    "primaryGoldPackTinBack": "https://i.ebayimg.com/images/g/yzwAAeSwfH9pTa1a/s-l1600.webp",
+    "primaryBluePackTinBack": "https://i.ebayimg.com/images/g/Am0AAOSwEFVk68Yy/s-l1600.webp",
     "cutToTheChase": "https://www.tcdb.com/Checklist.cfm/sid/10890/1997-Donruss-Preferred---Cut-to-the-Chase",
     "preciousMetals": "https://www.tcdb.com/Checklist.cfm/sid/907/1997-Donruss-Preferred---Precious-Metals",
     "staremasters": "https://www.tcdb.com/Checklist.cfm/sid/908/1997-Donruss-Preferred---Staremasters",
@@ -144,17 +146,24 @@
   },
   "collation": {
     "sku": "Standard Hobby tin",
-    "credit": "Reported base rates from Beckett and BaseballCardPedia; original odds panel unavailable",
+    "credit": "Reported base finish rates from Beckett and BaseballCardPedia; overall insert rate from original pack tin backs",
     "baseOddsPerTin": {
       "Silver": 3,
       "Gold": 12,
       "Platinum": 48
     },
-    "estimatedDieCutOddsPerTin": {
-      "Bronze": 8,
-      "Silver": 64,
-      "Gold": 192,
-      "Platinum": 768
+    "publishedApproximateInsertOddsPerTin": 4,
+    "estimatedDieCutOddsPerTinRounded": {
+      "Bronze": 10,
+      "Silver": 77,
+      "Gold": 232,
+      "Platinum": 930
+    },
+    "estimatedDieCutFinishWeights": {
+      "Bronze": 96,
+      "Silver": 12,
+      "Gold": 4,
+      "Platinum": 1
     },
     "estimatedInsertOddsPerTin": {
       "Precious_Metals": 288,

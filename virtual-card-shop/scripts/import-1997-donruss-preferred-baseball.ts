@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { parse } from "csv-parse/sync";
 import {
-  DONRUSS_PREFERRED_1997 as productId, drawPreferredTin, preferredBaseOdds, preferredDieCutOdds, preferredPools, preferredSetId,
+  DONRUSS_PREFERRED_1997 as productId, drawPreferredTin, preferredBaseOdds, preferredDieCutSlots, preferredPools, preferredSetId,
   preferredSetKeys, preferredSetRules, summarizePreferredTin, validatePreferredSets,
   type PreferredSetKey,
 } from "../src/lib/donruss-preferred-1997";
@@ -186,7 +186,7 @@ function simulate(data: ReturnType<typeof loadImport>) {
   }
   const expected = [
     ...Object.entries(preferredBaseOdds).map(([finish, odds]) => [`Base/${finish}`, odds] as const),
-    ...Object.entries(preferredDieCutOdds).map(([finish, odds]) => [`Cut_to_the_Chase/${finish}`, odds] as const),
+    ...preferredDieCutSlots.map(({ pool, rate }) => [pool, 1 / rate] as const),
     ...(["Precious_Metals", "Staremasters", "X_Ponential_Power"] as const).map((key) => [key, preferredSetRules[key].odds] as const),
   ];
   for (const [key, odds] of expected) {
