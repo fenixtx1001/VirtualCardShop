@@ -1,3 +1,4 @@
+import { TOPPS_2001, summarizeTopps2001Hobby, validateTopps2001Sets } from "./topps-2001";
 import { CONTENDERS_2000, CONTENDERS_BASE_GROUPS, contendersWeight } from "./contenders-2000";
 import { EX_CENTURY_1999, exCenturyWeight } from "./ex-century-1999";
 import { prisma } from "@/lib/prisma";
@@ -123,14 +124,14 @@ export async function calculateProductPackPricing(
     baseValueTotal += stat.avg * stat.count;
   }
 
-  const avgBaseValue = hasWeightedBase(productId)
+  let avgBaseValue = hasWeightedBase(productId)
     ? weightedBaseMean(productId, await db.card.findMany({where: {productSetId: {in: baseSets.map(s => s.id)}}, select: {cardNumber: true, bookValue: true}}))
     : baseCount > 0 ? baseValueTotal / baseCount : 0;
 
   let evPerPack = cardsPerPack * avgBaseValue;
   let expectedInsertsPerPack = 0;
 
-  const inserts = insertSets.map((insertSet) => {
+  let inserts = insertSets.map((insertSet) => {
     const oddsPerPack = insertSet.oddsPerPack ?? 0;
     const pHit = oddsPerPack > 0 ? 1 / oddsPerPack : 0;
 
@@ -227,6 +228,15 @@ export async function calculateProductPackPricing(
       entry.insertCardCount=pool.length;
       evPerPack+=entry.pHit*(entry.avgInsertValue-ordinary);
     }
+  }
+
+  if (productId === TOPPS_2001) {
+    validateTopps2001Sets(product.productSets, cardsPerPack);
+    const cards = await db.card.findMany({
+      where: { productSetId: { in: [...baseSets, ...insertSets].map((set) => set.id) } },
+      select: { productSetId: true, cardNumber: true, variant: true, bookValue: true },
+    });
+    ({ avgBaseValue, evPerPack, expectedInsertsPerPack, inserts } = summarizeTopps2001Hobby(cards));
   }
 
   const packPriceCents = product.autoPackPricing

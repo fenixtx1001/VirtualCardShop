@@ -21,6 +21,8 @@ import { EX_CENTURY_1999, exCenturyMiddle, exCenturyPick } from "@/lib/ex-centur
 
 import { CONTENDERS_2000, contendersSlots, contendersPick, contendersWeight } from "@/lib/contenders-2000";
 
+import { TOPPS_2001, rollTopps2001HobbyPack, topps2001Eligible } from "@/lib/topps-2001";
+
 type Body = { productId?: string };
 
 const RAW_GRADE = 0;
@@ -188,7 +190,11 @@ export async function POST(req: Request) {
       const fixedContenders2000 = productId === CONTENDERS_2000;
       const contenders = fixedContenders2000 ? contendersSlots(insertSets) : null;
       if (contenders) for(const setId of contenders.insertIds) insertsToPull.push({setId,count:1});
-      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 ? [] : insertSets) {
+      const topps2001 = productId === TOPPS_2001
+        ? rollTopps2001HobbyPack(product.productSets, cardsPerPack)
+        : null;
+      if (topps2001) insertsToPull.push(...topps2001.inserts);
+      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -219,7 +225,7 @@ export async function POST(req: Request) {
       const totalInserts = insertsToPull.reduce((a, b) => a + b.count, 0);
       const baseNeeded = Math.max(0, cardsPerPack - totalInserts);
 
-      const baseCards = await tx.card.findMany({
+      const allBaseCards = await tx.card.findMany({
         where: { productSetId: { in: baseSetIds } },
         select: {
           id: true,
@@ -242,6 +248,13 @@ export async function POST(req: Request) {
           },
         },
       });
+
+      const baseCards = topps2001
+        ? allBaseCards.filter((card) => topps2001Eligible(card, topps2001.series))
+        : allBaseCards;
+      if (topps2001 && baseCards.length !== (topps2001.series === 1 ? 405 : 385)) {
+        throw new Error("2001 Topps base pool is incomplete for the selected series.");
+      }
 
       if (baseCards.length < baseNeeded) {
         throw new Error(
@@ -280,7 +293,7 @@ export async function POST(req: Request) {
       const chosenInserts: PulledCard[] = [];
 
       for (const ins of insertsToPull) {
-        const pool = await tx.card.findMany({
+        const insertCards = await tx.card.findMany({
           where: { productSetId: ins.setId },
           select: {
             id: true,
@@ -304,6 +317,12 @@ export async function POST(req: Request) {
           },
         });
 
+        const pool = topps2001
+          ? insertCards.filter((card) => topps2001Eligible(card, topps2001.series))
+          : insertCards;
+        if (topps2001 && !pool.length) {
+          throw new Error("2001 Topps insert pool is empty for the selected series.");
+        }
         if (pool.length === 0) continue;
 
         const taken = new Set<number>([...chosenBase, ...chosenInserts].map((c) => c.id));
@@ -324,6 +343,13 @@ export async function POST(req: Request) {
         : fixedEXCentury1999 && exMiddle?.prospect
           ? [chosenBase[0],chosenBase[2],chosenBase[1]]
           : [...chosenBase, ...chosenInserts];
+      if (topps2001 && (pulled.length !== cardsPerPack ||
+          chosenInserts.length !== topps2001.inserts.length ||
+          new Set(pulled.map((card) => card.id)).size !== cardsPerPack ||
+          pulled.some((card) => !topps2001Eligible(card, topps2001.series)))) {
+        throw new Error("2001 Topps pack collation failed.");
+      }
+
       if (fixedEXCentury1999 && (pulled.length!==3 || new Set(pulled.map(c=>c.id)).size!==3 ||
           chosenInserts.length!==(exMiddle?.setId?1:0) ||
           chosenBase.filter(c=>c.subset==="Prospects").length!==(exMiddle?.prospect?1:0) ||
