@@ -6,6 +6,7 @@ import ImageUploader from "@/components/ImageUploader";
 import PricingVerification from "../pricing-verification";
 import { PRICE_FIELDS } from "@/lib/pricing-advisor";
 import type { PriceVector } from "@/lib/pricing-advisor";
+import { compareCardNumbers } from "@/lib/card-number-order";
 
 type Gradeability = "COMMON" | "GREAT" | "ICONIC";
 type GradeabilityOverride = Gradeability | null;
@@ -189,23 +190,6 @@ function hasBackImage(c: CardRow) {
 function needsSetup(c: CardRow) {
   const book = typeof c.bookValue === "number" && Number.isFinite(c.bookValue) ? c.bookValue : 0;
   return book <= 0 || !hasFrontImage(c) || !hasBackImage(c);
-}
-
-function parseCardNumberSortKey(cardNumber: string) {
-  const s = (cardNumber ?? "").trim();
-
-  if (s.includes("-")) {
-    const m = s.match(/^(\d+)-(\d+)([A-Za-z]?)$/);
-    const a = m ? Number(m[1]) : Number.POSITIVE_INFINITY;
-    const b = m ? Number(m[2]) : Number.POSITIVE_INFINITY;
-    const suf = m?.[3] ?? "";
-    return { bucket: 1, a, b, suf, raw: s };
-  }
-
-  const m = s.match(/^(\d+)([A-Za-z]?)$/);
-  const n = m ? Number(m[1]) : Number.POSITIVE_INFINITY;
-  const suf = m?.[2] ?? "";
-  return { bucket: 0, a: n, b: 0, suf, raw: s };
 }
 
 async function runWithConcurrency<T>(
@@ -736,15 +720,7 @@ export default function ProductSetDetailClient({ productSetId }: { productSetId:
     const cards = data?.cards ?? [];
     const arr = [...cards];
 
-    const cmpCardNo = (x: CardRow, y: CardRow) => {
-      const a = parseCardNumberSortKey(x.cardNumber);
-      const b = parseCardNumberSortKey(y.cardNumber);
-      if (a.bucket !== b.bucket) return a.bucket - b.bucket;
-      if (a.a !== b.a) return a.a - b.a;
-      if (a.b !== b.b) return a.b - b.b;
-      if (a.suf !== b.suf) return a.suf.localeCompare(b.suf);
-      return x.id - y.id;
-    };
+    const cmpCardNo = compareCardNumbers;
 
     const cmpStr = (a: any, b: any) =>
       String(a ?? "").localeCompare(String(b ?? ""), undefined, { sensitivity: "base" });
