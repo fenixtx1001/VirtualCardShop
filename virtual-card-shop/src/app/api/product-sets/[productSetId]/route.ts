@@ -4,6 +4,7 @@ import { Gradeability } from "@prisma/client";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { repriceProduct } from "@/lib/pack-pricing";
+import { cardNumberPage, compareCardNumbers } from "@/lib/card-number-order";
 
 type RouteParams = {
   productSetId?: string;
@@ -232,12 +233,16 @@ export async function GET(
     const skip =
       (safePage - 1) * pageSize;
 
-    const cards =
-      await prisma.card.findMany({
-        where: {
-          productSetId,
-        },
+    // Fetch only lightweight identifiers for the full checklist, then fetch
+    // full card details for the correctly ordered page.
+    const index = await prisma.card.findMany({
+      where: { productSetId },
+      select: { id: true, cardNumber: true },
+    });
+    const pageIds = cardNumberPage(index, skip, pageSize).map(card => card.id);
 
+    const cards = await prisma.card.findMany({
+      where: { productSetId, id: { in: pageIds } },
         select: {
           id: true,
           cardNumber: true,
@@ -254,55 +259,9 @@ export async function GET(
           gradeabilityOverride: true,
         },
 
-        orderBy: [
-          {
-            id: "asc",
-          },
-        ],
+    });
 
-        skip,
-        take: pageSize,
-      });
-
-    const sortedCards = cards.sort(
-      (a, b) => {
-        const aNum = String(
-          a.cardNumber ?? ""
-        ).trim();
-
-        const bNum = String(
-          b.cardNumber ?? ""
-        ).trim();
-
-        const aIsNumeric =
-          /^\d+$/.test(aNum);
-
-        const bIsNumeric =
-          /^\d+$/.test(bNum);
-
-        if (
-          aIsNumeric &&
-          bIsNumeric
-        ) {
-          return (
-            Number(aNum) -
-            Number(bNum)
-          );
-        }
-
-        if (aIsNumeric) return -1;
-        if (bIsNumeric) return 1;
-
-        return aNum.localeCompare(
-          bNum,
-          undefined,
-          {
-            numeric: true,
-            sensitivity: "base",
-          }
-        );
-      }
-    );
+    const sortedCards = cards.sort(compareCardNumbers);
 
     return NextResponse.json({
       ...productSet,
