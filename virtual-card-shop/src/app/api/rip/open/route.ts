@@ -199,7 +199,30 @@ export async function POST(req: Request) {
         ? rollTopps2001HobbyPack(product.productSets, cardsPerPack)
         : null;
       if (topps2001) insertsToPull.push(...topps2001.inserts);
-      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || fixedPreferred1997 ? [] : insertSets) {
+      const fixedSPxHockey1996 = productId === "1996_97_Upper_Deck_SPx_Hockey";
+      if (fixedSPxHockey1996) {
+        const expected = [
+          ["Gold", 7], ["Holoview_Heroes", 24], ["Great_Futures", 75],
+          ["Gretzky_Tribute", 95], ["Gretzky_Tribute_Autograph", 1297],
+        ] as const;
+        if (cardsPerPack !== 1 || baseSets.length !== 1 ||
+            baseSets[0].id !== productId + "_Base" || insertSets.length !== expected.length ||
+            expected.some(([key, odds]) => !insertSets.some(s =>
+              s.id === productId + "_" + key && s.oddsPerPack === odds))) {
+          throw new Error("1996-97 SPx Hockey one-card pool configuration invalid.");
+        }
+        // A single categorical roll preserves every published pool probability.
+        // The remaining probability is the base card, never an extra slot.
+        let r = Math.random();
+        for (const [key, odds] of expected) {
+          r -= 1 / odds;
+          if (r < 0) {
+            insertsToPull.push({setId: productId + "_" + key, count: 1});
+            break;
+          }
+        }
+      }
+      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || fixedPreferred1997 || fixedSPxHockey1996 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -387,6 +410,13 @@ export async function POST(req: Request) {
         const remainingBase = baseCards.filter((c) => !taken.has(c.id));
         const need = cardsPerPack - pulled.length;
         pulled.push(...chooseBase(remainingBase, need));
+      }
+
+      if (fixedSPxHockey1996 && (pulled.length !== 1 ||
+          chosenInserts.length !== insertsToPull.length ||
+          (insertsToPull.length === 1 && pulled[0].productSetId !== insertsToPull[0].setId) ||
+          (insertsToPull.length === 0 && pulled[0].productSetId !== productId + "_Base"))) {
+        throw new Error("1996-97 SPx Hockey one-card collation failed.");
       }
 
       if (fixedSPAuthentic1998 && (pulled.length !== 5 || new Set(pulled.map(c=>c.id)).size !== 5 || pulled.filter(c=>spAutoIds.includes(c.productSetId ?? "") || c.productSetId === productId+"_Players_Ink_Redemption").length > 1 || pulled.some(c=>spAutoIds.includes(c.productSetId ?? "") && c.cardNumber === "AW"))) throw new Error("SP Authentic collation failed");
