@@ -227,6 +227,17 @@ export async function POST(req: Request) {
         if (ordinary < 0) throw new Error("SP Authentic unexpected insert overflow");
         insertsToPull.splice(ordinary, 1);
       }
+      // 1998-99 Chrome has eleven chase pools in a four-card pack.
+      // In the rare event of overlapping rolls, retain rarer hits first.
+      const fixedChrome1998Basketball = productId === "1998_99_Topps_Chrome_Basketball";
+      if (fixedChrome1998Basketball) {
+        if (cardsPerPack !== 4) throw new Error("1998-99 Chrome pack size mismatch");
+        const oddsBySet = new Map(insertSets.map(s => [s.id, s.oddsPerPack ?? 1]));
+        if (insertsToPull.length > cardsPerPack) {
+          insertsToPull.sort((a, b) => (oddsBySet.get(b.setId) ?? 1) - (oddsBySet.get(a.setId) ?? 1));
+          insertsToPull.splice(cardsPerPack);
+        }
+      }
       const totalInserts = insertsToPull.reduce((a, b) => a + b.count, 0);
       const baseNeeded = Math.max(0, cardsPerPack - totalInserts);
 
@@ -387,6 +398,12 @@ export async function POST(req: Request) {
         const remainingBase = baseCards.filter((c) => !taken.has(c.id));
         const need = cardsPerPack - pulled.length;
         pulled.push(...chooseBase(remainingBase, need));
+      }
+
+      if (fixedChrome1998Basketball && (pulled.length !== 4 ||
+          chosenInserts.length !== insertsToPull.length ||
+          new Set(pulled.map(c => c.id)).size !== 4)) {
+        throw new Error("1998-99 Chrome four-card collation failed");
       }
 
       if (fixedSPAuthentic1998 && (pulled.length !== 5 || new Set(pulled.map(c=>c.id)).size !== 5 || pulled.filter(c=>spAutoIds.includes(c.productSetId ?? "") || c.productSetId === productId+"_Players_Ink_Redemption").length > 1 || pulled.some(c=>spAutoIds.includes(c.productSetId ?? "") && c.cardNumber === "AW"))) throw new Error("SP Authentic collation failed");
