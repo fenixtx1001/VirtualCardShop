@@ -1,3 +1,4 @@
+import { SPACE_JAM } from "@/lib/space-jam";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { requireUser } from "@/lib/current-user";
@@ -139,7 +140,7 @@ export async function GET(req: Request) {
   }> = [];
 
   const items = await Promise.all(products.map(async (product) => {
-    if (product.id === TOPPS_2001 || product.id === DONRUSS_PREFERRED_1997) {
+    if (product.id === TOPPS_2001 || product.id === DONRUSS_PREFERRED_1997 || product.id === SPACE_JAM) {
       const pricing = await calculateProductPackPricing(product.id);
       if (!pricing) throw new Error(`Product disappeared during collation pricing: ${product.id}`);
       const { packPriceCents, ...item } = pricing;

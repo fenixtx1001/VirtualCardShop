@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 2,
+  "status": "DRAFT",
+  "source": {
+    "series1": "https://www.nslists.com/spacjam1.htm",
+    "series2": "https://www.nslists.com/spacjam2.htm",
+    "tcdb1": "https://www.tcdb.com/ViewSet.cfm/sid/75161",
+    "tcdb2": "https://www.tcdb.com/Checklist.cfm/sid/81391/1997-Upper-Deck-Space-Jam-Series-2",
+    "silver": "https://www.tcdb.com/Checklist.cfm/sid/179212/1997-Upper-Deck-Space-Jam-Series-2-Jordans-Silver-Screen",
+    "retail": "https://www.ebay.com/itm/327100492635",
+    "specialSeries2": "https://www.etsy.com/listing/1503342558/tsuman888-heirloom-1996-uppr-dck-wrnr",
+    "priceGuide": "https://www.sportscardspro.com/console/basketball-cards-1996-upper-deck-space-jam?sort=model-number",
+    "price81": "https://www.sportscardspro.com/game/basketball-cards-1996-upper-deck-space-jam/michael-jordan-81",
+    "price83": "https://www.sportscardspro.com/game/basketball-cards-1996-upper-deck-space-jam/michael-jordan-83"
+  },
+  "decisions": {
+    "scope": "Original standard-size 1996 and 1997 pack-issued cards only. No factory set extras, oversized issues, promos, standalone stickers, sheets, or box toppers. Combined 105 numbered base; separate series eligibility.",
+    "packModel": "Single VCS SKU: 25% Series 1 regular, 25% Series 1 Value-Added, 50% Series 2; virtual distribution estimate, not physical production ratios. Series 1 8 cards, Series 2 6. 36 packs/box; boxes mix virtual formats, not historical sealed cases. Independently roll documented chase odds; hit cards replace base slots (estimated slot convention). No modeled retail or specially marked Victory Tour packs. Product cardsPerPack=8 is maximum.",
+    "prices": "203 prices to $0.25. 8 matching raw price-guide figures, 195 labeled VCS estimates, including SC2 whose intact condition was not independently confirmed. Per-card provenance in cards.csv. All tier defaults provisional, unverified. Canonical SQL apply used because generic CSV importer initializes prices at zero. Existing prices and images never changed.",
+    "images": "No images obtained yet; exact authenticated fronts and backs required; only intact scratchers and accurate lenticular editions. JS14 names corrected from TCDB; visual scan review pending. Flip Clip descriptions paraphrased; actual card image captions to be cross-checked during capture."
+  },
+  "product": {
+    "id": "1996-97_Upper_Deck_Space_Jam",
+    "year": 1996,
+    "brand": "Upper Deck Space Jam",
+    "sport": "Non-Sport",
+    "cardsPerPack": 8,
+    "packsPerBox": 36,
+    "packPriceCents": 515,
+    "autoPackPricing": true,
+    "released": false
+  },
+  "review": {
+    "teamData": "COMPLETE",
+    "checklists": "203-number reconciliation complete; image-based label review pending",
+    "cardImages": "0/203 fronts, 0/203 backs; 0/105 base complete",
+    "packImage": "PENDING",
+    "pricing": "PENDING_OWNER_VERIFICATION",
+    "release": "DRAFT — require 105 base fronts and backs, approved pack code, exact scan review"
+  },
+  "cardsFile": "1996-97-upper-deck-space-jam.cards.csv",
+  "productSets": [
+    {
+      "key": "Base",
+      "id": "1996-97_Upper_Deck_Space_Jam_Base",
+      "name": "Base",
+      "kind": "BASE",
+      "expectedCards": 105,
+      "oddsPerPack": null,
+      "pricing": {
+        "commonPrice": 0.5,
+        "semiStarPrice": 1,
+        "star1Price": 2,
+        "star2Price": 4,
+        "star3Price": 8,
+        "unlistedStarPrice": 1.5
+      }
+    },
+    {
+      "key": "Marvins_Flip_Clips",
+      "id": "1996-97_Upper_Deck_Space_Jam_Marvins_Flip_Clips",
+      "name": "Marvin's Flip Clips",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 2,
+      "pricing": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 4,
+        "star3Price": 6,
+        "unlistedStarPrice": 2.5
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.nslists.com/spacjam1.htm",
+        "evidence": "Regular 1 per pack; Value-Added 2 per pack.",
+        "estimateMethod": "Normalize profile conditional odds to the estimated 25/25/50 virtual format mixture and round reciprocal of probability of at least one hit for display; pack runtime uses conditional odds and guaranteed counts.",
+        "packFormat": "Series 1 regular / Value-Added or Series 2 regular, mixed VCS single SKU"
+      }
+    },
+    {
+      "key": "Jordans_Tune_Squad",
+      "id": "1996-97_Upper_Deck_Space_Jam_Jordans_Tune_Squad",
+      "name": "Jordan's Tune Squad",
+      "kind": "INSERT",
+      "expectedCards": 10,
+      "oddsPerPack": 26,
+      "pricing": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "star1Price": 4,
+        "star2Price": 5,
+        "star3Price": 8,
+        "unlistedStarPrice": 3.5
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.nslists.com/spacjam1.htm",
+        "evidence": "Regular 1:13; Value-Added 1:13 is a VCS estimate, not confirmed.",
+        "estimateMethod": "Normalize profile conditional odds to the estimated 25/25/50 virtual format mixture and round reciprocal of probability of at least one hit for display; pack runtime uses conditional odds and guaranteed counts.",
+        "packFormat": "Series 1 regular / Value-Added or Series 2 regular, mixed VCS single SKU"
+      }
+    },
+    {
+      "key": "Animotion",
+      "id": "1996-97_Upper_Deck_Space_Jam_Animotion",
+      "name": "Animotion",
+      "kind": "INSERT",
+      "expectedCards": 4,
+      "oddsPerPack": 96,
+      "pricing": {
+        "commonPrice": 8,
+        "semiStarPrice": 12,
+        "star1Price": 15,
+        "star2Price": 20,
+        "star3Price": 30,
+        "unlistedStarPrice": 10
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.nslists.com/spacjam1.htm",
+        "evidence": "Regular 1:72 and Value-Added 1:36.",
+        "estimateMethod": "Normalize profile conditional odds to the estimated 25/25/50 virtual format mixture and round reciprocal of probability of at least one hit for display; pack runtime uses conditional odds and guaranteed counts.",
+        "packFormat": "Series 1 regular / Value-Added or Series 2 regular, mixed VCS single SKU"
+      }
+    },
+    {
+      "key": "Scratchers",
+      "id": "1996-97_Upper_Deck_Space_Jam_Scratchers",
+      "name": "Space Jam Scratchers",
+      "kind": "INSERT",
+      "expectedCards": 9,
+      "oddsPerPack": 10,
+      "pricing": {
+        "commonPrice": 2,
+        "semiStarPrice": 3,
+        "star1Price": 5,
+        "star2Price": 8,
+        "star3Price": 15,
+        "unlistedStarPrice": 4
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.nslists.com/spacjam1.htm",
+        "evidence": "Regular 1:12 and Value-Added 1:3. Intact collectible only.",
+        "estimateMethod": "Normalize profile conditional odds to the estimated 25/25/50 virtual format mixture and round reciprocal of probability of at least one hit for display; pack runtime uses conditional odds and guaranteed counts.",
+        "packFormat": "Series 1 regular / Value-Added or Series 2 regular, mixed VCS single SKU"
+      }
+    },
+    {
+      "key": "Cosmic_Showdown_Stick_Ons",
+      "id": "1996-97_Upper_Deck_Space_Jam_Cosmic_Showdown_Stick_Ons",
+      "name": "Cosmic Showdown Stick-Ons",
+      "kind": "INSERT",
+      "expectedCards": 30,
+      "oddsPerPack": 2,
+      "pricing": {
+        "commonPrice": 1,
+        "semiStarPrice": 2,
+        "star1Price": 3,
+        "star2Price": 5,
+        "star3Price": 8,
+        "unlistedStarPrice": 2.5
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.nslists.com/spacjam2.htm",
+        "evidence": "Regular Series 2 guaranteed one per pack.",
+        "estimateMethod": "Normalize profile conditional odds to the estimated 25/25/50 virtual format mixture and round reciprocal of probability of at least one hit for display; pack runtime uses conditional odds and guaranteed counts.",
+        "packFormat": "Series 1 regular / Value-Added or Series 2 regular, mixed VCS single SKU"
+      }
+    },
+    {
+      "key": "Jordans_Silver_Screen",
+      "id": "1996-97_Upper_Deck_Space_Jam_Jordans_Silver_Screen",
+      "name": "Jordan's Silver Screen",
+      "kind": "INSERT",
+      "expectedCards": 15,
+      "oddsPerPack": 24,
+      "pricing": {
+        "commonPrice": 5,
+        "semiStarPrice": 8,
+        "star1Price": 12,
+        "star2Price": 20,
+        "star3Price": 30,
+        "unlistedStarPrice": 10
+      },
+      "oddsResearch": {
+        "status": "ESTIMATED",
+        "sourceUrl": "https://www.nslists.com/spacjam2.htm",
+        "evidence": "15 cards; regular Series 2 odds unknown; 1:12 VCS estimate based on chase-family scarcity and analogous Series 1 1:13 Tune Squad. Special marked Victory Tour pack appears to differ and is excluded.",
+        "estimateMethod": "Normalize profile conditional odds to the estimated 25/25/50 virtual format mixture and round reciprocal of probability of at least one hit for display; pack runtime uses conditional odds and guaranteed counts.",
+        "packFormat": "Series 1 regular / Value-Added or Series 2 regular, mixed VCS single SKU"
+      }
+    }
+  ]
+}
