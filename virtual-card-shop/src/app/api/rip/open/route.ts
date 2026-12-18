@@ -1,3 +1,4 @@
+import { SIGNATURE_1998, SIGNATURE_HITS, signatureId, validateSignatureSets, rollSignaturePack } from "@/lib/donruss-signature-1998";
 // src/app/api/rip/open/route.ts
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
@@ -199,7 +200,12 @@ export async function POST(req: Request) {
         ? rollTopps2001HobbyPack(product.productSets, cardsPerPack)
         : null;
       if (topps2001) insertsToPull.push(...topps2001.inserts);
-      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || fixedPreferred1997 ? [] : insertSets) {
+      const fixedSignature1998 = productId === SIGNATURE_1998;
+      if (fixedSignature1998) {
+        validateSignatureSets(product.productSets, cardsPerPack);
+        insertsToPull.push(...rollSignaturePack());
+      }
+      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || fixedPreferred1997 || fixedSignature1998 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -387,6 +393,14 @@ export async function POST(req: Request) {
         const remainingBase = baseCards.filter((c) => !taken.has(c.id));
         const need = cardsPerPack - pulled.length;
         pulled.push(...chooseBase(remainingBase, need));
+      }
+
+      if (fixedSignature1998 && (pulled.length !== 5 ||
+          new Set(pulled.map(c=>c.id)).size !== 5 ||
+          chosenInserts.length !== insertsToPull.length ||
+          pulled.filter(c=>SIGNATURE_HITS.some(h=>c.productSetId===signatureId(h.key))).length !== 1 ||
+          pulled.some(c=>c.productSetId===signatureId("Significant_Fulfillments")))) {
+        throw new Error("1998 Signature Series five-card exclusive hit collation failed");
       }
 
       if (fixedSPAuthentic1998 && (pulled.length !== 5 || new Set(pulled.map(c=>c.id)).size !== 5 || pulled.filter(c=>spAutoIds.includes(c.productSetId ?? "") || c.productSetId === productId+"_Players_Ink_Redemption").length > 1 || pulled.some(c=>spAutoIds.includes(c.productSetId ?? "") && c.cardNumber === "AW"))) throw new Error("SP Authentic collation failed");
