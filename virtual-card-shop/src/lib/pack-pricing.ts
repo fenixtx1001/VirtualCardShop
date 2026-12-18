@@ -1,3 +1,4 @@
+import { SIGNATURE_1998, SIGNATURE_HITS, SIGNATURE_TOTAL, SIGNATURE_PROOF_ODDS, signatureId, validateSignatureSets } from "./donruss-signature-1998";
 import { TOPPS_2001, summarizeTopps2001Hobby, validateTopps2001Sets } from "./topps-2001";
 import { CONTENDERS_2000, CONTENDERS_BASE_GROUPS, contendersWeight } from "./contenders-2000";
 import { EX_CENTURY_1999, exCenturyWeight } from "./ex-century-1999";
@@ -248,6 +249,22 @@ export async function calculateProductPackPricing(
       select: { productSetId: true, cardNumber: true, variant: true, bookValue: true },
     });
     ({ avgBaseValue, evPerPack, expectedInsertsPerPack, inserts } = summarizePreferredTin(cards));
+  }
+
+  if (productId === SIGNATURE_1998) {
+    validateSignatureSets(product.productSets, cardsPerPack);
+    if (baseCount!==140) throw new Error("Signature Series base pricing pool incomplete");
+    const proof=inserts.find(s=>s.productSetId===signatureId("Signature_Proofs"));
+    if (!proof || proof.insertCardCount!==140) throw new Error("Signature Series proof pricing pool incomplete");
+    proof.pHit=1/SIGNATURE_PROOF_ODDS;
+    evPerPack=4*avgBaseValue+proof.pHit*(proof.avgInsertValue-avgBaseValue);
+    expectedInsertsPerPack=1+proof.pHit;
+    for (const h of SIGNATURE_HITS) {
+      const entry=inserts.find(s=>s.productSetId===signatureId(h.key));
+      if (!entry || entry.insertCardCount!==h.count) throw new Error("Signature Series hit pricing pool incomplete");
+      entry.pHit=h.weight/SIGNATURE_TOTAL;
+      evPerPack+=entry.pHit*entry.avgInsertValue;
+    }
   }
 
   const packPriceCents = product.autoPackPricing
