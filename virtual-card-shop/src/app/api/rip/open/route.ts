@@ -22,6 +22,7 @@ import { EX_CENTURY_1999, exCenturyMiddle, exCenturyPick } from "@/lib/ex-centur
 import { CONTENDERS_2000, contendersSlots, contendersPick, contendersWeight } from "@/lib/contenders-2000";
 
 import { TOPPS_2001, rollTopps2001HobbyPack, topps2001Eligible } from "@/lib/topps-2001";
+import { SPACE_JAM, rollSpaceJamPack, spaceJamEligible } from "@/lib/space-jam";
 
 import { DONRUSS_PREFERRED_1997, validatePreferredSets, preferredPools, drawPreferredTin } from "@/lib/donruss-preferred-1997";
 
@@ -110,7 +111,8 @@ export async function POST(req: Request) {
       return NextResponse.json({ error: `Product not found: ${productId}` }, { status: 404 });
     }
 
-    const cardsPerPack = product.cardsPerPack ?? 15;
+    const spaceJam = productId === SPACE_JAM ? rollSpaceJamPack(product.productSets, product.cardsPerPack ?? 15) : null;
+    const cardsPerPack = spaceJam?.cardsPerPack ?? product.cardsPerPack ?? 15;
     const packPriceCents = product.packPriceCents ?? 0;
 
     const baseSets = product.productSets.filter((ps) => ps.isBase);
@@ -199,7 +201,8 @@ export async function POST(req: Request) {
         ? rollTopps2001HobbyPack(product.productSets, cardsPerPack)
         : null;
       if (topps2001) insertsToPull.push(...topps2001.inserts);
-      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || fixedPreferred1997 ? [] : insertSets) {
+      if (spaceJam) insertsToPull.push(...spaceJam.inserts);
+      for (const s of fixedNintendo || fixedEXCentury1999 || fixedContenders2000 || topps2001 || spaceJam || fixedPreferred1997 ? [] : insertSets) {
         if (fixedSPAuthentic1998 && spAutoIds.includes(s.id)) continue;
         const n = s.oddsPerPack ?? 0;
         if (n > 0) {
@@ -259,7 +262,8 @@ export async function POST(req: Request) {
       const allBaseCards = preferred ? preferred.base : packCards;
       const baseCards = topps2001
         ? allBaseCards.filter((card) => topps2001Eligible(card, topps2001.series))
-        : allBaseCards;
+        : spaceJam ? allBaseCards.filter(card => spaceJamEligible(card, spaceJam.series)) : allBaseCards;
+      if (spaceJam && baseCards.length !== (spaceJam.series === 1 ? 60 : 45)) throw new Error("Space Jam series base pool incomplete.");
       if (topps2001 && baseCards.length !== (topps2001.series === 1 ? 405 : 385)) {
         throw new Error("2001 Topps base pool is incomplete for the selected series.");
       }
@@ -327,7 +331,14 @@ export async function POST(req: Request) {
 
         const pool = topps2001
           ? insertCards.filter((card) => topps2001Eligible(card, topps2001.series))
-          : insertCards;
+          : spaceJam ? insertCards.filter(card => spaceJamEligible(card, spaceJam.series)) : insertCards;
+        if (spaceJam) {
+          const taken = new Set([...chosenBase, ...chosenInserts].map(c=>c.id));
+          const available = pool.filter(c=>!taken.has(c.id));
+          if (available.length < ins.count) throw new Error("Space Jam insert pool incomplete.");
+          chosenInserts.push(...pickUnique(available, ins.count));
+          continue;
+        }
         if (topps2001 && !pool.length) {
           throw new Error("2001 Topps insert pool is empty for the selected series.");
         }
@@ -351,6 +362,12 @@ export async function POST(req: Request) {
         : fixedEXCentury1999 && exMiddle?.prospect
           ? [chosenBase[0],chosenBase[2],chosenBase[1]]
           : [...chosenBase, ...chosenInserts];
+      if (spaceJam && (pulled.length!==cardsPerPack || chosenInserts.length!==totalInserts ||
+          new Set(pulled.map(c=>c.id)).size!==cardsPerPack ||
+          pulled.some(c=>!spaceJamEligible(c,spaceJam.series)) ||
+          spaceJam.inserts.some(r=>chosenInserts.filter(c=>c.productSetId===r.setId).length!==r.count))) {
+        throw new Error("Space Jam series pack collation failed.");
+      }
       if (topps2001 && (pulled.length !== cardsPerPack ||
           chosenInserts.length !== topps2001.inserts.length ||
           new Set(pulled.map((card) => card.id)).size !== cardsPerPack ||
@@ -651,6 +668,7 @@ export async function POST(req: Request) {
       packImageUrl: product.packImageUrl ?? null,
       packPriceCents,
       cardsPerPack,
+      ...(spaceJam ? {packFormat:spaceJam.name} : {}),
       ripBoxId: result.ripBoxId,
       usedLoosePack: result.usedLoosePack,
       cards: result.cards,

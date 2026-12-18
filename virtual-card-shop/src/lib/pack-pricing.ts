@@ -1,3 +1,4 @@
+import { SPACE_JAM, summarizeSpaceJam, validateSpaceJamSets } from "./space-jam";
 import { TOPPS_2001, summarizeTopps2001Hobby, validateTopps2001Sets } from "./topps-2001";
 import { CONTENDERS_2000, CONTENDERS_BASE_GROUPS, contendersWeight } from "./contenders-2000";
 import { EX_CENTURY_1999, exCenturyWeight } from "./ex-century-1999";
@@ -230,6 +231,12 @@ export async function calculateProductPackPricing(
       entry.insertCardCount=pool.length;
       evPerPack+=entry.pHit*(entry.avgInsertValue-ordinary);
     }
+  }
+
+  if (productId === SPACE_JAM) {
+    validateSpaceJamSets(product.productSets, cardsPerPack);
+    const cards = await db.card.findMany({where:{productSetId:{in:setIds}},select:{productSetId:true,cardNumber:true,bookValue:true}});
+    ({avgBaseValue,evPerPack,expectedInsertsPerPack,inserts}=summarizeSpaceJam(cards));
   }
 
   if (productId === TOPPS_2001) {

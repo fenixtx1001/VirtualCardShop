@@ -1,3 +1,4 @@
+import { SPACE_JAM, SPACE_JAM_BASE, validateSpaceJamBaseImages } from "@/lib/space-jam";
 import { NextResponse } from "next/server";
 import { prisma } from "@/lib/prisma";
 import { repriceProduct } from "@/lib/pack-pricing";
@@ -122,6 +123,15 @@ export async function PUT(req: Request, ctx: Ctx) {
   }
 
   const body = await req.json().catch(() => ({}));
+
+  if (productId === SPACE_JAM && boolOrUndefined(body?.released)===true) {
+    try {
+      const cards = await prisma.card.findMany({where:{productSetId:SPACE_JAM_BASE},select:{productSetId:true,cardNumber:true,frontImageUrl:true,backImageUrl:true}});
+      validateSpaceJamBaseImages(cards);
+    } catch (e:unknown) {
+      return NextResponse.json({error:e instanceof Error?e.message:"Space Jam base image validation failed."},{status:400});
+    }
+  }
 
   const updated = await prisma.product.update({
     where: {
